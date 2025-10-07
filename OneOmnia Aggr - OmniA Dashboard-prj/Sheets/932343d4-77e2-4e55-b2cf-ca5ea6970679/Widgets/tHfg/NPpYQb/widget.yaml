@@ -1,0 +1,42 @@
+Children: []
+Column: 0
+Height: 0
+Id: NPpYQb
+Properties:
+  footnote: ""
+  qInfo:
+    qId: NPpYQb
+    qType: listbox
+  qListObjectDef:
+    qDef:
+      autoSort: true
+      cId: TxYkDw
+      qActiveField: 0
+      qFieldDefs: []
+      qFieldLabels: []
+      qGrouping: N
+      qNumberPresentations: []
+      qSortCriterias:
+      - qExpression: {}
+        qSortByAscii: 1
+        qSortByLoadOrder: 1
+        qSortByNumeric: 1
+        qSortByState: 1
+    qExpressions: []
+    qFrequencyMode: N
+    qInitialDataFetch: []
+    qLibraryId: cd76fcf4-62fa-4ab9-a933-3cbd4b79612a
+    qOtherTotalSpec: {}
+    qShowAlternatives: true
+  qMetaDef: {}
+  showDetails: false
+  showTitles: true
+  subtitle: ""
+  title: Month Year
+  visualization: listbox
+QOpsVersion: 3.0.2
+Row: 0
+Title: Month Year
+Type: listbox
+Width: 0
+...

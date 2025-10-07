@@ -1,0 +1,926 @@
+Children: []
+Column: 21
+Height: 6
+Id: SWyrS
+Properties:
+  disableNavMenu: false
+  footnote: ""
+  multiline:
+    wrapTextInCells: true
+    wrapTextInHeaders: true
+  qHyperCubeDef:
+    columnOrder:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    columnWidths:
+    - -1
+    - -1
+    - -1
+    - -1
+    - -1
+    - -1
+    - -1
+    - -1
+    - -1
+    qCalcCond: {}
+    qCalcCondition:
+      qCond: {}
+      qMsg: {}
+    qColumnOrder:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    qDimensions:
+    - qAttributeDimensions: []
+      qAttributeExpressions: []
+      qCalcCond: {}
+      qCalcCondition:
+        qCond: {}
+        qMsg: {}
+      qDef:
+        autoSort: true
+        cId: KsecGj
+        othersLabel: Others
+        qActiveField: 0
+        qFieldDefs: []
+        qFieldLabels: []
+        qGrouping: N
+        qNumberPresentations: []
+        qSortCriterias:
+        - qExpression: {}
+          qSortByAscii: 1
+          qSortByLoadOrder: 1
+          qSortByNumeric: 1
+        representation:
+          imageLabel: ""
+          imagePosition: topCenter
+          imageSetting: label
+          imageSize: fitHeight
+          imageUrl: ""
+          linkUrl: ""
+          type: text
+          urlLabel: ""
+          urlPosition: dimension
+        textAlign:
+          align: left
+          auto: true
+      qLibraryId: YDzeJ
+      qNullSuppression: true
+      qOtherLabel:
+        qv: Others
+      qOtherTotalSpec:
+        qApplyEvenWhenPossiblyWrongResult: true
+        qForceBadValueKeeping: true
+        qOtherCounted:
+          qv: "10"
+        qOtherLimit:
+          qv: "0"
+        qOtherLimitMode: OTHER_GE_LIMIT
+        qOtherMode: OTHER_OFF
+        qOtherSortMode: OTHER_SORT_DESCENDING
+        qReferencedExpression: {}
+        qTotalMode: TOTAL_OFF
+      qTotalLabel: {}
+    qDynamicScript: []
+    qExpansionState: []
+    qInitialDataFetch: []
+    qInterColumnSortOrder:
+    - 0
+    - 2
+    - 4
+    - 5
+    - 1
+    - 3
+    - 6
+    - 7
+    - 8
+    qLayoutExclude:
+      qHyperCubeDef:
+        qCalcCond: {}
+        qCalcCondition:
+          qCond: {}
+          qMsg: {}
+        qColumnOrder: []
+        qDimensions: []
+        qDynamicScript: []
+        qExpansionState: []
+        qInitialDataFetch: []
+        qInterColumnSortOrder: []
+        qMaxStackedCells: 5000
+        qMeasures: []
+        qMode: S
+        qNoOfLeftDims: -1
+        qPseudoDimPos: -1
+        qReductionMode: N
+        qTitle: {}
+    qMaxStackedCells: 5000
+    qMeasures:
+    - qAttributeDimensions: []
+      qAttributeExpressions: []
+      qCalcCond: {}
+      qCalcCondition:
+        qCond: {}
+        qMsg: {}
+      qDef:
+        autoSort: true
+        cId: mEnUaF
+        conditionalColoring:
+          segments:
+            limits: []
+            paletteColors:
+            - icon: dot
+              index: 6
+        isCustomFormatted: false
+        numFormatFromTemplate: true
+        qAccumulate: 0
+        qActiveExpression: 0
+        qAggrFunc: Expr
+        qDef: '{<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis), $(vFunction), $(vAdditionalConditionsSetAnalysis),[_Target_Customer_MyTarget_Territory]={1}>}$(vKPI_All_Interactions)'
+        qExpressions: []
+        qGrouping: N
+        qLabelExpression: ='All targeted Interactions'
+        qNumFormat:
+          qDec: .
+          qFmt: '#,##0'
+          qnDec: 2
+          qThou: ','
+          qType: F
+          qUseThou: 0
+        qTags: []
+        representation:
+          imageLabel: ""
+          imagePosition: topCenter
+          imageSetting: label
+          imageSize: fitHeight
+          imageUrl: ""
+          indicator:
+            applySegmentColors: false
+            position: right
+            showTextValues: true
+          miniChart:
+            colors:
+              first:
+                color: none
+                index: 0
+              last:
+                color: none
+                index: 0
+              main:
+                index: 1
+              max:
+                color: none
+                index: 0
+              min:
+                color: none
+                index: 0
+              negative:
+                color: '#f93f17'
+                index: 10
+              positive:
+                index: 1
+            showDots: true
+            type: sparkline
+            yAxis:
+              position: auto
+              scale: local
+          type: text
+        textAlign:
+          align: left
+          auto: true
+      qMiniChartDef:
+        qAttributeExpressions: []
+        qMaxNumberPoints: -1
+        qNullSuppression: true
+        qOtherTotalSpec:
+          qApplyEvenWhenPossiblyWrongResult: true
+          qForceBadValueKeeping: true
+          qOtherCounted: {}
+          qOtherLimit: {}
+          qOtherLimitMode: OTHER_GT_LIMIT
+          qOtherMode: OTHER_OFF
+          qOtherSortMode: OTHER_SORT_DESCENDING
+          qReferencedExpression: {}
+          qSuppressOther: true
+          qTotalMode: TOTAL_OFF
+        qSortBy:
+          qExpression: {}
+      qSortBy:
+        qExpression: {}
+        qSortByLoadOrder: 1
+        qSortByNumeric: -1
+      qTrendLines: []
+    - qAttributeDimensions: []
+      qAttributeExpressions: []
+      qCalcCond: {}
+      qCalcCondition:
+        qCond: {}
+        qMsg: {}
+      qDef:
+        autoSort: true
+        cId: UwfLyc
+        conditionalColoring:
+          segments:
+            limits: []
+            paletteColors:
+            - icon: dot
+              index: 6
+        isCustomFormatted: false
+        numFormatFromTemplate: true
+        qAccumulate: 0
+        qActiveExpression: 0
+        qAggrFunc: Expr
+        qDef: '{<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis), $(vFunction), $(vAdditionalConditionsSetAnalysis), [_Target_Customer_MyTarget_Territory]={1}>} $(vAllHCP)'
+        qExpressions: []
+        qGrouping: N
+        qLabelExpression: ='# Contacted targeted HCPs'
+        qNumFormat:
+          qDec: .
+          qFmt: '#,##0'
+          qnDec: 2
+          qThou: ','
+          qType: F
+          qUseThou: 0
+        qTags: []
+        representation:
+          imageLabel: ""
+          imagePosition: topCenter
+          imageSetting: label
+          imageSize: fitHeight
+          imageUrl: ""
+          indicator:
+            applySegmentColors: false
+            position: right
+            showTextValues: true
+          miniChart:
+            colors:
+              first:
+                color: none
+                index: 0
+              last:
+                color: none
+                index: 0
+              main:
+                index: 1
+              max:
+                color: none
+                index: 0
+              min:
+                color: none
+                index: 0
+              negative:
+                color: '#f93f17'
+                index: 10
+              positive:
+                index: 1
+            showDots: true
+            type: sparkline
+            yAxis:
+              position: auto
+              scale: local
+          type: text
+        textAlign:
+          align: left
+          auto: true
+      qMiniChartDef:
+        qAttributeExpressions: []
+        qMaxNumberPoints: -1
+        qNullSuppression: true
+        qOtherTotalSpec:
+          qApplyEvenWhenPossiblyWrongResult: true
+          qForceBadValueKeeping: true
+          qOtherCounted: {}
+          qOtherLimit: {}
+          qOtherLimitMode: OTHER_GT_LIMIT
+          qOtherMode: OTHER_OFF
+          qOtherSortMode: OTHER_SORT_DESCENDING
+          qReferencedExpression: {}
+          qSuppressOther: true
+          qTotalMode: TOTAL_OFF
+        qSortBy:
+          qExpression: {}
+      qSortBy:
+        qExpression: {}
+        qSortByLoadOrder: 1
+        qSortByNumeric: -1
+      qTrendLines: []
+    - qAttributeDimensions: []
+      qAttributeExpressions: []
+      qCalcCond: {}
+      qCalcCondition:
+        qCond: {}
+        qMsg: {}
+      qDef:
+        autoSort: true
+        cId: CYJewj
+        conditionalColoring:
+          segments:
+            limits: []
+            paletteColors:
+            - icon: dot
+              index: 6
+        isCustomFormatted: false
+        numFormatFromTemplate: true
+        qAccumulate: 0
+        qActiveExpression: 0
+        qAggrFunc: Expr
+        qDef: |-
+          ({<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis), $(vFunction), $(vAdditionalConditionsSetAnalysis),[_Target_Customer_MyTarget_Territory]={1}>}$(vKPI_All_Interactions)
+          /
+          {<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis_Previous), $(vFunction), $(vAdditionalConditionsSetAnalysis),[_Target_Customer_MyTarget_Territory]={1}>}$(vKPI_All_Interactions))-1
+        qExpressions: []
+        qGrouping: N
+        qLabel: All Interactions - %
+        qLabelExpression: ='All Interactions - %'
+        qNumFormat:
+          qDec: .
+          qFmt: 0%
+          qnDec: 2
+          qThou: ','
+          qType: F
+          qUseThou: 0
+        qTags: []
+        representation:
+          imageLabel: ""
+          imagePosition: topCenter
+          imageSetting: label
+          imageSize: fitHeight
+          imageUrl: ""
+          indicator:
+            applySegmentColors: false
+            position: right
+            showTextValues: true
+          miniChart:
+            colors:
+              first:
+                color: none
+                index: 0
+              last:
+                color: none
+                index: 0
+              main:
+                index: 1
+              max:
+                color: none
+                index: 0
+              min:
+                color: none
+                index: 0
+              negative:
+                color: '#f93f17'
+                index: 10
+              positive:
+                index: 1
+            showDots: true
+            type: sparkline
+            yAxis:
+              position: auto
+              scale: local
+          type: text
+        textAlign:
+          align: left
+          auto: true
+      qMiniChartDef:
+        qAttributeExpressions: []
+        qMaxNumberPoints: -1
+        qNullSuppression: true
+        qOtherTotalSpec:
+          qApplyEvenWhenPossiblyWrongResult: true
+          qForceBadValueKeeping: true
+          qOtherCounted: {}
+          qOtherLimit: {}
+          qOtherLimitMode: OTHER_GT_LIMIT
+          qOtherMode: OTHER_OFF
+          qOtherSortMode: OTHER_SORT_DESCENDING
+          qReferencedExpression: {}
+          qSuppressOther: true
+          qTotalMode: TOTAL_OFF
+        qSortBy:
+          qExpression: {}
+      qSortBy:
+        qExpression: {}
+        qSortByLoadOrder: 1
+        qSortByNumeric: -1
+      qTrendLines: []
+    - qAttributeDimensions: []
+      qAttributeExpressions: []
+      qCalcCond: {}
+      qCalcCondition:
+        qCond: {}
+        qMsg: {}
+      qDef:
+        autoSort: true
+        cId: exDbstk
+        conditionalColoring:
+          segments:
+            limits: []
+            paletteColors:
+            - icon: dot
+              index: 6
+        isCustomFormatted: false
+        numFormatFromTemplate: true
+        qAccumulate: 0
+        qActiveExpression: 0
+        qAggrFunc: Sum
+        qDef: |-
+          {<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis), $(vFunction), $(vAdditionalConditionsSetAnalysis),[_Target_Customer_MyTarget_Territory]={1}>}sum(Interaction_CE_Qty)  / 
+          {<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis), $(vFunction), $(vAdditionalConditionsSetAnalysis), [_Target_Customer_MyTarget_Territory]={1}>} $(vAllHCP)
+        qExpressions: []
+        qGrouping: N
+        qLabelExpression: ='HCP Engagement (Contacted targeted)'
+        qNumFormat:
+          qDec: .
+          qFmt: '#,##0.0'
+          qnDec: 2
+          qThou: ','
+          qType: F
+          qUseThou: 0
+        qTags: []
+        representation:
+          imageLabel: ""
+          imagePosition: topCenter
+          imageSetting: label
+          imageSize: fitHeight
+          imageUrl: ""
+          indicator:
+            applySegmentColors: false
+            position: right
+            showTextValues: true
+          miniChart:
+            colors:
+              first:
+                color: none
+                index: 0
+              last:
+                color: none
+                index: 0
+              main:
+                index: 1
+              max:
+                color: none
+                index: 0
+              min:
+                color: none
+                index: 0
+              negative:
+                color: '#f93f17'
+                index: 10
+              positive:
+                index: 1
+            showDots: true
+            type: sparkline
+            yAxis:
+              position: auto
+              scale: local
+          type: text
+        textAlign:
+          align: left
+          auto: true
+      qMiniChartDef:
+        qAttributeExpressions: []
+        qMaxNumberPoints: -1
+        qNullSuppression: true
+        qOtherTotalSpec:
+          qApplyEvenWhenPossiblyWrongResult: true
+          qForceBadValueKeeping: true
+          qOtherCounted: {}
+          qOtherLimit: {}
+          qOtherLimitMode: OTHER_GT_LIMIT
+          qOtherMode: OTHER_OFF
+          qOtherSortMode: OTHER_SORT_DESCENDING
+          qReferencedExpression: {}
+          qSuppressOther: true
+          qTotalMode: TOTAL_OFF
+        qSortBy:
+          qExpression: {}
+      qSortBy:
+        qExpression: {}
+        qSortByLoadOrder: 1
+        qSortByNumeric: -1
+      qTrendLines: []
+    - qAttributeDimensions: []
+      qAttributeExpressions: []
+      qCalcCond: {}
+      qCalcCondition:
+        qCond: {}
+        qMsg: {}
+      qDef:
+        autoSort: true
+        cId: SzRHNH
+        conditionalColoring:
+          segments:
+            limits: []
+            paletteColors:
+            - icon: dot
+              index: 6
+        isCustomFormatted: false
+        numFormatFromTemplate: true
+        qAccumulate: 0
+        qActiveExpression: 0
+        qAggrFunc: Avg
+        qDef: |-
+          ({<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis), $(vFunction), $(vAdditionalConditionsSetAnalysis),[_Target_Customer_MyTarget_Territory]={1}>}sum(Interaction_CE_Qty) /
+          {<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis), $(vFunction), $(vAdditionalConditionsSetAnalysis), [_Target_Customer_MyTarget_Territory]={1}>} $(vAllHCP))
+
+          /
+
+          ({<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis_Previous), $(vFunction), $(vAdditionalConditionsSetAnalysis),[_Target_Customer_MyTarget_Territory]={1}>}sum(Interaction_CE_Qty) /
+          {<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis_Previous), $(vFunction), $(vAdditionalConditionsSetAnalysis), [_Target_Customer_MyTarget_Territory]={1}>} $(vAllHCP))
+
+          -1
+        qExpressions: []
+        qGrouping: N
+        qLabelExpression: ='Growth % - HCP Engagement (contacted targeted)'
+        qNumFormat:
+          qDec: .
+          qFmt: 0%
+          qnDec: 2
+          qThou: ','
+          qType: F
+          qUseThou: 0
+        qTags: []
+        representation:
+          imageLabel: ""
+          imagePosition: topCenter
+          imageSetting: label
+          imageSize: fitHeight
+          imageUrl: ""
+          indicator:
+            applySegmentColors: false
+            position: right
+            showTextValues: true
+          miniChart:
+            colors:
+              first:
+                color: none
+                index: 0
+              last:
+                color: none
+                index: 0
+              main:
+                index: 1
+              max:
+                color: none
+                index: 0
+              min:
+                color: none
+                index: 0
+              negative:
+                color: '#f93f17'
+                index: 10
+              positive:
+                index: 1
+            showDots: true
+            type: sparkline
+            yAxis:
+              position: auto
+              scale: local
+          type: text
+        textAlign:
+          align: left
+          auto: true
+      qMiniChartDef:
+        qAttributeExpressions: []
+        qMaxNumberPoints: -1
+        qNullSuppression: true
+        qOtherTotalSpec:
+          qApplyEvenWhenPossiblyWrongResult: true
+          qForceBadValueKeeping: true
+          qOtherCounted: {}
+          qOtherLimit: {}
+          qOtherLimitMode: OTHER_GT_LIMIT
+          qOtherMode: OTHER_OFF
+          qOtherSortMode: OTHER_SORT_DESCENDING
+          qReferencedExpression: {}
+          qSuppressOther: true
+          qTotalMode: TOTAL_OFF
+        qSortBy:
+          qExpression: {}
+      qSortBy:
+        qExpression: {}
+        qSortByLoadOrder: 1
+        qSortByNumeric: -1
+      qTrendLines: []
+    - qAttributeDimensions: []
+      qAttributeExpressions: []
+      qCalcCond: {}
+      qCalcCondition:
+        qCond: {}
+        qMsg: {}
+      qDef:
+        autoSort: true
+        cId: xJWyqSa
+        conditionalColoring:
+          segments:
+            limits: []
+            paletteColors:
+            - icon: dot
+              index: 6
+        isCustomFormatted: false
+        numFormatFromTemplate: true
+        qAccumulate: 0
+        qActiveExpression: 0
+        qAggrFunc: Sum
+        qDef: |+
+          ({<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis), $(vFunction), $(vAdditionalConditionsSetAnalysis),[_Target_Customer_MyTarget_Territory]={1}>}sum(Interaction_CE_Qty) /
+          {<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis), $(vFunction), $(vAdditionalConditionsSetAnalysis), [_Target_Customer_MyTarget_Territory]={1}>} $(vAllHCP))
+
+          -
+
+          ({<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis_Previous), $(vFunction), $(vAdditionalConditionsSetAnalysis),[_Target_Customer_MyTarget_Territory]={1}>}sum(Interaction_CE_Qty) /
+          {<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis_Previous), $(vFunction), $(vAdditionalConditionsSetAnalysis), [_Target_Customer_MyTarget_Territory]={1}>} $(vAllHCP))
+
+        qExpressions: []
+        qGrouping: N
+        qLabelExpression: ='Growth - HCP Engagement (contacted targeted)'
+        qNumFormat:
+          qDec: .
+          qFmt: '#,##0.0'
+          qnDec: 2
+          qThou: ','
+          qType: F
+          qUseThou: 0
+        qTags: []
+        representation:
+          imageLabel: ""
+          imagePosition: topCenter
+          imageSetting: label
+          imageSize: fitHeight
+          imageUrl: ""
+          indicator:
+            applySegmentColors: false
+            position: right
+            showTextValues: true
+          miniChart:
+            colors:
+              first:
+                color: none
+                index: 0
+              last:
+                color: none
+                index: 0
+              main:
+                index: 1
+              max:
+                color: none
+                index: 0
+              min:
+                color: none
+                index: 0
+              negative:
+                color: '#f93f17'
+                index: 10
+              positive:
+                index: 1
+            showDots: true
+            type: sparkline
+            yAxis:
+              position: auto
+              scale: local
+          type: text
+        textAlign:
+          align: left
+          auto: true
+      qMiniChartDef:
+        qAttributeExpressions: []
+        qMaxNumberPoints: -1
+        qNullSuppression: true
+        qOtherTotalSpec:
+          qApplyEvenWhenPossiblyWrongResult: true
+          qForceBadValueKeeping: true
+          qOtherCounted: {}
+          qOtherLimit: {}
+          qOtherLimitMode: OTHER_GT_LIMIT
+          qOtherMode: OTHER_OFF
+          qOtherSortMode: OTHER_SORT_DESCENDING
+          qReferencedExpression: {}
+          qSuppressOther: true
+          qTotalMode: TOTAL_OFF
+        qSortBy:
+          qExpression: {}
+      qSortBy:
+        qExpression: {}
+        qSortByLoadOrder: 1
+        qSortByNumeric: -1
+      qTrendLines: []
+    - qAttributeDimensions: []
+      qAttributeExpressions: []
+      qCalcCond: {}
+      qCalcCondition:
+        qCond: {}
+        qMsg: {}
+      qDef:
+        autoSort: true
+        cId: rGKrFj
+        conditionalColoring:
+          segments:
+            limits: []
+            paletteColors:
+            - icon: dot
+              index: 6
+        numFormatFromTemplate: true
+        qAccumulate: 0
+        qActiveExpression: 0
+        qAggrFunc: Expr
+        qExpressions: []
+        qGrouping: N
+        qTags: []
+        quarantine:
+          isCustomFormatted: false
+          qNumFormat: {}
+        representation:
+          imageLabel: ""
+          imagePosition: topCenter
+          imageSetting: label
+          imageSize: fitHeight
+          imageUrl: ""
+          indicator:
+            applySegmentColors: false
+            position: right
+            showTextValues: true
+          miniChart:
+            colors:
+              first:
+                color: none
+                index: 0
+              last:
+                color: none
+                index: 0
+              main:
+                index: 1
+              max:
+                color: none
+                index: 0
+              min:
+                color: none
+                index: 0
+              negative:
+                color: '#f93f17'
+                index: 10
+              positive:
+                index: 1
+            showDots: true
+            type: sparkline
+            yAxis:
+              position: auto
+              scale: local
+          type: text
+        textAlign:
+          align: left
+          auto: true
+      qLibraryId: 88c49d41-5eb5-442d-854e-242e72488cba
+      qMiniChartDef:
+        qAttributeExpressions: []
+        qMaxNumberPoints: -1
+        qNullSuppression: true
+        qOtherTotalSpec:
+          qApplyEvenWhenPossiblyWrongResult: true
+          qForceBadValueKeeping: true
+          qOtherCounted: {}
+          qOtherLimit: {}
+          qOtherLimitMode: OTHER_GT_LIMIT
+          qOtherMode: OTHER_OFF
+          qOtherSortMode: OTHER_SORT_DESCENDING
+          qReferencedExpression: {}
+          qSuppressOther: true
+          qTotalMode: TOTAL_OFF
+        qSortBy:
+          qExpression: {}
+      qSortBy:
+        qExpression: {}
+        qSortByLoadOrder: 1
+        qSortByNumeric: -1
+      qTrendLines: []
+    - qAttributeDimensions: []
+      qAttributeExpressions: []
+      qCalcCond: {}
+      qCalcCondition:
+        qCond: {}
+        qMsg: {}
+      qDef:
+        autoSort: true
+        cId: sCPy
+        conditionalColoring:
+          segments:
+            limits: []
+            paletteColors:
+            - icon: dot
+              index: 6
+        numFormatFromTemplate: true
+        qAccumulate: 0
+        qActiveExpression: 0
+        qAggrFunc: Expr
+        qExpressions: []
+        qGrouping: N
+        qTags: []
+        quarantine:
+          isCustomFormatted: false
+          qNumFormat: {}
+        representation:
+          imageLabel: ""
+          imagePosition: topCenter
+          imageSetting: label
+          imageSize: fitHeight
+          imageUrl: ""
+          indicator:
+            applySegmentColors: false
+            position: right
+            showTextValues: true
+          miniChart:
+            colors:
+              first:
+                color: none
+                index: 0
+              last:
+                color: none
+                index: 0
+              main:
+                index: 1
+              max:
+                color: none
+                index: 0
+              min:
+                color: none
+                index: 0
+              negative:
+                color: '#f93f17'
+                index: 10
+              positive:
+                index: 1
+            showDots: true
+            type: sparkline
+            yAxis:
+              position: auto
+              scale: local
+          type: text
+        textAlign:
+          align: left
+          auto: true
+      qLibraryId: 699a67ef-c0af-4cb9-8828-98c57440401d
+      qMiniChartDef:
+        qAttributeExpressions: []
+        qMaxNumberPoints: -1
+        qNullSuppression: true
+        qOtherTotalSpec:
+          qApplyEvenWhenPossiblyWrongResult: true
+          qForceBadValueKeeping: true
+          qOtherCounted: {}
+          qOtherLimit: {}
+          qOtherLimitMode: OTHER_GT_LIMIT
+          qOtherMode: OTHER_OFF
+          qOtherSortMode: OTHER_SORT_DESCENDING
+          qReferencedExpression: {}
+          qSuppressOther: true
+          qTotalMode: TOTAL_OFF
+        qSortBy:
+          qExpression: {}
+      qSortBy:
+        qExpression: {}
+        qSortByLoadOrder: 1
+        qSortByNumeric: -1
+      qTrendLines: []
+    qMode: S
+    qNoOfLeftDims: -1
+    qPseudoDimPos: -1
+    qReductionMode: N
+    qSuppressMissing: true
+    qTitle: {}
+  qInfo:
+    qId: SWyrS
+    qType: table
+  qMetaDef: {}
+  script: ""
+  scrolling:
+    horizontal: true
+    keepFirstColumnInView: false
+    keepFirstColumnInViewTouch: false
+  search:
+    sorting: auto
+  showDetails: false
+  showDetailsExpression: false
+  showTitles: true
+  subtitle: ""
+  title: contacted hcps
+  totals:
+    label: Totals
+    position: noTotals
+    show: true
+  visualization: table
+QOpsVersion: 3.0.2
+Row: 6
+Title: contacted hcps
+Type: table
+Width: 3
+...

@@ -1,0 +1,33 @@
+Id: b705e054-f393-43f1-a05a-2062e2242670
+Name: 
+Properties:
+  qInfo:
+    qId: b705e054-f393-43f1-a05a-2062e2242670
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: |-
+      Text(Num(
+      ({<Channel={'$(=Aggr(If(Rank([All Interactions RQ]) = 5,Channel),Channel))'}>}[All Interactions RQ])
+      /
+      ({<Channel-={'Web'}>} [All Interactions Total RQ])
+      ,'0.0%;0.0%'))
+    qExpressions: []
+    qGrouping: N
+    qLabel: MDC5
+    qNumFormat:
+      qDec: .
+      qFmt: 0.0%
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - M&D
+    title: MDC5
+QOpsVersion: 3.0.2
+...

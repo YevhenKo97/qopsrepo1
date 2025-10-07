@@ -1,0 +1,29 @@
+Id: eWnmDsQ
+Name: 
+Properties:
+  qInfo:
+    qId: eWnmDsQ
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    numFormatFromTemplate: true
+    qActiveExpression: 0
+    qDef: '{<$(vAccount_Type),$(vAccount_Status),$(vFunction), [_Target_Customer_MyTarget_Territory]={1},Year=,[Month Year]=,Month=,Channel=,[Global Brand]=>} count(distinct total Account_Cnt)'
+    qExpressions: []
+    qGrouping: N
+    qLabel: All_Targeted_HCPs
+    qLabelExpression: ='All Targeted HCPs'
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: All_Targeted_HCPs
+QOpsVersion: 3.0.2
+...

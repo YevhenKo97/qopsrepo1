@@ -1,0 +1,392 @@
+Children: []
+Id: 2cb3be42-2a31-4212-9f2e-e92568dab67c
+Name: 
+Properties:
+  appid: _self
+  colors:
+    endBarColor: '#5b65aa'
+    endBarColorPicker:
+      color: '#5b65aa'
+      index: -1
+    negativeColor: '#f7aac3'
+    negativeColorPicker:
+      color: '#f7aac3'
+      index: -1
+    positiveColor:
+      qStringExpression:
+        qExpr: "'#303cff'"
+    positiveColorPicker:
+      color:
+        qStringExpression:
+          qExpr: "'#303cff'"
+      index: -1
+    startBarColor: '#5b65aa'
+    startBarColorPicker:
+      color: '#5b65aa'
+      index: -1
+    subtotalsColor: '#c3c3c3'
+    subtotalsColorPicker:
+      color: '#c3c3c3'
+      index: -1
+    totalsColor:
+      qStringExpression:
+        qExpr: "'#503291'"
+    totalsColorPicker:
+      color:
+        qStringExpression:
+          qExpr: "'#503291'"
+      index: -1
+  connectors:
+    classic: false
+    color: '#ababab'
+    colorPicker:
+      color: '#ababab'
+      index: -1
+    dash: 3
+    enabled: true
+    labelBackground: false
+    showLabel: false
+    size: 1.5
+  dataHandling:
+    downloadingData: onlyInitial
+    maxRecords: 5000
+  disableNavMenu: false
+  extensionMeta:
+    author: Vizlib ltd.
+    bundle:
+      description: Vizlib is an advanced extension library for Qlik Sense offering a better way to communicate data by leveraging vizualisations, tables and control components. ........................................................... www.vizlib.com
+      id: vizlib-bundle
+      name: Vizlib Library
+    dependencies:
+      qlik-sense: '>=3.0.x'
+    description: Vizlib Waterfall will help you get to the root cause of your business questions quickly and easily. It’s highly customisable and shows you immediately what’s contributing positively or negatively to a metric. With Vizlib Waterfall, you can help all users easily visualise how totals change over time, such as Inventory Balance over time or Customer Churn by month.
+    email: support@vizlib.com
+    homepage: Vizlib.com
+    icon: lui-icon lui-icon--waterfallchart lui-list__aside
+    iconChar: puzzle
+    IconDefinition: {}
+    iconPath: M14.5,9 L13,9 L13,3.3 C13,3.1 12.9,3 12.7,3 L8,3 L8,1.5 C8,0.7 7.3,0 6.5,0 C5.7,0 5,0.7 5,1.5 L5,3 L0.3,3 C0.1,3 0,3.1 0,3.3 L0,9 L1.5,9 C2.3,9 3,9.7 3,10.5 C3,11.3 2.3,12 1.5,12 L0,12 L0,15.7 C0,15.9 0.1,16 0.3,16 L5,16 L5,14.5 C5,13.7 5.7,13 6.5,13 C7.3,13 8,13.7 8,14.5 L8,16 L12.7,16 C12.9,16 13,15.9 13,15.7 L13,12 L14.5,12 C15.3,12 16,11.3 16,10.5 C16,9.7 15.3,9 14.5,9 Z
+    isLibraryItem: true
+    isThirdParty: true
+    keywords: qlik-sense, visualization
+    license: 2020 © Vizlib Ltd. - All rights reserved.
+    name: Vizlib Waterfall v2.4.0
+    preview: VizlibWaterfall.png
+    previewIconURL: https://dev-conf-qliksense.merckgroup.com/extensions/VizlibWaterfall/VizlibWaterfall.png
+    repository: ""
+    tc: http://www.vizlib.com/termsandconditions/
+    template: VizlibWaterfall
+    translationKey: ""
+    type: visualization
+    version: 2.4.0
+    visible: true
+  footnote: ""
+  grid:
+    color: '#cad4d9'
+    colorPicker:
+      color: '#cad4d9'
+      index: -1
+    enabled: false
+    opacity: 60
+    style: line
+    thickness: 1
+  interactivity:
+    animations:
+      enabled: false
+    icons:
+      fullscreen:
+        show: true
+      snapshot:
+        show: true
+    selections:
+      enabled: true
+  legend:
+    alignment: start
+    enabled: false
+    position: right
+  masterVersion: 0.96
+  presentation:
+    dataValuesEnabled: true
+    dataValuesFormatting:
+      colorPicker:
+        color: '#263047'
+        index: -1
+      fontColor: '#263047'
+      fontSize: 13
+      isFontColorModeAuto: true
+    orientation: vertical
+  props:
+    about: ""
+  qHyperCubeDef:
+    qCalcCond: {}
+    qCalcCondition:
+      qCond: {}
+      qMsg: {}
+    qColumnOrder: []
+    qDimensions:
+    - qAttributeDimensions: []
+      qAttributeExpressions: []
+      qCalcCond: {}
+      qCalcCondition:
+        qCond: {}
+        qMsg: {}
+      qDef:
+        autoSort: true
+        cId: nRPpCSG
+        othersLabel: Others
+        qActiveField: 0
+        qFieldDefs:
+        - =ValueList('No Participation','Live (Only)','Ondemand (Only)','Live & Ondemand')
+        qFieldLabels:
+        - ""
+        qGrouping: N
+        qLabelExpression: =''
+        qNumberPresentations: []
+        qSortCriterias:
+        - qExpression: {}
+          qSortByLoadOrder: 1
+      qOtherLabel:
+        qv: Others
+      qOtherTotalSpec:
+        qApplyEvenWhenPossiblyWrongResult: true
+        qForceBadValueKeeping: true
+        qOtherCounted:
+          qv: "10"
+        qOtherLimit:
+          qv: "0"
+        qOtherLimitMode: OTHER_GE_LIMIT
+        qOtherMode: OTHER_OFF
+        qOtherSortMode: OTHER_SORT_DESCENDING
+        qReferencedExpression: {}
+        qTotalMode: TOTAL_OFF
+      qTotalLabel: {}
+    qDynamicScript: []
+    qExpansionState: []
+    qInitialDataFetch:
+    - qHeight: 200
+      qLeft: 0
+      qTop: 0
+      qWidth: 50
+    qInterColumnSortOrder:
+    - 0
+    - 1
+    qLayoutExclude:
+      qHyperCubeDef:
+        qCalcCond: {}
+        qCalcCondition:
+          qCond: {}
+          qMsg: {}
+        qColumnOrder: []
+        qDimensions: []
+        qDynamicScript: []
+        qExpansionState: []
+        qInitialDataFetch: []
+        qInterColumnSortOrder: []
+        qMaxStackedCells: 5000
+        qMeasures: []
+        qMode: S
+        qNoOfLeftDims: -1
+        qPseudoDimPos: -1
+        qReductionMode: N
+        qTitle: {}
+    qMaxStackedCells: 5000
+    qMeasures:
+    - qAttributeDimensions: []
+      qAttributeExpressions:
+      - qAttribute: true
+        qExpression: |+
+          =pick(Match(ValueList('No Participation','Live (Only)','Ondemand (Only)','Live & Ondemand'),'No Participation','Live (Only)','Ondemand (Only)','Live & Ondemand'),
+          //not participated
+          '#ffc832',
+          //participated both
+          //RGB(20,155,95),
+          //Live
+          RGB(15,105,175),
+          //Ondemand
+          '#eb3c96',
+          '#2dbecd'
+          )
+
+
+
+
+
+
+
+
+
+
+
+
+      qCalcCond: {}
+      qCalcCondition:
+        qCond: {}
+        qMsg: {}
+      qDef:
+        autoSort: true
+        cId: DFmqMC
+        isCustomFormatted: false
+        numFormatFromTemplate: true
+        qAccumulate: 0
+        qActiveExpression: 0
+        qDef: |-
+          =pick(Match(ValueList('No Participation','Live (Only)','Ondemand (Only)','Live & Ondemand'),'No Participation','Live (Only)','Ondemand (Only)','Live & Ondemand'),
+          if(([Webinar Registered] -([Webinar Live (Only) Attendance]
+          +
+          [Webinar On Demand (Only) Attendance]
+          +
+          [Live & Ondemand Attendance]))>0,
+          ([Webinar Registered] -([Webinar Live (Only) Attendance]
+          +
+          [Webinar On Demand (Only) Attendance]
+          +
+          [Live & Ondemand Attendance])),0),
+          [Webinar Live (Only) Attendance],
+          [Webinar On Demand (Only) Attendance],
+          [Live & Ondemand Attendance]
+          )
+        qExpressions: []
+        qGrouping: N
+        qLabelExpression: =' '
+        qNumFormat:
+          qDec: .
+          qFmt: '#,##0'
+          qnDec: 2
+          qThou: ','
+          qType: F
+          qUseThou: 0
+        qTags: []
+        vizlib:
+          customColors:
+            customColor: '#a2e592'
+            customColorPicker:
+              color: '#ffffff'
+              index: -1
+            enabled: true
+          dataValues:
+            enabled: true
+          subtotals:
+            showSubtotals: false
+            subtotalLabel: Subtotals
+      qMiniChartDef:
+        qAttributeExpressions: []
+        qMaxNumberPoints: -1
+        qOtherTotalSpec:
+          qApplyEvenWhenPossiblyWrongResult: true
+          qForceBadValueKeeping: true
+          qOtherCounted: {}
+          qOtherLimit: {}
+          qOtherLimitMode: OTHER_GT_LIMIT
+          qOtherMode: OTHER_OFF
+          qOtherSortMode: OTHER_SORT_DESCENDING
+          qReferencedExpression: {}
+          qTotalMode: TOTAL_OFF
+        qSortBy:
+          qExpression: {}
+      qSortBy:
+        qExpression: {}
+        qSortByLoadOrder: 1
+        qSortByNumeric: -1
+      qTrendLines: []
+    qMode: S
+    qNoOfLeftDims: -1
+    qPseudoDimPos: -1
+    qReductionMode: N
+    qTitle: {}
+  qInfo:
+    qId: 2cb3be42-2a31-4212-9f2e-e92568dab67c
+    qType: masterobject
+  qMetaDef:
+    description: ""
+    tags:
+    - Webinars
+    title: Waterfall - Webinar Participation
+  script: ""
+  scroll:
+    threshold: 20
+  scrollAlignment: start
+  scrollHPosition: right
+  scrollVPosition: bottom
+  search: ""
+  showDetails: false
+  showDetailsExpression: false
+  showScroll: false
+  showTitles: false
+  subtitle: ""
+  title:
+    qStringExpression:
+      qExpr: ='$(vLabel_chart_webinar_participation_waterfall)' & $(vTitle_header)
+  tooltip:
+    enabled: true
+    height: "200"
+    heightSlider: 200
+    visualizationId: ""
+    viztips: false
+    width: "300"
+    widthSlider: 300
+  totals:
+    enabled: true
+    label: Webinar Registrations
+  version: 1.4.0
+  visualization: VizlibWaterfall
+  xAxis:
+    alternativeCounter: true
+    axisColor: '#cad4d9'
+    axisColorPicker:
+      color: '#cad4d9'
+      index: -1
+    axisLineWidth: 1
+    breadcrumbs: false
+    charLimit: 25
+    charLimitEnabled: true
+    chartPositionHorizontal: left
+    chartPositionVertical: bottom
+    fontColor: '#333'
+    fontColorPicker:
+      color: '#333'
+      index: -1
+    fontSize: 13
+    fontStyle: ""
+    inverseTitle: false
+    show: true
+    title: false
+    titleFontColor: '#5b6375'
+    titleFontColorPicker:
+      color: '#5b6375'
+      index: -1
+    titleFontSize: 14
+    titleFontStyle: ',bold'
+    useMultiLine: false
+  yAxis:
+    alternativeCounter: true
+    axisColor: transparent
+    axisColorPicker:
+      color: transparent
+      index: -1
+    axisLineWidth: 1
+    breadcrumbs: true
+    chartPositionHorizontal: top
+    chartPositionVertical: left
+    fontColor: '#333'
+    fontColorPicker:
+      color: '#333'
+      index: -1
+    fontSize: 10
+    fontStyle: ""
+    inverseTitle: false
+    range: max
+    rangeMax:
+      qValueExpression:
+        qExpr: '[Webinar Registered]*1.1'
+    rangeMin: 0
+    show: false
+    title: false
+    titleFontColor: '#5b6375'
+    titleFontColorPicker:
+      color: '#5b6375'
+      index: -1
+    titleFontSize: 14
+    titleFontStyle: ',bold'
+    titleValue: ""
+QOpsVersion: 3.0.2
+...

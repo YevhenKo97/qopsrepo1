@@ -1,0 +1,28 @@
+Id: cbWndAs
+Name: 
+Properties:
+  qInfo:
+    qId: cbWndAs
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: rangemax([Campaign Web Visits] - [Campaign Clicked] - [F2F Interactions],0)
+    qExpressions: []
+    qGrouping: N
+    qLabel: '# HCPs Coming From Other Sources'
+    qLabelExpression: ='# HCPs Coming From Other Sources'
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: '# HCPs Coming From Other Sources'
+QOpsVersion: 3.0.2
+...

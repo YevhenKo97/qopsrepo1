@@ -1,0 +1,29 @@
+Id: 24883e26-31b3-49cb-8420-331ab4716120
+Name: 
+Properties:
+  qInfo:
+    qId: 24883e26-31b3-49cb-8420-331ab4716120
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '{<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis_Previous),$(vFunction), $(vAdditionalConditionsSetAnalysis),$(=$(vCalendarExclusionSetAnalysis))>}$(vKPI_RTE_Email_BounceRate%)'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Emails Bounce Rate% Previous (RTE)
+    qLabelExpression: ='Bounce Rate%  Previous'
+    qNumFormat:
+      qDec: ','
+      qFmt: 0,0%
+      qnDec: 2
+      qThou: .
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - RTE
+    title: Emails Bounce Rate% Previous (RTE)
+QOpsVersion: 3.0.2
+...

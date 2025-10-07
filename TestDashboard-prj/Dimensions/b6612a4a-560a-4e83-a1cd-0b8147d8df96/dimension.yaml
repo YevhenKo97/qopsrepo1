@@ -1,0 +1,24 @@
+Id: b6612a4a-560a-4e83-a1cd-0b8147d8df96
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.6748590691146279"
+      colorMapRef: b6612a4a-560a-4e83-a1cd-0b8147d8df96
+      hasValueColors: false
+    qFieldDefs:
+    - Country
+    qFieldLabels:
+    - ='Country'
+    qGrouping: N
+    qLabelExpression: ='Country'
+    title: Country
+  qInfo:
+    qId: b6612a4a-560a-4e83-a1cd-0b8147d8df96
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Country
+QOpsVersion: 3.0.2
+...

@@ -1,0 +1,24 @@
+Id: MUPJcU
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.4789645821431143"
+      colorMapRef: MUPJcU
+      hasValueColors: false
+    qFieldDefs:
+    - Targeted
+    qFieldLabels:
+    - Targeted
+    qGrouping: N
+    qLabelExpression: "'Targeted/non-targeted'"
+    title: Targeted
+  qInfo:
+    qId: MUPJcU
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Targeted
+QOpsVersion: 3.0.2
+...

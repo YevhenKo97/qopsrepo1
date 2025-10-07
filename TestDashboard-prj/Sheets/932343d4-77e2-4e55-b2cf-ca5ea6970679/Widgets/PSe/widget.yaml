@@ -1,0 +1,16 @@
+Children: []
+Column: 0
+Height: 8
+Id: PSe
+Properties:
+  qExtendsId: f4f20019-0748-4072-87b5-0e425c0ea122
+  qInfo:
+    qId: PSe
+    qType: pivot-table
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 17
+Title: ='$(vLabel_chart_webinar_details_table_pivot)' & $(vTitle_header)
+Type: pivot-table
+Width: 36
+...

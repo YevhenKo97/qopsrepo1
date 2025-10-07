@@ -1,0 +1,33 @@
+Children:
+- 02cd7b30-bad1-49d2-a681-55132ecb7fdb
+- 366da32f-e2c3-488e-8f2d-2be5cd5acd3d
+- 4135bd66-ed67-4f72-a552-6c0e1f363849
+- 45bb42b4-f418-4a0a-9635-51dbcc0a4df6
+- 60dad006-5d59-410f-8fb9-017470a81b36
+- 7a122300-6fbb-4d85-b932-f8c6bdaeaff8
+Id: 395f5c59-781a-4e58-9cdd-885842edbe0b
+Name: 
+Properties:
+  footnote: ""
+  masterVersion: 0.96
+  qChildListDef:
+    qData:
+      info: /qInfo
+  qInfo:
+    qId: 395f5c59-781a-4e58-9cdd-885842edbe0b
+    qType: masterobject
+  qMetaDef:
+    description: ""
+    tags:
+    - Country
+    - Filter
+    - Region
+    - Web
+    title: Filter - Region Web
+  showDetails: false
+  showTitles: false
+  subtitle: ""
+  title: ""
+  visualization: filterpane
+QOpsVersion: 3.0.2
+...

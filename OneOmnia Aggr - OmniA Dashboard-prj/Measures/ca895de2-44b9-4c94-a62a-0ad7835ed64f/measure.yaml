@@ -1,0 +1,30 @@
+Id: ca895de2-44b9-4c94-a62a-0ad7835ed64f
+Name: 
+Properties:
+  qInfo:
+    qId: ca895de2-44b9-4c94-a62a-0ad7835ed64f
+    qType: measure
+  qMeasure:
+    coloring: {}
+    qActiveExpression: 0
+    qDef: |-
+      rangesum(
+      	Sum({<[_DataSource_F_Web]={1},[Web Visitor Type]={'Repeat'}>} Visitor_Unique_Nonreturning_Qty)
+          ,Count({<[_DataSource_F_Web]={1},[Web Visitor Type]={'Repeat'}>} distinct Visitor_Unique_Returning_Cnt)
+          )
+    qExpressions: []
+    qGrouping: N
+    qLabel: Unique Visitors Repeat
+    qLabelExpression: ='Repeat Visitors'
+    qNumFormat:
+      qnDec: 10
+      qType: U
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - Current
+    - Web
+    title: Unique Visitors Repeat
+QOpsVersion: 3.0.2
+...

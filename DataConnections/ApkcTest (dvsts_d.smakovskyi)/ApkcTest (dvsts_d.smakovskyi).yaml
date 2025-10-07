@@ -1,0 +1,13 @@
+architecture: "0"
+connectionstring: D:\ApkcTest\
+logOn: 1
+name: ApkcTest (dvsts_d.smakovskyi)
+owner:
+  userDirectory: DVSTS
+  userId: test
+Properties: []
+QOpsVersion: 3.0.2
+schemaPath: DataConnection
+type: folder
+username: ""
+...

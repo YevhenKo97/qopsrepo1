@@ -1,0 +1,5 @@
+name: TestOEL
+Properties: []
+qopsExtensionType: QlikSense
+QOpsVersion: 3.0.2
+...

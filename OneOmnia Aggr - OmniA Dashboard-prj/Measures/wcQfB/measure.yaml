@@ -1,0 +1,29 @@
+Id: wcQfB
+Name: 
+Properties:
+  qInfo:
+    qId: wcQfB
+    qType: measure
+  qMeasure:
+    coloring: {}
+    qActiveExpression: 0
+    qDef: |-
+      rangesum(
+      	Sum({<[_DataSource_F_Web]={1}>} Visitor_Unique_Nonreturning_Qty)
+          ,Count({<[_DataSource_F_Web]={1}>} distinct Visitor_Unique_Returning_Cnt)
+          )
+    qExpressions: []
+    qGrouping: N
+    qLabel: Unique Visitors
+    qNumFormat:
+      qnDec: 10
+      qType: U
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - Current
+    - Web
+    title: Unique Visitors
+QOpsVersion: 3.0.2
+...

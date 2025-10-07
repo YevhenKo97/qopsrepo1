@@ -1,0 +1,52 @@
+Children: []
+Column: 0
+Height: 0
+Id: de9877fa-4b25-412c-8f72-8337915cf809
+Properties:
+  disableNavMenu: false
+  footnote: ""
+  qInfo:
+    qId: de9877fa-4b25-412c-8f72-8337915cf809
+    qType: listbox
+  qListObjectDef:
+    disableNavMenu: false
+    footnote: ""
+    qDef:
+      autoSort: true
+      cId: bmgLYkX
+      qActiveField: 0
+      qFieldDefs:
+      - Indication
+      qFieldLabels:
+      - ""
+      qGrouping: N
+      qNumberPresentations: []
+      qSortCriterias:
+      - qExpression: {}
+        qSortByAscii: 1
+        qSortByLoadOrder: 1
+        qSortByNumeric: 1
+        qSortByState: 1
+    qExpressions: []
+    qFrequencyMode: N
+    qInitialDataFetch: []
+    qOtherTotalSpec: {}
+    qShowAlternatives: true
+    showDetails: false
+    showDetailsExpression: false
+    showTitles: true
+    subtitle: ""
+    title: ""
+  qMetaDef: {}
+  showDetails: false
+  showDetailsExpression: false
+  showTitles: true
+  subtitle: ""
+  title: 'Tag: indication'
+  visualization: listbox
+QOpsVersion: 3.0.2
+Row: 0
+Title: 'Tag: indication'
+Type: listbox
+Width: 0
+...

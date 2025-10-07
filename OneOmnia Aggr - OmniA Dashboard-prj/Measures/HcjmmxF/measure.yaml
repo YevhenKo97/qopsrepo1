@@ -1,0 +1,24 @@
+Id: HcjmmxF
+Name: 
+Properties:
+  qInfo:
+    qId: HcjmmxF
+    qType: measure
+  qMeasure:
+    coloring: {}
+    qActiveExpression: 0
+    qDef: Rank(Total (Max({<[_DataSource_F_Web]={1}>}Alt(Last_Date_UserLogin,0))-Today()))
+    qExpressions: []
+    qGrouping: N
+    qLabel: Rank User Login
+    qLabelExpression: ='Rank User Login'
+    qNumFormat:
+      qnDec: 10
+      qType: U
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Rank User Login
+QOpsVersion: 3.0.2
+...

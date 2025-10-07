@@ -1,0 +1,33 @@
+QOpsVersion: 3.0.2
+Sheet:
+  Approved: true
+  Description: ""
+  Id: 0dbbcd44-e306-4ca6-989d-f8640959dcf0
+  Owner:
+    userDirectory: DVSTS
+    userId: demo
+  Published: true
+  Title: CLM Calls
+SheetProperties:
+  Id: 0dbbcd44-e306-4ca6-989d-f8640959dcf0
+  Properties:
+    columns: 24
+    customRowBase: 12
+    gridMode: edit
+    gridResolution: small
+    layoutOptions:
+      mobileLayout: LIST
+    qChildListDef:
+      qData:
+        title: /title
+    qInfo:
+      qId: 0dbbcd44-e306-4ca6-989d-f8640959dcf0
+      qType: sheet
+    qMetaDef:
+      description: ""
+      title: CLM Calls
+    rank: 9
+    rows: 12
+    thumbnail:
+      qStaticContentUrlDef: {}
+...

@@ -1,0 +1,20 @@
+architecture: "0"
+connectionstring: D:\dBosyi\Consumer_Goods_Sales\
+logOn: 0
+name: Consumer Goods (dvsts_demo)
+owner:
+  userDirectory: DVSTS
+  userId: test
+Properties:
+- customProperties:
+  - name: testEr
+    values:
+    - "+123"
+    - sfsfg
+  server: rds2.dvsts.com
+  tags: []
+QOpsVersion: 3.0.2
+schemaPath: DataConnection
+type: folder
+username: ""
+...

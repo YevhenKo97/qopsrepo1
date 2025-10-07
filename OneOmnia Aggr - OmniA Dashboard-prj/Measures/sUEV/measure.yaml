@@ -1,0 +1,29 @@
+Id: sUEV
+Name: 
+Properties:
+  qInfo:
+    qId: sUEV
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: $(vMC_Email_Sent_vs_Previous)
+    qExpressions: []
+    qGrouping: N
+    qLabel: Emails Sent (MC) - vs. Previous
+    qLabelExpression: ='$(vMC_Email_Sent_vs_Previous_Label)'
+    qNumFormat:
+      qDec: ','
+      qFmt: '#.##0'
+      qnDec: 2
+      qThou: .
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - Marketing Cloud
+    title: Emails Sent (MC) - vs. Previous
+QOpsVersion: 3.0.2
+...

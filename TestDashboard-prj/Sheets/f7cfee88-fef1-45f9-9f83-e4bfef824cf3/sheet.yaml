@@ -1,0 +1,36 @@
+QOpsVersion: 3.0.2
+Sheet:
+  Approved: true
+  Description: ""
+  Id: f7cfee88-fef1-45f9-9f83-e4bfef824cf3
+  Owner:
+    userDirectory: DVSTS
+    userId: test
+  Published: true
+  Title: Web remake
+SheetProperties:
+  Id: f7cfee88-fef1-45f9-9f83-e4bfef824cf3
+  Properties:
+    columns: 36
+    customRowBase: 12
+    gridMode: edit
+    gridResolution: large
+    layoutOptions:
+      mobileLayout: LIST
+    qChildListDef:
+      qData:
+        title: /title
+    qInfo:
+      qId: f7cfee88-fef1-45f9-9f83-e4bfef824cf3
+      qType: sheet
+    qMetaDef:
+      description: ""
+      title: Web remake
+    rank: 1.1171875
+    rows: 18
+    showCondition:
+      qStringExpression:
+        qExpr: $(vShowSheetCondition)
+    thumbnail:
+      qStaticContentUrlDef: {}
+...

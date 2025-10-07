@@ -1,0 +1,12 @@
+Children: []
+Id: b749a66d-f004-47ef-b03a-77ed0e6a7f7f
+Name: 
+Properties:
+  childRefId: rKLaNsB
+  qExtendsId: 1de4d741-f95a-4e75-bd1b-2d9c55d84c90
+  qInfo:
+    qId: b749a66d-f004-47ef-b03a-77ed0e6a7f7f
+    qType: childObject
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+...

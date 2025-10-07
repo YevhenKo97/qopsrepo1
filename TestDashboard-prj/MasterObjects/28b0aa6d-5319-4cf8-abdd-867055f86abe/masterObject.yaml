@@ -1,0 +1,127 @@
+Children: []
+Id: 28b0aa6d-5319-4cf8-abdd-867055f86abe
+Name: 
+Properties:
+  background:
+    isUsed: false
+    position: topLeft
+    size: auto
+    url: {}
+  components: 
+  disableNavMenu: false
+  footnote: ""
+  images: []
+  markdown: =[](bMyPmBj)
+  masterVersion: 0.96
+  qHyperCubeDef:
+    qCalcCond: {}
+    qCalcCondition:
+      qCond: {}
+      qMsg: {}
+    qColumnOrder: []
+    qDimensions: []
+    qDynamicScript: []
+    qExpansionState: []
+    qInitialDataFetch:
+    - qHeight: 1
+      qLeft: 0
+      qTop: 0
+      qWidth: 1
+    qInterColumnSortOrder:
+    - 0
+    qLayoutExclude:
+      qHyperCubeDef:
+        qCalcCond: {}
+        qCalcCondition:
+          qCond: {}
+          qMsg: {}
+        qColumnOrder: []
+        qDimensions: []
+        qDynamicScript: []
+        qExpansionState: []
+        qInitialDataFetch: []
+        qInterColumnSortOrder: []
+        qMaxStackedCells: 5000
+        qMeasures: []
+        qMode: S
+        qNoOfLeftDims: -1
+        qPseudoDimPos: -1
+        qReductionMode: N
+        qTitle: {}
+    qMaxStackedCells: 5000
+    qMeasures:
+    - qAttributeDimensions: []
+      qAttributeExpressions: []
+      qCalcCond: {}
+      qCalcCondition:
+        qCond: {}
+        qMsg: {}
+      qDef:
+        autoSort: true
+        cId: bMyPmBj
+        numFormatFromTemplate: true
+        qAccumulate: 0
+        qActiveExpression: 0
+        qDef: |-
+          if(isnull(GetFieldSelections([Campaign ID])&GetFieldSelections([Campaign Name])) =-1, 'select one campaign ID or campaign name',
+
+          'Campaign #'& mid(text([Campaign ID]),1, 5) & Chr(13) &  text([Campaign Name])
+
+           & Chr(13) & 
+
+          mid(Min(if([_EmailDelivered]=1, Date)), 1,5) & ' - ' &  Min(if([_Attended]=1, Date)) 
+
+           & Chr(13) & 
+
+          num(Min(if([_Attended]=1, Date)) - Min(if([_EmailDelivered]=1, Date))) & ' days')
+        qExpressions: []
+        qGrouping: N
+        qNumFormat:
+          qnDec: 10
+          qType: U
+          qUseThou: 0
+        qTags: []
+      qMiniChartDef:
+        qAttributeExpressions: []
+        qMaxNumberPoints: -1
+        qOtherTotalSpec:
+          qApplyEvenWhenPossiblyWrongResult: true
+          qForceBadValueKeeping: true
+          qOtherCounted: {}
+          qOtherLimit: {}
+          qOtherLimitMode: OTHER_GT_LIMIT
+          qOtherMode: OTHER_OFF
+          qOtherSortMode: OTHER_SORT_DESCENDING
+          qReferencedExpression: {}
+          qTotalMode: TOTAL_OFF
+        qSortBy:
+          qExpression: {}
+      qSortBy:
+        qExpression: {}
+        qSortByLoadOrder: 1
+        qSortByNumeric: -1
+      qTrendLines: []
+    qMode: S
+    qNoOfLeftDims: -1
+    qPseudoDimPos: -1
+    qReductionMode: N
+    qSuppressMeasureTotals: true
+    qTitle: {}
+  qInfo:
+    qId: 28b0aa6d-5319-4cf8-abdd-867055f86abe
+    qType: masterobject
+  qMetaDef:
+    description: ""
+    tags:
+    - Campaigns
+    title: Text - Campaigns 1
+  responsive: all
+  script: ""
+  showDetails: true
+  showDetailsExpression: false
+  showTitles: false
+  subtitle: ""
+  title: ""
+  visualization: text-image
+QOpsVersion: 3.0.2
+...

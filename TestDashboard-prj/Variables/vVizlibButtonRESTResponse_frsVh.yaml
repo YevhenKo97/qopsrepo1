@@ -1,0 +1,16 @@
+Definition: "{\"id\":\"chatcmpl-ApvdeEVg01tWhY8r1krPbMpVZqRVI\",\"created\":1736939654,\"model\":\"gpt-4o-2024-05-13\",\"object\":\"chat.completion\",\"system_fingerprint\":\"fp_f3927aa00d\",\"choices\":[{\"finish_reason\":\"stop\",\"index\":0,\"message\":{\"content\":\"Yo, check it, the data is screaming loud and clear. HCPs are vibing hard with F2F visits and low-key digging corp. email too. APAC region is poppin' with the highest engagement growth but North America is snoozin'. The winner moves? Juicing up F2F vibes more in chill spots and pumping up channels like messaging and webinars in the sleepy zones. Wanna level up across the board? Tailor the comms to the regional deets, hit up different touchpoints and defo keep an eye on cultural flows. Peace out.\",\"role\":\"assistant\",\"tool_calls\":null,\"function_call\":null}}],\"usage\":{\"completion_tokens\":118,\"prompt_tokens\":3361,\"total_tokens\":3479,\"completion_tokens_details\":{\"accepted_prediction_tokens\":0,\"audio_tokens\":0,\"reasoning_tokens\":0,\"rejected_prediction_tokens\":0},\"prompt_tokens_details\":{\"audio_tokens\":0,\"cached_tokens\":0}},\"service_tier\":null,\"prompt_filter_results\":[{\"prompt_index\":0,\"content_filter_results\":{\"hate\":{\"filtered\":false,\"severity\":\"safe\"},\"jailbreak\":{\"filtered\":false,\"detected\":false},\"self_harm\":{\"filtered\":false,\"severity\":\"safe\"},\"sexual\":{\"filtered\":false,\"severity\":\"safe\"},\"violence\":{\"filtered\":false,\"severity\":\"safe\"}}}]}"
+Description: 
+IncludeInBookmark: false
+IsScript: false
+Name: vVizlibButtonRESTResponse_frsVh
+NumberPresentation:
+  qDec: 
+  qFmt: 
+  qnDec: 10
+  qThou: 
+  qType: U
+  qUseThou: 0
+QOpsVersion: 3.0.2
+Tags: []
+Type: variable
+...

@@ -1,0 +1,29 @@
+Id: 44972ede-da06-4def-b83a-1631ec28727c
+Name: 
+Properties:
+  qInfo:
+    qId: 44972ede-da06-4def-b83a-1631ec28727c
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: $(vRTE_Email_Sent_vs_Previous)
+    qExpressions: []
+    qGrouping: N
+    qLabel: Emails Sent (RTE) - vs. Previous
+    qLabelExpression: ='$(vRTE_Email_Sent_vs_Previous_Label)'
+    qNumFormat:
+      qDec: ','
+      qFmt: '#.##0'
+      qnDec: 2
+      qThou: .
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - RTE
+    title: Emails Sent (RTE) - vs. Previous
+QOpsVersion: 3.0.2
+...

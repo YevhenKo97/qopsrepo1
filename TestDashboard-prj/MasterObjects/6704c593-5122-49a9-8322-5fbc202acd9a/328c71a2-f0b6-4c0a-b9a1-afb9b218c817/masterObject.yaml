@@ -1,0 +1,12 @@
+Children: []
+Id: 328c71a2-f0b6-4c0a-b9a1-afb9b218c817
+Name: 
+Properties:
+  childRefId: ptPesDqN
+  qExtendsId: e7b20a2a-29c5-4681-b518-0fc4b960d5e4
+  qInfo:
+    qId: 328c71a2-f0b6-4c0a-b9a1-afb9b218c817
+    qType: childObject
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+...

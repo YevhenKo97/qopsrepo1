@@ -1,0 +1,23 @@
+Id: uptfsfe
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.07381501308479899"
+      hasValueColors: false
+    qFieldDefs:
+    - Campaign ID
+    qFieldLabels:
+    - ""
+    qGrouping: N
+    qLabelExpression: ='Campaign ID'
+    title: Campaign ID
+  qInfo:
+    qId: uptfsfe
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Campaign ID
+QOpsVersion: 3.0.2
+...

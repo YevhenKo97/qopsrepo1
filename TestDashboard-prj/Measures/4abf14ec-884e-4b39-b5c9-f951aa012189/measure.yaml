@@ -1,0 +1,33 @@
+Id: 4abf14ec-884e-4b39-b5c9-f951aa012189
+Name: 
+Properties:
+  qInfo:
+    qId: 4abf14ec-884e-4b39-b5c9-f951aa012189
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: |-
+      Text(Num(
+      ({<Channel={'$(=Aggr(If(Rank([All Interactions RQ]) = 4,Channel),Channel))'}>}[All Interactions RQ])
+      /
+      ({<Channel-={'Web'}>} [All Interactions Total RQ])
+      ,'0.0%;0.0%'))
+    qExpressions: []
+    qGrouping: N
+    qLabel: MDC4
+    qNumFormat:
+      qDec: .
+      qFmt: 0.0%
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - M&D
+    title: MDC4
+QOpsVersion: 3.0.2
+...

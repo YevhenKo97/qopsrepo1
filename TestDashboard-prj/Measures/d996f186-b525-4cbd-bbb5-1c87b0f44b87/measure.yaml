@@ -1,0 +1,29 @@
+Id: d996f186-b525-4cbd-bbb5-1c87b0f44b87
+Name: 
+Properties:
+  qInfo:
+    qId: d996f186-b525-4cbd-bbb5-1c87b0f44b87
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '{<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis_Previous),$(vFunction),$(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis),$(=$(vCalendarExclusionSetAnalysis))>}($(vKPI_Webinar_Fulltime_AttendanceRate%))'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Webinar Fulltime Attended% Previous
+    qLabelExpression: ='Webinar Fulltime Attended% Previous'
+    qNumFormat:
+      qDec: .
+      qFmt: 0.0%
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - Webinar
+    title: Webinar Fulltime Attended% Previous
+QOpsVersion: 3.0.2
+...

@@ -1,0 +1,700 @@
+Children: []
+Column: 0
+Height: 15
+Id: Jjxmj
+Properties:
+  components: []
+  disableNavMenu: false
+  footnote: ""
+  multiline:
+    wrapTextInCells: true
+    wrapTextInHeaders: true
+  qHyperCubeDef:
+    columnOrder:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    columnWidths:
+    - -1
+    - -1
+    - -1
+    - -1
+    - -1
+    - -1
+    - -1
+    - -1
+    qCalcCond: {}
+    qCalcCondition:
+      qCond: {}
+      qMsg: {}
+    qColumnOrder:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    qDimensions:
+    - qAttributeDimensions: []
+      qAttributeExpressions: []
+      qCalcCond: {}
+      qCalcCondition:
+        qCond: {}
+        qMsg: {}
+      qDef:
+        autoSort: true
+        cId: eVbTb
+        othersLabel: Others
+        qActiveField: 0
+        qFieldDefs: []
+        qFieldLabels: []
+        qGrouping: N
+        qNumberPresentations: []
+        qSortCriterias:
+        - qExpression: {}
+          qSortByAscii: 1
+          qSortByLoadOrder: 1
+          qSortByNumeric: 1
+        representation:
+          linkUrl: ""
+          type: text
+          urlLabel: ""
+          urlPosition: dimension
+        textAlign:
+          align: left
+          auto: true
+      qLibraryId: upwMJkc
+      qNullSuppression: true
+      qOtherLabel:
+        qv: Others
+      qOtherTotalSpec:
+        qApplyEvenWhenPossiblyWrongResult: true
+        qForceBadValueKeeping: true
+        qOtherCounted:
+          qv: "10"
+        qOtherLimit:
+          qv: "0"
+        qOtherLimitMode: OTHER_GE_LIMIT
+        qOtherMode: OTHER_OFF
+        qOtherSortMode: OTHER_SORT_DESCENDING
+        qReferencedExpression: {}
+        qTotalMode: TOTAL_OFF
+      qTotalLabel: {}
+    - qAttributeDimensions: []
+      qAttributeExpressions: []
+      qCalcCond: {}
+      qCalcCondition:
+        qCond: {}
+        qMsg: {}
+      qDef:
+        autoSort: true
+        cId: DGmRgvK
+        othersLabel: Others
+        qActiveField: 0
+        qFieldDefs: []
+        qFieldLabels: []
+        qGrouping: N
+        qNumberPresentations: []
+        qSortCriterias:
+        - qExpression: {}
+          qSortByAscii: 1
+          qSortByLoadOrder: 1
+          qSortByNumeric: 1
+        representation:
+          linkUrl: ""
+          type: text
+          urlLabel: ""
+          urlPosition: dimension
+        textAlign:
+          align: left
+          auto: true
+      qLibraryId: SftdjD
+      qOtherLabel:
+        qv: Others
+      qOtherTotalSpec:
+        qApplyEvenWhenPossiblyWrongResult: true
+        qForceBadValueKeeping: true
+        qOtherCounted:
+          qv: "10"
+        qOtherLimit:
+          qv: "0"
+        qOtherLimitMode: OTHER_GE_LIMIT
+        qOtherMode: OTHER_OFF
+        qOtherSortMode: OTHER_SORT_DESCENDING
+        qReferencedExpression: {}
+        qTotalMode: TOTAL_OFF
+      qTotalLabel: {}
+    qDynamicScript: []
+    qExpansionState: []
+    qInitialDataFetch: []
+    qInterColumnSortOrder:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 5
+    - 4
+    - 6
+    - 7
+    qLayoutExclude:
+      qHyperCubeDef:
+        qCalcCond: {}
+        qCalcCondition:
+          qCond: {}
+          qMsg: {}
+        qColumnOrder: []
+        qDimensions: []
+        qDynamicScript: []
+        qExpansionState: []
+        qInitialDataFetch: []
+        qInterColumnSortOrder: []
+        qMaxStackedCells: 5000
+        qMeasures: []
+        qMode: S
+        qNoOfLeftDims: -1
+        qPseudoDimPos: -1
+        qReductionMode: N
+        qTitle: {}
+    qMaxStackedCells: 5000
+    qMeasures:
+    - qAttributeDimensions: []
+      qAttributeExpressions: []
+      qCalcCond: {}
+      qCalcCondition:
+        qCond: {}
+        qMsg: {}
+      qDef:
+        autoSort: true
+        cId: KNJmwe
+        conditionalColoring:
+          segments:
+            limits: []
+            paletteColors:
+            - icon: dot
+              index: 6
+        numFormatFromTemplate: true
+        qAccumulate: 0
+        qActiveExpression: 0
+        qAggrFunc: Expr
+        qExpressions: []
+        qGrouping: N
+        qTags: []
+        quarantine:
+          isCustomFormatted: false
+          qNumFormat: {}
+        representation:
+          indicator:
+            applySegmentColors: false
+            position: right
+            showTextValues: true
+          miniChart:
+            colors:
+              first:
+                color: none
+                index: 0
+              last:
+                color: none
+                index: 0
+              main:
+                index: 1
+              max:
+                color: none
+                index: 0
+              min:
+                color: none
+                index: 0
+              negative:
+                color: '#f93f17'
+                index: 10
+              positive:
+                index: 1
+            showDots: true
+            type: sparkline
+            yAxis:
+              position: auto
+              scale: local
+          type: text
+        textAlign:
+          align: left
+          auto: true
+      qLibraryId: HcjmmxF
+      qMiniChartDef:
+        qAttributeExpressions: []
+        qMaxNumberPoints: -1
+        qNullSuppression: true
+        qOtherTotalSpec:
+          qApplyEvenWhenPossiblyWrongResult: true
+          qForceBadValueKeeping: true
+          qOtherCounted: {}
+          qOtherLimit: {}
+          qOtherLimitMode: OTHER_GT_LIMIT
+          qOtherMode: OTHER_OFF
+          qOtherSortMode: OTHER_SORT_DESCENDING
+          qReferencedExpression: {}
+          qSuppressOther: true
+          qTotalMode: TOTAL_OFF
+        qSortBy:
+          qExpression: {}
+      qSortBy:
+        qExpression: {}
+        qSortByLoadOrder: 1
+        qSortByNumeric: -1
+      qTrendLines: []
+    - qAttributeDimensions: []
+      qAttributeExpressions: []
+      qCalcCond: {}
+      qCalcCondition:
+        qCond: {}
+        qMsg: {}
+      qDef:
+        autoSort: true
+        cId: xPavJ
+        conditionalColoring:
+          segments:
+            limits: []
+            paletteColors:
+            - icon: dot
+              index: 6
+        numFormatFromTemplate: true
+        qAccumulate: 0
+        qActiveExpression: 0
+        qAggrFunc: Expr
+        qExpressions: []
+        qGrouping: N
+        qTags: []
+        quarantine:
+          isCustomFormatted: false
+          qNumFormat: {}
+        representation:
+          indicator:
+            applySegmentColors: false
+            position: right
+            showTextValues: true
+          miniChart:
+            colors:
+              first:
+                color: none
+                index: 0
+              last:
+                color: none
+                index: 0
+              main:
+                index: 1
+              max:
+                color: none
+                index: 0
+              min:
+                color: none
+                index: 0
+              negative:
+                color: '#f93f17'
+                index: 10
+              positive:
+                index: 1
+            showDots: true
+            type: sparkline
+            yAxis:
+              position: auto
+              scale: local
+          type: text
+        textAlign:
+          align: left
+          auto: true
+      qLibraryId: UpEQR
+      qMiniChartDef:
+        qAttributeExpressions: []
+        qMaxNumberPoints: -1
+        qNullSuppression: true
+        qOtherTotalSpec:
+          qApplyEvenWhenPossiblyWrongResult: true
+          qForceBadValueKeeping: true
+          qOtherCounted: {}
+          qOtherLimit: {}
+          qOtherLimitMode: OTHER_GT_LIMIT
+          qOtherMode: OTHER_OFF
+          qOtherSortMode: OTHER_SORT_DESCENDING
+          qReferencedExpression: {}
+          qSuppressOther: true
+          qTotalMode: TOTAL_OFF
+        qSortBy:
+          qExpression: {}
+      qSortBy:
+        qExpression: {}
+        qSortByLoadOrder: 1
+        qSortByNumeric: -1
+      qTrendLines: []
+    - qAttributeDimensions: []
+      qAttributeExpressions: []
+      qCalcCond: {}
+      qCalcCondition:
+        qCond: {}
+        qMsg: {}
+      qDef:
+        autoSort: true
+        cId: YtPPDm
+        conditionalColoring:
+          segments:
+            limits: []
+            paletteColors:
+            - icon: dot
+              index: 6
+        numFormatFromTemplate: true
+        qAccumulate: 0
+        qActiveExpression: 0
+        qAggrFunc: Expr
+        qExpressions: []
+        qGrouping: N
+        qTags: []
+        quarantine:
+          isCustomFormatted: false
+          qNumFormat: {}
+        representation:
+          indicator:
+            applySegmentColors: false
+            position: right
+            showTextValues: true
+          miniChart:
+            colors:
+              first:
+                color: none
+                index: 0
+              last:
+                color: none
+                index: 0
+              main:
+                index: 1
+              max:
+                color: none
+                index: 0
+              min:
+                color: none
+                index: 0
+              negative:
+                color: '#f93f17'
+                index: 10
+              positive:
+                index: 1
+            showDots: true
+            type: sparkline
+            yAxis:
+              position: auto
+              scale: local
+          type: text
+        textAlign:
+          align: left
+          auto: true
+      qLibraryId: avpkHUq
+      qMiniChartDef:
+        qAttributeExpressions: []
+        qMaxNumberPoints: -1
+        qNullSuppression: true
+        qOtherTotalSpec:
+          qApplyEvenWhenPossiblyWrongResult: true
+          qForceBadValueKeeping: true
+          qOtherCounted: {}
+          qOtherLimit: {}
+          qOtherLimitMode: OTHER_GT_LIMIT
+          qOtherMode: OTHER_OFF
+          qOtherSortMode: OTHER_SORT_DESCENDING
+          qReferencedExpression: {}
+          qSuppressOther: true
+          qTotalMode: TOTAL_OFF
+        qSortBy:
+          qExpression: {}
+      qSortBy:
+        qExpression: {}
+        qSortByLoadOrder: 1
+        qSortByNumeric: -1
+      qTrendLines: []
+    - qAttributeDimensions: []
+      qAttributeExpressions: []
+      qCalcCond: {}
+      qCalcCondition:
+        qCond:
+          qv: "0"
+        qMsg: {}
+      qDef:
+        autoSort: true
+        cId: zuREPYK
+        conditionalColoring:
+          segments:
+            limits: []
+            paletteColors:
+            - icon: dot
+              index: 6
+        numFormatFromTemplate: true
+        qAccumulate: 0
+        qActiveExpression: 0
+        qAggrFunc: Expr
+        qExpressions: []
+        qGrouping: N
+        qTags: []
+        quarantine:
+          isCustomFormatted: false
+          qNumFormat: {}
+        representation:
+          indicator:
+            applySegmentColors: false
+            position: right
+            showTextValues: true
+          miniChart:
+            colors:
+              first:
+                color: none
+                index: 0
+              last:
+                color: none
+                index: 0
+              main:
+                index: 1
+              max:
+                color: none
+                index: 0
+              min:
+                color: none
+                index: 0
+              negative:
+                color: '#f93f17'
+                index: 10
+              positive:
+                index: 1
+            showDots: true
+            type: sparkline
+            yAxis:
+              position: auto
+              scale: local
+          type: text
+        textAlign:
+          align: left
+          auto: true
+      qLibraryId: gnmdks
+      qMiniChartDef:
+        qAttributeExpressions: []
+        qMaxNumberPoints: -1
+        qNullSuppression: true
+        qOtherTotalSpec:
+          qApplyEvenWhenPossiblyWrongResult: true
+          qForceBadValueKeeping: true
+          qOtherCounted: {}
+          qOtherLimit: {}
+          qOtherLimitMode: OTHER_GT_LIMIT
+          qOtherMode: OTHER_OFF
+          qOtherSortMode: OTHER_SORT_DESCENDING
+          qReferencedExpression: {}
+          qSuppressOther: true
+          qTotalMode: TOTAL_OFF
+        qSortBy:
+          qExpression: {}
+      qSortBy:
+        qExpression: {}
+        qSortByLoadOrder: 1
+        qSortByNumeric: -1
+      qTrendLines: []
+    - qAttributeDimensions: []
+      qAttributeExpressions: []
+      qCalcCond: {}
+      qCalcCondition:
+        qCond: {}
+        qMsg: {}
+      qDef:
+        autoSort: true
+        cId: mjWpcR
+        conditionalColoring:
+          segments:
+            limits: []
+            paletteColors:
+            - icon: dot
+              index: 6
+        numFormatFromTemplate: true
+        qAccumulate: 0
+        qActiveExpression: 0
+        qAggrFunc: Expr
+        qExpressions: []
+        qGrouping: N
+        qTags: []
+        quarantine:
+          isCustomFormatted: false
+          qNumFormat: {}
+        representation:
+          indicator:
+            applySegmentColors: false
+            position: right
+            showTextValues: true
+          miniChart:
+            colors:
+              first:
+                color: none
+                index: 0
+              last:
+                color: none
+                index: 0
+              main:
+                index: 1
+              max:
+                color: none
+                index: 0
+              min:
+                color: none
+                index: 0
+              negative:
+                color: '#f93f17'
+                index: 10
+              positive:
+                index: 1
+            showDots: true
+            type: sparkline
+            yAxis:
+              position: auto
+              scale: local
+          type: text
+        textAlign:
+          align: left
+          auto: true
+      qLibraryId: KMaecrx
+      qMiniChartDef:
+        qAttributeExpressions: []
+        qMaxNumberPoints: -1
+        qNullSuppression: true
+        qOtherTotalSpec:
+          qApplyEvenWhenPossiblyWrongResult: true
+          qForceBadValueKeeping: true
+          qOtherCounted: {}
+          qOtherLimit: {}
+          qOtherLimitMode: OTHER_GT_LIMIT
+          qOtherMode: OTHER_OFF
+          qOtherSortMode: OTHER_SORT_DESCENDING
+          qReferencedExpression: {}
+          qSuppressOther: true
+          qTotalMode: TOTAL_OFF
+        qSortBy:
+          qExpression: {}
+      qSortBy:
+        qExpression: {}
+        qSortByLoadOrder: 1
+        qSortByNumeric: -1
+      qTrendLines: []
+    - qAttributeDimensions: []
+      qAttributeExpressions: []
+      qCalcCond: {}
+      qCalcCondition:
+        qCond: {}
+        qMsg: {}
+      qDef:
+        autoSort: true
+        cId: SbmqTUm
+        conditionalColoring:
+          segments:
+            limits: []
+            paletteColors:
+            - icon: dot
+              index: 6
+        numFormatFromTemplate: true
+        qAccumulate: 0
+        qActiveExpression: 0
+        qAggrFunc: Expr
+        qExpressions: []
+        qGrouping: N
+        qTags: []
+        quarantine:
+          isCustomFormatted: false
+          qNumFormat: {}
+        representation:
+          indicator:
+            applySegmentColors: false
+            position: right
+            showTextValues: true
+          miniChart:
+            colors:
+              first:
+                color: none
+                index: 0
+              last:
+                color: none
+                index: 0
+              main:
+                index: 1
+              max:
+                color: none
+                index: 0
+              min:
+                color: none
+                index: 0
+              negative:
+                color: '#f93f17'
+                index: 10
+              positive:
+                index: 1
+            showDots: true
+            type: sparkline
+            yAxis:
+              position: auto
+              scale: local
+          type: text
+        textAlign:
+          align: left
+          auto: true
+      qLibraryId: tPJNt
+      qMiniChartDef:
+        qAttributeExpressions: []
+        qMaxNumberPoints: -1
+        qNullSuppression: true
+        qOtherTotalSpec:
+          qApplyEvenWhenPossiblyWrongResult: true
+          qForceBadValueKeeping: true
+          qOtherCounted: {}
+          qOtherLimit: {}
+          qOtherLimitMode: OTHER_GT_LIMIT
+          qOtherMode: OTHER_OFF
+          qOtherSortMode: OTHER_SORT_DESCENDING
+          qReferencedExpression: {}
+          qSuppressOther: true
+          qTotalMode: TOTAL_OFF
+        qSortBy:
+          qExpression: {}
+      qSortBy:
+        qExpression: {}
+        qSortByLoadOrder: 1
+        qSortByNumeric: -1
+      qTrendLines: []
+    qMode: S
+    qNoOfLeftDims: -1
+    qPseudoDimPos: -1
+    qReductionMode: N
+    qSuppressMissing: true
+    qTitle: {}
+  qInfo:
+    qId: Jjxmj
+    qType: table
+  qMetaDef: {}
+  scrolling:
+    horizontal: true
+    keepFirstColumnInView: false
+    keepFirstColumnInViewTouch: false
+  search:
+    sorting: auto
+  showDetails: false
+  showTitles: true
+  subtitle:
+    qStringExpression:
+      qExpr: "=Chr(160)&' '&'Source: Adobe | Period: ' & $(vTimeline_Label_AllSources)"
+  title:
+    qStringExpression:
+      qExpr: "=Chr(160)&' '&'Web Performance Ranking'&'|'&$(vSelected_BUs) &' | $(vFocus_Function_Label)   | ' & $(vSelected_Regions) & ' "
+  totals:
+    label: Totals
+    position: noTotals
+    show: false
+  visualization: table
+QOpsVersion: 3.0.2
+Row: 23
+Title: "=Chr(160)&' '&'Web Performance Ranking'&'|'&$(vSelected_BUs) &' | $(vFocus_Function_Label)   | ' & $(vSelected_Regions) & ' "
+Type: table
+Width: 18
+...

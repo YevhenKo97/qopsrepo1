@@ -1,0 +1,29 @@
+Id: PXRWM
+Name: 
+Properties:
+  qInfo:
+    qId: PXRWM
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    numFormatFromTemplate: true
+    qActiveExpression: 0
+    qDef: (hcp_eng_R6M-[hcp_eng_R6M - prev])
+    qExpressions: []
+    qGrouping: N
+    qLabel: HCP Engagement - diff.
+    qLabelExpression: ='HCP Engagement Score Growth (abs.)'
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0.0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: HCP Engagement - diff.
+QOpsVersion: 3.0.2
+...

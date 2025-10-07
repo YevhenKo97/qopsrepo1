@@ -1,0 +1,16 @@
+Children: []
+Column: 6
+Height: 3
+Id: tphLJu
+Properties:
+  qExtendsId: 3b044f06-facb-4db3-8bb8-d39f0f326694
+  qInfo:
+    qId: tphLJu
+    qType: VizlibKPI
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 4
+Title: ""
+Type: VizlibKPI
+Width: 6
+...

@@ -1,0 +1,17 @@
+app:
+  id: 96374d19-fa14-4f9c-b8b8-115058ecdb64
+  name: Consumer Sales Two
+  stream:
+    name: QOps Tech
+enabled: true
+isManuallyTriggered: false
+isPartialReload: false
+maxRetries: 0
+name: Reload task of Consumer Sales Two
+privileges: 
+Properties: []
+QOpsVersion: 3.0.2
+schemaPath: ReloadTask
+taskSessionTimeout: 1440
+taskType: 0
+...

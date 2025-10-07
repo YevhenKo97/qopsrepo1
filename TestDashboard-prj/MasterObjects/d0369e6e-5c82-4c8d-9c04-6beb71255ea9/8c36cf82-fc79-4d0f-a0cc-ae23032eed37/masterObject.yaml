@@ -1,0 +1,13 @@
+Children: []
+Id: 8c36cf82-fc79-4d0f-a0cc-ae23032eed37
+Name: 
+Properties:
+  childRefId: pystEyJB
+  isDefaultPresetApplied: true
+  qExtendsId: 591953e9-0179-4d0b-ac17-1db15c094e87
+  qInfo:
+    qId: 8c36cf82-fc79-4d0f-a0cc-ae23032eed37
+    qType: childObject
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+...

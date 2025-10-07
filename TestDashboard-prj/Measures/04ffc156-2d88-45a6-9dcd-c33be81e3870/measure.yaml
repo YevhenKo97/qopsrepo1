@@ -1,0 +1,29 @@
+Id: 04ffc156-2d88-45a6-9dcd-c33be81e3870
+Name: 
+Properties:
+  qInfo:
+    qId: 04ffc156-2d88-45a6-9dcd-c33be81e3870
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '{<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis_Previous),$(vFunction),$(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis),$(=$(vCalendarExclusionSetAnalysis))>}($(vKPI_Webinar_Registered))'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Webinar Registered Previous
+    qLabelExpression: ='Webinar Registered Previous'
+    qNumFormat:
+      qDec: ','
+      qFmt: '#,##0'
+      qnDec: 2
+      qThou: .
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - Webinar
+    title: Webinar Registered Previous
+QOpsVersion: 3.0.2
+...

@@ -1,0 +1,12 @@
+Children: []
+Id: 9aa54c1d-72cb-4321-8a6c-9c08a4198350
+Name: 
+Properties:
+  childRefId: pxtfRcrh
+  qExtendsId: 062e4fe6-3f2f-47c1-b323-91d1def94148
+  qInfo:
+    qId: 9aa54c1d-72cb-4321-8a6c-9c08a4198350
+    qType: childObject
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+...

@@ -1,0 +1,31 @@
+Children:
+- 597362dd-9a64-4049-89c2-a86fadae71f2
+- 8d83d4b6-0af0-4942-855d-797e9f78778f
+- ffcc736a-c518-474d-8ea0-95e2e1a510f3
+- e0f3f311-cdd0-4cc4-8eca-6841ae57e2ab
+- 8d4a4be4-affc-4923-ac0b-2a256876f156
+- af0a663d-82e8-4c0a-8348-034ee5db610a
+Id: f8d47e5d-b9d8-4c06-b185-2cebdea29193
+Name: 
+Properties:
+  disableNavMenu: false
+  footnote: ""
+  masterVersion: 0.96
+  qChildListDef:
+    qData:
+      info: /qInfo
+  qInfo:
+    qId: f8d47e5d-b9d8-4c06-b185-2cebdea29193
+    qType: masterobject
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Geo Webinar
+  showDetails: false
+  showDetailsExpression: false
+  showTitles: true
+  subtitle: ""
+  title: Geo Webinar
+  visualization: filterpane
+QOpsVersion: 3.0.2
+...

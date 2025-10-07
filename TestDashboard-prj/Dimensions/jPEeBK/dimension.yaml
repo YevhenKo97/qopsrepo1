@@ -1,0 +1,23 @@
+Id: jPEeBK
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.8949574933884572"
+      hasValueColors: false
+    qFieldDefs:
+    - Medical Tier
+    qFieldLabels:
+    - Medical Tier
+    qGrouping: N
+    qLabelExpression: "'Medical Tier'"
+    title: Medical Tier
+  qInfo:
+    qId: jPEeBK
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Medical Tier
+QOpsVersion: 3.0.2
+...

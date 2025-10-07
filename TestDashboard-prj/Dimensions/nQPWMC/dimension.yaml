@@ -1,0 +1,23 @@
+Id: nQPWMC
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.46180079210934366"
+      colorMapRef: nQPWMC
+      hasValueColors: false
+    qFieldDefs:
+    - Cycle Plan Status
+    qFieldLabels:
+    - Cycle Status
+    qGrouping: N
+    title: Cycle Status
+  qInfo:
+    qId: nQPWMC
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Cycle Status
+QOpsVersion: 3.0.2
+...

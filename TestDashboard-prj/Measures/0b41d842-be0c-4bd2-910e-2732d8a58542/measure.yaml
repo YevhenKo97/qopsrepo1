@@ -1,0 +1,28 @@
+Id: 0b41d842-be0c-4bd2-910e-2732d8a58542
+Name: 
+Properties:
+  qInfo:
+    qId: 0b41d842-be0c-4bd2-910e-2732d8a58542
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '{<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis),$(vFunction), $(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis)>}$(vKPI_MC_Email_DeliveryRate%)'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Emails Delivery Rate% (MC)
+    qLabelExpression: ='Delivery Rate%'
+    qNumFormat:
+      qDec: ','
+      qFmt: 0,0%
+      qnDec: 2
+      qThou: .
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Emails Delivery Rate% (MC)
+QOpsVersion: 3.0.2
+...

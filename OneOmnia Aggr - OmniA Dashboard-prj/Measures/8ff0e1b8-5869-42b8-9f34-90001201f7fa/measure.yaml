@@ -1,0 +1,32 @@
+Id: 8ff0e1b8-5869-42b8-9f34-90001201f7fa
+Name: 
+Properties:
+  qInfo:
+    qId: 8ff0e1b8-5869-42b8-9f34-90001201f7fa
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: |-
+      //{<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis),$(vFunction), $(vAdditionalConditionsSetAnalysis)>}$(vKPI_RTE_Email_UnsubscribeRate%)
+
+      [Emails Unsubscribed (RTE)] / [Emails Sent (RTE)]
+    qExpressions: []
+    qGrouping: N
+    qLabel: Emails Unsubscribed Rate% (RTE)
+    qLabelExpression: ='$(vLabel_email_unsubscribe_rate)'
+    qNumFormat:
+      qDec: .
+      qFmt: 0.00%
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - RTE
+    title: Emails Unsubscribed Rate% (RTE)
+QOpsVersion: 3.0.2
+...

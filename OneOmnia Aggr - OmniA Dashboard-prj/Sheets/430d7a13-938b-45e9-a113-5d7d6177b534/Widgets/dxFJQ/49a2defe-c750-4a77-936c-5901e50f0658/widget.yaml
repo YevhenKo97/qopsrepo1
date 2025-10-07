@@ -1,0 +1,52 @@
+Children: []
+Column: 0
+Height: 0
+Id: 49a2defe-c750-4a77-936c-5901e50f0658
+Properties:
+  disableNavMenu: false
+  footnote: ""
+  qInfo:
+    qId: 49a2defe-c750-4a77-936c-5901e50f0658
+    qType: listbox
+  qListObjectDef:
+    disableNavMenu: false
+    footnote: ""
+    qDef:
+      autoSort: true
+      cId: PACqw
+      qActiveField: 0
+      qFieldDefs:
+      - TherapeuticArea
+      qFieldLabels:
+      - ""
+      qGrouping: N
+      qNumberPresentations: []
+      qSortCriterias:
+      - qExpression: {}
+        qSortByAscii: 1
+        qSortByLoadOrder: 1
+        qSortByNumeric: 1
+        qSortByState: 1
+    qExpressions: []
+    qFrequencyMode: N
+    qInitialDataFetch: []
+    qOtherTotalSpec: {}
+    qShowAlternatives: true
+    showDetails: false
+    showDetailsExpression: false
+    showTitles: true
+    subtitle: ""
+    title: ""
+  qMetaDef: {}
+  showDetails: false
+  showDetailsExpression: false
+  showTitles: true
+  subtitle: ""
+  title: 'Tag: Therapeutic area'
+  visualization: listbox
+QOpsVersion: 3.0.2
+Row: 0
+Title: 'Tag: Therapeutic area'
+Type: listbox
+Width: 0
+...

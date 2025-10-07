@@ -1,0 +1,16 @@
+Children: []
+Column: 32
+Height: 3
+Id: QCKgab
+Properties:
+  qExtendsId: 4d081239-deeb-401b-80f2-7aecaa209e0e
+  qInfo:
+    qId: QCKgab
+    qType: VizlibKPI
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 5
+Title: ""
+Type: VizlibKPI
+Width: 4
+...

@@ -1,0 +1,16 @@
+Children: []
+Column: 12
+Height: 3
+Id: YBUHmg
+Properties:
+  qExtendsId: 327ace55-1ff0-4c9b-8b6b-43ddff7a39a0
+  qInfo:
+    qId: YBUHmg
+    qType: VizlibKPI
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 4
+Title: ""
+Type: VizlibKPI
+Width: 12
+...

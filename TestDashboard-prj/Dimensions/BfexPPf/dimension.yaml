@@ -1,0 +1,30 @@
+Id: BfexPPf
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.7246458724184028"
+      colorMapRef: BfexPPf
+      hasValueColors: false
+    qFieldDefs:
+    - |-
+      =IF((
+      IF(isnull(Aggr({<[Campaign Name] -={'None'}>}[# HCP Campaign Emails Sent], [Campaign Name], Country)),0, Aggr({<[Campaign Name] -={'None'}>}[# HCP Campaign Emails Sent], [Campaign Name], Country))
+      + 
+      IF(isnull(Aggr({<[Campaign Name] -={'None'}>}[Campaign Registered],[Campaign Name], Country)),0,Aggr({<[Campaign Name] -={'None'}>}[Campaign Registered],[Campaign Name], Country))
+      )>0,[Campaign ID],null())
+    qFieldLabels:
+    - ""
+    qGrouping: N
+    qLabelExpression: ='Campaign ID'
+    title: Campaign ID - table excluding web campaigns
+  qInfo:
+    qId: BfexPPf
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags:
+    - Campaign
+    title: Campaign ID - table excluding web campaigns
+QOpsVersion: 3.0.2
+...

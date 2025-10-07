@@ -1,0 +1,29 @@
+Id: 6cf83a4c-d0a7-4070-9fd7-0ec9e9db5fe6
+Name: 
+Properties:
+  qInfo:
+    qId: 6cf83a4c-d0a7-4070-9fd7-0ec9e9db5fe6
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '{<$(vAccount_Type),$(vAccount_Status),$(vRolling 3 month),$(vFunction),$(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis)>}($(vKPI_Webinar_AttendanceRate%))'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Webinar Attendance Rate% RQ
+    qLabelExpression: "'$(vLabel_webinar_attendence)'"
+    qNumFormat:
+      qDec: .
+      qFmt: 0.0%
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - M&D
+    title: Webinar Attendance Rate% RQ
+QOpsVersion: 3.0.2
+...

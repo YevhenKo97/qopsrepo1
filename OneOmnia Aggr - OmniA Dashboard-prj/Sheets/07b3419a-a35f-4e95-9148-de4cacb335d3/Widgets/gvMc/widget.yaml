@@ -1,0 +1,584 @@
+Children: []
+Column: 18
+Height: 11
+Id: gvMc
+Properties:
+  disableNavMenu: false
+  footnote: ""
+  multiline:
+    wrapTextInCells: true
+    wrapTextInHeaders: true
+  qHyperCubeDef:
+    columnOrder:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    columnWidths:
+    - -1
+    - -1
+    - 
+    - 
+    - 
+    isHCEnabled: true
+    qCalcCond: {}
+    qCalcCondition:
+      qCond: {}
+      qMsg: {}
+    qColumnOrder:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    qDimensions:
+    - othersLabel: Others
+      qAttributeDimensions: []
+      qAttributeExpressions: []
+      qCalcCond: {}
+      qCalcCondition:
+        qCond: {}
+        qMsg: {}
+      qDef:
+        autoSort: false
+        cId: YaRv
+        othersLabel: Others
+        qActiveField: 0
+        qFieldDefs:
+        - "=month(Date)&right('0'&day(Date),2)&':  '&[Email Subject]"
+        qFieldLabels:
+        - ""
+        qGrouping: N
+        qLabelExpression: =$(vLabel_Date_Subject)
+        qNumberPresentations: []
+        qReverseSort: true
+        qSortCriterias:
+        - qExpression:
+            qv: Date
+          qSortByExpression: 1
+          qSortByLoadOrder: 1
+        representation:
+          imageLabel: ""
+          imagePosition: topCenter
+          imageSetting: label
+          imageSize: fitHeight
+          imageUrl: ""
+          linkUrl: ""
+          type: text
+          urlLabel: ""
+          urlPosition: dimension
+        textAlign:
+          align: left
+          auto: false
+      qLibraryId: LsxWPP
+      qOtherLabel:
+        qv: Others
+      qOtherTotalSpec:
+        qApplyEvenWhenPossiblyWrongResult: true
+        qForceBadValueKeeping: true
+        qOtherCounted:
+          qv: "10"
+        qOtherLimit:
+          qv: "0"
+        qOtherLimitMode: OTHER_GE_LIMIT
+        qOtherMode: OTHER_COUNTED
+        qOtherSortMode: OTHER_SORT_DESCENDING
+        qReferencedExpression: {}
+        qSuppressOther: true
+        qTotalMode: TOTAL_OFF
+      qTotalLabel:
+        qv: Totals
+      title: Email Subject
+    qDynamicScript: []
+    qExpansionState:
+    - qPos:
+        qDimName: Region
+        qElemNo: []
+        qElemValues: []
+    - qPos:
+        qDimName: Business Unit
+        qElemNo:
+        - 3
+        qElemValues:
+        - BE5ldXJvbG9neSAmIEltbXVub2xvZ3kA
+    - qPos:
+        qDimName: Email Subject
+        qElemNo:
+        - 1795
+        qElemValues:
+        - BFJlZ2lzdGVyIE5vdyEhIEpvaW4gVXMgb24gdGhlIDI1dGggb2YgSmFuAA==
+    - qPos:
+        qDimName: Email Name
+        qElemNo:
+        - -2
+        - 1939
+        qElemValues:
+        - AA==
+        - BFdlYmluYXIgTGEgTWFyY2EgKHJlY29yZCkA
+    - qPos:
+        qDimName: Country
+        qElemNo:
+        - 23
+        qElemValues:
+        - BEt1d2FpdAA=
+    - qPos:
+        qDimName: TherapeuticArea
+        qElemNo:
+        - 0
+        qElemValues:
+        - BAA=
+    - qPos:
+        qDimName: CoreMessage
+        qElemNo:
+        - 6
+        qElemValues:
+        - BEVmZmljYWN5AA==
+    - qPos:
+        qDimName: GlobalTopic
+        qElemNo:
+        - 1
+        qElemValues:
+        - BAA=
+    - qPos:
+        qDimName: Indication
+        qElemNo: []
+        qElemValues: []
+    qInitialDataFetch:
+    - qHeight: 0
+      qLeft: 0
+      qTop: 0
+      qWidth: 0
+    qInterColumnSortOrder:
+    - 0
+    - 2
+    - 3
+    - 4
+    - 1
+    qLayoutExclude:
+      qHyperCubeDef:
+        qCalcCond: {}
+        qCalcCondition:
+          qCond: {}
+          qMsg: {}
+        qColumnOrder: []
+        qDimensions: []
+        qDynamicScript: []
+        qExpansionState: []
+        qInitialDataFetch: []
+        qInterColumnSortOrder: []
+        qMaxStackedCells: 5000
+        qMeasures: []
+        qMode: S
+        qNoOfLeftDims: -1
+        qPseudoDimPos: -1
+        qReductionMode: N
+        qTitle: {}
+    qMaxStackedCells: 5000
+    qMeasures:
+    - qAttributeDimensions: []
+      qAttributeExpressions: []
+      qCalcCond: {}
+      qCalcCondition:
+        qCond: {}
+        qMsg: {}
+      qDef:
+        autoSort: true
+        cId: Vprvpmm
+        conditionalColoring:
+          segments:
+            limits: []
+            paletteColors:
+            - icon: dot
+              index: 6
+        numFormatFromTemplate: true
+        qAccumulate: 0
+        qActiveExpression: 0
+        qAggrFunc: Expr
+        qExpressions: []
+        qGrouping: N
+        qTags: []
+        quarantine:
+          isCustomFormatted: false
+          qNumFormat: {}
+        representation:
+          imageLabel: ""
+          imagePosition: topCenter
+          imageSetting: label
+          imageSize: fitHeight
+          imageUrl: ""
+          indicator:
+            applySegmentColors: false
+            position: right
+            showTextValues: true
+          miniChart:
+            colors:
+              first:
+                color: none
+                index: 0
+              last:
+                color: none
+                index: 0
+              main:
+                index: 1
+              max:
+                color: none
+                index: 0
+              min:
+                color: none
+                index: 0
+              negative:
+                color: '#f93f17'
+                index: 10
+              positive:
+                index: 1
+            showDots: true
+            type: sparkline
+            yAxis:
+              position: auto
+              scale: local
+          type: text
+        textAlign:
+          align: left
+          auto: true
+      qLibraryId: 273a6a76-6805-4bfc-b2c9-25d8b1079f10
+      qMiniChartDef:
+        qAttributeExpressions: []
+        qMaxNumberPoints: -1
+        qNullSuppression: true
+        qOtherTotalSpec:
+          qApplyEvenWhenPossiblyWrongResult: true
+          qForceBadValueKeeping: true
+          qOtherCounted: {}
+          qOtherLimit: {}
+          qOtherLimitMode: OTHER_GT_LIMIT
+          qOtherMode: OTHER_OFF
+          qOtherSortMode: OTHER_SORT_DESCENDING
+          qReferencedExpression: {}
+          qSuppressOther: true
+          qTotalMode: TOTAL_OFF
+        qSortBy:
+          qExpression: {}
+      qSortBy:
+        qExpression: {}
+        qSortByLoadOrder: 1
+        qSortByNumeric: -1
+      qTrendLines: []
+    - qAttributeDimensions: []
+      qAttributeExpressions: []
+      qCalcCond: {}
+      qCalcCondition:
+        qCond: {}
+        qMsg: {}
+      qDef:
+        autoSort: true
+        cId: mAVhRJM
+        conditionalColoring:
+          segments:
+            limits: []
+            paletteColors:
+            - icon: dot
+              index: 6
+        numFormatFromTemplate: true
+        qAccumulate: 0
+        qActiveExpression: 0
+        qAggrFunc: Expr
+        qExpressions: []
+        qGrouping: N
+        qTags: []
+        quarantine:
+          isCustomFormatted: false
+          qNumFormat: {}
+        representation:
+          imageLabel: ""
+          imagePosition: topCenter
+          imageSetting: label
+          imageSize: fitHeight
+          imageUrl: ""
+          indicator:
+            applySegmentColors: false
+            position: right
+            showTextValues: true
+          miniChart:
+            colors:
+              first:
+                color: none
+                index: 0
+              last:
+                color: none
+                index: 0
+              main:
+                index: 1
+              max:
+                color: none
+                index: 0
+              min:
+                color: none
+                index: 0
+              negative:
+                color: '#f93f17'
+                index: 10
+              positive:
+                index: 1
+            showDots: true
+            type: sparkline
+            yAxis:
+              position: auto
+              scale: local
+          type: text
+        textAlign:
+          align: left
+          auto: true
+      qLibraryId: 24e04dee-2d5f-4958-af58-c94295e881af
+      qMiniChartDef:
+        qAttributeExpressions: []
+        qMaxNumberPoints: -1
+        qOtherTotalSpec:
+          qApplyEvenWhenPossiblyWrongResult: true
+          qForceBadValueKeeping: true
+          qOtherCounted: {}
+          qOtherLimit: {}
+          qOtherLimitMode: OTHER_GT_LIMIT
+          qOtherMode: OTHER_OFF
+          qOtherSortMode: OTHER_SORT_DESCENDING
+          qReferencedExpression: {}
+          qTotalMode: TOTAL_OFF
+        qSortBy:
+          qExpression: {}
+      qSortBy:
+        qExpression: {}
+        qSortByLoadOrder: 1
+        qSortByNumeric: -1
+      qTrendLines: []
+      title: Emails Open Rate% (MC)
+    - qAttributeDimensions: []
+      qAttributeExpressions: []
+      qCalcCond: {}
+      qCalcCondition:
+        qCond: {}
+        qMsg: {}
+      qDef:
+        autoSort: true
+        cId: SwYXz
+        conditionalColoring:
+          segments:
+            limits: []
+            paletteColors:
+            - icon: dot
+              index: 6
+        numFormatFromTemplate: true
+        qAccumulate: 0
+        qActiveExpression: 0
+        qAggrFunc: Expr
+        qExpressions: []
+        qGrouping: N
+        qTags: []
+        quarantine:
+          isCustomFormatted: false
+          qNumFormat: {}
+        representation:
+          imageLabel: ""
+          imagePosition: topCenter
+          imageSetting: label
+          imageSize: fitHeight
+          imageUrl: ""
+          indicator:
+            applySegmentColors: false
+            position: right
+            showTextValues: true
+          miniChart:
+            colors:
+              first:
+                color: none
+                index: 0
+              last:
+                color: none
+                index: 0
+              main:
+                index: 1
+              max:
+                color: none
+                index: 0
+              min:
+                color: none
+                index: 0
+              negative:
+                color: '#f93f17'
+                index: 10
+              positive:
+                index: 1
+            showDots: true
+            type: sparkline
+            yAxis:
+              position: auto
+              scale: local
+          type: text
+        textAlign:
+          align: left
+          auto: true
+      qLibraryId: 1ade759f-b619-477c-8dd3-ec48cb0e232d
+      qMiniChartDef:
+        qAttributeExpressions: []
+        qMaxNumberPoints: -1
+        qOtherTotalSpec:
+          qApplyEvenWhenPossiblyWrongResult: true
+          qForceBadValueKeeping: true
+          qOtherCounted: {}
+          qOtherLimit: {}
+          qOtherLimitMode: OTHER_GT_LIMIT
+          qOtherMode: OTHER_OFF
+          qOtherSortMode: OTHER_SORT_DESCENDING
+          qReferencedExpression: {}
+          qTotalMode: TOTAL_OFF
+        qSortBy:
+          qExpression: {}
+      qSortBy:
+        qExpression: {}
+        qSortByLoadOrder: 1
+        qSortByNumeric: -1
+      qTrendLines: []
+      title: Emails CTR% (MC)
+    - qAttributeDimensions: []
+      qAttributeExpressions: []
+      qCalcCond: {}
+      qCalcCondition:
+        qCond: {}
+        qMsg: {}
+      qDef:
+        autoSort: true
+        cId: TqzaDeK
+        conditionalColoring:
+          segments:
+            limits: []
+            paletteColors:
+            - icon: dot
+              index: 6
+        numFormatFromTemplate: true
+        qAccumulate: 0
+        qActiveExpression: 0
+        qAggrFunc: Expr
+        qExpressions: []
+        qGrouping: N
+        qTags: []
+        quarantine:
+          isCustomFormatted: false
+          qNumFormat: {}
+        representation:
+          imageLabel: ""
+          imagePosition: topCenter
+          imageSetting: label
+          imageSize: fitHeight
+          imageUrl: ""
+          indicator:
+            applySegmentColors: false
+            position: right
+            showTextValues: true
+          miniChart:
+            colors:
+              first:
+                color: none
+                index: 0
+              last:
+                color: none
+                index: 0
+              main:
+                index: 1
+              max:
+                color: none
+                index: 0
+              min:
+                color: none
+                index: 0
+              negative:
+                color: '#f93f17'
+                index: 10
+              positive:
+                index: 1
+            showDots: true
+            type: sparkline
+            yAxis:
+              position: auto
+              scale: local
+          type: text
+        textAlign:
+          align: left
+          auto: true
+      qLibraryId: 83f3922e-87c5-4a95-afae-3c373122cb2d
+      qMiniChartDef:
+        qAttributeExpressions: []
+        qMaxNumberPoints: -1
+        qOtherTotalSpec:
+          qApplyEvenWhenPossiblyWrongResult: true
+          qForceBadValueKeeping: true
+          qOtherCounted: {}
+          qOtherLimit: {}
+          qOtherLimitMode: OTHER_GT_LIMIT
+          qOtherMode: OTHER_OFF
+          qOtherSortMode: OTHER_SORT_DESCENDING
+          qReferencedExpression: {}
+          qTotalMode: TOTAL_OFF
+        qSortBy:
+          qExpression: {}
+      qSortBy:
+        qExpression: {}
+        qSortByLoadOrder: 1
+        qSortByNumeric: -1
+      qTrendLines: []
+      title: Emails Bounce Rate% (MC)
+    qMode: S
+    qNoOfLeftDims: -1
+    qPseudoDimPos: -1
+    qReductionMode: N
+    qSuppressMissing: true
+    qTitle: {}
+  qInfo:
+    qId: gvMc
+    qType: table
+  qLayoutExclude:
+    disabled:
+      qExtendsId: ""
+    quarantine:
+      conditionalShowHide:
+        dimensions: {}
+        measures: {}
+      noOfLeftDims:
+        qHyperCubeDef.qNoOfLeftDims: 1
+      pivotInterColSortOrder:
+      - 0
+      - -1
+      pivotTableColumnWidths:
+        qHyperCubeDef.columnWidths:
+        - - 656
+        - - 
+      totalMode:
+        dimensions:
+          YaRv: TOTAL_EXPR
+  qMetaDef: {}
+  script: ""
+  scrolling:
+    horizontal: true
+    keepFirstColumnInView: false
+    keepFirstColumnInViewTouch: false
+  search:
+    sorting: inherit
+  showDetails: false
+  showDetailsExpression: false
+  showTitles: true
+  subtitle:
+    qStringExpression:
+      qExpr: |
+        'Source: '&'$(vSource_MC)'&' | Period: ' & '$(vTimeline_Interactions_Label)'
+  title:
+    qStringExpression:
+      qExpr: ='Recent emails sent'&' | '&$(vSelected_BUs) &' | $(vFunction_Select)   | ' & $(vSelected_Regions) & '
+  totals:
+    label: Totals
+    position: noTotals
+    show: true
+  visualization: table
+QOpsVersion: 3.0.2
+Row: 59
+Title: ='Recent emails sent'&' | '&$(vSelected_BUs) &' | $(vFunction_Select)   | ' & $(vSelected_Regions) & '
+Type: table
+Width: 18
+...

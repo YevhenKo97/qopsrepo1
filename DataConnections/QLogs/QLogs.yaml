@@ -1,0 +1,13 @@
+architecture: "0"
+connectionstring: CUSTOM CONNECT TO "provider=QvOdbcConnectorPackage.exe;driver=postgres;host=localhost;port=4432;db=QLogs;FetchTSWTZasTimestamp=1;MaxVarcharSize=262144;"
+logOn: 0
+name: QLogs
+owner:
+  userDirectory: DVSTS
+  userId: test
+Properties: []
+QOpsVersion: 3.0.2
+schemaPath: DataConnection
+type: QvOdbcConnectorPackage.exe
+username: qlogs_reader
+...

@@ -1,0 +1,448 @@
+Children: []
+Id: 3dd8d359-e315-4fc1-a402-e7f5233aa552
+Name: 
+Properties:
+  autoZoomOnSelection: true
+  footnote: ""
+  gaLayers:
+  - cId: hWtdn
+    color:
+      altLabel: Web Focus KPI
+      auto: false
+      autoMinMax: true
+      byMeasureDef:
+        key: 6d5de7ed-6441-4bae-89aa-878e27385570
+        label: Web Focus KPI
+        type: libraryItem
+      colorExpression: ""
+      dimensionScheme: "12"
+      expressionIsColor: true
+      formatting:
+        isCustomFormatted: false
+        numFormatFromTemplate: true
+        qNumFormat:
+          qDec: .
+          qFmt: 0.00%
+          qnDec: 2
+          qThou: ','
+          qType: F
+      measureMax: 10
+      measureMin: 0
+      measureScheme: dg
+      mode: byMeasure
+      opacity: 1
+      outline:
+        color: '#c1bfbb'
+        index: -1
+      outlineOpacity: 0.45
+      paletteColor:
+        color: '#ffffff'
+        index: 6
+      reverseScheme: false
+      useBaseColors: dimension
+      useDimColVal: false
+      useMeasureGradient: true
+    displayLegend: auto
+    displayUnselected: false
+    drillDown:
+      auto: true
+      showLevel0: true
+      showLevel1: true
+      showLevel2: true
+      showLevel3: true
+      showLevel4: true
+      showLevel5: true
+      showLevel6: true
+      showLevel7: true
+    exclFromAutozoom: false
+    hideCalcCond: false
+    id: hWtdn
+    label:
+      expression:
+        key: qhDvPEm
+        label: ""
+        type: libraryItem
+      position: TOP
+      show: true
+      showInAllLevels: false
+      visibleRange:
+      - 4
+      - 20
+    layerSelectionsDisabled: false
+    locationAdmin1:
+      key: ""
+      label: ""
+      type: ""
+    locationAdmin2:
+      key: ""
+      label: ""
+      type: ""
+    locationCountry:
+      key: ""
+      label: ""
+      type: ""
+    locationDefault: qhDvPEm
+    locationNamesAuto: true
+    locationOrLatitude:
+      key: qhDvPEm
+      label: ""
+      type: libraryItem
+    locationType: APCL*
+    maxObjects: 1000
+    qHyperCubeDef:
+      qCalcCond: {}
+      qCalcCondition:
+        qCond: {}
+        qMsg: {}
+      qColumnOrder: []
+      qDimensions:
+      - qAttributeDimensions: []
+        qAttributeExpressions:
+        - cId: KJCLa
+          id: customTooltipExpression
+          qExpression: Count({<[_DataSource_F_Web]={1},$(vFocus_Function_SetAnalysis),[Date Num]={">=$(=$(vTimeline_AllSources_MinDate))<=$(=$(vTimeline_AllSources_MaxDate))"},Timeframe={$(vTimeframe)},Timeframe={'MTH'},Date=,Month=,[Month Year]=,Year=>} distinct Visitor_Unique_Cnt)
+          qLabel: Unique Visitors
+          qNumFormat:
+            qnDec: 10
+            qType: U
+            qUseThou: 0
+        - cId: cjuBZ
+          id: customTooltipExpression
+          qExpression: Count({<[_DataSource_F_Web]={1},$(vFocus_Function_SetAnalysis),[Date Num]={">=$(=$(vTimeline_AllSources_MinDate))<=$(=$(vTimeline_AllSources_MaxDate))"},Timeframe={$(vTimeframe)},Timeframe={'MTH'},Date=,Month=,[Month Year]=,Year=>} distinct Visit_Cnt)
+          qLabel: Visits
+          qNumFormat:
+            qnDec: 10
+            qType: U
+            qUseThou: 0
+        - cId: qyvchDp
+          id: customTooltipExpression
+          qExpression: Count({<[_DataSource_F_Web]={1},$(vFocus_Function_SetAnalysis),[Date Num]={">=$(=$(vTimeline_AllSources_MinDate))<=$(=$(vTimeline_AllSources_MaxDate))"},Timeframe={$(vTimeframe)},Timeframe={'MTH'},Date=,Month=,[Month Year]=,Year=>} distinct PageView_Cnt)
+          qLabel: Page Views
+          qNumFormat:
+            qnDec: 10
+            qType: U
+            qUseThou: 0
+        - cId: nKCgW
+          id: customTooltipExpression
+          qExpression: Count({<[_DataSource_F_Web]={1},$(vFocus_Function_SetAnalysis),[Date Num]={">=$(=$(vTimeline_AllSources_MinDate))<=$(=$(vTimeline_AllSources_MaxDate))"},Timeframe={$(vTimeframe)},Timeframe={'MTH'},Date=,Month=,[Month Year]=,Year=>} distinct Download_Cnt)
+          qLabel: Downloads
+          qNumFormat:
+            qnDec: 10
+            qType: U
+            qUseThou: 0
+        - colorMapRef: 6d5de7ed-6441-4bae-89aa-878e27385570
+          id: colorByAlternative
+          isCustomFormatted: false
+          matchMeasure: -1
+          qLibraryId: 6d5de7ed-6441-4bae-89aa-878e27385570
+          qNumFormat:
+            qDec: .
+            qFmt: 0.00%
+            qnDec: 2
+            qThou: ','
+            qType: F
+            qUseThou: 0
+        qCalcCond: {}
+        qCalcCondition:
+          qCond: {}
+          qMsg: {}
+        qDef:
+          autoSort: true
+          cId: UTNhKy
+          qActiveField: 0
+          qFieldDefs: []
+          qFieldLabels: []
+          qGrouping: N
+          qNumberPresentations: []
+          qSortCriterias:
+          - qExpression: {}
+            qSortByAscii: 1
+            qSortByLoadOrder: 1
+            qSortByNumeric: 1
+        qLibraryId: qhDvPEm
+        qOtherLabel: {}
+        qOtherTotalSpec:
+          qApplyEvenWhenPossiblyWrongResult: true
+          qForceBadValueKeeping: true
+          qOtherCounted: {}
+          qOtherLimit: {}
+          qOtherLimitMode: OTHER_GT_LIMIT
+          qOtherMode: OTHER_OFF
+          qOtherSortMode: OTHER_SORT_DESCENDING
+          qReferencedExpression: {}
+          qTotalMode: TOTAL_OFF
+        qTotalLabel: {}
+      qDynamicScript: []
+      qExpansionState: []
+      qInitialDataFetch:
+      - qHeight: 0
+        qLeft: 0
+        qTop: 0
+        qWidth: 1
+      qInterColumnSortOrder:
+      - 0
+      qLayoutExclude:
+        qHyperCubeDef:
+          qCalcCond: {}
+          qCalcCondition:
+            qCond: {}
+            qMsg: {}
+          qColumnOrder: []
+          qDimensions: []
+          qDynamicScript: []
+          qExpansionState: []
+          qInitialDataFetch: []
+          qInterColumnSortOrder: []
+          qMaxStackedCells: 5000
+          qMeasures: []
+          qMode: S
+          qNoOfLeftDims: -1
+          qPseudoDimPos: -1
+          qReductionMode: N
+          qTitle: {}
+      qMaxStackedCells: 5000
+      qMeasures: []
+      qMode: S
+      qNoOfLeftDims: -1
+      qPseudoDimPos: -1
+      qReductionMode: N
+      qTitle: {}
+    showInAllLevels: true
+    showLayer: true
+    showPopUp: custom
+    showSizeLegend: true
+    showToolTip: true
+    tooltip:
+      auto: true
+      data:
+        qHyperCubeDef:
+          qCalcCond: {}
+          qCalcCondition:
+            qCond: {}
+            qMsg: {}
+          qColumnOrder: []
+          qDimensions: []
+          qDynamicScript: []
+          qExpansionState: []
+          qInitialDataFetch:
+          - qHeight: 0
+            qLeft: 0
+            qTop: 0
+            qWidth: 1
+          qInterColumnSortOrder: []
+          qMaxStackedCells: 5000
+          qMeasures: []
+          qMode: S
+          qNoOfLeftDims: -1
+          qPseudoDimPos: -1
+          qReductionMode: N
+          qTitle: {}
+      hideBasic: false
+    type: AreaLayer
+    zoomRange:
+    - 0
+    - 20
+  gaVersion: 2
+  layers: []
+  mapSettings:
+    _layerType: ""
+    baseMap: pale
+    initialView: 
+    mapLanguage: auto
+    panLimits: 
+    panLimitSwitch: false
+    projection: pale_mercator
+    selectionType: lasso
+    showDebugInfo: false
+    showFindLocationButton: false
+    showLegend: true
+    showScaleBar: false
+    sidebarAlignment: auto
+    useImperialUnits: false
+    zoomLimit:
+      range:
+      - 0
+      - 6
+    zoomLimitSwitch: true
+  masterVersion: 0.96
+  navigation: true
+  qInfo:
+    qId: 3dd8d359-e315-4fc1-a402-e7f5233aa552
+    qType: masterobject
+  qMetaDef:
+    description: ""
+    tags: []
+    title: "  All BUs | Global | Pageviews vs. previous period by Visitor Country"
+  qUndoExclude:
+    gaLayers:
+    - color:
+        altLabel: Web Focus KPI
+        auto: false
+        autoMinMax: true
+        byMeasureDef:
+          key: 6d5de7ed-6441-4bae-89aa-878e27385570
+          label: Web Focus KPI
+          type: libraryItem
+        colorExpression: ""
+        dimensionScheme: "12"
+        expressionIsColor: true
+        formatting:
+          isCustomFormatted: false
+          numFormatFromTemplate: true
+          qNumFormat:
+            qDec: .
+            qFmt: 0.00%
+            qnDec: 2
+            qThou: ','
+            qType: F
+        measureMax: 10
+        measureMin: 0
+        measureScheme: dg
+        mode: byMeasure
+        opacity: 1
+        outline:
+          color: '#c1bfbb'
+          index: -1
+        outlineOpacity: 0.45
+        paletteColor:
+          color: '#ffffff'
+          index: 6
+        reverseScheme: false
+        useBaseColors: dimension
+        useDimColVal: false
+        useMeasureGradient: true
+      qHyperCubeDef:
+        qCalcCond: {}
+        qCalcCondition:
+          qCond: {}
+          qMsg: {}
+        qColumnOrder: []
+        qDimensions:
+        - qAttributeDimensions:
+          - id: label
+            qLibraryId: qhDvPEm
+            qSortBy:
+              qExpression: {}
+          qAttributeExpressions:
+          - cId: KJCLa
+            id: customTooltipExpression
+            qExpression: Count({<[_DataSource_F_Web]={1},$(vFocus_Function_SetAnalysis),[Date Num]={">=$(=$(vTimeline_AllSources_MinDate))<=$(=$(vTimeline_AllSources_MaxDate))"},Timeframe={$(vTimeframe)},Timeframe={'MTH'},Date=,Month=,[Month Year]=,Year=>} distinct Visitor_Unique_Cnt)
+            qLabel: Unique Visitors
+            qNumFormat:
+              qnDec: 10
+              qType: U
+              qUseThou: 0
+          - cId: cjuBZ
+            id: customTooltipExpression
+            qExpression: Count({<[_DataSource_F_Web]={1},$(vFocus_Function_SetAnalysis),[Date Num]={">=$(=$(vTimeline_AllSources_MinDate))<=$(=$(vTimeline_AllSources_MaxDate))"},Timeframe={$(vTimeframe)},Timeframe={'MTH'},Date=,Month=,[Month Year]=,Year=>} distinct Visit_Cnt)
+            qLabel: Visits
+            qNumFormat:
+              qnDec: 10
+              qType: U
+              qUseThou: 0
+          - cId: qyvchDp
+            id: customTooltipExpression
+            qExpression: Count({<[_DataSource_F_Web]={1},$(vFocus_Function_SetAnalysis),[Date Num]={">=$(=$(vTimeline_AllSources_MinDate))<=$(=$(vTimeline_AllSources_MaxDate))"},Timeframe={$(vTimeframe)},Timeframe={'MTH'},Date=,Month=,[Month Year]=,Year=>} distinct PageView_Cnt)
+            qLabel: Page Views
+            qNumFormat:
+              qnDec: 10
+              qType: U
+              qUseThou: 0
+          - cId: nKCgW
+            id: customTooltipExpression
+            qExpression: Count({<[_DataSource_F_Web]={1},$(vFocus_Function_SetAnalysis),[Date Num]={">=$(=$(vTimeline_AllSources_MinDate))<=$(=$(vTimeline_AllSources_MaxDate))"},Timeframe={$(vTimeframe)},Timeframe={'MTH'},Date=,Month=,[Month Year]=,Year=>} distinct Download_Cnt)
+            qLabel: Downloads
+            qNumFormat:
+              qnDec: 10
+              qType: U
+              qUseThou: 0
+          - colorMapRef: 6d5de7ed-6441-4bae-89aa-878e27385570
+            id: colorByAlternative
+            isCustomFormatted: false
+            matchMeasure: -1
+            qLibraryId: 6d5de7ed-6441-4bae-89aa-878e27385570
+            qNumFormat:
+              qDec: .
+              qFmt: 0.00%
+              qnDec: 2
+              qThou: ','
+              qType: F
+              qUseThou: 0
+          qCalcCond: {}
+          qCalcCondition:
+            qCond: {}
+            qMsg: {}
+          qDef:
+            autoSort: true
+            cId: UTNhKy
+            qActiveField: 0
+            qFieldDefs: []
+            qFieldLabels: []
+            qGrouping: N
+            qNumberPresentations: []
+            qSortCriterias:
+            - qExpression: {}
+              qSortByAscii: 1
+              qSortByLoadOrder: 1
+              qSortByNumeric: 1
+          qLibraryId: qhDvPEm
+          qOtherLabel: {}
+          qOtherTotalSpec:
+            qApplyEvenWhenPossiblyWrongResult: true
+            qForceBadValueKeeping: true
+            qOtherCounted: {}
+            qOtherLimit: {}
+            qOtherLimitMode: OTHER_GT_LIMIT
+            qOtherMode: OTHER_OFF
+            qOtherSortMode: OTHER_SORT_DESCENDING
+            qReferencedExpression: {}
+            qTotalMode: TOTAL_OFF
+          qTotalLabel: {}
+        qDynamicScript: []
+        qExpansionState: []
+        qInitialDataFetch:
+        - qHeight: 1000
+          qLeft: 0
+          qTop: 0
+          qWidth: 1
+        qInterColumnSortOrder:
+        - 0
+        qLayoutExclude:
+          qHyperCubeDef:
+            qCalcCond: {}
+            qCalcCondition:
+              qCond: {}
+              qMsg: {}
+            qColumnOrder: []
+            qDimensions: []
+            qDynamicScript: []
+            qExpansionState: []
+            qInitialDataFetch: []
+            qInterColumnSortOrder: []
+            qMaxStackedCells: 5000
+            qMeasures: []
+            qMode: S
+            qNoOfLeftDims: -1
+            qPseudoDimPos: -1
+            qReductionMode: N
+            qTitle: {}
+        qMaxStackedCells: 5000
+        qMeasures: []
+        qMode: S
+        qNoOfLeftDims: -1
+        qPseudoDimPos: -1
+        qReductionMode: N
+        qTitle: {}
+      useDimLoc1: 0
+    hashCode: 1789673346
+  showDetails: false
+  showTitles: true
+  subtitle:
+    qStringExpression:
+      qExpr: "=chr(160)&' '&'Source: Adobe | Period: ' & $(vTimeline_Label_AllSources)"
+  title:
+    qStringExpression:
+      qExpr: =chr(160)&' '&$(vSelected_BUs) &' | $(vFocus_Function_Label)  | ' & $(vSelected_Regions) & ' | ' & '$(vFocus_KPI_Web) vs. previous period by Visitor Country'
+  visualization: map
+QOpsVersion: 3.0.2
+...

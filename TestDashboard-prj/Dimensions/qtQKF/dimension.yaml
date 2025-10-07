@@ -1,0 +1,23 @@
+Id: qtQKF
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.5395360329948831"
+      colorMapRef: qtQKF
+      hasValueColors: false
+    qFieldDefs:
+    - Web Referrer Type
+    qFieldLabels:
+    - Web Referrer Type
+    qGrouping: N
+    title: Web Referrer Type
+  qInfo:
+    qId: qtQKF
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Web Referrer Type
+QOpsVersion: 3.0.2
+...

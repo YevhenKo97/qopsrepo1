@@ -1,0 +1,16 @@
+Children: []
+Column: 9
+Height: 3
+Id: BeRJNX
+Properties:
+  qExtendsId: 35a1c31d-8344-40ea-b528-753818970888
+  qInfo:
+    qId: BeRJNX
+    qType: VizlibKPI
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 4
+Title: ""
+Type: VizlibKPI
+Width: 9
+...

@@ -1,0 +1,16 @@
+Children: []
+Column: 0
+Height: 12
+Id: HMGVzy
+Properties:
+  qExtendsId: 45931644-a855-424d-90e4-adf5e1098e88
+  qInfo:
+    qId: HMGVzy
+    qType: VizlibContainer
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 10
+Title: ""
+Type: VizlibContainer
+Width: 25
+...

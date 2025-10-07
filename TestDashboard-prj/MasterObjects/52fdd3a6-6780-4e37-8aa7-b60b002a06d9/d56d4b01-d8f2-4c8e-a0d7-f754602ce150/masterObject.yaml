@@ -1,0 +1,12 @@
+Children: []
+Id: d56d4b01-d8f2-4c8e-a0d7-f754602ce150
+Name: 
+Properties:
+  childRefId: KrwJpsJ
+  qExtendsId: cb92c72c-6e91-44dd-82ea-5781a134235f
+  qInfo:
+    qId: d56d4b01-d8f2-4c8e-a0d7-f754602ce150
+    qType: childObject
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+...

@@ -1,0 +1,28 @@
+Id: 3e421466-2d9e-4d92-9944-3446a6ef97f4
+Name: 
+Properties:
+  qInfo:
+    qId: 3e421466-2d9e-4d92-9944-3446a6ef97f4
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '{<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis),$(vFunction),$(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis)>}($(vKPI_Calls_All_Calls_sum))'
+    qExpressions: []
+    qGrouping: N
+    qLabel: All Calls
+    qLabelExpression: ='All Calls'
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: Number of all calls
+    tags: []
+    title: All Calls
+QOpsVersion: 3.0.2
+...

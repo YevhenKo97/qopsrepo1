@@ -1,0 +1,23 @@
+Id: tnympU
+Name: 
+Properties:
+  qInfo:
+    qId: tnympU
+    qType: measure
+  qMeasure:
+    coloring: {}
+    qActiveExpression: 0
+    qDef: $(vPeriod_TimeShow)
+    qExpressions: []
+    qGrouping: N
+    qLabel: TimeShow
+    qNumFormat:
+      qnDec: 10
+      qType: U
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: TimeShow
+QOpsVersion: 3.0.2
+...

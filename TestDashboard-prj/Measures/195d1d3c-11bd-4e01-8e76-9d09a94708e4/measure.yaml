@@ -1,0 +1,29 @@
+Id: 195d1d3c-11bd-4e01-8e76-9d09a94708e4
+Name: 
+Properties:
+  qInfo:
+    qId: 195d1d3c-11bd-4e01-8e76-9d09a94708e4
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '{<$(vAccount_Type),$(vAccount_Status),$(vCurrentYTD),$(vFunction),$(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis),Orchestrator={"HO"}>}($(vKPI_All_Interactions))'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Orchestrator HO YTD
+    qLabelExpression: "'Orchestrator Field'"
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - M&D
+    title: Orchestrator HO YTD
+QOpsVersion: 3.0.2
+...

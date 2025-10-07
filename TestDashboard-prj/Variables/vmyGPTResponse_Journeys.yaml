@@ -1,0 +1,16 @@
+Definition: "{\"id\":\"chatcmpl-AuEOdxO2a1YrJdR1XIJqWrLFzS9C5\",\"created\":1737965071,\"model\":\"gpt-4o-2024-05-13\",\"object\":\"chat.completion\",\"system_fingerprint\":\"fp_f3927aa00d\",\"choices\":[{\"finish_reason\":\"stop\",\"index\":0,\"message\":{\"content\":\"In 2024, the highest \\\"Journeys HCP Opened\\\" score was observed in March at 10063, contributing to an impressive 32% \\\"Journeys HCP Opened Rate.\\\" Conversely, February also garnered attention with 718 \\\"Journeys HCP Clicked,\\\" the peak for the year, reflecting a reasonable \\\"Journeys HCP Click Rate\\\" of 3%. These metrics underscore the importance of strategic email delivery cadence. To bolster engagement, consider implementing segment-specific tailored content akin to successful months' campaigns. Additionally, optimizing send times based on these successful months could enhance overall performance metrics.\",\"role\":\"assistant\",\"tool_calls\":null,\"function_call\":null}}],\"usage\":{\"completion_tokens\":123,\"prompt_tokens\":46673,\"total_tokens\":46796,\"completion_tokens_details\":{\"accepted_prediction_tokens\":0,\"audio_tokens\":0,\"reasoning_tokens\":0,\"rejected_prediction_tokens\":0},\"prompt_tokens_details\":{\"audio_tokens\":0,\"cached_tokens\":0}},\"service_tier\":null,\"prompt_filter_results\":[{\"prompt_index\":0,\"content_filter_results\":{\"hate\":{\"filtered\":false,\"severity\":\"safe\"},\"jailbreak\":{\"filtered\":false,\"detected\":false},\"self_harm\":{\"filtered\":false,\"severity\":\"safe\"},\"sexual\":{\"filtered\":false,\"severity\":\"safe\"},\"violence\":{\"filtered\":false,\"severity\":\"safe\"}}}]}"
+Description: 
+IncludeInBookmark: false
+IsScript: false
+Name: vmyGPTResponse_Journeys
+NumberPresentation:
+  qDec: 
+  qFmt: 
+  qnDec: 10
+  qThou: 
+  qType: U
+  qUseThou: 0
+QOpsVersion: 3.0.2
+Tags: []
+Type: variable
+...

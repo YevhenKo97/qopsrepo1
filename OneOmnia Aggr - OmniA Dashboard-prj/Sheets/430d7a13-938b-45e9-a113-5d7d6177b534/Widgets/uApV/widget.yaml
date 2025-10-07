@@ -1,0 +1,27 @@
+Children:
+- 4074ddd3-a8fb-4503-bca4-fa49bdcd3a26
+Column: 15
+Height: 1
+Id: uApV
+Properties:
+  disableNavMenu: false
+  footnote: ""
+  qChildListDef:
+    qData:
+      info: /qInfo
+  qInfo:
+    qId: uApV
+    qType: filterpane
+  qMetaDef: {}
+  showDetails: false
+  showDetailsExpression: false
+  showTitles: false
+  subtitle: ""
+  title: ""
+  visualization: filterpane
+QOpsVersion: 3.0.2
+Row: 7
+Title: ""
+Type: filterpane
+Width: 4
+...

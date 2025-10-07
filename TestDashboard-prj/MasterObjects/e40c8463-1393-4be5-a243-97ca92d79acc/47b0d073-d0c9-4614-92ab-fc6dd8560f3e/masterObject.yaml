@@ -1,0 +1,40 @@
+Children: []
+Id: 47b0d073-d0c9-4614-92ab-fc6dd8560f3e
+Name: 
+Properties:
+  disableNavMenu: false
+  footnote: ""
+  qInfo:
+    qId: 47b0d073-d0c9-4614-92ab-fc6dd8560f3e
+    qType: listbox
+  qListObjectDef:
+    qDef:
+      autoSort: true
+      cId: Jysrb
+      qActiveField: 0
+      qFieldDefs:
+      - Campaign Objective
+      qFieldLabels:
+      - ""
+      qGrouping: N
+      qNumberPresentations: []
+      qSortCriterias:
+      - qExpression: {}
+        qSortByAscii: 1
+        qSortByLoadOrder: 1
+        qSortByNumeric: 1
+        qSortByState: 1
+    qExpressions: []
+    qFrequencyMode: N
+    qInitialDataFetch: []
+    qOtherTotalSpec: {}
+    qShowAlternatives: true
+  qMetaDef: {}
+  showDetails: false
+  showDetailsExpression: false
+  showTitles: true
+  subtitle: ""
+  title: Campaign Objective
+  visualization: listbox
+QOpsVersion: 3.0.2
+...

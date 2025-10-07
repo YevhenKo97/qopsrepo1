@@ -1,0 +1,13 @@
+Children: []
+Id: 0af7ed3a-4557-4fab-a08d-7bf0172791f7
+Name: 
+Properties:
+  childRefId: JbsnRsC
+  isDefaultPresetApplied: true
+  qExtendsId: 26eed936-5437-46d8-b0f1-8e560fbb9068
+  qInfo:
+    qId: 0af7ed3a-4557-4fab-a08d-7bf0172791f7
+    qType: childObject
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+...

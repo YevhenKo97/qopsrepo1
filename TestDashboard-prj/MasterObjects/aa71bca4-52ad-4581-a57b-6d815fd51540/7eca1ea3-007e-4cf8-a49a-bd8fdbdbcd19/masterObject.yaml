@@ -1,0 +1,13 @@
+Children: []
+Id: 7eca1ea3-007e-4cf8-a49a-bd8fdbdbcd19
+Name: 
+Properties:
+  childRefId: wNuvGmt
+  isDefaultPresetApplied: true
+  qExtendsId: e01b280e-6bf9-445e-bdc3-d40f52ba54f3
+  qInfo:
+    qId: 7eca1ea3-007e-4cf8-a49a-bd8fdbdbcd19
+    qType: childObject
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+...

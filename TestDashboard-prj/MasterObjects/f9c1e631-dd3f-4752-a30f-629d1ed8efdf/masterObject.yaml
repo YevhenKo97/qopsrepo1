@@ -1,0 +1,155 @@
+Children:
+- 14c05c32-96a0-40c2-91bf-5706ba949487
+- 5f279afa-cf59-42d6-87f8-cbc86cf8c408
+- a0964485-ffca-4a0a-aa96-dbb1ce100e37
+- de92c410-7ade-402e-bb21-9890df8fae53
+- f24c03da-39d8-4c57-913d-63344607fa7f
+- a44711a7-60b5-459d-b41b-78ea0f1ca96e
+- ce2004c9-6c53-4522-90ee-44912e514f32
+- 33d1351c-08ac-42f7-9a0c-ba7e24f9af4a
+Id: f9c1e631-dd3f-4752-a30f-629d1ed8efdf
+Name: 
+Properties:
+  components: []
+  constrainToContainer: true
+  disableNavMenu: false
+  extensionMeta:
+    author: QlikTech International AB
+    bundle:
+      description: |-
+        This is a set of supported objects that will facilitate dashboard creation in Qlik Sense. These can be used in addition to the objects found under "Charts".
+
+        For limitations and support conditions, see the documentation.
+      id: qlik-dashboard-bundle
+      name: Qlik Dashboard bundle
+    description: The layout container object has a canvas that can hold multiple objects. In this container you can freely move objects around, as well as position the objects on top of each other or overlapping.
+    icon: layout-container
+    iconChar: puzzle
+    IconDefinition: {}
+    iconPath: M14.5,9 L13,9 L13,3.3 C13,3.1 12.9,3 12.7,3 L8,3 L8,1.5 C8,0.7 7.3,0 6.5,0 C5.7,0 5,0.7 5,1.5 L5,3 L0.3,3 C0.1,3 0,3.1 0,3.3 L0,9 L1.5,9 C2.3,9 3,9.7 3,10.5 C3,11.3 2.3,12 1.5,12 L0,12 L0,15.7 C0,15.9 0.1,16 0.3,16 L5,16 L5,14.5 C5,13.7 5.7,13 6.5,13 C7.3,13 8,13.7 8,14.5 L8,16 L12.7,16 C12.9,16 13,15.9 13,15.7 L13,12 L14.5,12 C15.3,12 16,11.3 16,10.5 C16,9.7 15.3,9 14.5,9 Z
+    installer: QlikExtensionBundler
+    isLibraryItem: true
+    isThirdParty: true
+    name: Layout container
+    supernova: true
+    template: sn-layout-container
+    translationKey: ""
+    type: visualization
+    version: 3.1.4
+    visible: true
+  footnote: ""
+  gridColumnCount: 36
+  gridRowCount: 24
+  masterVersion: 0.96
+  objects:
+  - bounds:
+      height: 12.5
+      width: 50
+      x: 0
+      y: 0
+    childRefId: QhAqmjj
+    condition:
+      qValueExpression: {}
+    label: Title - Corp Distribution
+  - bounds:
+      height: 12.5
+      width: 19.44444
+      x: 80.55556
+      y: 0
+    childRefId: pUfUhAqH
+    condition:
+      qValueExpression:
+        qExpr: =$(EmailHeatmapShow)=1
+    label: Dropdown Heatmap
+  - bounds:
+      height: 87.5
+      width: 100
+      x: 0
+      y: 12.5
+    childRefId: prrrfpUL
+    condition:
+      qValueExpression:
+        qExpr: =$(EmailHeatmapShow)=1
+    label: Table Heatmap Sent/Opened/Clicked
+  - bounds:
+      height: 12.5
+      width: 72.22222
+      x: 27.77778
+      y: 87.5
+    childRefId: ezdttqy
+    condition:
+      qValueExpression:
+        qExpr: =$(EmailHeatmapShow)=0
+    label: Viz Lib Button -MC Chart Table Selector 2
+  - bounds:
+      height: 12.5
+      width: 16.66667
+      x: 50
+      y: 0
+    childRefId: ptfAWtZR
+    condition:
+      qValueExpression:
+        qExpr: =IF('$(vFocus_Dimension_MC_Select)' = 'Commercial Segmentation' AND $(EmailHeatmapShow)=0, 1, 0)
+    label:
+      qStringExpression:
+        qExpr: ='$(vLabel_Commercial_Segmentation) By'
+  - bounds:
+      height: 12.5
+      width: 27.77777
+      x: 66.66667
+      y: 0
+    childRefId: pqvUQqKH
+    condition:
+      qValueExpression:
+        qExpr: =$(EmailHeatmapShow)=0
+    label: Focus Dimension
+  - bounds:
+      height: 79.16667
+      width: 100
+      x: 0
+      y: 12.5
+    childRefId: phuvBwFq
+    condition:
+      qValueExpression:
+        qExpr: =$(vMCChartTableSelector2)=1 AND $(EmailHeatmapShow)=0
+    label: Chart
+  - bounds:
+      height: 75
+      width: 100
+      x: 0
+      y: 12.5
+    childRefId: pawhGNLT
+    condition:
+      qValueExpression:
+        qExpr: =$(vMCChartTableSelector2)=2 AND $(EmailHeatmapShow)=0
+    label: Pivot
+  qChildListDef:
+    qData:
+      childRefId: /childRefId
+      qExtendsId: /qExtendsId
+      title: /title
+      visualization: /visualization
+  qInfo:
+    qId: f9c1e631-dd3f-4752-a30f-629d1ed8efdf
+    qType: masterobject
+  qMetaDef:
+    description: ""
+    tags:
+    - Corp
+    - Email
+    title: Layout Container - Corp @ Distribution
+  showDetails: false
+  showDetailsExpression: false
+  showGridLines: true
+  showTitles: false
+  snapToGrid: true
+  subtitle:
+    qStringExpression:
+      qExpr: "'$(vSource_MC)'"
+  title:
+    qStringExpression:
+      qExpr: "'$(vLabel_chart_mc_email_distribution)'//&' by '&if('$(vFocus_Dimension_MC_Select)'='HCP Segmentation','Commercial Segmentation', '$(vFocus_Dimension_MC_Select)') & $(vTitle_header)"
+  version: 3.1.4
+  visualization: sn-layout-container
+QOpsVersion: 3.0.2
+...

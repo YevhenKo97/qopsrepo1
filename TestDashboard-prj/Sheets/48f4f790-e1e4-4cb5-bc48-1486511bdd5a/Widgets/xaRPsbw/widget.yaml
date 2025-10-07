@@ -1,0 +1,20 @@
+Children:
+- db84cdb2-cb8a-4524-8fc8-64433d3bd761
+- 7fc8f5c2-c768-4027-b838-f95bbf809941
+- 7dcef973-d68b-4a57-b929-58035749cad5
+- 6894030b-754d-4931-a1bb-4d81473724c2
+Column: 0
+Height: 4
+Id: xaRPsbw
+Properties:
+  qExtendsId: 10908455-e752-40c0-a9a9-804abeb206c5
+  qInfo:
+    qId: xaRPsbw
+    qType: sn-layout-container
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 0
+Title: ""
+Type: sn-layout-container
+Width: 18
+...

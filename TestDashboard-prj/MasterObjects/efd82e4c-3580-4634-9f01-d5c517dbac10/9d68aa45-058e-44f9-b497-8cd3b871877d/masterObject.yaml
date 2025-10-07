@@ -1,0 +1,46 @@
+Children: []
+Id: 9d68aa45-058e-44f9-b497-8cd3b871877d
+Name: 
+Properties:
+  disableNavMenu: false
+  footnote: ""
+  qInfo:
+    qId: 9d68aa45-058e-44f9-b497-8cd3b871877d
+    qType: listbox
+  qListObjectDef:
+    disableNavMenu: false
+    footnote: ""
+    qDef:
+      autoSort: true
+      cId: bLXfpT
+      qActiveField: 0
+      qFieldDefs: []
+      qFieldLabels: []
+      qGrouping: N
+      qNumberPresentations: []
+      qSortCriterias:
+      - qExpression: {}
+        qSortByAscii: 1
+        qSortByLoadOrder: 1
+        qSortByNumeric: 1
+        qSortByState: 1
+    qExpressions: []
+    qFrequencyMode: N
+    qInitialDataFetch: []
+    qLibraryId: TwysVJ
+    qOtherTotalSpec: {}
+    qShowAlternatives: true
+    showDetails: false
+    showDetailsExpression: false
+    showTitles: true
+    subtitle: ""
+    title: ""
+  qMetaDef: {}
+  showDetails: false
+  showDetailsExpression: false
+  showTitles: true
+  subtitle: ""
+  title: Event Name
+  visualization: listbox
+QOpsVersion: 3.0.2
+...

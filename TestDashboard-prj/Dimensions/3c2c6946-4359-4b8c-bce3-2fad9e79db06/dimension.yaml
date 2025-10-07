@@ -1,0 +1,24 @@
+Id: 3c2c6946-4359-4b8c-bce3-2fad9e79db06
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.21198444834277352"
+      colorMapRef: 3c2c6946-4359-4b8c-bce3-2fad9e79db06
+      hasValueColors: false
+    qFieldDefs:
+    - Subregion 1
+    qFieldLabels:
+    - Subregion 1
+    qGrouping: N
+    qLabelExpression: "'Subregion'"
+    title: Subregion 1
+  qInfo:
+    qId: 3c2c6946-4359-4b8c-bce3-2fad9e79db06
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Subregion 1
+QOpsVersion: 3.0.2
+...

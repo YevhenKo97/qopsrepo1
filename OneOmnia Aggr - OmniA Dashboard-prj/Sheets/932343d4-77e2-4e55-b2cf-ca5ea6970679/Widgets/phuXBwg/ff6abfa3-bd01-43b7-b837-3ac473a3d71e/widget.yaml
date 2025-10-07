@@ -1,0 +1,16 @@
+Children: []
+Column: 0
+Height: 0
+Id: ff6abfa3-bd01-43b7-b837-3ac473a3d71e
+Properties:
+  qExtendsId: 3dd8d359-e315-4fc1-a402-e7f5233aa552
+  qInfo:
+    qId: ff6abfa3-bd01-43b7-b837-3ac473a3d71e
+    qType: map
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 0
+Title: =chr(160)&' '&$(vSelected_BUs) &' | $(vFocus_Function_Label)  | ' & $(vSelected_Regions) & ' | ' & '$(vFocus_KPI_Web) vs. previous period by Visitor Country'
+Type: map
+Width: 0
+...

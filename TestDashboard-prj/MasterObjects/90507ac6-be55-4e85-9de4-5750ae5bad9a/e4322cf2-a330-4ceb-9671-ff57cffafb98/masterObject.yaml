@@ -1,0 +1,13 @@
+Children: []
+Id: e4322cf2-a330-4ceb-9671-ff57cffafb98
+Name: 
+Properties:
+  childRefId: UAMUfpM
+  isDefaultPresetApplied: true
+  qExtendsId: b3cd41c7-3291-4808-b798-2f7235a8ff11
+  qInfo:
+    qId: e4322cf2-a330-4ceb-9671-ff57cffafb98
+    qType: childObject
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+...

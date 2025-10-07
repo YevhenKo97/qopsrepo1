@@ -1,0 +1,16 @@
+Children: []
+Column: 0
+Height: 8
+Id: peJFeJ
+Properties:
+  qExtendsId: 7ce2c1b4-ec2b-4fe9-a43e-692c788dac9f
+  qInfo:
+    qId: peJFeJ
+    qType: table
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 38
+Title: "'Interactions Details' & $(vTitle_header)"
+Type: table
+Width: 36
+...

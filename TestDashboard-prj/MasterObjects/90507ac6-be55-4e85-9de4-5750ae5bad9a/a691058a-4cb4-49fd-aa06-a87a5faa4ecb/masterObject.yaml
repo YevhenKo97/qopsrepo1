@@ -1,0 +1,13 @@
+Children: []
+Id: a691058a-4cb4-49fd-aa06-a87a5faa4ecb
+Name: 
+Properties:
+  childRefId: XYCzAGH
+  isDefaultPresetApplied: true
+  qExtendsId: 4fdc7e7e-499e-49ba-8804-9fb621d1a08a
+  qInfo:
+    qId: a691058a-4cb4-49fd-aa06-a87a5faa4ecb
+    qType: childObject
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+...

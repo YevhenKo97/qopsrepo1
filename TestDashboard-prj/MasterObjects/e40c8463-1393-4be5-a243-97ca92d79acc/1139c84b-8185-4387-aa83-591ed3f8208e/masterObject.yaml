@@ -1,0 +1,40 @@
+Children: []
+Id: 1139c84b-8185-4387-aa83-591ed3f8208e
+Name: 
+Properties:
+  disableNavMenu: false
+  footnote: ""
+  qInfo:
+    qId: 1139c84b-8185-4387-aa83-591ed3f8208e
+    qType: listbox
+  qListObjectDef:
+    qDef:
+      autoSort: true
+      cId: VXLvrR
+      qActiveField: 0
+      qFieldDefs:
+      - Web Tracking Code
+      qFieldLabels:
+      - ""
+      qGrouping: N
+      qNumberPresentations: []
+      qSortCriterias:
+      - qExpression: {}
+        qSortByAscii: 1
+        qSortByLoadOrder: 1
+        qSortByNumeric: 1
+        qSortByState: 1
+    qExpressions: []
+    qFrequencyMode: N
+    qInitialDataFetch: []
+    qOtherTotalSpec: {}
+    qShowAlternatives: true
+  qMetaDef: {}
+  showDetails: false
+  showDetailsExpression: false
+  showTitles: true
+  subtitle: ""
+  title: Web Tracking Code
+  visualization: listbox
+QOpsVersion: 3.0.2
+...

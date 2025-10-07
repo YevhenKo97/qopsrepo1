@@ -1,0 +1,52 @@
+Children: []
+Column: 0
+Height: 0
+Id: 0f93b887-8289-4a52-8047-1efe29ca1956
+Properties:
+  disableNavMenu: false
+  footnote: ""
+  qInfo:
+    qId: 0f93b887-8289-4a52-8047-1efe29ca1956
+    qType: listbox
+  qListObjectDef:
+    disableNavMenu: false
+    footnote: ""
+    qDef:
+      autoSort: true
+      cId: FZmJtFe
+      qActiveField: 0
+      qFieldDefs:
+      - Email Subject
+      qFieldLabels:
+      - Email Subject
+      qGrouping: N
+      qNumberPresentations: []
+      qSortCriterias:
+      - qExpression: {}
+        qSortByAscii: 1
+        qSortByLoadOrder: 1
+        qSortByNumeric: 1
+        qSortByState: 1
+    qExpressions: []
+    qFrequencyMode: N
+    qInitialDataFetch: []
+    qOtherTotalSpec: {}
+    qShowAlternatives: true
+    showDetails: false
+    showDetailsExpression: false
+    showTitles: true
+    subtitle: ""
+    title: ""
+  qMetaDef: {}
+  showDetails: false
+  showDetailsExpression: false
+  showTitles: true
+  subtitle: ""
+  title: Email Subject
+  visualization: listbox
+QOpsVersion: 3.0.2
+Row: 0
+Title: Email Subject
+Type: listbox
+Width: 0
+...

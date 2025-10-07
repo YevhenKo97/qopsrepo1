@@ -1,0 +1,12 @@
+choiceValues:
+- eww
+- eeeee
+- ewqqwe
+description: ""
+name: qldk
+objectTypes:
+- App
+privileges: 
+QOpsVersion: 3.0.2
+valueType: Text
+...

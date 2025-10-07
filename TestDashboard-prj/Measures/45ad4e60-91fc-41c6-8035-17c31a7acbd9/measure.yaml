@@ -1,0 +1,29 @@
+Id: 45ad4e60-91fc-41c6-8035-17c31a7acbd9
+Name: 
+Properties:
+  qInfo:
+    qId: 45ad4e60-91fc-41c6-8035-17c31a7acbd9
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '{<$(vAccount_Type),$(vAccount_Status),$(vCurrentYTD),$(vFunction),$(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis)>}($(vKPI_Webinar_AttendanceRate%))'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Webinar Attendance Rate% YTD
+    qLabelExpression: "'$(vLabel_webinar_attendence)'"
+    qNumFormat:
+      qDec: .
+      qFmt: 0.0%
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - M&D
+    title: Webinar Attendance Rate% YTD
+QOpsVersion: 3.0.2
+...

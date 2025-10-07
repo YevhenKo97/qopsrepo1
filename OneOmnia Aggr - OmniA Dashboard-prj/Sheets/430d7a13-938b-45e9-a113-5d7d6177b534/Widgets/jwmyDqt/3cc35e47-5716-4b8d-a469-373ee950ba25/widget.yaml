@@ -1,0 +1,42 @@
+Children: []
+Column: 0
+Height: 0
+Id: 3cc35e47-5716-4b8d-a469-373ee950ba25
+Properties:
+  footnote: ""
+  qInfo:
+    qId: 3cc35e47-5716-4b8d-a469-373ee950ba25
+    qType: listbox
+  qListObjectDef:
+    qDef:
+      autoSort: true
+      cId: nCPDzmk
+      qActiveField: 0
+      qFieldDefs: []
+      qFieldLabels: []
+      qGrouping: N
+      qNumberPresentations: []
+      qSortCriterias:
+      - qExpression: {}
+        qSortByAscii: 1
+        qSortByLoadOrder: 1
+        qSortByNumeric: 1
+        qSortByState: 1
+    qExpressions: []
+    qFrequencyMode: N
+    qInitialDataFetch: []
+    qLibraryId: qhDvPEm
+    qOtherTotalSpec: {}
+    qShowAlternatives: true
+  qMetaDef: {}
+  showDetails: false
+  showTitles: true
+  subtitle: ""
+  title: Web Visitor Country
+  visualization: listbox
+QOpsVersion: 3.0.2
+Row: 0
+Title: Web Visitor Country
+Type: listbox
+Width: 0
+...

@@ -1,0 +1,28 @@
+Id: 0f4a89ec-f58a-41da-b210-b08d311e53aa
+Name: 
+Properties:
+  qInfo:
+    qId: 0f4a89ec-f58a-41da-b210-b08d311e53aa
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: $(vWebinar_Registered(vTimeline_Interactions_SetAnalysis,vFunction))
+    qExpressions: []
+    qGrouping: N
+    qLabel: Webinar Registered (1)
+    qNumFormat:
+      qDec: ','
+      qFmt: '#.##0'
+      qnDec: 2
+      qThou: .
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - Webinar
+    title: Webinar Registered (1)
+QOpsVersion: 3.0.2
+...

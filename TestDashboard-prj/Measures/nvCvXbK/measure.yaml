@@ -1,0 +1,24 @@
+Id: nvCvXbK
+Name: 
+Properties:
+  qInfo:
+    qId: nvCvXbK
+    qType: measure
+  qMeasure:
+    coloring: {}
+    qActiveExpression: 0
+    qDef: '{<$(vChannel_F2F)>}[All Interactions]'
+    qExpressions: []
+    qGrouping: N
+    qLabel: F2F Interactions
+    qLabelExpression: "'F2F Interactions'"
+    qNumFormat:
+      qnDec: 10
+      qType: U
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: F2F Interactions
+QOpsVersion: 3.0.2
+...

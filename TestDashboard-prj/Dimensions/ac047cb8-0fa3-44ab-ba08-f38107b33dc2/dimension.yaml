@@ -1,0 +1,24 @@
+Id: ac047cb8-0fa3-44ab-ba08-f38107b33dc2
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.47280478714054186"
+      colorMapRef: ac047cb8-0fa3-44ab-ba08-f38107b33dc2
+      hasValueColors: false
+    qFieldDefs:
+    - Region
+    qFieldLabels:
+    - Region
+    qGrouping: N
+    qLabelExpression: ='Region'
+    title: Region
+  qInfo:
+    qId: ac047cb8-0fa3-44ab-ba08-f38107b33dc2
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Region
+QOpsVersion: 3.0.2
+...

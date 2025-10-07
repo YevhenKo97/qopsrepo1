@@ -1,0 +1,33 @@
+QOpsVersion: 3.0.2
+Sheet:
+  Approved: true
+  Description: ""
+  Id: 7bb9fed9-4bf0-4a9a-b33f-3fa9aaf79f54
+  Owner:
+    userDirectory: DVSTS
+    userId: test
+  Published: true
+  Title: тестукраїнською
+SheetProperties:
+  Id: 7bb9fed9-4bf0-4a9a-b33f-3fa9aaf79f54
+  Properties:
+    columns: 24
+    customRowBase: 12
+    gridMode: edit
+    gridResolution: small
+    layoutOptions:
+      mobileLayout: LIST
+    qChildListDef:
+      qData:
+        title: /title
+    qInfo:
+      qId: 7bb9fed9-4bf0-4a9a-b33f-3fa9aaf79f54
+      qType: sheet
+    qMetaDef:
+      description: ""
+      title: тестукраїнською
+    rank: 0
+    rows: 12
+    thumbnail:
+      qStaticContentUrlDef: {}
+...

@@ -1,0 +1,12 @@
+Children: []
+Id: a44711a7-60b5-459d-b41b-78ea0f1ca96e
+Name: 
+Properties:
+  childRefId: prrrfpUL
+  qExtendsId: 32b6e74d-b234-4a6d-91d4-00a0c21d5ce4
+  qInfo:
+    qId: a44711a7-60b5-459d-b41b-78ea0f1ca96e
+    qType: childObject
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+...

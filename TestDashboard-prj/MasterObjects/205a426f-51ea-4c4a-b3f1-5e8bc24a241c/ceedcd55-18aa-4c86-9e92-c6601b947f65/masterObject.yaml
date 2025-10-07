@@ -1,0 +1,37 @@
+Children: []
+Id: ceedcd55-18aa-4c86-9e92-c6601b947f65
+Name: 
+Properties:
+  footnote: ""
+  qInfo:
+    qId: ceedcd55-18aa-4c86-9e92-c6601b947f65
+    qType: listbox
+  qListObjectDef:
+    qDef:
+      autoSort: true
+      cId: TxYkDw
+      qActiveField: 0
+      qFieldDefs: []
+      qFieldLabels: []
+      qGrouping: N
+      qNumberPresentations: []
+      qSortCriterias:
+      - qExpression: {}
+        qSortByAscii: 1
+        qSortByLoadOrder: 1
+        qSortByNumeric: 1
+        qSortByState: 1
+    qExpressions: []
+    qFrequencyMode: N
+    qInitialDataFetch: []
+    qLibraryId: cd76fcf4-62fa-4ab9-a933-3cbd4b79612a
+    qOtherTotalSpec: {}
+    qShowAlternatives: true
+  qMetaDef: {}
+  showDetails: false
+  showTitles: true
+  subtitle: ""
+  title: Month Year
+  visualization: listbox
+QOpsVersion: 3.0.2
+...

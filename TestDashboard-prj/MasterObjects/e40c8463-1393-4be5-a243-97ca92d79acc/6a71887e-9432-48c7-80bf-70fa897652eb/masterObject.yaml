@@ -1,0 +1,40 @@
+Children: []
+Id: 6a71887e-9432-48c7-80bf-70fa897652eb
+Name: 
+Properties:
+  disableNavMenu: false
+  footnote: ""
+  qInfo:
+    qId: 6a71887e-9432-48c7-80bf-70fa897652eb
+    qType: listbox
+  qListObjectDef:
+    qDef:
+      autoSort: true
+      cId: GDPGBAe
+      qActiveField: 0
+      qFieldDefs:
+      - Campaign Geography
+      qFieldLabels:
+      - ""
+      qGrouping: N
+      qNumberPresentations: []
+      qSortCriterias:
+      - qExpression: {}
+        qSortByAscii: 1
+        qSortByLoadOrder: 1
+        qSortByNumeric: 1
+        qSortByState: 1
+    qExpressions: []
+    qFrequencyMode: N
+    qInitialDataFetch: []
+    qOtherTotalSpec: {}
+    qShowAlternatives: true
+  qMetaDef: {}
+  showDetails: false
+  showDetailsExpression: false
+  showTitles: true
+  subtitle: ""
+  title: Campaign Geography
+  visualization: listbox
+QOpsVersion: 3.0.2
+...

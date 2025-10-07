@@ -1,0 +1,31 @@
+Id: 8dd9712a-f088-4a66-8665-2654c4aede68
+Name: 
+Properties:
+  qInfo:
+    qId: 8dd9712a-f088-4a66-8665-2654c4aede68
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: |-
+      if(match('$(=Aggr(If(Rank([All Interactions RQ]) = 2,Channel),Channel))','MC Email','Corp. Email')>0, 'CTR *: '& Text(Num([Emails CTR% (MC) RQ],'0.0%')),
+      If('$(=Aggr(If(Rank([All Interactions RQ]) = 2,Channel),Channel))'='RTE','CTR *: '& Text(Num([Emails CTR% (RTE)  RQ],'0.0%')),''))
+    qExpressions: []
+    qGrouping: N
+    qLabel: MDE2
+    qLabelExpression: "'CTR %'"
+    qNumFormat:
+      qDec: .
+      qFmt: 0.0%
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - M&D
+    title: MDE2
+QOpsVersion: 3.0.2
+...

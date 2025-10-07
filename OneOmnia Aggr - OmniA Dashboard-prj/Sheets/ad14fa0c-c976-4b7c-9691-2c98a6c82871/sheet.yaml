@@ -1,0 +1,38 @@
+QOpsVersion: 3.0.2
+Sheet:
+  Approved: true
+  Description: ""
+  Id: ad14fa0c-c976-4b7c-9691-2c98a6c82871
+  Owner:
+    userDirectory: DVSTS
+    userId: demo
+  Published: true
+  Title: Web Performance Report
+SheetProperties:
+  Id: ad14fa0c-c976-4b7c-9691-2c98a6c82871
+  Properties:
+    columns: 36
+    descriptionExpression:
+      qStringExpression:
+        qExpr: "'See overall Web Interactions. Drill Down to a particular Country or Domain and find out the most relevant Pages. Explore where most of the visitors are coming from and how long they stay.'"
+    gridMode: edit
+    gridResolution: large
+    height: 238
+    layoutOptions:
+      extendable: true
+      mobileLayout: LIST
+      sheetMode: RESPONSIVE
+    qChildListDef:
+      qData:
+        title: /title
+    qInfo:
+      qId: ad14fa0c-c976-4b7c-9691-2c98a6c82871
+      qType: sheet
+    qMetaDef:
+      description: ""
+      title: Web Performance Report
+    rank: -1.71484375
+    rows: 38
+    thumbnail:
+      qStaticContentUrlDef: {}
+...

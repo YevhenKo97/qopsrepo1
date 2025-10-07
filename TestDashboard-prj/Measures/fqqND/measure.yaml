@@ -1,0 +1,29 @@
+Id: fqqND
+Name: 
+Properties:
+  qInfo:
+    qId: fqqND
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    numFormatFromTemplate: true
+    qActiveExpression: 0
+    qDef: (hcp_eng_nototal/hcp_eng_nototal_prev)-1
+    qExpressions: []
+    qGrouping: N
+    qLabel: HCP Engagement Score Growth
+    qLabelExpression: "'HCP Engagement Score Growth'"
+    qNumFormat:
+      qDec: .
+      qFmt: 0%
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: HCP Engagement Score Growth
+QOpsVersion: 3.0.2
+...

@@ -1,0 +1,12 @@
+choiceValues:
+- lgSO_MSMART-TST-MSMART_Omnia-POW
+- lgSO_MSMART-TST-OmniA-POW
+- lgSO_MSMART-TST-OneOmniA-POW
+description: ""
+name: StreamAccess_PowerUser_ONE
+objectTypes:
+- Extension
+privileges: 
+QOpsVersion: 3.0.2
+valueType: Text
+...

@@ -1,0 +1,16 @@
+Children: []
+Column: 0
+Height: 6
+Id: dxFJQ
+Properties:
+  qExtendsId: 354d66d1-1ea4-41c2-9eaf-468edcd79ec5
+  qInfo:
+    qId: dxFJQ
+    qType: filterpane
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 14
+Title: MC Email
+Type: filterpane
+Width: 4
+...

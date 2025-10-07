@@ -1,0 +1,29 @@
+Id: 0e24aa40-2e72-45ca-8029-73608702a32d
+Name: 
+Properties:
+  qInfo:
+    qId: 0e24aa40-2e72-45ca-8029-73608702a32d
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '{<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis_Previous),$(vFunction), $(vAdditionalConditionsSetAnalysis),$(=$(vCalendarExclusionSetAnalysis))>}$(vKPI_MC_Email_BounceRate%)'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Emails Bounce Rate% Previous (MC)
+    qLabelExpression: ='Bounce Rate% Previous'
+    qNumFormat:
+      qDec: ','
+      qFmt: 0,0%
+      qnDec: 2
+      qThou: .
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - Marketing Cloud
+    title: Emails Bounce Rate% Previous (MC)
+QOpsVersion: 3.0.2
+...

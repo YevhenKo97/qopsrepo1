@@ -1,0 +1,34 @@
+Id: 018360ac-d2a2-489a-ae13-3d736d217f92
+Name: 
+Properties:
+  qInfo:
+    qId: 018360ac-d2a2-489a-ae13-3d736d217f92
+    qType: measure
+  qMeasure:
+    coloring:
+      baseColor:
+        color: '#b5a1df'
+        index: 35
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '{<$(vAccount_Type),$(vAccount_Status),$(vFunction), $(vAdditionalConditionsSetAnalysis),$(vTimeline_Interactions_SetAnalysis),$(vChannel_Type),$(vAccount_TargetType_FFE_SetAnalysis)>}  Sum(Aggr(If($(vKPI_Interactions_Relevant_Sum) = 1, 1, 0), Account_Cnt))'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Frequency Band - 1 Visit
+    qLabelExpression: ='1'
+    qNumFormat:
+      qDec: ','
+      qFmt: '#.##0'
+      qnDec: 2
+      qThou: .
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - Accounts
+    - Commercial
+    - Library
+    title: Frequency Band - 1 Visit
+QOpsVersion: 3.0.2
+...

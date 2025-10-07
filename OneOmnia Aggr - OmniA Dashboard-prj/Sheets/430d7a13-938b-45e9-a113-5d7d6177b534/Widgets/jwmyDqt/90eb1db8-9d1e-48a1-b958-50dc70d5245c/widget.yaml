@@ -1,0 +1,42 @@
+Children: []
+Column: 0
+Height: 0
+Id: 90eb1db8-9d1e-48a1-b958-50dc70d5245c
+Properties:
+  footnote: ""
+  qInfo:
+    qId: 90eb1db8-9d1e-48a1-b958-50dc70d5245c
+    qType: listbox
+  qListObjectDef:
+    qDef:
+      autoSort: true
+      cId: JNjcJUY
+      qActiveField: 0
+      qFieldDefs: []
+      qFieldLabels: []
+      qGrouping: N
+      qNumberPresentations: []
+      qSortCriterias:
+      - qExpression: {}
+        qSortByAscii: 1
+        qSortByLoadOrder: 1
+        qSortByNumeric: 1
+        qSortByState: 1
+    qExpressions: []
+    qFrequencyMode: N
+    qInitialDataFetch: []
+    qLibraryId: upwMJkc
+    qOtherTotalSpec: {}
+    qShowAlternatives: true
+  qMetaDef: {}
+  showDetails: false
+  showTitles: true
+  subtitle: ""
+  title: Web Domain
+  visualization: listbox
+QOpsVersion: 3.0.2
+Row: 0
+Title: Web Domain
+Type: listbox
+Width: 0
+...

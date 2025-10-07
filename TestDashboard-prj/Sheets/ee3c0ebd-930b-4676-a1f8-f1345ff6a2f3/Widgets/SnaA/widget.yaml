@@ -1,0 +1,16 @@
+Children: []
+Column: 0
+Height: 7
+Id: SnaA
+Properties:
+  qExtendsId: e01318ce-94e7-42af-9dce-07bf72247626
+  qInfo:
+    qId: SnaA
+    qType: VizlibContainer
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 18
+Title: =IF('$(vWebinarChartTableSelector)' = 'Chart', PURGECHAR('$(vLabel_chart_webinar_attendence_trend)', '[]'), '$(vLabel_chart_webinar_webinar_details)') & $(vTitle_header)
+Type: VizlibContainer
+Width: 18
+...

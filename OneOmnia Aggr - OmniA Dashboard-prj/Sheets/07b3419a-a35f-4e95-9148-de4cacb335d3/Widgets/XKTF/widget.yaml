@@ -1,0 +1,16 @@
+Children: []
+Column: 0
+Height: 11
+Id: XKTF
+Properties:
+  qExtendsId: 0bd4e182-e403-4118-94a3-4a02f5f8e155
+  qInfo:
+    qId: XKTF
+    qType: VizlibComboChart
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 25
+Title: "=Chr(160)&' '& '$(vFocus_Dimension_MC_Select3)' & ' Wise Email Delivered' &' | '&$(vSelected_BUs) &' | $(vFunction_Select)   | ' & $(vSelected_Regions) & ' "
+Type: VizlibComboChart
+Width: 18
+...

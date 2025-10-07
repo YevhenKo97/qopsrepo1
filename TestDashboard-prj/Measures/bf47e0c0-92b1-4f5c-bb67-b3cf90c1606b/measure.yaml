@@ -1,0 +1,29 @@
+Id: bf47e0c0-92b1-4f5c-bb67-b3cf90c1606b
+Name: 
+Properties:
+  qInfo:
+    qId: bf47e0c0-92b1-4f5c-bb67-b3cf90c1606b
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    numFormatFromTemplate: true
+    qActiveExpression: 0
+    qDef: '{<$(vChannel_F2F)>}[All Interactions LY YTD]'
+    qExpressions: []
+    qGrouping: N
+    qLabel: F2F Interactions LY YTD
+    qLabelExpression: "'F2F Interactions LY YTD'"
+    qNumFormat:
+      qDec: .
+      qnDec: 2
+      qThou: ','
+      qType: U
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - M&D
+    title: F2F Interactions LY YTD
+QOpsVersion: 3.0.2
+...

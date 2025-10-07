@@ -1,0 +1,327 @@
+Children: []
+Column: 12
+Height: 5
+Id: gesEaHH
+Properties:
+  barGrouping:
+    grouping: grouped
+  color:
+    altLabel: Channel
+    auto: false
+    autoMinMax: true
+    byDimDef:
+      key: YDzeJ
+      label: Channel
+      type: libraryItem
+    colorExpression: |-
+      =PICK(MATCH(Channel,
+      'F2F Visit', 
+      'MC Email', 
+      'Manual (E)mail', 
+      'Messaging', 
+      'Phone Call', 
+      'RTE', 
+      'Remote Meeting', 
+      'Webinar')
+      ,
+      rgb(80,50,145),
+      rgb(180,226,223),
+      rgb(20,155,95),
+      rgb(165,205,80),
+      rgb(83,201,213),
+      rgb(235,60,150),
+      rgb(255,200,50),
+      rgb(15,105,175)
+      )
+    dimensionScheme: "12"
+    expressionIsColor: true
+    expressionLabel: ""
+    formatting:
+      numFormatFromTemplate: true
+    measureMax: 10
+    measureMin: 0
+    measureScheme: sg
+    mode: byDimension
+    paletteColor:
+      index: 6
+    persistent: true
+    reverseScheme: false
+    useBaseColors: off
+    useDimColVal: true
+    useMeasureGradient: true
+  components:
+  - key: general
+  - key: bar
+    style:
+      width: 0.9
+  dataPoint:
+    showLabels: true
+    showSegmentLabels: false
+    showTotalLabels: true
+  dimensionAxis:
+    axisDisplayMode: auto
+    continuousAuto: true
+    dock: near
+    label: auto
+    maxVisibleItems: 10
+    show: labels
+  disableNavMenu: false
+  footnote: ""
+  gridLine:
+    auto: false
+    spacing: 0
+  legend:
+    dock: auto
+    show: true
+    showTitle: true
+  measureAxis:
+    autoMinMax: true
+    dock: near
+    max:
+      qValueExpression:
+        qExpr: =if('$(vFocus_Dimension_Volume_InteractionsKPI%)'='%','1',if('$(vFocus_Dimension_Volume_InteractionsKPI%)'='Absolute',Ceil(Max(Fabs(Aggr($(=$(vFocus_Dimension_Volume_InteractionsKPI%_Formula)),[Channel]))),1000)))
+    min:
+      qValueExpression:
+        qExpr: =if('$(vFocus_Dimension_Volume_InteractionsKPI%)'='%','-1',if('$(vFocus_Dimension_Volume_InteractionsKPI%)'='Absolute',-Ceil(Max(Fabs(Aggr($(=$(vFocus_Dimension_Volume_InteractionsKPI%_Formula)),[Channel]))),1000)))
+    minMax: minMax
+    show: none
+    spacing: 1
+  orientation: horizontal
+  preferContinuousAxis: true
+  qHyperCubeDef:
+    customErrorMessage:
+      calcCond: ""
+    qCalcCond:
+      qv: =$(vAllYear)
+    qCalcCondition:
+      qCond:
+        qv: =$(vAllYear)
+      qMsg:
+        qv: ='No period comparison possible for this time selection'
+    qColumnOrder:
+    - 0
+    - 1
+    - 2
+    qDimensions:
+    - qAttributeDimensions:
+      - colorMapRef: YDzeJ
+        id: colorByAlternative
+        qAttribute: true
+        qLibraryId: YDzeJ
+        qSortBy:
+          qExpression: {}
+          qSortByAscii: 1
+      qAttributeExpressions: []
+      qCalcCond: {}
+      qCalcCondition:
+        qCond: {}
+        qMsg: {}
+      qDef:
+        autoSort: false
+        cId: KeLMp
+        othersLabel: Others
+        qActiveField: 0
+        qFieldDefs: []
+        qFieldLabels: []
+        qGrouping: N
+        qNumberPresentations: []
+        qSortCriterias:
+        - qExpression:
+            qv: MATCH(Channel, 'F2F Visit', 'Phone Call', 'Remote Meeting', 'MC Email', 'RTE', 'Manual (E)mail', 'Messaging', 'Webinar')
+          qSortByExpression: 1
+          qSortByLoadOrder: 1
+      qLibraryId: YDzeJ
+      qNullSuppression: true
+      qOtherLabel:
+        qv: Others
+      qOtherTotalSpec:
+        qApplyEvenWhenPossiblyWrongResult: true
+        qForceBadValueKeeping: true
+        qOtherCounted:
+          qv: "10"
+        qOtherLimit:
+          qv: "0"
+        qOtherLimitMode: OTHER_GE_LIMIT
+        qOtherMode: OTHER_OFF
+        qOtherSortMode: OTHER_SORT_DESCENDING
+        qReferencedExpression: {}
+        qTotalMode: TOTAL_OFF
+      qTotalLabel: {}
+    qDynamicScript: []
+    qExpansionState: []
+    qInitialDataFetch:
+    - qHeight: 500
+      qLeft: 0
+      qTop: 0
+      qWidth: 17
+    qInterColumnSortOrder:
+    - 0
+    - 1
+    qLayoutExclude:
+      qHyperCubeDef:
+        qCalcCond: {}
+        qCalcCondition:
+          qCond: {}
+          qMsg: {}
+        qColumnOrder: []
+        qDimensions: []
+        qDynamicScript: []
+        qExpansionState: []
+        qInitialDataFetch: []
+        qInterColumnSortOrder: []
+        qMaxStackedCells: 5000
+        qMeasures: []
+        qMode: S
+        qNoOfLeftDims: -1
+        qPseudoDimPos: -1
+        qReductionMode: N
+        qTitle: {}
+    qMaxStackedCells: 5000
+    qMeasures:
+    - qAttributeDimensions: []
+      qAttributeExpressions:
+      - id: colorByExpression
+        qAttribute: true
+        qExpression: |-
+          =PICK(MATCH(Channel,
+          'F2F Visit', 
+          'MC Email', 
+          'Manual (E)mail', 
+          'Messaging', 
+          'Phone Call', 
+          'RTE', 
+          'Remote Meeting', 
+          'Webinar')
+          ,
+          rgb(80,50,145),
+          rgb(180,226,223),
+          rgb(20,155,95),
+          rgb(165,205,80),
+          rgb(83,201,213),
+          rgb(235,60,150),
+          rgb(255,200,50),
+          rgb(15,105,175)
+          )
+      qCalcCond: {}
+      qCalcCondition:
+        qCond: {}
+        qMsg: {}
+      qDef:
+        autoSort: false
+        cId: DqVSp
+        numFormatFromTemplate: true
+        qAccumulate: 0
+        qActiveExpression: 0
+        qDef: "If('$(vFocus_Dimension_Volume_InteractionsKPI%)' = 'Absolute' and '$(vFocus_Dimension_Interactions_HCPKPI%)' = 'Interactions', \r\n	{<Channel -={'Web'}>} [All Interactions] - [All Interactions - Previous],\n        	If('$(vFocus_Dimension_Volume_InteractionsKPI%)' = '%'  and '$(vFocus_Dimension_Interactions_HCPKPI%)' = 'Interactions', \n            	{<Channel -={'Web'}>} NUM((([All Interactions] / [All Interactions - Previous])-1)\n                ,'##0.0%')))\n                "
+        qExpressions: []
+        qGrouping: N
+        qLabel: All Interactions - vs. Previous
+        qLabelExpression: ='vs. previous'
+        qNumFormat:
+          qnDec: 10
+          qType: U
+          qUseThou: 0
+        qTags: []
+      qMiniChartDef:
+        qAttributeExpressions: []
+        qMaxNumberPoints: -1
+        qOtherTotalSpec:
+          qApplyEvenWhenPossiblyWrongResult: true
+          qForceBadValueKeeping: true
+          qOtherCounted: {}
+          qOtherLimit: {}
+          qOtherLimitMode: OTHER_GT_LIMIT
+          qOtherMode: OTHER_OFF
+          qOtherSortMode: OTHER_SORT_DESCENDING
+          qReferencedExpression: {}
+          qTotalMode: TOTAL_OFF
+        qSortBy:
+          qExpression: {}
+      qSortBy:
+        qExpression: {}
+        qSortByLoadOrder: 1
+        qSortByNumeric: -1
+      qTrendLines: []
+    qMode: S
+    qNoOfLeftDims: -1
+    qPseudoDimPos: -1
+    qReductionMode: N
+    qSuppressMissing: true
+    qTitle: {}
+  qInfo:
+    qId: gesEaHH
+    qType: barchart
+  qMetaDef: {}
+  refLine:
+    dimRefLines: []
+    refLines:
+    - cId: jFYMajZ
+      coloredBackground: false
+      label:
+        qStringExpression:
+          qExpr: =If('$(vFocus_Dimension_Interactions_HCPKPI%)'='Contacted HCPs','# Contacted HCPs','All Interactions')
+      paletteColor:
+        color: '#333333'
+        index: -1
+      refLineExpr:
+        label:
+          qStringExpression:
+            qExpr: |-
+              =if('$(vFocus_Dimension_Volume_InteractionsKPI%)'='%' and '$(vFocus_Dimension_Interactions_HCPKPI%)' = 'Interactions',
+              	$(vAll_Voulme_Interactions_Events%),
+                  if('$(vFocus_Dimension_Volume_InteractionsKPI%)'='%' and '$(vFocus_Dimension_Interactions_HCPKPI%)' = 'Contacted HCPs',
+                  $(vAllHCP_Interactions%),''))
+
+              //=Num(($(vAllEvents(vTimeline_AllSources,vFocus_Function_SetAnalysis)) / $(vAllEvents(vTimeline_AllSources_Previous,vFocus_Function_SetAnalysis))) - 1, '0.0%;0.0%')
+        value:
+          qValueExpression:
+            qExpr: |-
+              =if('$(vFocus_Dimension_Volume_InteractionsKPI%)'='%' and '$(vFocus_Dimension_Interactions_HCPKPI%)' = 'Interactions',
+              	$(vAll_Voulme_Interactions_Events%),
+                  if('$(vFocus_Dimension_Volume_InteractionsKPI%)'='%' and '$(vFocus_Dimension_Interactions_HCPKPI%)' = 'Contacted HCPs',
+                  $(vAllHCP_Interactions%),''))
+
+              //=Num(($(vAllEvents(vTimeline_AllSources,vFocus_Function_SetAnalysis)) / $(vAllEvents(vTimeline_AllSources_Previous,vFocus_Function_SetAnalysis))) - 1, '0.0%;0.0%')
+      show: true
+      showLabel: true
+      showValue: true
+      style:
+        lineThickness: 2
+        lineType: ""
+  script: ""
+  scrollbar: none
+  scrollStartPos: 0
+  showDetails: false
+  showDetailsExpression: false
+  showDisclaimer: true
+  showMiniChartForContinuousAxis: true
+  showTitles: true
+  subtitle:
+    qStringExpression:
+      qExpr: "'$(vSource_interactions)'"
+  title:
+    qStringExpression:
+      qExpr: |-
+        =PURGECHAR('$(vLabel_chart_interactions_growth)'
+        & $(vTitle_header),
+        '[]')
+  tooltip:
+    auto: true
+    chart:
+      style:
+        size: medium
+    data: {}
+    description: ""
+    hideBasic: false
+    title: ""
+  version: 1.6.0
+  visualization: barchart
+QOpsVersion: 3.0.2
+Row: 13
+Title: |-
+  =PURGECHAR('$(vLabel_chart_interactions_growth)'
+  & $(vTitle_header),
+  '[]')
+Type: barchart
+Width: 12
+...

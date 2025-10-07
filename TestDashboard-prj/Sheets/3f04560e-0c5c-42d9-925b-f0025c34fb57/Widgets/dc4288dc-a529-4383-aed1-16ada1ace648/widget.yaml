@@ -1,0 +1,16 @@
+Children: []
+Column: 0
+Height: 6
+Id: dc4288dc-a529-4383-aed1-16ada1ace648
+Properties:
+  qExtendsId: 761128fa-b8dd-4dcd-88ce-ffde978ef2b1
+  qInfo:
+    qId: dc4288dc-a529-4383-aed1-16ada1ace648
+    qType: pivot-table
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 32
+Title: ='$(vLabel_chart_mc_email_details)' & $(vTitle_header)
+Type: pivot-table
+Width: 36
+...

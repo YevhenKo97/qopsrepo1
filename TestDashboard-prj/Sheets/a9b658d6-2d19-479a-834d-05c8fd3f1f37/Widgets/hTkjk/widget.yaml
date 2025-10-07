@@ -1,0 +1,25 @@
+Children: []
+Column: 0
+Height: 10
+Id: hTkjk
+Properties:
+  qExtendsId: aa71bca4-52ad-4581-a57b-6d815fd51540
+  qInfo:
+    qId: hTkjk
+    qType: sn-layout-container
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 19
+Title: |-
+  ='$(=PURGECHAR('$(vLabel_chart_interactions_dynamics)' &' per '& '$(vFocus_Dimension)' 
+  & $(vTitle_header),
+  '[]'))'
+
+  /*='$(=PURGECHAR('$(vLabel_chart_interactions_dynamics)' &' per '& '$(vFocus_Dimension)' &
+  if('$(vFocus_Dimension_Interactions)'='$(vSegmentation_HCP_Field)','Commercial Segmentation',
+  if('$(vFocus_Dimension_Interactions)'='$(=$(vDim_HCP_Tier))','Medical Tier', '$(vFocus_Dimension_Interactions_Label)')) 
+  & $(vTitle_header),
+  '[]'))'*/
+Type: sn-layout-container
+Width: 18
+...

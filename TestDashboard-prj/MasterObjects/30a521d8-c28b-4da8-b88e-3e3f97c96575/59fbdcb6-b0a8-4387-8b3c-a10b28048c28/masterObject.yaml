@@ -1,0 +1,13 @@
+Children: []
+Id: 59fbdcb6-b0a8-4387-8b3c-a10b28048c28
+Name: 
+Properties:
+  childRefId: pwSaSncm
+  isDefaultPresetApplied: true
+  qExtendsId: cd6cfc6b-10f4-49c1-80be-f7998946448d
+  qInfo:
+    qId: 59fbdcb6-b0a8-4387-8b3c-a10b28048c28
+    qType: childObject
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+...

@@ -1,0 +1,28 @@
+Id: hWeyWzh
+Name: 
+Properties:
+  qInfo:
+    qId: hWeyWzh
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: "{<Channel -={'Web'}>}$(vAllHCPHeatMap)"
+    qExpressions: []
+    qGrouping: N
+    qLabel: '# Contacted HCPs - Heatmap'
+    qLabelExpression: ='# Contacted HCPs'
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: '# Contacted HCPs - Heatmap'
+QOpsVersion: 3.0.2
+...

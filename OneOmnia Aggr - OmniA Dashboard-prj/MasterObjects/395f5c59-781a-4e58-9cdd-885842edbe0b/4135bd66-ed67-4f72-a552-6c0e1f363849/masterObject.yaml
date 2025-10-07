@@ -1,0 +1,39 @@
+Children: []
+Id: 4135bd66-ed67-4f72-a552-6c0e1f363849
+Name: 
+Properties:
+  footnote: ""
+  qInfo:
+    qId: 4135bd66-ed67-4f72-a552-6c0e1f363849
+    qType: listbox
+  qListObjectDef:
+    qDef:
+      autoSort: true
+      cId: QzLMqQ
+      qActiveField: 0
+      qFieldDefs: []
+      qFieldLabels: []
+      qGrouping: N
+      qNumberPresentations: []
+      qSortCriterias:
+      - qExpression: {}
+        qSortByAscii: 1
+        qSortByLoadOrder: 1
+        qSortByNumeric: 1
+        qSortByState: 1
+    qExpressions: []
+    qFrequencyMode: N
+    qInitialDataFetch: []
+    qLibraryId: vhYdyYm
+    qOtherTotalSpec: {}
+    qShowAlternatives: true
+  qMetaDef: {}
+  showDetails: false
+  showTitles: true
+  subtitle: ""
+  title:
+    qStringExpression:
+      qExpr: ='Country'
+  visualization: listbox
+QOpsVersion: 3.0.2
+...

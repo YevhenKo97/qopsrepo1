@@ -1,0 +1,35 @@
+Id: wmhRqnG
+Name: 
+Properties:
+  qInfo:
+    qId: wmhRqnG
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: |-
+      // too many regions, compare to total of all regions
+      num(if(GetPossibleCount(Region)>1,{<Region=,[Subregion 1]=,Country=>}hcp_eng_R6M, 
+      //at least 2 subregions, but within one region, compare to that region level
+      	if(GetPossibleCount([Subregion 1])>1,{<Country=P({1<Region=P({1<Country=$::Country>}Region)>}Country)>}hcp_eng_R6M,
+      //one or more countries from the same subregion, compare to that subregion total			
+              if(GetPossibleCount([Subregion 1])=1,{<Country=P({1<[Subregion 1]=P({1<Country=$::Country>}[Subregion 1])>}Country)>}hcp_eng_R6M,	          
+      //-----------------------------     
+      null()))),'0.0')
+    qExpressions: []
+    qGrouping: N
+    qLabel: hcp_engagement - upper
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0.0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: hcp_engagement - upper
+QOpsVersion: 3.0.2
+...

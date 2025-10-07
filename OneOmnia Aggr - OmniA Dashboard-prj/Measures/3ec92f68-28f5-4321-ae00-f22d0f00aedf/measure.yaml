@@ -1,0 +1,29 @@
+Id: 3ec92f68-28f5-4321-ae00-f22d0f00aedf
+Name: 
+Properties:
+  qInfo:
+    qId: 3ec92f68-28f5-4321-ae00-f22d0f00aedf
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '{<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis_Previous),$(vFunction), $(vAdditionalConditionsSetAnalysis),$(=$(vCalendarExclusionSetAnalysis))>}$(vKPI_Webinar_Attended)'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Webinar Attended Previous
+    qLabelExpression: ='Webinar Attended Previous'
+    qNumFormat:
+      qDec: ','
+      qFmt: '#,##0'
+      qnDec: 2
+      qThou: .
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - Webinar
+    title: Webinar Attended Previous
+QOpsVersion: 3.0.2
+...

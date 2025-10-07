@@ -1,0 +1,13 @@
+Children: []
+Id: bd8e3577-6368-49ef-931e-e6cd9ae71bd4
+Name: 
+Properties:
+  childRefId: MmEcsQN
+  isDefaultPresetApplied: true
+  qExtendsId: e12a7529-28d8-41e6-8d18-b783694f58b5
+  qInfo:
+    qId: bd8e3577-6368-49ef-931e-e6cd9ae71bd4
+    qType: childObject
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+...

@@ -1,0 +1,16 @@
+Children: []
+Column: 0
+Height: 0
+Id: 50c1b45b-c6d5-43d8-8b2b-c8c708169b24
+Properties:
+  qExtendsId: 5ac43dd3-9646-4c02-bbec-4a7c7f269b33
+  qInfo:
+    qId: 50c1b45b-c6d5-43d8-8b2b-c8c708169b24
+    qType: childObject
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 0
+Title: Segmenation
+Type: childObject
+Width: 0
+...

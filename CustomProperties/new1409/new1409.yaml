@@ -1,0 +1,14 @@
+choiceValues:
+- q
+- w
+- e
+- r
+description: ""
+name: new1409
+objectTypes:
+- App
+- Extension
+privileges: 
+QOpsVersion: 3.0.2
+valueType: Text
+...

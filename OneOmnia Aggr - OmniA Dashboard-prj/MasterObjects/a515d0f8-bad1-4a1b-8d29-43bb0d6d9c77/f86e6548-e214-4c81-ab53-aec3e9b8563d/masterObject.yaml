@@ -1,0 +1,37 @@
+Children: []
+Id: f86e6548-e214-4c81-ab53-aec3e9b8563d
+Name: 
+Properties:
+  footnote: ""
+  qInfo:
+    qId: f86e6548-e214-4c81-ab53-aec3e9b8563d
+    qType: listbox
+  qListObjectDef:
+    qDef:
+      autoSort: true
+      cId: FeWAmBB
+      qActiveField: 0
+      qFieldDefs: []
+      qFieldLabels: []
+      qGrouping: N
+      qNumberPresentations: []
+      qSortCriterias:
+      - qExpression: {}
+        qSortByAscii: 1
+        qSortByLoadOrder: 1
+        qSortByNumeric: 1
+        qSortByState: 1
+    qExpressions: []
+    qFrequencyMode: N
+    qInitialDataFetch: []
+    qLibraryId: fEeu
+    qOtherTotalSpec: {}
+    qShowAlternatives: true
+  qMetaDef: {}
+  showDetails: false
+  showTitles: true
+  subtitle: ""
+  title: Commercial Segmentation
+  visualization: listbox
+QOpsVersion: 3.0.2
+...

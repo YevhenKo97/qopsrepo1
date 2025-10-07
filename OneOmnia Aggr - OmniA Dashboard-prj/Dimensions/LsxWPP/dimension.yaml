@@ -1,0 +1,24 @@
+Id: LsxWPP
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.4698004175284176"
+      colorMapRef: LsxWPP
+      hasValueColors: false
+    qFieldDefs:
+    - "=Date(Date, 'MMM-YY') & ': '&[Email Subject]"
+    qFieldLabels:
+    - 'Date: Subject'
+    qGrouping: N
+    qLabelExpression: ='$(vLabel_Date_Subject)'
+    title: 'Date: Subject'
+  qInfo:
+    qId: LsxWPP
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags: []
+    title: 'Date: Subject'
+QOpsVersion: 3.0.2
+...

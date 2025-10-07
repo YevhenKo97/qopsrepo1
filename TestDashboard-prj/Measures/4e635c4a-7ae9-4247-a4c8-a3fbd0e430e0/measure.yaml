@@ -1,0 +1,29 @@
+Id: 4e635c4a-7ae9-4247-a4c8-a3fbd0e430e0
+Name: 
+Properties:
+  qInfo:
+    qId: 4e635c4a-7ae9-4247-a4c8-a3fbd0e430e0
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: |
+      {<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis_Previous),$(vFunction),$(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis),$(=$(vCalendarExclusionSetAnalysis))>}Sum({<_DataSource_Interaction = {1}, 'Contact Type' = {"*"}>}Total<Region,[Subregion 1],Country,Channel,[Exchange Type],Orchestrator,[Contact Type],Function,Quarter,Month> Interaction_Qty)
+    qExpressions: []
+    qGrouping: N
+    qLabel: All Interactions - Previous  Detail
+    qLabelExpression: "'All Interactions - Previous'"
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: All Interactions - Previous  Detail
+QOpsVersion: 3.0.2
+...

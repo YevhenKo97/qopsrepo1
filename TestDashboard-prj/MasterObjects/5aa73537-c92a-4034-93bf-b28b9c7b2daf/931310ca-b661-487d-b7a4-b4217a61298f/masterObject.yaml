@@ -1,0 +1,12 @@
+Children: []
+Id: 931310ca-b661-487d-b7a4-b4217a61298f
+Name: 
+Properties:
+  childRefId: pPKkpTyb
+  qExtendsId: 06ede4bc-2947-4b12-9b84-a3af588b4cce
+  qInfo:
+    qId: 931310ca-b661-487d-b7a4-b4217a61298f
+    qType: childObject
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+...

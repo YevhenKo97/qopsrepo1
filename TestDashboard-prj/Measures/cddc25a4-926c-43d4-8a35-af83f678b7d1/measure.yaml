@@ -1,0 +1,33 @@
+Id: cddc25a4-926c-43d4-8a35-af83f678b7d1
+Name: 
+Properties:
+  qInfo:
+    qId: cddc25a4-926c-43d4-8a35-af83f678b7d1
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    numFormatFromTemplate: true
+    qActiveExpression: 0
+    qDef: |+
+      sum({<$(vTopXCountries_All_Interactions_SetAnalysis), $(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis_CE_Latest_R6M),$(vFunction),[_Target_Customer_MyTarget_Territory]={1},[_Interactions_Relevant]={1},$(vSectionAccess_Level_SetAnalysis)>}Interaction_CE_Qty)
+      /count({<$(vTopXCountries_All_Interactions_SetAnalysis), [_IndividualCustomer]={1},_Target_Customer_MyTarget_Territory = {1},$(vSectionAccess_Level_SetAnalysis),[_DataSource_F_Universe]={1},$(vTerritoryFunction), Channel=, [Global Brand]=,$(=$(vCalendarExclusionSetAnalysis))>} distinct Account_Cnt)
+
+    qExpressions: []
+    qGrouping: N
+    qLabel: hcp_eng_nototal - Country Limit
+    qLabelExpression: ='HCP Engagement R6M'
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0.0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - Engagement
+    title: hcp_eng_nototal - Country Limit
+QOpsVersion: 3.0.2
+...

@@ -1,0 +1,30 @@
+Id: 81deea9b-f09c-4d53-97d1-31943c3f424b
+Name: 
+Properties:
+  qInfo:
+    qId: 81deea9b-f09c-4d53-97d1-31943c3f424b
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '{<$(vAccount_Type),$(vAccount_Status),$(vFunction), $(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis),$(vTimeline_Interactions_SetAnalysis),$(vChannel_Type),$(vAccount_TargetType_FFE_SetAnalysis)>} $(vKPI_Interactions_Relevant_Sum)'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Interactions Target Commercial SUM - based on Timeline and Target Type Select
+    qLabelExpression: ='Interactions'
+    qNumFormat:
+      qDec: ','
+      qFmt: '#.##0'
+      qnDec: 2
+      qThou: .
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: Interactions from all sources (Calls, RTE, MC) to target accounts
+    tags:
+    - Commercial
+    - Library
+    title: Interactions Target Commercial SUM - based on Timeline and Target Type Select
+QOpsVersion: 3.0.2
+...

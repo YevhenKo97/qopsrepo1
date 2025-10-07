@@ -1,0 +1,29 @@
+Id: bb07acf0-acc7-486f-8559-4c532ffcb272
+Name: 
+Properties:
+  qInfo:
+    qId: bb07acf0-acc7-486f-8559-4c532ffcb272
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '{<$(vAccount_Type),$(vAccount_Status),$(vRolling 3 month),$(vFunction),$(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis),Orchestrator={"Field"}>}($(vKPI_All_Interactions))'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Orchestrator Field RQ
+    qLabelExpression: "'Orchestrator Field'"
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - M&D
+    title: Orchestrator Field RQ
+QOpsVersion: 3.0.2
+...

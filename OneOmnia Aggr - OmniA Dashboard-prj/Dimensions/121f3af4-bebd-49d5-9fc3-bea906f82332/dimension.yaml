@@ -1,0 +1,23 @@
+Id: 121f3af4-bebd-49d5-9fc3-bea906f82332
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.503569248578734"
+      colorMapRef: LgQXBCc
+      hasValueColors: false
+    qFieldDefs:
+    - Cycle Name Orig
+    qFieldLabels:
+    - Cycle Name Orig
+    qGrouping: N
+    title: Cycle Name Orig
+  qInfo:
+    qId: 121f3af4-bebd-49d5-9fc3-bea906f82332
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Cycle Name Orig
+QOpsVersion: 3.0.2
+...

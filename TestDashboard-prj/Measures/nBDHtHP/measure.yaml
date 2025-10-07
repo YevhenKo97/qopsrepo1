@@ -1,0 +1,33 @@
+Id: nBDHtHP
+Name: 
+Properties:
+  qInfo:
+    qId: nBDHtHP
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    numFormatFromTemplate: true
+    qActiveExpression: 0
+    qDef: |-
+      //FIXME: Shouldn't we wrap it into max(total<[Campaign ID]>…)?
+      aggr((max({<[_Attended]={1}>}[Date Num])-min([Date Num])),[Campaign ID])
+    qExpressions: []
+    qGrouping: N
+    qLabel: Campaign length
+    qLabelExpression: ='Campaign length (days)'
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - Campaign
+    - SALSA
+    title: Campaign length
+QOpsVersion: 3.0.2
+...

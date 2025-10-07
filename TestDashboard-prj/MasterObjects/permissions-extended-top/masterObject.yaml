@@ -1,0 +1,281 @@
+Children: []
+Id: permissions-extended-top
+Name: 
+Properties:
+  disableNavMenu: false
+  extensionMeta:
+    author: Matti Punkeri / Oivalo Oy https://www.oivalo.fi
+    dependencies:
+      qlik-sense: '>=3.0.x'
+    description: Field and variable selector for Qlik Sense
+    homepage: https://www.oivalo.fi
+    icon: list
+    iconChar: puzzle
+    iconPath: M14.5,9 L13,9 L13,3.3 C13,3.1 12.9,3 12.7,3 L8,3 L8,1.5 C8,0.7 7.3,0 6.5,0 C5.7,0 5,0.7 5,1.5 L5,3 L0.3,3 C0.1,3 0,3.1 0,3.3 L0,9 L1.5,9 C2.3,9 3,9.7 3,10.5 C3,11.3 2.3,12 1.5,12 L0,12 L0,15.7 C0,15.9 0.1,16 0.3,16 L5,16 L5,14.5 C5,13.7 5.7,13 6.5,13 C7.3,13 8,13.7 8,14.5 L8,16 L12.7,16 C12.9,16 13,15.9 13,15.7 L13,12 L14.5,12 C15.3,12 16,11.3 16,10.5 C16,9.7 15.3,9 14.5,9 Z
+    isLibraryItem: true
+    isThirdParty: true
+    keywords: qlik-sense, visualization
+    license: MIT
+    name: SimpleFieldSelect
+    preview: RlogoSFS.png
+    previewIconURL: https://test-qliksense.merckgroup.com/extensions/SimpleFieldSelect/RlogoSFS.png
+    repository: https://github.com/mediassarQlikBranch/SimpleFieldSelect
+    template: SimpleFieldSelect
+    translationKey: ""
+    type: visualization
+    version: 2.1.11
+    visible: true
+  footnote: ""
+  masterVersion: 0.96
+  maxLimitvariableValue: {}
+  props:
+    addLUIclasses: true
+    allwaysOneSelectedDefault:
+      qStringExpression:
+        qExpr: "'Standard'"
+    bottompadding: '-'
+    clearAllSelOnFirstLoad: false
+    clearAllSelOnLeave: false
+    clearFieldSelOnFirstLoad: false
+    clearFieldSelOnLeave: false
+    color_border: ""
+    color_hoverBG: ""
+    color_hoverFont: ""
+    color_stateA_bg: ""
+    color_stateA_fo: ""
+    color_stateO_bg: ""
+    color_stateO_fo: ""
+    color_stateS_bg: ""
+    color_stateS_fo: ""
+    color_stateX_bg: ""
+    color_stateX_fo: ""
+    contentpadding: '-'
+    customElementAttribute: ""
+    customElementClass: ""
+    customFontCSS: ""
+    customFontFamilyCSS: ""
+    customHoverCSS: ""
+    custompadding: ""
+    customStyleCSS: ""
+    dateformat: d.m.yy
+    dimensionIsVariable: false
+    disableToggleMode: false
+    displayFlexBox: false
+    displayFlexBoxWidth: ""
+    dropdownValueForNoSelect: ""
+    elementmargin: 0
+    elementpadding: '-'
+    elHeight: ""
+    elWidth: ""
+    enableGlobals: false
+    enableoverlay: 0
+    enablesearch: true
+    exportenabled: false
+    exportenableMultisearchWith: ""
+    fixedfontsize: false
+    fixedfontsizevalue: 12
+    fontfamily_global: ""
+    fontsizeChange: "100"
+    ghideMobileFooter: 0
+    ghideMobileHeader: 0
+    ghideMobileSearch: 0
+    global_bgcolor: ""
+    global_bgcss: ""
+    global_bgcss2: ""
+    global_bghtml: ""
+    global_bghtmlcss: ""
+    global_bordercolor: ""
+    global_bordercolor2: ""
+    global_borderwidth: '-'
+    global_cObjHeaderCSS: ""
+    global_cObjHeaderTxtCSS: ""
+    global_customCSS: ""
+    global_customObjCSS: ""
+    global_customselector: ""
+    global_elementbgcolor: ""
+    global_fontcolor: ""
+    global_objAxisCSS: ""
+    global_selectBGcolor: ""
+    global_selectBordercolor: ""
+    global_selectFontcolor: ""
+    globsfs_border: ""
+    globsfs_bottompad: ""
+    globsfs_custompad: ""
+    globsfs_hoverBG: ""
+    globsfs_hoverFontcolor: ""
+    globsfs_leftpad: ""
+    globsfs_rightpad: ""
+    globsfs_stateA_bg: ""
+    globsfs_stateA_fo: ""
+    globsfs_stateO_bg: ""
+    globsfs_stateO_fo: ""
+    globsfs_stateS_bg: ""
+    globsfs_stateS_fo: ""
+    globsfs_stateX_bg: ""
+    globsfs_stateX_fo: ""
+    globsfs_toppad: ""
+    gremoveMobileZoom: false
+    headerbgcolor_global: ""
+    headerBpadding: '-'
+    headerBpadding_global: '-'
+    headerfontcolor_global: ""
+    headerSize: '-'
+    headerTpadding: '-'
+    headerTpadding_global: '-'
+    helptext: ""
+    helptextcss: ""
+    hideFieldsFromSelectionBar: ""
+    hideFromSelectionRealField: ""
+    hideFromSelectionsBar: false
+    hideGuiToolbar: false
+    hideInsightsButton: false
+    hideItems: ""
+    hidePassiveItems: false
+    hidepivotTableSelectors: false
+    hideSelectionBar: false
+    hideSelectionsTool: false
+    hideSheetTitle: false
+    hideSmartSearchButton: false
+    hideToolbarCenter: false
+    hideToolbarCenterPerm: false
+    hideToolbarCenterStory: false
+    hlistMarginBetween: "1"
+    hlistRoundedcorners: true
+    hlistShowAsTable: false
+    hovertitletext:
+      qStringExpression:
+        qExpr: =IF('$(=aggr(only({1}replace(Permissions,'Permission ','')),Permissions))' = 'Extended', $(vSA_disclosure_extended), $(vSA_disclosure_standard))
+    inlinelabelcss: ""
+    inlinelabelSetinline: false
+    inlinelabeltext: ""
+    keepaliver: 0
+    leftpadding: '-'
+    leftpadding_global: '-'
+    mainobjectwidth: ""
+    maxLimitvariable: ""
+    mobileContainerDefaultHeight: false
+    mobileCustomHeightCSS: ""
+    mobileRemoveZoom: true
+    mouseenterHeightMult: "1"
+    mouseenterWidthMult: "1"
+    noBorders: false
+    overlaybgcolor: '#ababab'
+    overlaybgcss: ""
+    overlaytext: ""
+    overlaytxtcss: ""
+    ownBordercolor: ""
+    ownBordercolor2: ""
+    postElemHtml: ""
+    preElemHtml: ""
+    removeFullScrnBtn: true
+    removeHeaderFromAllObjects: false
+    removeHeaderFromTextImageObjects: false
+    removeHeaderIfNoText: false
+    removeLabel: false
+    removeMoreBtn: false
+    removeSheetTitlePadding: false
+    removeWholeNavBtn: false
+    removeYscroll: false
+    responsivefontsize: false
+    responsivefonttype: vw
+    responsivefontvalue: 1
+    rightclikcmenu: true
+    rightclikcmenu_clear: true
+    rightclikcmenu_copy: true
+    rightclikcmenu_defaults: true
+    rightclikcmenu_possible: true
+    rightclikcmenu_random: true
+    rightclikcmenu_reverse: true
+    rightclikcmenu_selall: true
+    rightpadding: '-'
+    rightpadding_global: '-'
+    rigthclickmenushowasicon: false
+    searchExcelCopypaste: false
+    searcHideClear: false
+    searchMethod: 0
+    searchRight: false
+    selBarExtraText: ""
+    selBarExtraTextcss: ""
+    selBarExtraTextQlikStyle: false
+    select2allowClear: false
+    select2enableSerach: true
+    select2hoverBGcolor: ""
+    select2hoverFontcolor: ""
+    selectAlsoThese: ""
+    selectDefaultsOnlyOnce: false
+    selectmultiselect: false
+    selectOnlyOne: false
+    sheetTitleCSS: ""
+    sheetTitleExtraText: ""
+    sheetTitleFontSize: -1
+    sheetTitleheight: -1
+    showHeader: true
+    showOnlySelectedItems: false
+    showOnlySelectedItemsShowPossible: false
+    showXscroll: false
+    specialBackgroundColor: ""
+    textareaonlyCSS: height:100%;
+    textareaonlytext: ""
+    textareaonlytext2: ""
+    textHAlign: '-'
+    textVAlign: '-'
+    toolbarheight: -1
+    toolbarTxt: ""
+    toppadding: '-'
+    transparentBackground: false
+    useMaxHeight: false
+    variableEmptyAlreadySelected: false
+    variableIsDate: false
+    variableNameForKey: ""
+    variableOptGroupStyle: ""
+    variableOptionsForKeys: ""
+    variableOptionsForValues: ""
+    varMultiselectAllow: false
+    varMultiselectSep: '|'
+    varRemovebrackets: false
+    visInputExtraAttr: ""
+    visInputFieldType: text
+    visInputNumberMax: ""
+    visInputNumberMin: ""
+    visInputNumberStep: ""
+    visInputPlaceholdertxt: ""
+    visInputRangeSliderValuefield: false
+    visualizationType: dropdown
+    whitespacenowrap: false
+  qInfo:
+    qId: permissions-extended-top
+    qType: masterobject
+  qListObjectDef:
+    qDef:
+      qActiveField: 0
+      qFieldDefs:
+      - =aggr(only({1}replace(Permissions,'Permission ','')),Permissions)
+      qFieldLabels:
+      - ""
+      qGrouping: N
+      qNumberPresentations: []
+      qSortCriterias:
+      - qExpression: {}
+    qExpressions: []
+    qFrequencyMode: N
+    qInitialDataFetch:
+    - qHeight: 1000
+      qLeft: 0
+      qTop: 0
+      qWidth: 2
+    qShowAlternatives: true
+    qSortByState: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Section Access Level
+  showDetails: false
+  showDetailsExpression: false
+  showTitles: true
+  subtitle: ""
+  title: Permissions
+  variableValue: {}
+  version: 1.4.0
+  visualization: SimpleFieldSelect
+QOpsVersion: 3.0.2
+...

@@ -1,0 +1,30 @@
+Id: pNhQmmA
+Name: 
+Properties:
+  qInfo:
+    qId: pNhQmmA
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '{<$(vAccount_Type),$(vAccount_Status),$(vSetAnalysis_Consent_OnlyEmail),$(vTimeline_Interactions_SetAnalysis_Latest), $(vFunction), $(vAdditionalConditionsSetAnalysis)>} $(vKPI_Consent_OptIn)'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Consent Opt-In Latest - Email only
+    qLabelExpression: ='HCPs with Consent'
+    qNumFormat:
+      qDec: ','
+      qFmt: '#.##0'
+      qnDec: 2
+      qThou: .
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - Consent
+    - Opt-In
+    title: Consent Opt-In Latest - Email only
+QOpsVersion: 3.0.2
+...

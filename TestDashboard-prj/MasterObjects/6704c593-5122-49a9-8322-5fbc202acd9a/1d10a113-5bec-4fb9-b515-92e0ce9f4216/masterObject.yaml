@@ -1,0 +1,13 @@
+Children: []
+Id: 1d10a113-5bec-4fb9-b515-92e0ce9f4216
+Name: 
+Properties:
+  childRefId: pwrndUrf
+  isDefaultPresetApplied: true
+  qExtendsId: 9f75bb14-c495-4105-b46f-fe321b7ec291
+  qInfo:
+    qId: 1d10a113-5bec-4fb9-b515-92e0ce9f4216
+    qType: childObject
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+...

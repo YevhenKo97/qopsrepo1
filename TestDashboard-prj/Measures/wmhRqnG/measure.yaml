@@ -1,0 +1,27 @@
+Id: wmhRqnG
+Name: 
+Properties:
+  qInfo:
+    qId: wmhRqnG
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: "round(num($(=\r\nif(count(aggr(only({1<$(vSectionAccess_Level_SetAnalysis)>} [Country]),[Country]))=1 AND GetSelectedCount([Subregion 1])<>1,\n'{<Country=P({1<[Subregion 1]=P({1<Country=$::Country>}[Subregion 1])>}Country)>}[hcp_eng_R6M - Geo Aggr Country - extended]'\n\n,\n\n\nif(GetSelectedCount(Country)=1,'{<Country=P({1<[Subregion 1]=P({1<Country=$::Country>}[Subregion 1])>}Country)>}[hcp_eng_R6M - Geo Aggr Country]',\n\nif(GetPossibleCount(Region)>1 OR GetSelectedCount(Region)=1,'{<Region=,[Subregion 1]=,Country=>}[hcp_eng_R6M - Geo Aggr Region]',\n \nif(GetSelectedCount([Subregion 1])>0,\n \n'{<[Subregion 1]=P({1<Region=P({1<[Subregion 1]=$::[Subregion 1]>}Region)>}[Subregion 1]),Country=>}{<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis_CE_Latest_R6M),$(vFunction),[_Target_Customer_MyTarget_Territory]={1},$(vAdditionalConditionsSetAnalysis)>}\nsum({<[_DataSource_Interaction]={1}, [_Interactions_Relevant]={1}>}Interaction_CE_Qty)\n/  ($(={<[Subregion 1]=P({1<Region=P({1<[Subregion 1]=$::[Subregion 1]>}Region)>}[Subregion 1]),Country=>}[All_Targeted_HCPs]))',\n \n'{<Country=P({1<Region=P({1<Country=$::Country>}Region)>}Country),[Subregion 1]=>}[hcp_eng_R6M - Geo Aggr Subregion]')))))), 0.1)\n\n\n/*// too many regions, compare to total of all regions\nnum($(=if(GetPossibleCount(Region)>1,'{<Region=,[Subregion 1]=,Country=>}[hcp_eng_R6M - Geo Aggr Region]', \n//at least 2 subregions, but within one region, compare to that region level\n	if(GetPossibleCount([Subregion 1])>1,'{<Country=P({1<Region=P({1<Country=$::Country>}Region)>}Country)>}[hcp_eng_R6M - Geo Aggr Subregion]',\n//one or more countries from the same subregion, compare to that subregion total			\n        if(GetPossibleCount([Subregion 1])=1,'{<Country=P({1<[Subregion 1]=P({1<Country=$::Country>}[Subregion 1])>}Country)>}[hcp_eng_R6M - Geo Aggr Country]',	          \n//-----------------------------     \n'null()')))),'0.0')*/\n\n\n\n\n"
+    qExpressions: []
+    qGrouping: N
+    qLabel: hcp_engagement - upper
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0.0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: hcp_engagement - upper
+QOpsVersion: 3.0.2
+...

@@ -1,0 +1,24 @@
+Id: fEeu
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.3955292360839775"
+      colorMapRef: fEeu
+      hasValueColors: false
+    qFieldDefs:
+    - =$(vSegmentation_HCP_Field)
+    qFieldLabels:
+    - Commercial Segmentation
+    qGrouping: N
+    qLabelExpression: ='Commercial Segmentation'
+    title: Commercial Segmentation
+  qInfo:
+    qId: fEeu
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Commercial Segmentation
+QOpsVersion: 3.0.2
+...

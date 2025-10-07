@@ -1,0 +1,27 @@
+Children:
+- 7e6f3dc5-dc2a-49db-96cb-98c73e58275b
+- e81a3a3a-7ffd-4b6a-8afb-c4649208c494
+Id: 8b8537e2-0137-4591-974b-6aa10c4c9fe4
+Name: 
+Properties:
+  disableNavMenu: false
+  footnote: ""
+  masterVersion: 0.96
+  qChildListDef:
+    qData:
+      info: /qInfo
+  qInfo:
+    qId: 8b8537e2-0137-4591-974b-6aa10c4c9fe4
+    qType: masterobject
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Filter_Campaign
+  showDetails: false
+  showDetailsExpression: false
+  showTitles: true
+  subtitle: ""
+  title: Campaign
+  visualization: filterpane
+QOpsVersion: 3.0.2
+...

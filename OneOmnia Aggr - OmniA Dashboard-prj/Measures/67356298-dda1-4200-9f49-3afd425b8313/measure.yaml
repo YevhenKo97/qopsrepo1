@@ -1,0 +1,33 @@
+Id: 67356298-dda1-4200-9f49-3afd425b8313
+Name: 
+Properties:
+  qInfo:
+    qId: 67356298-dda1-4200-9f49-3afd425b8313
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '{<$(vTimeline_Interactions_SetAnalysis), $(vFunction), $(vAdditionalConditionsSetAnalysis)>}, $(vAccount_Type),$(vAccount_Status)>} $(vKPI_Account_Target_MyT_Terr)'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Accounts Target - My Target (MyT)
+    qLabelExpression: ='Target Accounts (MyT)'
+    qNumFormat:
+      qDec: ','
+      qFmt: '#.##0'
+      qnDec: 2
+      qThou: .
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: Number of target accounts with My Target Customer Flag
+    tags:
+    - Account
+    - Customer
+    - My Target
+    - MyT
+    - Target Customer
+    title: Accounts Target - My Target (MyT)
+QOpsVersion: 3.0.2
+...

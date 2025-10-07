@@ -1,0 +1,30 @@
+Children:
+- 22f5ea72-8b07-4aa9-b6c8-8194941dc29a
+- 8e815605-b07a-453f-b18c-f41f891ae3a1
+- 7bc7649d-829b-4985-b090-0a38e2e64cfb
+- a5d08788-1481-4fb1-8592-28603a69500b
+Column: 9
+Height: 5
+Id: btXyUHK
+Properties:
+  disableNavMenu: false
+  footnote: ""
+  qChildListDef:
+    qData:
+      info: /qInfo
+  qInfo:
+    qId: btXyUHK
+    qType: filterpane
+  qMetaDef: {}
+  showDetails: false
+  showDetailsExpression: false
+  showTitles: false
+  subtitle: ""
+  title: ""
+  visualization: filterpane
+QOpsVersion: 3.0.2
+Row: 0
+Title: ""
+Type: filterpane
+Width: 6
+...

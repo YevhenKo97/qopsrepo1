@@ -1,0 +1,28 @@
+Children:
+- 0fa16f64-9d18-4e70-8794-ebaf80c9081e
+- c84f1ee1-8b95-41fe-9d7c-49886ede29d5
+Column: 16
+Height: 2
+Id: SPBuaS
+Properties:
+  disableNavMenu: false
+  footnote: ""
+  qChildListDef:
+    qData:
+      info: /qInfo
+  qInfo:
+    qId: SPBuaS
+    qType: filterpane
+  qMetaDef: {}
+  showDetails: false
+  showDetailsExpression: false
+  showTitles: true
+  subtitle: ""
+  title: Geo
+  visualization: filterpane
+QOpsVersion: 3.0.2
+Row: 6
+Title: Geo
+Type: filterpane
+Width: 3
+...

@@ -1,0 +1,32 @@
+Id: XSsS
+Name: 
+Properties:
+  qInfo:
+    qId: XSsS
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '{<$(vTimeline_Interactions_SetAnalysis), $(vFunction), $(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis), $(vAccount_Type),$(vAccount_Status)>} $(=$(vKPI_Account_Target_TargetTypeSelection))'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Accounts Target - based on Target Customer Type
+    qLabelExpression: ='Target Accounts ($(vAccount_TargetType_FFE_Label))'
+    qNumFormat:
+      qDec: ','
+      qFmt: '#.##0'
+      qnDec: 2
+      qThou: .
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: Number of target accounts depending on the selection of the target customer type (MCCP vs. My Target)
+    tags:
+    - Account
+    - MCCP
+    - MyT
+    - Target Customer
+    title: Accounts Target - based on Target Customer Type
+QOpsVersion: 3.0.2
+...

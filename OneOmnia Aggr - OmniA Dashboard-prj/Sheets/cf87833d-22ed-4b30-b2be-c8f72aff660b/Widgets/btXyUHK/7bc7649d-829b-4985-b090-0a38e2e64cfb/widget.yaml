@@ -1,0 +1,52 @@
+Children: []
+Column: 0
+Height: 0
+Id: 7bc7649d-829b-4985-b090-0a38e2e64cfb
+Properties:
+  disableNavMenu: false
+  footnote: ""
+  qInfo:
+    qId: 7bc7649d-829b-4985-b090-0a38e2e64cfb
+    qType: listbox
+  qListObjectDef:
+    disableNavMenu: false
+    footnote: ""
+    qDef:
+      autoSort: true
+      cId: QqRyCz
+      qActiveField: 0
+      qFieldDefs:
+      - Month
+      qFieldLabels:
+      - Month
+      qGrouping: N
+      qNumberPresentations: []
+      qSortCriterias:
+      - qExpression: {}
+        qSortByAscii: 1
+        qSortByLoadOrder: 1
+        qSortByNumeric: 1
+        qSortByState: 1
+    qExpressions: []
+    qFrequencyMode: N
+    qInitialDataFetch: []
+    qOtherTotalSpec: {}
+    qShowAlternatives: true
+    showDetails: false
+    showDetailsExpression: false
+    showTitles: true
+    subtitle: ""
+    title: ""
+  qMetaDef: {}
+  showDetails: false
+  showDetailsExpression: false
+  showTitles: true
+  subtitle: ""
+  title: Month
+  visualization: listbox
+QOpsVersion: 3.0.2
+Row: 0
+Title: Month
+Type: listbox
+Width: 0
+...

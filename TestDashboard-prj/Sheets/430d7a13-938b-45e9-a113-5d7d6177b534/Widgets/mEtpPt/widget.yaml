@@ -1,0 +1,16 @@
+Children: []
+Column: 24
+Height: 2
+Id: mEtpPt
+Properties:
+  qExtendsId: 4173f6a4-918a-41ce-a334-4461b5a4cc6b
+  qInfo:
+    qId: mEtpPt
+    qType: SimpleFieldSelect
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 7
+Title: Interactions Options
+Type: SimpleFieldSelect
+Width: 12
+...

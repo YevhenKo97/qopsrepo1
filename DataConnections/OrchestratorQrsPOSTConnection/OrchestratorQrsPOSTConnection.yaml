@@ -1,0 +1,13 @@
+architecture: "0"
+connectionstring: CUSTOM CONNECT TO "provider=QvRestConnector.exe;url=https://rds2.dvsts.com:4242/qrs/about/?xrfkey=abcdef0123456789;timeout=30;method=POST;httpProtocol=1.1;isKeepAlive=true;bodyEncoding=UTF-8;sendExpect100Continue=true;autoDetectResponseType=true;checkResponseTypeOnTestConnection=true;keyGenerationStrategy=0;authSchema=ntlm;skipServerCertificateValidation=false;useCertificate=FromFile;certificateStoreLocation=LocalMachine;certificateStoreName=My;certificateFilePath=client.pfx;queryParameters=xrfkey%2abcdef0123456789;addMissingQueryParametersToFinalRequest=false;queryHeaders=X-Qlik-xrfkey%2abcdef0123456789%1X-Qlik-User%2UserDirectory%%2INTERNAL%%1 %%userid%%2sa_repository%1Response-Type%2application/json%1User-Agent%2Windows;PaginationType=None;allowResponseHeaders=true;allowHttpsOnly=false;useProxy=false;proxyBypassOnLocal=false;proxyUseDefaultCredentials=true;"
+logOn: 0
+name: OrchestratorQrsPOSTConnection
+owner:
+  userDirectory: DVSTS
+  userId: test
+Properties: []
+QOpsVersion: 3.0.2
+schemaPath: DataConnection
+type: QvRestConnector.exe
+username: ""
+...

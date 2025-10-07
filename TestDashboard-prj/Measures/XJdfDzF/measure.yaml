@@ -1,0 +1,32 @@
+Id: XJdfDzF
+Name: 
+Properties:
+  qInfo:
+    qId: XJdfDzF
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    numFormatFromTemplate: true
+    qActiveExpression: 0
+    qDef: |+
+      [Campaign Registered]/
+      [# HCP Campaign Emails Sent]
+
+    qExpressions: []
+    qGrouping: N
+    qLabel: Campaign Registered HCPs Conversion
+    qLabelExpression: ='% HCPs registered'
+    qNumFormat:
+      qDec: .
+      qFmt: 0%
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Campaign Registered HCPs Conversion
+QOpsVersion: 3.0.2
+...

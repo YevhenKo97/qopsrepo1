@@ -1,0 +1,28 @@
+Id: 53ffaac8-55f9-4be1-9824-e516bfa04ece
+Name: 
+Properties:
+  qInfo:
+    qId: 53ffaac8-55f9-4be1-9824-e516bfa04ece
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '[Journey Emails Unique Opened # - Previous]/[Journey Emails Delivered # - Previous]'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Journey Emails Open Rate - Previous
+    qLabelExpression: "'Journey Emails Open Rate - Previous'"
+    qNumFormat:
+      qDec: ','
+      qFmt: 0,0%
+      qnDec: 2
+      qThou: .
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Journey Emails Open Rate - Previous
+QOpsVersion: 3.0.2
+...

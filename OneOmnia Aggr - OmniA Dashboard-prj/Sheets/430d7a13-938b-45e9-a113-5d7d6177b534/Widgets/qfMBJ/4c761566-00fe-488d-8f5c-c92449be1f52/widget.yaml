@@ -1,0 +1,52 @@
+Children: []
+Column: 0
+Height: 0
+Id: 4c761566-00fe-488d-8f5c-c92449be1f52
+Properties:
+  disableNavMenu: false
+  footnote: ""
+  qInfo:
+    qId: 4c761566-00fe-488d-8f5c-c92449be1f52
+    qType: listbox
+  qListObjectDef:
+    disableNavMenu: false
+    footnote: ""
+    qDef:
+      autoSort: true
+      cId: SpnHGFW
+      qActiveField: 0
+      qFieldDefs:
+      - Quarter
+      qFieldLabels:
+      - ""
+      qGrouping: N
+      qNumberPresentations: []
+      qSortCriterias:
+      - qExpression: {}
+        qSortByAscii: 1
+        qSortByLoadOrder: 1
+        qSortByNumeric: 1
+        qSortByState: 1
+    qExpressions: []
+    qFrequencyMode: N
+    qInitialDataFetch: []
+    qOtherTotalSpec: {}
+    qShowAlternatives: true
+    showDetails: false
+    showDetailsExpression: false
+    showTitles: true
+    subtitle: ""
+    title: ""
+  qMetaDef: {}
+  showDetails: false
+  showDetailsExpression: false
+  showTitles: true
+  subtitle: ""
+  title: Quarter
+  visualization: listbox
+QOpsVersion: 3.0.2
+Row: 0
+Title: Quarter
+Type: listbox
+Width: 0
+...

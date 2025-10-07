@@ -1,0 +1,24 @@
+Id: BGC
+Name: 
+Properties:
+  qInfo:
+    qId: BGC
+    qType: measure
+  qMeasure:
+    coloring: {}
+    qActiveExpression: 0
+    qDef: sum({<[_DataSource_F_Web]={1}>}UserLogin_Qty)
+    qExpressions: []
+    qGrouping: N
+    qLabel: User Login Counter
+    qLabelExpression: ='User Login Counter'
+    qNumFormat:
+      qnDec: 10
+      qType: U
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: User Login Counter
+QOpsVersion: 3.0.2
+...

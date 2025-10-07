@@ -1,0 +1,44 @@
+Id: 6d5de7ed-6441-4bae-89aa-878e27385570
+Name: 
+Properties:
+  qInfo:
+    qId: 6d5de7ed-6441-4bae-89aa-878e27385570
+    qType: measure
+  qMeasure:
+    coloring:
+      gradient:
+        breakTypes:
+        - false
+        colors:
+        - color: '#e61e50'
+          index: 4
+        - color: '#149b5f'
+          index: 2
+        limits:
+        - 0
+        limitType: absolute
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: |-
+      ($(=$(vFocus_KPI_Web_Formula)))
+      /({<$(vTimeline_Interactions_SetAnalysis_Previous),$(=$(vCalendarExclusionSetAnalysis))>}$(=$(vFocus_KPI_Web_Formula)))
+      - 1
+    qExpressions: []
+    qGrouping: N
+    qLabel: Web Focus KPI Compare
+    qLabelExpression: ='$(vFocus_KPI_Web) vs. Previous'
+    qNumFormat:
+      qDec: .
+      qFmt: 0.0%
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - Previous
+    - Web
+    title: Web Focus KPI Compare
+QOpsVersion: 3.0.2
+...

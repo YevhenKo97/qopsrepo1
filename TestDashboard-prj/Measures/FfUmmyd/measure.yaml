@@ -1,0 +1,24 @@
+Id: FfUmmyd
+Name: 
+Properties:
+  qInfo:
+    qId: FfUmmyd
+    qType: measure
+  qMeasure:
+    coloring: {}
+    qActiveExpression: 0
+    qDef: "'$(=Aggr(If(Rank([All Interactions RQ]) = 1,Channel),Channel))'"
+    qExpressions: []
+    qGrouping: N
+    qLabel: MDA1
+    qNumFormat:
+      qnDec: 10
+      qType: U
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - M&D
+    title: MDA1
+QOpsVersion: 3.0.2
+...

@@ -1,0 +1,135 @@
+Children: []
+Id: b89326ff-cc36-47ef-bc59-7541260719a9
+Name: 
+Properties:
+  background:
+    isUsed: false
+    position: topLeft
+    size: auto
+    url: {}
+  components: 
+  disableNavMenu: false
+  footnote: ""
+  images: []
+  markdown: |2-
+
+    =[](nHpRMb)
+  masterVersion: 0.96
+  qHyperCubeDef:
+    qCalcCond: {}
+    qCalcCondition:
+      qCond: {}
+      qMsg: {}
+    qColumnOrder: []
+    qDimensions: []
+    qDynamicScript: []
+    qExpansionState: []
+    qInitialDataFetch:
+    - qHeight: 1
+      qLeft: 0
+      qTop: 0
+      qWidth: 1
+    qInterColumnSortOrder:
+    - 0
+    qLayoutExclude:
+      qHyperCubeDef:
+        qCalcCond: {}
+        qCalcCondition:
+          qCond: {}
+          qMsg: {}
+        qColumnOrder: []
+        qDimensions: []
+        qDynamicScript: []
+        qExpansionState: []
+        qInitialDataFetch: []
+        qInterColumnSortOrder: []
+        qMaxStackedCells: 5000
+        qMeasures: []
+        qMode: S
+        qNoOfLeftDims: -1
+        qPseudoDimPos: -1
+        qReductionMode: N
+        qTitle: {}
+    qMaxStackedCells: 5000
+    qMeasures:
+    - qAttributeDimensions: []
+      qAttributeExpressions: []
+      qCalcCond: {}
+      qCalcCondition:
+        qCond: {}
+        qMsg: {}
+      qDef:
+        autoSort: true
+        cId: nHpRMb
+        numFormatFromTemplate: true
+        qAccumulate: 0
+        qActiveExpression: 0
+        qDef: |-
+          '# HCPs sent to: $(=Num([# HCP Campaign Emails Sent], '#,###.','.',','));'
+          &
+          ' # HCPs received: $(=Num([Campaign received], '#,###.','.',',')) ($(=coalesce(NUM([Campaign Received Email Conversion], '+0%;-0%;_'),' ')));'
+          &
+          ' # HCPs opened: $(=Num([Campaign Opened], '#,###.','.',',')) ($(=coalesce(NUM([Campaign Opened Email Conversion], '+0%;-0%;_'),' ')));'
+          &
+          ' # HCPs clicked: $(=Num([Campaign Clicked], '#,###.','.',',')) ($(=coalesce(NUM([Campaign Clicked Email Conversion], '+0%;-0%;_'),' ')));'
+          &
+          ' # HCPs F2F interations: 0;'
+          &
+          ' # Other sources HCPs: $(=Num([# HCPs Coming From Other Sources], '#,###.','.',','));'
+          &
+          ' # HCPs web visits: $(=Num([Campaign Web Visits KPI], '#,###.','.',','));'
+          &
+          ' # HCPs registered: $(=Num([Campaign Registered], '#,###.','.',',')) ($(=coalesce(NUM([Campaign Registered HCPs Conversion], '+0%;-0%;_'),' ')));'
+          &
+          ' # HCPs attended: $(=Num([Campaign Attended], '#,###.','.',',')) ($(=coalesce(NUM([Campaign Attended HCPs Conversion], '+0%;-0%;_'),' ')));'
+        qExpressions: []
+        qGrouping: N
+        qNumFormat:
+          qnDec: 10
+          qType: U
+          qUseThou: 0
+        qTags: []
+      qMiniChartDef:
+        qAttributeExpressions: []
+        qMaxNumberPoints: -1
+        qOtherTotalSpec:
+          qApplyEvenWhenPossiblyWrongResult: true
+          qForceBadValueKeeping: true
+          qOtherCounted: {}
+          qOtherLimit: {}
+          qOtherLimitMode: OTHER_GT_LIMIT
+          qOtherMode: OTHER_OFF
+          qOtherSortMode: OTHER_SORT_DESCENDING
+          qReferencedExpression: {}
+          qTotalMode: TOTAL_OFF
+        qSortBy:
+          qExpression: {}
+      qSortBy:
+        qExpression: {}
+        qSortByLoadOrder: 1
+        qSortByNumeric: -1
+      qTrendLines: []
+    qMode: S
+    qNoOfLeftDims: -1
+    qPseudoDimPos: -1
+    qReductionMode: N
+    qSuppressMeasureTotals: true
+    qTitle: {}
+  qInfo:
+    qId: b89326ff-cc36-47ef-bc59-7541260719a9
+    qType: masterobject
+  qMetaDef:
+    description: ""
+    tags:
+    - Campaigns
+    title: Text - Analytical connection string Campaigns
+  responsive: all
+  script: ""
+  showDetails: true
+  showDetailsExpression: false
+  showTitles: false
+  subtitle: ""
+  title: ""
+  visualization: text-image
+QOpsVersion: 3.0.2
+...

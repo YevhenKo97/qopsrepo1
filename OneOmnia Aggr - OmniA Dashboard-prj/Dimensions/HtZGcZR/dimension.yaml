@@ -1,0 +1,22 @@
+Id: HtZGcZR
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.8694718879181371"
+      hasValueColors: false
+    qFieldDefs:
+    - TherapeuticArea
+    qFieldLabels:
+    - TherapeuticArea
+    qGrouping: N
+    title: TherapeuticArea
+  qInfo:
+    qId: HtZGcZR
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags: []
+    title: TherapeuticArea
+QOpsVersion: 3.0.2
+...

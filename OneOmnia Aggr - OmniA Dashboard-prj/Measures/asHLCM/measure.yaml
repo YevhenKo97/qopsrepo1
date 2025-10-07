@@ -1,0 +1,28 @@
+Id: asHLCM
+Name: 
+Properties:
+  qInfo:
+    qId: asHLCM
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '{<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis), $(vFunction), $(vAdditionalConditionsSetAnalysis), $(vTopXCountries_All_Interactions_SetAnalysis)>} $(vAllHCP)'
+    qExpressions: []
+    qGrouping: N
+    qLabel: All HCPs - Heatmap
+    qLabelExpression: "'All HCPs'"
+    qNumFormat:
+      qDec: ','
+      qFmt: '#.##0'
+      qnDec: 2
+      qThou: .
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: "'Used in Heatmap calculation as it's affected by Dimension heatmap select'"
+    tags: []
+    title: All HCPs - Heatmap
+QOpsVersion: 3.0.2
+...

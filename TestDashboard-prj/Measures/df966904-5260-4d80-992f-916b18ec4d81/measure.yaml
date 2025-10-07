@@ -1,0 +1,28 @@
+Id: df966904-5260-4d80-992f-916b18ec4d81
+Name: 
+Properties:
+  qInfo:
+    qId: df966904-5260-4d80-992f-916b18ec4d81
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '{<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis_Previous),$(vFunction),$(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis)>}($(vKPI_Journey_Email_Templates_Count))'
+    qExpressions: []
+    qGrouping: N
+    qLabel: 'Journey Emails Templates # - Previous'
+    qLabelExpression: "'$(vLabel_Journeys_Templates)'"
+    qNumFormat:
+      qDec: ','
+      qFmt: '#,##0'
+      qnDec: 2
+      qThou: .
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: 'Journey Emails Templates # - Previous'
+QOpsVersion: 3.0.2
+...

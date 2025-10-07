@@ -1,0 +1,32 @@
+Id: YyxCwJ
+Name: 
+Properties:
+  qInfo:
+    qId: YyxCwJ
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    numFormatFromTemplate: true
+    qActiveExpression: 0
+    qDef: |-
+      [Campaign Opened]
+      /
+      [# HCP Campaign Emails Sent]
+    qExpressions: []
+    qGrouping: N
+    qLabel: Campaign Opened Email Conversion
+    qLabelExpression: ='% HCPs opened email'
+    qNumFormat:
+      qDec: .
+      qFmt: 0%
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Campaign Opened Email Conversion
+QOpsVersion: 3.0.2
+...

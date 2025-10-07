@@ -1,0 +1,29 @@
+Id: 4825a795-7923-4b7a-9bb4-331968ee7b09
+Name: 
+Properties:
+  qInfo:
+    qId: 4825a795-7923-4b7a-9bb4-331968ee7b09
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '{<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis_Previous),$(vFunction),$(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis),$(=$(vCalendarExclusionSetAnalysis))>}($(vKPI_RTE_Email_ClickThroughRate%))'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Emails CTR% Previous (RTE)
+    qLabelExpression: ='Click-Through Rate% Previous'
+    qNumFormat:
+      qDec: ','
+      qFmt: 0,0%
+      qnDec: 2
+      qThou: .
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - RTE
+    title: Emails CTR% Previous (RTE)
+QOpsVersion: 3.0.2
+...

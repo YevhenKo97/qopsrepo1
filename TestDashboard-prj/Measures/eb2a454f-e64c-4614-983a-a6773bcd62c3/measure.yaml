@@ -1,0 +1,31 @@
+Id: eb2a454f-e64c-4614-983a-a6773bcd62c3
+Name: 
+Properties:
+  qInfo:
+    qId: eb2a454f-e64c-4614-983a-a6773bcd62c3
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: |-
+      if(match('$(=Aggr(If(Rank([All Interactions RQ]) = 4,Channel),Channel))','MC Email','Corp. Email')>0, 'CTR *: '& Text(Num([Emails CTR% (MC) RQ],'0.0%')),
+      If('$(=Aggr(If(Rank([All Interactions RQ]) = 4,Channel),Channel))'='RTE','CTR *: '& Text(Num([Emails CTR% (RTE)  RQ],'0.0%')),''))
+    qExpressions: []
+    qGrouping: N
+    qLabel: MDE4
+    qLabelExpression: "'CTR %'"
+    qNumFormat:
+      qDec: .
+      qFmt: 0.0%
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - M&D
+    title: MDE4
+QOpsVersion: 3.0.2
+...

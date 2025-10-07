@@ -1,0 +1,16 @@
+Children: []
+Column: 14
+Height: 3
+Id: gChAs
+Properties:
+  qExtendsId: 136100f3-fc68-4b88-8f07-c5cb556bea82
+  qInfo:
+    qId: gChAs
+    qType: VizlibKPI
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 4
+Title: ""
+Type: VizlibKPI
+Width: 7
+...

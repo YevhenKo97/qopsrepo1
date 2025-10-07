@@ -1,0 +1,29 @@
+Id: AFTWvpj
+Name: 
+Properties:
+  qInfo:
+    qId: AFTWvpj
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    numFormatFromTemplate: true
+    qActiveExpression: 0
+    qDef: (hcp_eng_nototal-hcp_eng_nototal_prev)
+    qExpressions: []
+    qGrouping: N
+    qLabel: HCP Engagement Score Growth (abs.)
+    qLabelExpression: "'HCP Engagement Score Growth (abs.)'"
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0.0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: HCP Engagement Score Growth (abs.)
+QOpsVersion: 3.0.2
+...

@@ -1,0 +1,30 @@
+Id: wcQfB
+Name: 
+Properties:
+  qInfo:
+    qId: wcQfB
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '{<$(vTimeline_Interactions_SetAnalysis),$(vFunction),$(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis),HIPE_verified_flg={"$(vHIPEselector)"}>}($(vKPI_Unique_Visitors))'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Unique Visitors
+    qLabelExpression: "'$(vLabel_Unique_Visitors)'"
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - Current
+    - Web
+    title: Unique Visitors
+QOpsVersion: 3.0.2
+...

@@ -1,0 +1,16 @@
+Children: []
+Column: 18
+Height: 2
+Id: QSkaLJ
+Properties:
+  qExtendsId: 2e4f3634-7746-4fa8-b3f3-dcd998ec6f37
+  qInfo:
+    qId: QSkaLJ
+    qType: qlik-variable-input
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 6
+Title: Focus Country
+Type: qlik-variable-input
+Width: 18
+...

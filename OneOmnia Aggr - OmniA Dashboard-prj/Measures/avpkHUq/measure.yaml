@@ -1,0 +1,24 @@
+Id: avpkHUq
+Name: 
+Properties:
+  qInfo:
+    qId: avpkHUq
+    qType: measure
+  qMeasure:
+    coloring: {}
+    qActiveExpression: 0
+    qDef: Rank(Total ([Average Visit Duration]))
+    qExpressions: []
+    qGrouping: N
+    qLabel: Rank Average Visit Duration
+    qLabelExpression: ='Rank Average Visit Duration'
+    qNumFormat:
+      qnDec: 10
+      qType: U
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Rank Average Visit Duration
+QOpsVersion: 3.0.2
+...

@@ -1,0 +1,28 @@
+Id: a5ff8ce7-ff1b-4500-b263-b1a49abc3317
+Name: 
+Properties:
+  qInfo:
+    qId: a5ff8ce7-ff1b-4500-b263-b1a49abc3317
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: "{<Channel={'$(=Aggr(If(Rank([All Interactions RQ]) = 5,Channel),Channel))'}>}Text(Num([All Interactions RQ],'#,##0'))"
+    qExpressions: []
+    qGrouping: N
+    qLabel: MDB5
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - M&D
+    title: MDB5
+QOpsVersion: 3.0.2
+...

@@ -1,0 +1,16 @@
+Children: []
+Column: 0
+Height: 9
+Id: QSJXVXh
+Properties:
+  qExtendsId: 8ca58e33-0481-4b1f-8e63-487b8c0a32d9
+  qInfo:
+    qId: QSJXVXh
+    qType: VizlibComboChart
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 8
+Title: ='$(vLabel_chart_mc_email_trend)' & $(vTitle_header)
+Type: VizlibComboChart
+Width: 18
+...

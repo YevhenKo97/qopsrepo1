@@ -1,0 +1,47 @@
+Children: []
+Id: 29024b7f-fbcc-4861-bbf6-323d22f6516f
+Name: 
+Properties:
+  disableNavMenu: false
+  footnote: ""
+  qInfo:
+    qId: 29024b7f-fbcc-4861-bbf6-323d22f6516f
+    qType: listbox
+  qListObjectDef:
+    disableNavMenu: false
+    footnote: ""
+    qDef:
+      autoSort: true
+      cId: JpmvB
+      qActiveField: 0
+      qFieldDefs:
+      - Segmented
+      qFieldLabels:
+      - Segmented
+      qGrouping: N
+      qNumberPresentations: []
+      qSortCriterias:
+      - qExpression: {}
+        qSortByAscii: 1
+        qSortByLoadOrder: 1
+        qSortByNumeric: 1
+        qSortByState: 1
+    qExpressions: []
+    qFrequencyMode: N
+    qInitialDataFetch: []
+    qOtherTotalSpec: {}
+    qShowAlternatives: true
+    showDetails: false
+    showDetailsExpression: false
+    showTitles: true
+    subtitle: ""
+    title: ""
+  qMetaDef: {}
+  showDetails: false
+  showDetailsExpression: false
+  showTitles: true
+  subtitle: ""
+  title: Segmented/non-Segmented
+  visualization: listbox
+QOpsVersion: 3.0.2
+...

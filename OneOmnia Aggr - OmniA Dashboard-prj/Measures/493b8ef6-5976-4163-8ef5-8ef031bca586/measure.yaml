@@ -1,0 +1,27 @@
+Id: 493b8ef6-5976-4163-8ef5-8ef031bca586
+Name: 
+Properties:
+  qInfo:
+    qId: 493b8ef6-5976-4163-8ef5-8ef031bca586
+    qType: measure
+  qMeasure:
+    coloring: {}
+    qActiveExpression: 0
+    qDef: |-
+      Sum({<[_DataSource_F_Web]={1}>} Visit_PageView_Qty)
+      /Sum({<[_DataSource_F_Web]={1}>} Visit_Qty)
+    qExpressions: []
+    qGrouping: N
+    qLabel: Average Pages per Visit
+    qNumFormat:
+      qnDec: 10
+      qType: U
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - Current
+    - Web
+    title: Average Pages per Visit
+QOpsVersion: 3.0.2
+...

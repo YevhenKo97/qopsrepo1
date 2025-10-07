@@ -1,0 +1,39 @@
+Children: []
+Id: 02cd7b30-bad1-49d2-a681-55132ecb7fdb
+Name: 
+Properties:
+  footnote: ""
+  qInfo:
+    qId: 02cd7b30-bad1-49d2-a681-55132ecb7fdb
+    qType: listbox
+  qListObjectDef:
+    qDef:
+      autoSort: true
+      cId: NEQMW
+      qActiveField: 0
+      qFieldDefs: []
+      qFieldLabels: []
+      qGrouping: N
+      qNumberPresentations: []
+      qSortCriterias:
+      - qExpression: {}
+        qSortByAscii: 1
+        qSortByLoadOrder: 1
+        qSortByNumeric: 1
+        qSortByState: 1
+    qExpressions: []
+    qFrequencyMode: N
+    qInitialDataFetch: []
+    qLibraryId: b5f59a8d-b82b-43c2-b1fb-27eecfb86489
+    qOtherTotalSpec: {}
+    qShowAlternatives: true
+  qMetaDef: {}
+  showDetails: false
+  showTitles: true
+  subtitle: ""
+  title:
+    qStringExpression:
+      qExpr: ='Subregion 1'
+  visualization: listbox
+QOpsVersion: 3.0.2
+...

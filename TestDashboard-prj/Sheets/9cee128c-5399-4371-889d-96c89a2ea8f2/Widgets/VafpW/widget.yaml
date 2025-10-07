@@ -1,0 +1,16 @@
+Children: []
+Column: 12
+Height: 8
+Id: VafpW
+Properties:
+  qExtendsId: ac3a4678-cef1-4642-82ee-3ee680587c9c
+  qInfo:
+    qId: VafpW
+    qType: VizlibLineChart
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 6
+Title: ='Pages views'& $(vTitle_header)
+Type: VizlibLineChart
+Width: 12
+...

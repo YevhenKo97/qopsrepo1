@@ -1,0 +1,29 @@
+Id: bdb0ed53-2153-405e-a366-681150d30278
+Name: 
+Properties:
+  qInfo:
+    qId: bdb0ed53-2153-405e-a366-681150d30278
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '{<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis),$(vFunction),$(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis)>}($(vKPI_Webinar_NoWebinars))'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Webinars
+    qLabelExpression: "'$(vLabel_webinars)'"
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - Webinar
+    title: Webinars
+QOpsVersion: 3.0.2
+...

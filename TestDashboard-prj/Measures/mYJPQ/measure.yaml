@@ -1,0 +1,28 @@
+Id: mYJPQ
+Name: 
+Properties:
+  qInfo:
+    qId: mYJPQ
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '[All Interactions] / ($(vKPI_All_Interactions_Total))'
+    qExpressions: []
+    qGrouping: N
+    qLabel: All Interactions %
+    qLabelExpression: "'All Interactions %'"
+    qNumFormat:
+      qDec: .
+      qFmt: 0.0%
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: All Interactions %
+QOpsVersion: 3.0.2
+...

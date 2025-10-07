@@ -1,0 +1,31 @@
+Children:
+- 137543a0-3267-4c7b-8e61-0f755350fa3c
+- 7ab2a38b-6087-464c-8814-7cc0ec9055dc
+- 0152c80a-93ce-464c-ae8a-9d127ef764b3
+- 83c6cd5c-df43-4df7-93fd-fc1a114eb6ad
+- 265a515f-7101-48d0-9b1b-3b1cb09c8eb8
+- f2bd72a9-c66f-4ebc-bd29-920b9081d742
+Id: 1dd136b8-d5a3-44fd-8e5d-223ff4e04630
+Name: 
+Properties:
+  disableNavMenu: false
+  footnote: ""
+  masterVersion: 0.96
+  qChildListDef:
+    qData:
+      info: /qInfo
+  qInfo:
+    qId: 1dd136b8-d5a3-44fd-8e5d-223ff4e04630
+    qType: masterobject
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Filter_Channel
+  showDetails: false
+  showDetailsExpression: false
+  showTitles: true
+  subtitle: ""
+  title: Channel
+  visualization: filterpane
+QOpsVersion: 3.0.2
+...

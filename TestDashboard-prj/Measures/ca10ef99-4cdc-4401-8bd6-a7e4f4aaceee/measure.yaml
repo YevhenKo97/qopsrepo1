@@ -1,0 +1,29 @@
+Id: ca10ef99-4cdc-4401-8bd6-a7e4f4aaceee
+Name: 
+Properties:
+  qInfo:
+    qId: ca10ef99-4cdc-4401-8bd6-a7e4f4aaceee
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '{<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis_Previous),$(vFunction),$(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis),$(=$(vCalendarExclusionSetAnalysis))>}($(vKPI_MC_Email_Delivered))'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Emails Delivered Previous (MC)
+    qLabelExpression: ='Emails Delivered Previous'
+    qNumFormat:
+      qDec: ','
+      qFmt: 0,0%
+      qnDec: 2
+      qThou: .
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - Marketing Cloud
+    title: Emails Delivered Previous (MC)
+QOpsVersion: 3.0.2
+...

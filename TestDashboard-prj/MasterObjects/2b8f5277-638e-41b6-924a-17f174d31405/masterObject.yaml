@@ -1,0 +1,269 @@
+Children: []
+Id: 2b8f5277-638e-41b6-924a-17f174d31405
+Name: 
+Properties:
+  appid: _self
+  bins:
+    auto: false
+    binCount: 8
+    binMode: maxCount
+    binSize: 10
+    countDistinct: false
+    offset: 0
+  color:
+    bar:
+      paletteColor:
+        color: '#4477aa'
+        index: 6
+  components: 
+  dataPoint:
+    showLabels: true
+  dimensionAxis:
+    dock: near
+    label: auto
+    show: all
+  disableNavMenu: false
+  footnote: ""
+  gridlines:
+    auto: true
+    spacing: 2
+  masterVersion: 0.96
+  measureAxis:
+    autoMinMax: true
+    dock: near
+    label: ""
+    max: 10
+    min: 0
+    minMax: minMax
+    show: none
+    spacing: 1
+  qHyperCubeDef:
+    customErrorMessage:
+      calcCond: Please select one webinar or event
+    qAlwaysFullyExpanded: true
+    qCalcCond:
+      qv: if(GetSelectedCount([Webinar Name])=1 or GetSelectedCount(eventTitle)=1 or GetSelectedCount([Webinar Event Title])=1 or GetSelectedCount(Webinar_Platform_Meeting_Id)=1 or GetSelectedCount([Webinar Event ID])=1,1,0)
+    qCalcCondition:
+      qCond:
+        qv: if(GetSelectedCount([Webinar Name])=1 or GetSelectedCount(eventTitle)=1 or GetSelectedCount([Webinar Event Title])=1 or GetSelectedCount(Webinar_Platform_Meeting_Id)=1 or GetSelectedCount([Webinar Event ID])=1,1,0)
+      qMsg:
+        qv: Please select one webinar or event
+    qColumnOrder: []
+    qDimensions:
+    - qAttributeDimensions: []
+      qAttributeExpressions: []
+      qCalcCond: {}
+      qCalcCondition:
+        qCond: {}
+        qMsg: {}
+      qDef:
+        autoSort: true
+        cId: FdqahV
+        othersLabel: Others
+        qActiveField: 0
+        qFieldDefs:
+        - |
+          = if(num([Stream time])>0,(minute([Stream time])+(60*hour([Stream time]))),null()) 
+        qFieldLabels:
+        - ""
+        qGrouping: N
+        qLabelExpression: ='Participation time (minutes)'
+        qNumberPresentations: []
+        qSortCriterias:
+        - qExpression: {}
+          qSortByAscii: 1
+          qSortByLoadOrder: 1
+          qSortByNumeric: 1
+      qNullSuppression: true
+      qOtherLabel:
+        qv: Others
+      qOtherTotalSpec:
+        qApplyEvenWhenPossiblyWrongResult: true
+        qForceBadValueKeeping: true
+        qOtherCounted:
+          qv: "10"
+        qOtherLimit:
+          qv: "0"
+        qOtherLimitMode: OTHER_GE_LIMIT
+        qOtherMode: OTHER_OFF
+        qOtherSortMode: OTHER_SORT_DESCENDING
+        qReferencedExpression: {}
+        qSuppressOther: true
+        qTotalMode: TOTAL_OFF
+      qTotalLabel: {}
+    qDynamicScript: []
+    qExpansionState: []
+    qInitialDataFetch: []
+    qInterColumnSortOrder:
+    - 0
+    qLayoutExclude:
+      qHyperCubeDef:
+        qCalcCond: {}
+        qCalcCondition:
+          qCond: {}
+          qMsg: {}
+        qColumnOrder: []
+        qDimensions: []
+        qDynamicScript: []
+        qExpansionState: []
+        qInitialDataFetch: []
+        qInterColumnSortOrder: []
+        qMaxStackedCells: 5000
+        qMeasures: []
+        qMode: S
+        qNoOfLeftDims: -1
+        qPseudoDimPos: -1
+        qReductionMode: N
+        qTitle: {}
+    qMaxStackedCells: 5000
+    qMeasures: []
+    qMode: S
+    qNoOfLeftDims: -1
+    qPseudoDimPos: -1
+    qReductionMode: N
+    qSuppressMissing: true
+    qSuppressZero: true
+    qTitle: {}
+  qInfo:
+    qId: 2b8f5277-638e-41b6-924a-17f174d31405
+    qType: masterobject
+  qMetaDef:
+    description: ""
+    tags:
+    - Webinars
+    title: Histogram - Webinar Participation
+  qUndoExclude:
+    bins:
+      binCount: 8
+      binSize: 0.13
+      offset: 0.52
+    box:
+      qHyperCubeDef:
+        customErrorMessage:
+          calcCond: Please select one webinar or event
+        qAlwaysFullyExpanded: true
+        qCalcCond:
+          qv: if(GetSelectedCount([Webinar Name])=1 or GetSelectedCount(eventTitle)=1 or GetSelectedCount([Webinar Event Title])=1 or GetSelectedCount(Webinar_Platform_Meeting_Id)=1 or GetSelectedCount([Webinar Event ID])=1,1,0)
+        qCalcCondition:
+          qCond:
+            qv: if(GetSelectedCount([Webinar Name])=1 or GetSelectedCount(eventTitle)=1 or GetSelectedCount([Webinar Event Title])=1 or GetSelectedCount(Webinar_Platform_Meeting_Id)=1 or GetSelectedCount([Webinar Event ID])=1,1,0)
+          qMsg:
+            qv: Please select one webinar or event
+        qColumnOrder: []
+        qDimensions:
+        - qAttributeDimensions: []
+          qAttributeExpressions: []
+          qCalcCond: {}
+          qCalcCondition:
+            qCond: {}
+            qMsg: {}
+          qDef:
+            qActiveField: 0
+            qFieldDefs:
+            - |-
+              =Class(aggr([= if(num([Stream time]])>0,(minute([Stream time]])+(60*hour([Stream time]]))),null()) 
+              ],[= if(num([Stream time]])>0,(minute([Stream time]])+(60*hour([Stream time]]))),null()) 
+              ]),0.13,'x',0.52)
+            qFieldLabels:
+            - Participation time (minutes)
+            qGrouping: N
+            qNumberPresentations: []
+            qSortCriterias:
+            - qExpression: {}
+              qSortByNumeric: 1
+          qOtherLabel: {}
+          qOtherTotalSpec:
+            qApplyEvenWhenPossiblyWrongResult: true
+            qForceBadValueKeeping: true
+            qOtherCounted: {}
+            qOtherLimit: {}
+            qOtherLimitMode: OTHER_GT_LIMIT
+            qOtherMode: OTHER_OFF
+            qOtherSortMode: OTHER_SORT_DESCENDING
+            qReferencedExpression: {}
+            qTotalMode: TOTAL_OFF
+          qTotalLabel: {}
+        qDynamicScript: []
+        qExpansionState: []
+        qInitialDataFetch: []
+        qInterColumnSortOrder:
+        - 0
+        qLayoutExclude:
+          qHyperCubeDef:
+            qCalcCond: {}
+            qCalcCondition:
+              qCond: {}
+              qMsg: {}
+            qColumnOrder: []
+            qDimensions: []
+            qDynamicScript: []
+            qExpansionState: []
+            qInitialDataFetch: []
+            qInterColumnSortOrder: []
+            qMaxStackedCells: 5000
+            qMeasures: []
+            qMode: S
+            qNoOfLeftDims: -1
+            qPseudoDimPos: -1
+            qReductionMode: N
+            qTitle: {}
+        qMaxStackedCells: 5000
+        qMeasures:
+        - qAttributeDimensions: []
+          qAttributeExpressions: []
+          qCalcCond: {}
+          qCalcCondition:
+            qCond: {}
+            qMsg: {}
+          qDef:
+            qAccumulate: 0
+            qActiveExpression: 0
+            qDef: |-
+              Count([= if(num([Stream time]])>0,(minute([Stream time]])+(60*hour([Stream time]]))),null()) 
+              ])
+            qExpressions: []
+            qGrouping: N
+            qLabel: Frequency
+            qTags: []
+          qMiniChartDef:
+            qAttributeExpressions: []
+            qMaxNumberPoints: -1
+            qOtherTotalSpec:
+              qApplyEvenWhenPossiblyWrongResult: true
+              qForceBadValueKeeping: true
+              qOtherCounted: {}
+              qOtherLimit: {}
+              qOtherLimitMode: OTHER_GT_LIMIT
+              qOtherMode: OTHER_OFF
+              qOtherSortMode: OTHER_SORT_DESCENDING
+              qReferencedExpression: {}
+              qTotalMode: TOTAL_OFF
+            qSortBy:
+              qExpression: {}
+          qSortBy:
+            qExpression: {}
+          qTrendLines: []
+        qMode: S
+        qNoOfLeftDims: -1
+        qPseudoDimPos: -1
+        qReductionMode: N
+        qSuppressMissing: true
+        qSuppressZero: true
+        qTitle: {}
+    hashCode: 629998714
+  refLine:
+    refLines: []
+  script: ""
+  showDetails: false
+  showDetailsExpression: false
+  showTitles: false
+  sorting:
+    autoSort: true
+  subtitle: ""
+  title:
+    qStringExpression:
+      qExpr: ='$(vLabel_chart_webinar_participation_histogram)'& $(vTitle_header)
+  version: 0.26.0
+  visualization: histogram
+QOpsVersion: 3.0.2
+...

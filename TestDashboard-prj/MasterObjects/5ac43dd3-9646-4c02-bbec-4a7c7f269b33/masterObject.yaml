@@ -1,0 +1,30 @@
+Children:
+- f69ee33b-13ea-429a-ae13-4d030acab4b5
+- 29024b7f-fbcc-4861-bbf6-323d22f6516f
+- 3ab69a6c-f8d0-48a4-82ee-01570c2cc573
+- dd1e4913-8ba1-4412-a14a-5de2149639e6
+- fc51e039-5c4b-4f4a-908b-751e93595669
+Id: 5ac43dd3-9646-4c02-bbec-4a7c7f269b33
+Name: 
+Properties:
+  disableNavMenu: false
+  footnote: ""
+  masterVersion: 0.96
+  qChildListDef:
+    qData:
+      info: /qInfo
+  qInfo:
+    qId: 5ac43dd3-9646-4c02-bbec-4a7c7f269b33
+    qType: masterobject
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Filter_Segmenation
+  showDetails: false
+  showDetailsExpression: false
+  showTitles: true
+  subtitle: ""
+  title: Segmenation
+  visualization: filterpane
+QOpsVersion: 3.0.2
+...

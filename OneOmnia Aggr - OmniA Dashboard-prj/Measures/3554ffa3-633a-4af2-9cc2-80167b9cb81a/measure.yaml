@@ -1,0 +1,28 @@
+Id: 3554ffa3-633a-4af2-9cc2-80167b9cb81a
+Name: 
+Properties:
+  qInfo:
+    qId: 3554ffa3-633a-4af2-9cc2-80167b9cb81a
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    numFormatFromTemplate: true
+    qActiveExpression: 0
+    qDef: "{<$(vChannel_Remote)>}[All Interactions - Previous]\r\n       \n       \n       \n       \n       \n       \n\n"
+    qExpressions: []
+    qGrouping: N
+    qLabel: Remote Interactions - Previous
+    qLabelExpression: "'Remote Interactions - Previous'"
+    qNumFormat:
+      qDec: .
+      qnDec: 2
+      qThou: ','
+      qType: U
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Remote Interactions - Previous
+QOpsVersion: 3.0.2
+...

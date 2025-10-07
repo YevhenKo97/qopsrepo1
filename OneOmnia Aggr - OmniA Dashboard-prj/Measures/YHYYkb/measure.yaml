@@ -1,0 +1,29 @@
+Id: YHYYkb
+Name: 
+Properties:
+  qInfo:
+    qId: YHYYkb
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    numFormatFromTemplate: true
+    qActiveExpression: 0
+    qDef: '{<[Campaign ID]-={$null}>}[Webinar Registered]'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Campaign Registered
+    qLabelExpression: ='# HCPs registered'
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Campaign Registered
+QOpsVersion: 3.0.2
+...

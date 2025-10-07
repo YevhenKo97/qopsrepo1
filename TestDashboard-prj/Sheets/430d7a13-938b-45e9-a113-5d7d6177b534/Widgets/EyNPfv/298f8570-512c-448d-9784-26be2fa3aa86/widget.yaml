@@ -1,0 +1,16 @@
+Children: []
+Column: 0
+Height: 0
+Id: 298f8570-512c-448d-9784-26be2fa3aa86
+Properties:
+  qExtendsId: f79f56d2-918c-4cb3-90ed-657e4a1f75dc
+  qInfo:
+    qId: 298f8570-512c-448d-9784-26be2fa3aa86
+    qType: childObject
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 0
+Title: Geo Interaction
+Type: childObject
+Width: 0
+...

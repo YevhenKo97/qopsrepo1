@@ -1,0 +1,13 @@
+Children: []
+Id: 16d0e32f-0486-4712-84bb-a3d60eebec55
+Name: 
+Properties:
+  childRefId: pVuWAGxE
+  isDefaultPresetApplied: true
+  qExtendsId: 2755f0c6-93ad-489c-b49f-1422808cf8ac
+  qInfo:
+    qId: 16d0e32f-0486-4712-84bb-a3d60eebec55
+    qType: childObject
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+...

@@ -1,0 +1,31 @@
+Id: d23b54fa-9813-49b7-8b6b-350fd6c964c2
+Name: 
+Properties:
+  qInfo:
+    qId: d23b54fa-9813-49b7-8b6b-350fd6c964c2
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: |-
+      if(match('$(=Aggr(If(Rank([All Interactions RQ]) = 3,Channel),Channel))','MC Email','Corp. Email')>0, 'OR *: '& Text(Num([Emails Open Rate% (MC) RQ],'0.0%')),
+      If('$(=Aggr(If(Rank([All Interactions RQ]) = 3,Channel),Channel))'='RTE','OR *: '& Text(Num([Emails Open Rate% (RTE) RQ],'0.0%')),''))
+    qExpressions: []
+    qGrouping: N
+    qLabel: MDD3
+    qLabelExpression: "'Open Rate %'"
+    qNumFormat:
+      qDec: .
+      qFmt: 0.0%
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - M&D
+    title: MDD3
+QOpsVersion: 3.0.2
+...

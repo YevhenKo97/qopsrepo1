@@ -1,0 +1,123 @@
+Children: []
+Id: 380dab3a-8e7e-4cf5-9fc5-3eda16fab4d0
+Name: 
+Properties:
+  background:
+    isUsed: false
+    position: topLeft
+    size: auto
+    url: {}
+  components: 
+  disableNavMenu: false
+  footnote: ""
+  images: []
+  markdown: |2-
+
+    =[](nHpRMb)
+  masterVersion: 0.96
+  qHyperCubeDef:
+    qCalcCond: {}
+    qCalcCondition:
+      qCond: {}
+      qMsg: {}
+    qColumnOrder: []
+    qDimensions: []
+    qDynamicScript: []
+    qExpansionState: []
+    qInitialDataFetch:
+    - qHeight: 1
+      qLeft: 0
+      qTop: 0
+      qWidth: 1
+    qInterColumnSortOrder:
+    - 0
+    qLayoutExclude:
+      qHyperCubeDef:
+        qCalcCond: {}
+        qCalcCondition:
+          qCond: {}
+          qMsg: {}
+        qColumnOrder: []
+        qDimensions: []
+        qDynamicScript: []
+        qExpansionState: []
+        qInitialDataFetch: []
+        qInterColumnSortOrder: []
+        qMaxStackedCells: 5000
+        qMeasures: []
+        qMode: S
+        qNoOfLeftDims: -1
+        qPseudoDimPos: -1
+        qReductionMode: N
+        qTitle: {}
+    qMaxStackedCells: 5000
+    qMeasures:
+    - qAttributeDimensions: []
+      qAttributeExpressions: []
+      qCalcCond: {}
+      qCalcCondition:
+        qCond: {}
+        qMsg: {}
+      qDef:
+        autoSort: true
+        cId: nHpRMb
+        numFormatFromTemplate: true
+        qAccumulate: 0
+        qActiveExpression: 0
+        qDef: |-
+          'All Interactions: $(=[All Interactions KPI]) ($(=coalesce(NUM(([All Interactions] / [All Interactions - Previous])-1, '+0.0%;-0.0%;_'),' ')));'
+          &
+          ' F2F Interactions: $(=[F2F Interactions KPI]) ($(=coalesce(NUM(([F2F Interactions] / [F2F Interactions - Previous])-1, '+0.0%;-0.0%;_'),' ')));'
+          &
+          ' Remote Interactions: $(=[Remote Interactions KPI]) ($(=coalesce(NUM(([Remote Interactions] / [Remote Interactions - Previous])-1, '+0.0%;-0.0%;_'),' ')));'
+        qExpressions: []
+        qGrouping: N
+        qNumFormat:
+          qnDec: 10
+          qType: U
+          qUseThou: 0
+        qTags: []
+      qMiniChartDef:
+        qAttributeExpressions: []
+        qMaxNumberPoints: -1
+        qOtherTotalSpec:
+          qApplyEvenWhenPossiblyWrongResult: true
+          qForceBadValueKeeping: true
+          qOtherCounted: {}
+          qOtherLimit: {}
+          qOtherLimitMode: OTHER_GT_LIMIT
+          qOtherMode: OTHER_OFF
+          qOtherSortMode: OTHER_SORT_DESCENDING
+          qReferencedExpression: {}
+          qTotalMode: TOTAL_OFF
+        qSortBy:
+          qExpression: {}
+      qSortBy:
+        qExpression: {}
+        qSortByLoadOrder: 1
+        qSortByNumeric: -1
+      qTrendLines: []
+    qMode: S
+    qNoOfLeftDims: -1
+    qPseudoDimPos: -1
+    qReductionMode: N
+    qSuppressMeasureTotals: true
+    qTitle: {}
+  qInfo:
+    qId: 380dab3a-8e7e-4cf5-9fc5-3eda16fab4d0
+    qType: masterobject
+  qMetaDef:
+    description: ""
+    tags:
+    - Interactions
+    title: Text - Analytical connection string Interactions
+  responsive: all
+  script: ""
+  showDetails: true
+  showDetailsExpression: false
+  showTitles: false
+  subtitle: ""
+  title: ""
+  visualization: text-image
+QOpsVersion: 3.0.2
+...

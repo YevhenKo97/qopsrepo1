@@ -1,0 +1,12 @@
+Children: []
+Id: 134e69df-77af-4d11-957c-e907c92a0e10
+Name: 
+Properties:
+  childRefId: PtUpAjy
+  qExtendsId: c3baf6bb-4015-4ee1-806b-98883e539b23
+  qInfo:
+    qId: 134e69df-77af-4d11-957c-e907c92a0e10
+    qType: childObject
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+...

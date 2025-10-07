@@ -1,0 +1,33 @@
+Id: knXEz
+Name: 
+Properties:
+  qInfo:
+    qId: knXEz
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    numFormatFromTemplate: false
+    qActiveExpression: 0
+    qDef: |+
+      IF(MATCH('$(vFocus_Dimension_Timeframe)','Month Year','Quarter Year'), 
+      {<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis),$(vFunction), $(vAdditionalConditionsSetAnalysis)>}
+      $(vKPI_RTE_Email_Delivered) + Sum({1<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis),$(vFunction), $(vAdditionalConditionsSetAnalysis)>} 0.00000000000001),  $(vKPI_RTE_Email_Delivered))
+
+    qExpressions: []
+    qGrouping: N
+    qLabel: Emails Delivered (RTE) - Email Trend Barchart
+    qLabelExpression: ='Delivered'
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Emails Delivered (RTE) - Email Trend Barchart
+QOpsVersion: 3.0.2
+...

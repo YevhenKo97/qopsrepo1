@@ -1,0 +1,23 @@
+Id: b1d64cd6-c123-4a92-9c61-63f45aa0ca0d
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.981875954033055"
+      colorMapRef: b1d64cd6-c123-4a92-9c61-63f45aa0ca0d
+    qFieldDefs:
+    - =[Behavioral Segmentation]
+    qFieldLabels:
+    - Behavior Segmentation
+    qGrouping: N
+    title: Behavior Segmentation
+  qInfo:
+    qId: b1d64cd6-c123-4a92-9c61-63f45aa0ca0d
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags:
+    - Account
+    title: Behavior Segmentation
+QOpsVersion: 3.0.2
+...

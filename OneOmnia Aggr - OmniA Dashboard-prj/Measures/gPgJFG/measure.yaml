@@ -1,0 +1,31 @@
+Id: gPgJFG
+Name: 
+Properties:
+  qInfo:
+    qId: gPgJFG
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    numFormatFromTemplate: true
+    qActiveExpression: 0
+    qDef: (hcp_eng_R6M/[hcp_eng_R6M - prev])-1
+    qExpressions: []
+    qGrouping: N
+    qLabel: HCP Engagement - %
+    qLabelExpression: |-
+      ='HCP Engagement Score Growth
+      '
+    qNumFormat:
+      qDec: .
+      qFmt: 0%
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: HCP Engagement - %
+QOpsVersion: 3.0.2
+...

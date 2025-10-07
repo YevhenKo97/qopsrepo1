@@ -1,0 +1,34 @@
+Id: 372621db-2218-47aa-b1fe-730d3121a5a9
+Name: 
+Properties:
+  qInfo:
+    qId: 372621db-2218-47aa-b1fe-730d3121a5a9
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: |-
+      IF(MATCH('$(vFocus_Dimension_Timeframe)','Month Year','Quarter Year'), 
+      {<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis),$(vFunction),$(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis)>}
+      $(vKPI_Webinar_Registered) + Sum({1<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis),$(vFunction),$(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis)>} 0.00000000000001)
+      ,//FIXME: No set analysis?
+      $(vKPI_Webinar_Registered))
+    qExpressions: []
+    qGrouping: N
+    qLabel: Webinar Registered - Barchart
+    qLabelExpression: "'Registrations'"
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - Webinar
+    title: Webinar Registered - Barchart
+QOpsVersion: 3.0.2
+...

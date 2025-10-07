@@ -1,0 +1,16 @@
+Children: []
+Column: 24
+Height: 3
+Id: AFkJGJ
+Properties:
+  qExtendsId: e2afb525-9372-40d6-a907-193b550cf2d2
+  qInfo:
+    qId: AFkJGJ
+    qType: VizlibKPI
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 4
+Title: ""
+Type: VizlibKPI
+Width: 12
+...

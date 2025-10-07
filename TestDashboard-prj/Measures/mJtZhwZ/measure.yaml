@@ -1,0 +1,29 @@
+Id: mJtZhwZ
+Name: 
+Properties:
+  qInfo:
+    qId: mJtZhwZ
+    qType: measure
+  qMeasure:
+    coloring: {}
+    numFormatFromTemplate: true
+    qActiveExpression: 0
+    qDef: |-
+      //FIXME: HA-58533
+      //{<[Campaign ID]-={$null, 'None'},$(vSectionAccess_Level_SetAnalysis)>}aggr([Webinar Attended],[Date Num],[Campaign ID])
+      0
+    qExpressions: []
+    qGrouping: N
+    qLabel: Campaign Attended - chart
+    qLabelExpression: ='Attended'
+    qNumFormat:
+      qnDec: 10
+      qType: U
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - campaign
+    title: Campaign Attended - chart
+QOpsVersion: 3.0.2
+...

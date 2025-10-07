@@ -1,0 +1,25 @@
+Id: b9fb043c-fe5b-4014-9160-5baf3f0c029c
+Name: 
+Properties:
+  qInfo:
+    qId: b9fb043c-fe5b-4014-9160-5baf3f0c029c
+    qType: measure
+  qMeasure:
+    coloring: {}
+    numFormatFromTemplate: true
+    qActiveExpression: 0
+    qDef: '{<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis), $(vFunction), $(vAdditionalConditionsSetAnalysis)>} {<[Campaign ID]-={$null},[_DataSource_F_MC_Email]={1},[_EmailDelivered]={1}>}  aggr($(vAllHCP),[Campaign ID],[Email Name])'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Campaign Received- chart
+    qLabelExpression: ='Received'
+    qNumFormat:
+      qnDec: 10
+      qType: U
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Campaign Received- chart
+QOpsVersion: 3.0.2
+...

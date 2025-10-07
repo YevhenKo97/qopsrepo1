@@ -1,0 +1,10 @@
+choiceValues:
+- TestValue3
+description: ""
+name: TestProp321
+objectTypes:
+- ReloadTask
+privileges: 
+QOpsVersion: 3.0.2
+valueType: Text
+...

@@ -1,0 +1,16 @@
+Children: []
+Column: 32
+Height: 3
+Id: pEBDbZ
+Properties:
+  qExtendsId: efd82e4c-3580-4634-9f01-d5c517dbac10
+  qInfo:
+    qId: pEBDbZ
+    qType: filterpane
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 0
+Title: Webinar
+Type: filterpane
+Width: 4
+...

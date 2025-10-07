@@ -1,0 +1,16 @@
+Children: []
+Column: 24
+Height: 3
+Id: TVpAvC
+Properties:
+  qExtendsId: 29851bfa-ce6e-4824-b231-2d828a75a946
+  qInfo:
+    qId: TVpAvC
+    qType: VizlibKPI
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 18
+Title: ""
+Type: VizlibKPI
+Width: 6
+...

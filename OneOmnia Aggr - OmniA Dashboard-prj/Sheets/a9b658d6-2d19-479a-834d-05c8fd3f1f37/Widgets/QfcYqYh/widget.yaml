@@ -1,0 +1,66 @@
+Children:
+- 1d75c98f-ac2a-4c3b-8714-836f71a8be18
+- 45f46c97-baca-41ba-b2c5-a1bfca681b1a
+- b4537568-89d3-4952-9c72-8179fcfb495d
+Column: 0
+Height: 2
+Id: QfcYqYh
+Properties:
+  activeTab: ""
+  borders: noBorder
+  children:
+  - cId: TWpjGJs
+    condition:
+      qStringExpression:
+        qExpr: =If('$(vFocus_Dimension_Interactions_HeatMap)'= 'AVG Interactions per HCP' ,1,0)
+    isMaster: false
+    label:
+      qStringExpression:
+        qExpr: "'# AVG interactions per HCP'"
+    refId: MWXXjg
+  - cId: SPNV
+    condition:
+      qStringExpression:
+        qExpr: If('$(vFocus_Dimension_Interactions_HeatMap)'='# Interactions',1,0)
+    isMaster: false
+    label: '# Interactions per Remote Channel Heatmap'
+    refId: HTGPu
+  - cId: NYmyY
+    condition:
+      qStringExpression:
+        qExpr: If('$(vFocus_Dimension_Interactions_HeatMap)'='# Contacted HCPs',1,0)
+    isMaster: false
+    label: '# Contacted HCPs'
+    refId: GxFmWNF
+  defaultTab: ""
+  disableNavMenu: false
+  footnote: ""
+  hasExternalChildren: false
+  qChildListDef:
+    qData:
+      containerChildId: /containerChildId
+      qExtendsId: /qExtendsId
+      showCondition: /showCondition
+      title: /title
+      visualization: /visualization
+  qInfo:
+    qId: QfcYqYh
+    qType: container
+  qMetaDef: {}
+  showDetails: false
+  showDetailsExpression: false
+  showIcons: false
+  showTabs: false
+  showTitles: false
+  subtitle: ""
+  supportRefresh: false
+  title: ""
+  useDropdown: true
+  useScrollButton: true
+  visualization: container
+QOpsVersion: 3.0.2
+Row: 10
+Title: ""
+Type: container
+Width: 24
+...

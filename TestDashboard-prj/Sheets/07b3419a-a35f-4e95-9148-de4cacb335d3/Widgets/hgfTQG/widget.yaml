@@ -1,0 +1,16 @@
+Children: []
+Column: 21
+Height: 3
+Id: hgfTQG
+Properties:
+  qExtendsId: 07c06999-dab2-414b-8c17-c2dde46d0612
+  qInfo:
+    qId: hgfTQG
+    qType: VizlibKPI
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 4
+Title: ""
+Type: VizlibKPI
+Width: 7
+...

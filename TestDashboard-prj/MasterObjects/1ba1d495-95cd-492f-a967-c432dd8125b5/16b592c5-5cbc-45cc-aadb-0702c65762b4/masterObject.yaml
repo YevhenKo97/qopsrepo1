@@ -1,0 +1,12 @@
+Children: []
+Id: 16b592c5-5cbc-45cc-aadb-0702c65762b4
+Name: 
+Properties:
+  childRefId: cLfTmdj
+  qExtendsId: f94de6dc-3df5-4923-951a-c7610900ea26
+  qInfo:
+    qId: 16b592c5-5cbc-45cc-aadb-0702c65762b4
+    qType: childObject
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+...

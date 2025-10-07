@@ -1,0 +1,29 @@
+Id: FYmr
+Name: 
+Properties:
+  qInfo:
+    qId: FYmr
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    numFormatFromTemplate: true
+    qActiveExpression: 0
+    qDef: '[Unique Visitors]/[# Web Visits]'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Unique Visitors per Visit
+    qLabelExpression: "'Unique Visitors per Visit'"
+    qNumFormat:
+      qDec: .
+      qFmt: 0%
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Unique Visitors per Visit
+QOpsVersion: 3.0.2
+...

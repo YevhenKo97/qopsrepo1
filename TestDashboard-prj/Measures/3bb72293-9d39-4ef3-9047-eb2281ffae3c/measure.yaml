@@ -1,0 +1,28 @@
+Id: 3bb72293-9d39-4ef3-9047-eb2281ffae3c
+Name: 
+Properties:
+  qInfo:
+    qId: 3bb72293-9d39-4ef3-9047-eb2281ffae3c
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '[All Interactions - Previous] /$(vKPI_All_Interactions_Total)'
+    qExpressions: []
+    qGrouping: N
+    qLabel: All Interactions % - Previous
+    qLabelExpression: "'All Interactions % - Previous'"
+    qNumFormat:
+      qDec: .
+      qFmt: 0.0%
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: All Interactions % - Previous
+QOpsVersion: 3.0.2
+...

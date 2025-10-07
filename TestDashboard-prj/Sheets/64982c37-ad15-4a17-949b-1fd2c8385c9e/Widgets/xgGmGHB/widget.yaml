@@ -1,0 +1,167 @@
+Children: []
+Column: 4
+Height: 2
+Id: xgGmGHB
+Properties:
+  appid: _self
+  components:
+  - backgroundColor:
+      color:
+        color: '#ffffff'
+        index: 14
+      colorExpression:
+        qStringExpression:
+          qExpr: MDColor3
+      useColorExpression: true
+    bgColor:
+      color:
+        color: '#ffffff'
+        index: 14
+      colorExpression:
+        qStringExpression:
+          qExpr: MDColor3
+      useColorExpression: true
+    key: general
+  disableNavMenu: false
+  fontSize: L
+  footnote: ""
+  layoutBehavior: responsive
+  openUrlInNewTab: true
+  qHyperCubeDef:
+    qCalcCond: {}
+    qCalcCondition:
+      qCond: {}
+      qMsg: {}
+    qColumnOrder: []
+    qDimensions: []
+    qDynamicScript: []
+    qExpansionState: []
+    qInitialDataFetch:
+    - qHeight: 10
+      qLeft: 0
+      qTop: 0
+      qWidth: 500
+    qInterColumnSortOrder:
+    - 0
+    qLayoutExclude:
+      qHyperCubeDef:
+        qCalcCond: {}
+        qCalcCondition:
+          qCond: {}
+          qMsg: {}
+        qColumnOrder: []
+        qDimensions: []
+        qDynamicScript: []
+        qExpansionState: []
+        qInitialDataFetch: []
+        qInterColumnSortOrder: []
+        qMaxStackedCells: 5000
+        qMeasures: []
+        qMode: S
+        qNoOfLeftDims: -1
+        qPseudoDimPos: -1
+        qReductionMode: N
+        qTitle: {}
+    qMaxStackedCells: 5000
+    qMeasures:
+    - qAttributeDimensions: []
+      qAttributeExpressions: []
+      qCalcCond: {}
+      qCalcCondition:
+        qCond: {}
+        qMsg: {}
+      qDef:
+        autoSort: true
+        cId: ZjyPFj
+        conditionalColoring:
+          paletteSingleColor:
+            color: '#ffffff'
+            index: 14
+          segments:
+            limits: []
+            paletteColors:
+            - color: '#ffffff'
+              index: -1
+          singleColor: 3
+          useBaseColors: false
+          useConditionalColoring: true
+        measureAxis:
+          max: 0.75
+          min: 0.25
+        numFormatFromTemplate: true
+        qAccumulate: 0
+        qActiveExpression: 0
+        qDef: |
+          If(Aggr(
+              If(
+                  Rank(
+                      [All Interactions RQ]
+          		) = 1, 
+               Channel), 
+          Channel)='Corp. Email', ' ','')
+        qExpressions: []
+        qGrouping: N
+        qLabelExpression: =Aggr(     If(         Rank(             Count({$<_Fact_AllChannels_Event={1},$(=$(vTestUser)),$(vTimeline_AllSources),$(vFocus_Function_SetAnalysis),$(=$3),$(=$4)>} distinct Event_AllChannels_Cnt) 		) = 1,       Channel),  Channel)
+        qNumFormat:
+          qnDec: 10
+          qType: U
+          qUseThou: 0
+        qTags: []
+      qMiniChartDef:
+        qAttributeExpressions: []
+        qMaxNumberPoints: -1
+        qOtherTotalSpec:
+          qApplyEvenWhenPossiblyWrongResult: true
+          qForceBadValueKeeping: true
+          qOtherCounted: {}
+          qOtherLimit: {}
+          qOtherLimitMode: OTHER_GT_LIMIT
+          qOtherMode: OTHER_OFF
+          qOtherSortMode: OTHER_SORT_DESCENDING
+          qReferencedExpression: {}
+          qTotalMode: TOTAL_OFF
+        qSortBy:
+          qExpression: {}
+      qSortBy:
+        qExpression: {}
+        qSortByLoadOrder: 1
+        qSortByNumeric: -1
+      qTrendLines: []
+    qMode: S
+    qNoOfLeftDims: -1
+    qPseudoDimPos: -1
+    qReductionMode: N
+    qSuppressMissing: true
+    qTitle: {}
+  qInfo:
+    qId: xgGmGHB
+    qType: kpi
+  qMetaDef: {}
+  script: ""
+  sheetLink: ""
+  showDetails: false
+  showDetailsExpression: false
+  showMeasureTitle: false
+  showSecondMeasureTitle: true
+  showTitles: true
+  subtitle: ""
+  textAlign: center
+  title:
+    qStringExpression:
+      qExpr: |
+        ='T3 Color'
+  tooltip:
+    chart:
+      style:
+        size: medium
+    hideBasic: false
+  useLink: false
+  version: 0.9.0
+  visualization: kpi
+QOpsVersion: 3.0.2
+Row: 18
+Title: |
+  ='T3 Color'
+Type: kpi
+Width: 2
+...

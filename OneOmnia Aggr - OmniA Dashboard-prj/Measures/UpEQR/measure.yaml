@@ -1,0 +1,25 @@
+Id: UpEQR
+Name: 
+Properties:
+  qInfo:
+    qId: UpEQR
+    qType: measure
+  qMeasure:
+    coloring: {}
+    qActiveExpression: 0
+    qDef: |
+      Rank(Total (Max({<[_DataSource_F_Web]={1}>}Alt(Last_Date_Published,0))-Today()))
+    qExpressions: []
+    qGrouping: N
+    qLabel: Rank Publish Date
+    qLabelExpression: ='Rank Publish Date'
+    qNumFormat:
+      qnDec: 10
+      qType: U
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Rank Publish Date
+QOpsVersion: 3.0.2
+...

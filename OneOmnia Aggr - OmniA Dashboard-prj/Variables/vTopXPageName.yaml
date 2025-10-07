@@ -1,0 +1,16 @@
+Definition: CHR(34) & Concat(Distinct If(aggr(Rank([Page Views]),[Web Page Name]) < $(=$(vFocus_Dimension_Web_Limit)), [Web Page Name]),'","') & CHR(34)
+Description: 
+IncludeInBookmark: false
+IsScript: false
+Name: vTopXPageName
+NumberPresentation:
+  qDec: 
+  qFmt: 
+  qnDec: 10
+  qThou: 
+  qType: U
+  qUseThou: 0
+QOpsVersion: 3.0.2
+Tags: []
+Type: variable
+...

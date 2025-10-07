@@ -1,0 +1,24 @@
+Id: QJN
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.795492325885331"
+      colorMapRef: QJN
+      hasValueColors: false
+    qFieldDefs:
+    - ='$(vFocus_Dimension_MC_Select4)'
+    qFieldLabels:
+    - $(vFocus_Dimension_MC_Select4)
+    qGrouping: N
+    qLabelExpression: "'$(vFocus_Dimension_MC_Select4)'"
+    title: $(vFocus_Dimension_MC_Select4)
+  qInfo:
+    qId: QJN
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags: []
+    title: $(vFocus_Dimension_MC_Select4)
+QOpsVersion: 3.0.2
+...

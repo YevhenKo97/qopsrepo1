@@ -1,0 +1,36 @@
+Id: 51b976b6-aa51-4681-a8f6-e6687e663e31
+Name: 
+Properties:
+  qInfo:
+    qId: 51b976b6-aa51-4681-a8f6-e6687e663e31
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: |
+      Text(Num(
+      {<Channel-={
+      '$(=Aggr(If(Rank([All Interactions RQ]) = 1,Channel),Channel))',
+      '$(=Aggr(If(Rank([All Interactions RQ]) = 2,Channel),Channel))',
+      '$(=Aggr(If(Rank([All Interactions RQ]) = 3,Channel),Channel))',
+      '$(=Aggr(If(Rank([All Interactions RQ]) = 4,Channel),Channel))',
+      '$(=Aggr(If(Rank([All Interactions RQ]) = 5,Channel),Channel))'}>}(([All Interactions RQ]-[All Interactions LY RQ])/[All Interactions LY RQ]),'0.0%;-0.0%'))
+    qExpressions: []
+    qGrouping: N
+    qLabel: MDF6
+    qLabelExpression: "'CY vs LY %"
+    qNumFormat:
+      qDec: .
+      qFmt: 0.0%
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - M&D
+    title: MDF6
+QOpsVersion: 3.0.2
+...

@@ -1,0 +1,33 @@
+Id: JNwDrS
+Name: 
+Properties:
+  qInfo:
+    qId: JNwDrS
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    numFormatFromTemplate: true
+    qActiveExpression: 0
+    qDef: |-
+      IF(MATCH('$(vFocus_Dimension_Timeframe)','Month Year','Quarter Year')
+      ,{<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis),$(vFunction),$(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis)>}$(vKPI_MC_Email_ClickThroughRate%) + Sum({1<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis),$(vFunction),$(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis)>} 0.00000000000001)
+      ,//FIXME: No set analysis?
+      $(vKPI_MC_Email_ClickThroughRate%))
+    qExpressions: []
+    qGrouping: N
+    qLabel: Emails CTR% (MC) - Emails Trend Barchart
+    qLabelExpression: ='Click-Through Rate%'
+    qNumFormat:
+      qDec: .
+      qFmt: 0.0%
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Emails CTR% (MC) - Emails Trend Barchart
+QOpsVersion: 3.0.2
+...

@@ -1,0 +1,12 @@
+Children: []
+Id: ca774c37-4b90-466d-baf4-e1856bad44f0
+Name: 
+Properties:
+  childRefId: pKrrhfTk
+  qExtendsId: 8f08185f-b0fe-4fb7-9226-a5addd0ab512
+  qInfo:
+    qId: ca774c37-4b90-466d-baf4-e1856bad44f0
+    qType: childObject
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+...

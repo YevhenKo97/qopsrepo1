@@ -1,0 +1,12 @@
+Children: []
+Id: c80b816e-b0e1-4011-bc50-d47347ebe385
+Name: 
+Properties:
+  childRefId: uJjrmvF
+  qExtendsId: e4827eb5-99b2-4242-90d5-859ea5aef54d
+  qInfo:
+    qId: c80b816e-b0e1-4011-bc50-d47347ebe385
+    qType: childObject
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+...

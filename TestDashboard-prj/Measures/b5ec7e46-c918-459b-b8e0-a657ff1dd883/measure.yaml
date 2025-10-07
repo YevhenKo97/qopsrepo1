@@ -1,0 +1,23 @@
+Id: b5ec7e46-c918-459b-b8e0-a657ff1dd883
+Name: 
+Properties:
+  qInfo:
+    qId: b5ec7e46-c918-459b-b8e0-a657ff1dd883
+    qType: measure
+  qMeasure:
+    coloring: {}
+    qActiveExpression: 0
+    qDef: If($(vPeriod_CalculatePreviousPeriod) <>1,Null(), $(vTimeline_Label_AllSources_Previous))
+    qExpressions: []
+    qGrouping: N
+    qLabel: PreviousComparison
+    qNumFormat:
+      qnDec: 10
+      qType: U
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: PreviousComparison
+QOpsVersion: 3.0.2
+...

@@ -1,0 +1,31 @@
+Id: 0b31358f-eec0-4f58-8ef6-9241dda2c7a8
+Name: 
+Properties:
+  qInfo:
+    qId: 0b31358f-eec0-4f58-8ef6-9241dda2c7a8
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    numFormatFromTemplate: true
+    qActiveExpression: 0
+    qDef: |-
+      If([F2F Interactions - Previous] > 1000000, Num([F2F Interactions - Previous] / 1000000, '#,##0.00M'), 
+          If([F2F Interactions - Previous] > 1000, Num([F2F Interactions - Previous] / 1000, '#,##0.00k'),    
+             Num([F2F Interactions - Previous], '#,##0')))
+    qExpressions: []
+    qGrouping: N
+    qLabel: F2F Interactions KPI - Previous
+    qLabelExpression: "'F2F Interactions Previous'"
+    qNumFormat:
+      qDec: .
+      qnDec: 2
+      qThou: ','
+      qType: U
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: F2F Interactions KPI - Previous
+QOpsVersion: 3.0.2
+...

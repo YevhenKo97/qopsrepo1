@@ -1,0 +1,23 @@
+Id: sXuqe
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.9685060194285557"
+      hasValueColors: false
+    qFieldDefs:
+    - Quarter
+    qFieldLabels:
+    - ""
+    qGrouping: N
+    qLabelExpression: ='Quarter'
+    title: Quarter
+  qInfo:
+    qId: sXuqe
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Quarter
+QOpsVersion: 3.0.2
+...

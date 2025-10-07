@@ -1,0 +1,32 @@
+Id: 7b472335-4710-42c8-814d-04a1f409f313
+Name: 
+Properties:
+  qInfo:
+    qId: 7b472335-4710-42c8-814d-04a1f409f313
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: |-
+      {<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis_CE_Latest_Previous_R6M),$(vFunction),$(=$(vCalendarExclusionSetAnalysis)),[_Target_Customer_MyTarget_Territory]={1},$(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis)>}
+      sum({<[_DataSource_Interaction]={1}, [_Interactions_Relevant]={1}>}Interaction_CE_Qty)
+      / $(=All_Targeted_HCPs)
+    qExpressions: []
+    qGrouping: N
+    qLabel: hcp_eng_R6M - prev
+    qLabelExpression: ='HCP Engagement R6M - prev.'
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0.0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - Engagement
+    title: hcp_eng_R6M - prev
+QOpsVersion: 3.0.2
+...

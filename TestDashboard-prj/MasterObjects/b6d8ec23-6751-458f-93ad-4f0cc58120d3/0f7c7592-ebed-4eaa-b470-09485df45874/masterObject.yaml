@@ -1,0 +1,12 @@
+Children: []
+Id: 0f7c7592-ebed-4eaa-b470-09485df45874
+Name: 
+Properties:
+  childRefId: wqTWyQn
+  qExtendsId: 51d263f4-7320-4199-87b7-f40defea65a7
+  qInfo:
+    qId: 0f7c7592-ebed-4eaa-b470-09485df45874
+    qType: childObject
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+...

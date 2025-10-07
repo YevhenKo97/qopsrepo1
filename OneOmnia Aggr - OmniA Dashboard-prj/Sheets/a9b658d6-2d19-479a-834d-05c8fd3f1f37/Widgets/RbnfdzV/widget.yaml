@@ -1,0 +1,69 @@
+Children: []
+Column: 12
+Height: 1
+Id: RbnfdzV
+Properties:
+  background:
+    isUsed: false
+    position: topLeft
+    size: auto
+    url: {}
+  disableNavMenu: false
+  footnote: ""
+  images: []
+  markdown: '#[**KPI**]({"index":-1,"color":"#000000"})'
+  qHyperCubeDef:
+    qCalcCond: {}
+    qCalcCondition:
+      qCond: {}
+      qMsg: {}
+    qColumnOrder: []
+    qDimensions: []
+    qDynamicScript: []
+    qExpansionState: []
+    qInitialDataFetch: []
+    qInterColumnSortOrder: []
+    qLayoutExclude:
+      qHyperCubeDef:
+        qCalcCond: {}
+        qCalcCondition:
+          qCond: {}
+          qMsg: {}
+        qColumnOrder: []
+        qDimensions: []
+        qDynamicScript: []
+        qExpansionState: []
+        qInitialDataFetch: []
+        qInterColumnSortOrder: []
+        qMaxStackedCells: 5000
+        qMeasures: []
+        qMode: S
+        qNoOfLeftDims: -1
+        qPseudoDimPos: -1
+        qReductionMode: N
+        qTitle: {}
+    qMaxStackedCells: 5000
+    qMeasures: []
+    qMode: S
+    qNoOfLeftDims: -1
+    qPseudoDimPos: -1
+    qReductionMode: N
+    qTitle: {}
+  qInfo:
+    qId: RbnfdzV
+    qType: text-image
+  qMetaDef: {}
+  responsive: all
+  script: ""
+  showDetails: false
+  showDetailsExpression: false
+  showTitles: false
+  subtitle: ""
+  title: ""
+  visualization: text-image
+QOpsVersion: 3.0.2
+Row: 12
+Title: ""
+Type: text-image
+Width: 2
+...

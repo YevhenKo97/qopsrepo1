@@ -1,0 +1,12 @@
+Children: []
+Id: 68b0ece9-b030-4dc0-94df-211f7806ba50
+Name: 
+Properties:
+  childRefId: ptpMpgdN
+  qExtendsId: a54eac3e-0b4d-4bf5-b485-6cbf8566827d
+  qInfo:
+    qId: 68b0ece9-b030-4dc0-94df-211f7806ba50
+    qType: childObject
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+...

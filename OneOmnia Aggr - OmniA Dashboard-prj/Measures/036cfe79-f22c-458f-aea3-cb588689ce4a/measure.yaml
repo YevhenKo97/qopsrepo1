@@ -1,0 +1,29 @@
+Id: 036cfe79-f22c-458f-aea3-cb588689ce4a
+Name: 
+Properties:
+  qInfo:
+    qId: 036cfe79-f22c-458f-aea3-cb588689ce4a
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: sum({<[_DataSource_F_Web]={1}>} Download_Qty)
+    qExpressions: []
+    qGrouping: N
+    qLabel: Downloads
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - Current
+    - Web
+    title: Downloads
+QOpsVersion: 3.0.2
+...

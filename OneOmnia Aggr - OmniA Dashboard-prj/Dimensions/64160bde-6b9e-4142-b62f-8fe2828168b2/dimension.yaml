@@ -1,0 +1,23 @@
+Id: 64160bde-6b9e-4142-b62f-8fe2828168b2
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.07525509081655168"
+      colorMapRef: kXCamC
+      hasValueColors: false
+    qFieldDefs:
+    - CoreMessage
+    qFieldLabels:
+    - CoreMessage
+    qGrouping: N
+    title: CoreMessage
+  qInfo:
+    qId: 64160bde-6b9e-4142-b62f-8fe2828168b2
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags: []
+    title: CoreMessage
+QOpsVersion: 3.0.2
+...

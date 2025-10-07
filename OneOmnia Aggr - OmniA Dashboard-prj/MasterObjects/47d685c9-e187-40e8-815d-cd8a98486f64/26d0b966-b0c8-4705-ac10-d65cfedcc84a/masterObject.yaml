@@ -1,0 +1,39 @@
+Children: []
+Id: 26d0b966-b0c8-4705-ac10-d65cfedcc84a
+Name: 
+Properties:
+  footnote: ""
+  qInfo:
+    qId: 26d0b966-b0c8-4705-ac10-d65cfedcc84a
+    qType: listbox
+  qListObjectDef:
+    qDef:
+      autoSort: true
+      cId: jNZtJ
+      qActiveField: 0
+      qFieldDefs: []
+      qFieldLabels: []
+      qGrouping: N
+      qNumberPresentations: []
+      qSortCriterias:
+      - qExpression: {}
+        qSortByAscii: 1
+        qSortByLoadOrder: 1
+        qSortByNumeric: 1
+        qSortByState: 1
+    qExpressions: []
+    qFrequencyMode: N
+    qInitialDataFetch: []
+    qLibraryId: EaazGW
+    qOtherTotalSpec: {}
+    qShowAlternatives: true
+  qMetaDef: {}
+  showDetails: false
+  showTitles: true
+  subtitle: ""
+  title:
+    qStringExpression:
+      qExpr: ='Business Unit'
+  visualization: listbox
+QOpsVersion: 3.0.2
+...

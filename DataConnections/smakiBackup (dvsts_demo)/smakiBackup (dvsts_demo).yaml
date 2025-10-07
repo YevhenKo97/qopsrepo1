@@ -1,0 +1,13 @@
+architecture: "0"
+connectionstring: CUSTOM CONNECT TO "provider=QvOdbcConnectorPackage.exe;driver=mysql;host=10.10.10.114;port=2506;db=datalabs;UseTrustStore=false;SSLMode=PREFERRED;allowNonSelectQueries=false;QueryTimeout=30;useBulkReader=true;maxStringLength=4096;logSQLStatements=false;"
+logOn: 1
+name: smakiBackup (dvsts_demo)
+owner:
+  userDirectory: DVSTS
+  userId: test
+Properties: []
+QOpsVersion: 3.0.2
+schemaPath: DataConnection
+type: QvOdbcConnectorPackage.exe
+username: eridian
+...

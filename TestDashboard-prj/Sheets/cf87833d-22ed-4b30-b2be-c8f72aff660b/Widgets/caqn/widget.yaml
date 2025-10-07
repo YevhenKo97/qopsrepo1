@@ -1,0 +1,16 @@
+Children: []
+Column: 0
+Height: 3
+Id: caqn
+Properties:
+  qExtendsId: 25d16191-cbe9-45a9-840c-17b063b7f856
+  qInfo:
+    qId: caqn
+    qType: VizlibKPI
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 4
+Title: ""
+Type: VizlibKPI
+Width: 7
+...

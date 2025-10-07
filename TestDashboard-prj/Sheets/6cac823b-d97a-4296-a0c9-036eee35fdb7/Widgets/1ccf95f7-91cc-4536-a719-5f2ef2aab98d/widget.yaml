@@ -1,0 +1,16 @@
+Children: []
+Column: 18
+Height: 2
+Id: 1ccf95f7-91cc-4536-a719-5f2ef2aab98d
+Properties:
+  qExtendsId: 3b618a4f-46d6-4bdb-8ef5-3de94bc14ce4
+  qInfo:
+    qId: 1ccf95f7-91cc-4536-a719-5f2ef2aab98d
+    qType: qlik-variable-input
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 18
+Title: Focus Dimension2
+Type: qlik-variable-input
+Width: 8
+...

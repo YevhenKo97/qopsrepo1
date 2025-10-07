@@ -1,0 +1,44 @@
+Id: 143ef6da-9c6a-46ae-8231-2928c94160a8
+Name: 
+Properties:
+  qInfo:
+    qId: 143ef6da-9c6a-46ae-8231-2928c94160a8
+    qType: measure
+  qMeasure:
+    coloring:
+      gradient:
+        breakTypes:
+        - false
+        colors:
+        - color: '#e61e50'
+          index: 4
+        - color: '#149b5f'
+          index: 2
+        limits:
+        - 0.9
+        limitType: absolute
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: |-
+      ({<$(vAccount_Type),$(vAccount_Status),$(vFunction), $(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis),$(vTimeline_Interactions_SetAnalysis),$(vChannel_Type),$(vAccount_TargetType_FFE_SetAnalysis),$(vFunction), $(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis)>} $(vKPI_Account_Visited_Relevant))
+      / ({<$(vAccount_Type),$(vAccount_Status),$(vFunction), $(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis)>} $(=$(vKPI_Account_Target_TargetTypeSelection)))
+    qExpressions: []
+    qGrouping: N
+    qLabel: Customer Coverage - based on Timeline and target customer type
+    qLabelExpression: ='Customer Coverage ($(vAccount_TargetType_FFE_Label))'
+    qNumFormat:
+      qDec: ','
+      qFmt: 0,0%
+      qnDec: 2
+      qThou: .
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: Interactions from all sources (Calls, RTE, MC)
+    tags:
+    - Accounts
+    - Commercial
+    - Library
+    title: Customer Coverage - based on Timeline and target customer type
+QOpsVersion: 3.0.2
+...

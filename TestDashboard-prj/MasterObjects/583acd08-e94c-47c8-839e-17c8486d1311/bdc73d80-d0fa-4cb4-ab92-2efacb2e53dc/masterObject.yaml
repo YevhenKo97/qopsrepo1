@@ -1,0 +1,13 @@
+Children: []
+Id: bdc73d80-d0fa-4cb4-ab92-2efacb2e53dc
+Name: 
+Properties:
+  childRefId: prhCdupc
+  isDefaultPresetApplied: true
+  qExtendsId: 73d6ea58-00cc-4c49-9734-e13a54a5a135
+  qInfo:
+    qId: bdc73d80-d0fa-4cb4-ab92-2efacb2e53dc
+    qType: childObject
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+...

@@ -1,0 +1,28 @@
+Id: afd36319-3bbf-4836-9a78-255dd3983f52
+Name: 
+Properties:
+  qInfo:
+    qId: afd36319-3bbf-4836-9a78-255dd3983f52
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '{<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis_Previous),$(vFunction), $(vAdditionalConditionsSetAnalysis),$(=$(vCalendarExclusionSetAnalysis))>}$(vKPI_MC_Email_DeliveryRate%)'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Emails Delivery Rate% Previous (MC)
+    qLabelExpression: ='Delivery Rate% Previous'
+    qNumFormat:
+      qDec: ','
+      qFmt: 0.0%
+      qnDec: 2
+      qThou: .
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Emails Delivery Rate% Previous (MC)
+QOpsVersion: 3.0.2
+...

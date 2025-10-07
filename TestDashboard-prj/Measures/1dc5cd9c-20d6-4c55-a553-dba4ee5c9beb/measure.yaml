@@ -1,0 +1,32 @@
+Id: 1dc5cd9c-20d6-4c55-a553-dba4ee5c9beb
+Name: 
+Properties:
+  qInfo:
+    qId: 1dc5cd9c-20d6-4c55-a553-dba4ee5c9beb
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: |-
+      {<$(vTopXCountries_All_Interactions_SetAnalysis),$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis_CE_Latest_R6M),$(vFunction),[_Target_Customer_MyTarget_Territory]={1},$(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis)>}
+      sum({<[_DataSource_Interaction]={1}, [_Interactions_Relevant]={1}>}Interaction_CE_Qty)
+      / ($(=[All_Targeted_HCPs - Country Limit]))
+    qExpressions: []
+    qGrouping: N
+    qLabel: hcp_eng_R6M - Country Limit
+    qLabelExpression: ='HCP Engagement R6M'
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0.0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - Engagement
+    title: hcp_eng_R6M - Country Limit
+QOpsVersion: 3.0.2
+...

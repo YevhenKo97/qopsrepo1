@@ -1,0 +1,16 @@
+Children: []
+Column: 0
+Height: 3
+Id: GBavG
+Properties:
+  qExtendsId: 05ecf8d2-1129-4c74-89b1-96247646e36f
+  qInfo:
+    qId: GBavG
+    qType: VizlibKPI
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 4
+Title: ""
+Type: VizlibKPI
+Width: 7
+...

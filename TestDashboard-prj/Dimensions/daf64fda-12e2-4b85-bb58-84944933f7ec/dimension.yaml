@@ -1,0 +1,24 @@
+Id: daf64fda-12e2-4b85-bb58-84944933f7ec
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.2167262242389254"
+      colorMapRef: daf64fda-12e2-4b85-bb58-84944933f7ec
+      hasValueColors: false
+    qFieldDefs:
+    - Country
+    qFieldLabels:
+    - ='Country'
+    qGrouping: N
+    qLabelExpression: ='Country'
+    title: Country
+  qInfo:
+    qId: daf64fda-12e2-4b85-bb58-84944933f7ec
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Country
+QOpsVersion: 3.0.2
+...

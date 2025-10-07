@@ -1,0 +1,13 @@
+architecture: "0"
+connectionstring: OLEDB CONNECT32 TO [Provider=Microsoft.Jet.OLEDB.4.0;Data Source=C:\The Advanced Qlik Sense Masterclass\Data\xtreme.mdb;]
+logOn: 0
+name: xtreme
+owner:
+  userDirectory: DVSTS
+  userId: test
+Properties: []
+QOpsVersion: 3.0.2
+schemaPath: DataConnection
+type: OLEDB
+username: ""
+...

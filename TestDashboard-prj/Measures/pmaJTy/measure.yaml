@@ -1,0 +1,28 @@
+Id: pmaJTy
+Name: 
+Properties:
+  qInfo:
+    qId: pmaJTy
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '[Webinar On Demand Views] - [Live & Ondemand Attendance]'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Webinar On Demand (Only) Attendance
+    qLabelExpression: ='On Demand (Only) Attendance'
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Webinar On Demand (Only) Attendance
+QOpsVersion: 3.0.2
+...

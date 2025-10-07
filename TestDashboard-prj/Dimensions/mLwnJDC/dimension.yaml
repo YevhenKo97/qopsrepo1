@@ -1,0 +1,24 @@
+Id: mLwnJDC
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.5696123478689019"
+      colorMapRef: mLwnJDC
+      hasValueColors: false
+    qFieldDefs:
+    - =[Segmentation HCP Account Region]
+    qFieldLabels:
+    - ""
+    qGrouping: N
+    qLabelExpression: ='$(vLabel_Commercial_Segmentation)'
+    title: Econimical Segmentation
+  qInfo:
+    qId: mLwnJDC
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Econimical Segmentation
+QOpsVersion: 3.0.2
+...

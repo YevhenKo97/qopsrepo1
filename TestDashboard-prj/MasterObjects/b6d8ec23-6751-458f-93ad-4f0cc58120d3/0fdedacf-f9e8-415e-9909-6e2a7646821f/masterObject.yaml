@@ -1,0 +1,12 @@
+Children: []
+Id: 0fdedacf-f9e8-415e-9909-6e2a7646821f
+Name: 
+Properties:
+  childRefId: KwntDgz
+  qExtendsId: 81a11212-2145-4358-a8b1-60539bee37df
+  qInfo:
+    qId: 0fdedacf-f9e8-415e-9909-6e2a7646821f
+    qType: childObject
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+...

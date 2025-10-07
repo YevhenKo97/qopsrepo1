@@ -1,0 +1,24 @@
+Id: YDzeJ
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.3806019754950749"
+      colorMapRef: YDzeJ
+      hasValueColors: true
+    qFieldDefs:
+    - Channel
+    qFieldLabels:
+    - Channel
+    qGrouping: N
+    qLabelExpression: "'Channel'"
+    title: Channel
+  qInfo:
+    qId: YDzeJ
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Channel
+QOpsVersion: 3.0.2
+...

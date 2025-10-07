@@ -1,0 +1,53 @@
+Children: []
+Column: 0
+Height: 0
+Id: 5304f265-2bcd-4a0b-9adb-1a3a216cc709
+Properties:
+  disableNavMenu: false
+  footnote: ""
+  qInfo:
+    qId: 5304f265-2bcd-4a0b-9adb-1a3a216cc709
+    qType: listbox
+  qListObjectDef:
+    disableNavMenu: false
+    footnote: ""
+    qDef:
+      autoSort: true
+      cId: UxYrbj
+      qActiveField: 0
+      qFieldDefs: []
+      qFieldLabels: []
+      qGrouping: N
+      qNumberPresentations: []
+      qSortCriterias:
+      - qExpression: {}
+        qSortByAscii: 1
+        qSortByLoadOrder: 1
+        qSortByNumeric: 1
+        qSortByState: 1
+    qExpressions: []
+    qFrequencyMode: N
+    qInitialDataFetch: []
+    qLibraryId: pGpEu
+    qOtherTotalSpec: {}
+    qShowAlternatives: true
+    showDetails: true
+    showDetailsExpression: false
+    showTitles: true
+    subtitle: ""
+    title: ""
+  qMetaDef: {}
+  showDetails: true
+  showDetailsExpression: false
+  showTitles: true
+  subtitle: ""
+  title:
+    qStringExpression:
+      qExpr: "'Speciality'"
+  visualization: listbox
+QOpsVersion: 3.0.2
+Row: 0
+Title: "'Speciality'"
+Type: listbox
+Width: 0
+...

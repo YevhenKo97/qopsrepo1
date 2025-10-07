@@ -1,0 +1,25 @@
+Id: 08502620-7628-42af-bb8b-e71aae086ec4
+Name: 
+Properties:
+  qInfo:
+    qId: 08502620-7628-42af-bb8b-e71aae086ec4
+    qType: measure
+  qMeasure:
+    coloring: {}
+    qActiveExpression: 0
+    qDef: interval(Sum({<[_DataSource_F_Web]={1}>} Visit_TimeSpend_Seconds_Qty) / [# Web Visits], 'mm:ss')
+    qExpressions: []
+    qGrouping: N
+    qLabel: Average Visit Duration
+    qNumFormat:
+      qnDec: 10
+      qType: U
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - Current
+    - Web
+    title: Average Visit Duration
+QOpsVersion: 3.0.2
+...

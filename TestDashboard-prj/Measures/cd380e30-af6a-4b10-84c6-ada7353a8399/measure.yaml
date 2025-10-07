@@ -1,0 +1,29 @@
+Id: cd380e30-af6a-4b10-84c6-ada7353a8399
+Name: 
+Properties:
+  qInfo:
+    qId: cd380e30-af6a-4b10-84c6-ada7353a8399
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    numFormatFromTemplate: true
+    qActiveExpression: 0
+    qDef: coalesce(NUM(([F2F Interactions RQ] / [F2F Interactions LY RQ])-1, '+0.0%;-0.0%;_'),' ')
+    qExpressions: []
+    qGrouping: N
+    qLabel: F2F Interactions Growth %
+    qLabelExpression: "'F2F Interactions'"
+    qNumFormat:
+      qDec: .
+      qnDec: 2
+      qThou: ','
+      qType: U
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - M&D
+    title: F2F Interactions Growth %
+QOpsVersion: 3.0.2
+...

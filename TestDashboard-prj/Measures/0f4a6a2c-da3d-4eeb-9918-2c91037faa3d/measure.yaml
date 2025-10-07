@@ -1,0 +1,29 @@
+Id: 0f4a6a2c-da3d-4eeb-9918-2c91037faa3d
+Name: 
+Properties:
+  qInfo:
+    qId: 0f4a6a2c-da3d-4eeb-9918-2c91037faa3d
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '{<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis),$(vFunction),$(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis)>}($(vKPI_MC_Email_UniqueOpened))'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Emails Unique Opened (MC)
+    qLabelExpression: ='$(vLabel_email_unique_opened)'
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - Marketing Cloud
+    title: Emails Unique Opened (MC)
+QOpsVersion: 3.0.2
+...

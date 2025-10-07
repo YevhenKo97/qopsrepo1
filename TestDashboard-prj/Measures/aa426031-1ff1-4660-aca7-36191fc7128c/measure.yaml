@@ -1,0 +1,29 @@
+Id: aa426031-1ff1-4660-aca7-36191fc7128c
+Name: 
+Properties:
+  qInfo:
+    qId: aa426031-1ff1-4660-aca7-36191fc7128c
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '{<$(vAccount_Type),$(vAccount_Status),$(vRolling 3 month),$(vFunction),$(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis),Orchestrator={"HO"}>}($(vKPI_All_Interactions))'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Orchestrator HO RQ
+    qLabelExpression: "'Orchestrator Field'"
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - M&D
+    title: Orchestrator HO RQ
+QOpsVersion: 3.0.2
+...

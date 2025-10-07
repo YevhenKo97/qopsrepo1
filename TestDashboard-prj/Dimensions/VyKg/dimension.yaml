@@ -1,0 +1,24 @@
+Id: VyKg
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.5914475524168152"
+      colorMapRef: VyKg
+      hasValueColors: false
+    qFieldDefs:
+    - BU
+    qFieldLabels:
+    - BU
+    qGrouping: N
+    qLabelExpression: ='BU'
+    title: BU
+  qInfo:
+    qId: VyKg
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags: []
+    title: BU
+QOpsVersion: 3.0.2
+...

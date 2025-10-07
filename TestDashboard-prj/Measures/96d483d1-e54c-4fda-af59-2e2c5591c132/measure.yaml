@@ -1,0 +1,30 @@
+Id: 96d483d1-e54c-4fda-af59-2e2c5591c132
+Name: 
+Properties:
+  qInfo:
+    qId: 96d483d1-e54c-4fda-af59-2e2c5591c132
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '{<$(vTimeline_Interactions_SetAnalysis_Previous),$(vFunction),$(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis),HIPE_verified_flg={"$(vHIPEselector)"}>} $(vKPI_Downloads)'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Downloads Previous
+    qLabelExpression: "'$(vLabel_Downloads)'"
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - previous
+    - Web
+    title: Downloads Previous
+QOpsVersion: 3.0.2
+...

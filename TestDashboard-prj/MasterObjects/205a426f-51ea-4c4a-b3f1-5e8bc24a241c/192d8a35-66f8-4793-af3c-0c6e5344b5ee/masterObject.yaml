@@ -1,0 +1,38 @@
+Children: []
+Id: 192d8a35-66f8-4793-af3c-0c6e5344b5ee
+Name: 
+Properties:
+  footnote: ""
+  qInfo:
+    qId: 192d8a35-66f8-4793-af3c-0c6e5344b5ee
+    qType: listbox
+  qListObjectDef:
+    qDef:
+      autoSort: true
+      cId: JZHLL
+      qActiveField: 0
+      qFieldDefs:
+      - Quarter
+      qFieldLabels:
+      - Quarter
+      qGrouping: N
+      qNumberPresentations: []
+      qSortCriterias:
+      - qExpression: {}
+        qSortByAscii: 1
+        qSortByLoadOrder: 1
+        qSortByNumeric: 1
+        qSortByState: 1
+    qExpressions: []
+    qFrequencyMode: N
+    qInitialDataFetch: []
+    qOtherTotalSpec: {}
+    qShowAlternatives: true
+  qMetaDef: {}
+  showDetails: false
+  showTitles: true
+  subtitle: ""
+  title: Quarter
+  visualization: listbox
+QOpsVersion: 3.0.2
+...

@@ -1,0 +1,29 @@
+Id: ZCspzD
+Name: 
+Properties:
+  qInfo:
+    qId: ZCspzD
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: |
+      [Webinar Attended]-[Live & Ondemand Attendance]
+    qExpressions: []
+    qGrouping: N
+    qLabel: Webinar Live (Only) Attendance
+    qLabelExpression: ='Live (Only) Attendance'
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Webinar Live (Only) Attendance
+QOpsVersion: 3.0.2
+...

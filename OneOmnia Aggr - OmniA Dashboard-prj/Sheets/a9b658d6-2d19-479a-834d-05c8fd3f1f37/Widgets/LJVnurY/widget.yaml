@@ -1,0 +1,27 @@
+Children:
+- 10a5f075-77f6-4e2c-a9e8-df020895fbb9
+Column: 12
+Height: 1
+Id: LJVnurY
+Properties:
+  disableNavMenu: false
+  footnote: ""
+  qChildListDef:
+    qData:
+      info: /qInfo
+  qInfo:
+    qId: LJVnurY
+    qType: filterpane
+  qMetaDef: {}
+  showDetails: false
+  showDetailsExpression: false
+  showTitles: false
+  subtitle: ""
+  title: ""
+  visualization: filterpane
+QOpsVersion: 3.0.2
+Row: 0
+Title: ""
+Type: filterpane
+Width: 6
+...

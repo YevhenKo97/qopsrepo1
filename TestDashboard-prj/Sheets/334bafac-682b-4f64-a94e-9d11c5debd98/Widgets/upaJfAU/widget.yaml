@@ -1,0 +1,290 @@
+Children: []
+Column: 0
+Height: 2
+Id: upaJfAU
+Properties:
+  disableNavMenu: false
+  extensionMeta:
+    author: Matti Punkeri / Mediassar Oy
+    dependencies:
+      qlik-sense: '>=3.0.x'
+    description: Simple field and variable selector
+    homepage: ""
+    icon: list
+    iconChar: puzzle
+    iconPath: M14.5,9 L13,9 L13,3.3 C13,3.1 12.9,3 12.7,3 L8,3 L8,1.5 C8,0.7 7.3,0 6.5,0 C5.7,0 5,0.7 5,1.5 L5,3 L0.3,3 C0.1,3 0,3.1 0,3.3 L0,9 L1.5,9 C2.3,9 3,9.7 3,10.5 C3,11.3 2.3,12 1.5,12 L0,12 L0,15.7 C0,15.9 0.1,16 0.3,16 L5,16 L5,14.5 C5,13.7 5.7,13 6.5,13 C7.3,13 8,13.7 8,14.5 L8,16 L12.7,16 C12.9,16 13,15.9 13,15.7 L13,12 L14.5,12 C15.3,12 16,11.3 16,10.5 C16,9.7 15.3,9 14.5,9 Z
+    isLibraryItem: true
+    isThirdParty: true
+    keywords: qlik-sense, visualization
+    license: ""
+    name: SimpleFieldSelect
+    preview: RlogoSFS.png
+    previewIconURL: https://test-qliksense.merckgroup.com/extensions/SimpleFieldSelect/RlogoSFS.png
+    repository: ""
+    template: SimpleFieldSelect
+    translationKey: ""
+    type: visualization
+    version: 1.4.0
+    visible: true
+  footnote: ""
+  maxLimitvariableValue: {}
+  props:
+    addLUIclasses: false
+    allwaysOneSelectedDefault: ""
+    bottompadding: '-'
+    clearAllSelOnFirstLoad: false
+    clearAllSelOnLeave: false
+    clearFieldSelOnFirstLoad: false
+    clearFieldSelOnLeave: false
+    color_border: ""
+    color_hoverBG: ""
+    color_hoverFont: ""
+    color_stateA_bg: ""
+    color_stateA_fo: ""
+    color_stateO_bg: ""
+    color_stateO_fo: ""
+    color_stateS_bg:
+      qStringExpression:
+        qExpr: "'#503291'"
+    color_stateS_fo:
+      qStringExpression:
+        qExpr: "'#FAFAFA'"
+    color_stateX_bg: ""
+    color_stateX_fo: ""
+    contentpadding: '-'
+    customElementAttribute: ""
+    customElementClass: ""
+    customFontCSS: ""
+    customFontFamilyCSS: ""
+    customHoverCSS: ""
+    custompadding: ""
+    customStyleCSS: ""
+    dateformat: d.m.yy
+    dimensionIsVariable: false
+    disableToggleMode: false
+    displayFlexBox: false
+    displayFlexBoxWidth: ""
+    dropdownValueForNoSelect: Select
+    elementmargin: 0
+    elementpadding: 0
+    elHeight: ""
+    elWidth: ""
+    enableGlobals: false
+    enableoverlay: 0
+    enablesearch: false
+    exportenabled: false
+    exportenableMultisearchWith: ""
+    fixedfontsize: false
+    fixedfontsizevalue: 12
+    fontfamily_global: ""
+    fontsizeChange: "100"
+    ghideMobileFooter: 0
+    ghideMobileHeader: 0
+    ghideMobileSearch: 0
+    global_bgcolor: ""
+    global_bgcss: ""
+    global_bgcss2: ""
+    global_bghtml: ""
+    global_bghtmlcss: ""
+    global_bordercolor: ""
+    global_bordercolor2: ""
+    global_borderwidth: '-'
+    global_cObjHeaderCSS: ""
+    global_cObjHeaderTxtCSS: ""
+    global_customCSS: ""
+    global_customObjCSS: ""
+    global_customselector: ""
+    global_elementbgcolor: ""
+    global_fontcolor: ""
+    global_objAxisCSS: ""
+    global_selectBGcolor: ""
+    global_selectBordercolor: ""
+    global_selectFontcolor: ""
+    globsfs_border: ""
+    globsfs_bottompad: ""
+    globsfs_custompad: ""
+    globsfs_hoverBG: ""
+    globsfs_hoverFontcolor: ""
+    globsfs_leftpad: ""
+    globsfs_rightpad: ""
+    globsfs_stateA_bg: ""
+    globsfs_stateA_fo: ""
+    globsfs_stateO_bg: ""
+    globsfs_stateO_fo: ""
+    globsfs_stateS_bg: ""
+    globsfs_stateS_fo: ""
+    globsfs_stateX_bg: ""
+    globsfs_stateX_fo: ""
+    globsfs_toppad: ""
+    gremoveMobileZoom: false
+    headerbgcolor_global: ""
+    headerBpadding: '-'
+    headerBpadding_global: '-'
+    headerfontcolor_global: ""
+    headerSize: '-'
+    headerTpadding: '-'
+    headerTpadding_global: '-'
+    helptext: ""
+    helptextcss: ""
+    hideFieldsFromSelectionBar: ""
+    hideFromSelectionRealField: ""
+    hideFromSelectionsBar: true
+    hideGuiToolbar: false
+    hideInsightsButton: false
+    hideItems: ""
+    hidePassiveItems: false
+    hidepivotTableSelectors: false
+    hideSelectionBar: false
+    hideSelectionsTool: false
+    hideSheetTitle: false
+    hideSmartSearchButton: false
+    hideToolbarCenter: false
+    hideToolbarCenterPerm: false
+    hideToolbarCenterStory: false
+    hlistMarginBetween: "1"
+    hlistRoundedcorners: true
+    hlistShowAsTable: false
+    hovertitletext: ""
+    inlinelabelcss: ""
+    inlinelabelSetinline: false
+    inlinelabeltext: ""
+    keepaliver: 0
+    leftpadding: '-'
+    leftpadding_global: '-'
+    mainobjectwidth: ""
+    maxLimitvariable: ""
+    mobileContainerDefaultHeight: false
+    mobileCustomHeightCSS: ""
+    mobileRemoveZoom: true
+    mouseenterHeightMult: "1"
+    mouseenterWidthMult: "1"
+    noBorders: false
+    overlaybgcolor: '#ababab'
+    overlaybgcss: ""
+    overlaytext: ""
+    overlaytxtcss: ""
+    ownBordercolor: ""
+    ownBordercolor2: ""
+    postElemHtml: ""
+    preElemHtml: ""
+    removeFullScrnBtn: true
+    removeHeaderFromAllObjects: false
+    removeHeaderFromTextImageObjects: false
+    removeHeaderIfNoText: false
+    removeLabel: false
+    removeMoreBtn: false
+    removeSheetTitlePadding: false
+    removeWholeNavBtn: false
+    removeYscroll: true
+    responsivefontsize: false
+    responsivefonttype: vw
+    responsivefontvalue: 1
+    rightclikcmenu: true
+    rightclikcmenu_clear: true
+    rightclikcmenu_copy: true
+    rightclikcmenu_defaults: true
+    rightclikcmenu_possible: true
+    rightclikcmenu_random: false
+    rightclikcmenu_reverse: true
+    rightclikcmenu_selall: true
+    rightpadding: '-'
+    rightpadding_global: '-'
+    rigthclickmenushowasicon: false
+    searchExcelCopypaste: false
+    searcHideClear: false
+    searchMethod: 0
+    searchRight: false
+    selBarExtraText: ""
+    selBarExtraTextcss: ""
+    selBarExtraTextQlikStyle: false
+    select2allowClear: true
+    select2enableSerach: true
+    select2hoverBGcolor: ""
+    select2hoverFontcolor: ""
+    selectAlsoThese:
+      qStringExpression:
+        qExpr: =Concat({1<field_MC=, field_MC_tick={1}>} DISTINCT field_MC, ';')
+    selectDefaultsOnlyOnce: false
+    selectmultiselect: true
+    selectOnlyOne: false
+    sheetTitleCSS: ""
+    sheetTitleExtraText: ""
+    sheetTitleFontSize: -1
+    sheetTitleheight: -1
+    showHeader: true
+    showOnlySelectedItems: false
+    showOnlySelectedItemsShowPossible: false
+    showXscroll: false
+    specialBackgroundColor: ""
+    textareaonlyCSS: height:100%;
+    textareaonlytext: ""
+    textareaonlytext2: ""
+    textHAlign: '-'
+    textVAlign: '-'
+    toolbarheight: -1
+    toolbarTxt: ""
+    toppadding: '-'
+    transparentBackground: false
+    useMaxHeight: false
+    variableEmptyAlreadySelected: false
+    variableIsDate: false
+    variableName: MC
+    variableNameForKey: ""
+    variableOptGroupStyle: ""
+    variableOptionsForKeys: ""
+    variableOptionsForValues: ""
+    varMultiselectAllow: false
+    varMultiselectSep: '|'
+    varRemovebrackets: false
+    visInputExtraAttr: ""
+    visInputFieldType: text
+    visInputNumberMax: ""
+    visInputNumberMin: ""
+    visInputNumberStep: ""
+    visInputPlaceholdertxt: ""
+    visInputRangeSliderValuefield: false
+    visualizationType: checkbox
+    whitespacenowrap: false
+  qInfo:
+    qId: upaJfAU
+    qType: SimpleFieldSelect
+  qListObjectDef:
+    qDef:
+      qActiveField: 0
+      qFieldDefs:
+      - =field_MC
+      qFieldLabels:
+      - ""
+      qGrouping: N
+      qNumberPresentations: []
+      qSortCriterias:
+      - qExpression: {}
+        qSortByLoadOrder: 1
+    qExpressions: []
+    qFrequencyMode: N
+    qInitialDataFetch:
+    - qHeight: 10000
+      qLeft: 0
+      qTop: 0
+      qWidth: 1
+    qShowAlternatives: true
+    qSortByState: 0
+  qMetaDef: {}
+  showDetails: true
+  showDetailsExpression: false
+  showTitles: true
+  subtitle: ""
+  title:
+    qStringExpression:
+      qExpr: ='Fields MC Email'
+  variableValue:
+    qStringExpression:
+      qExpr: ="MC"
+  version: 1.0.0
+  visualization: SimpleFieldSelect
+QOpsVersion: 3.0.2
+Row: 0
+Title: ='Fields MC Email'
+Type: SimpleFieldSelect
+Width: 12
+...

@@ -1,0 +1,38 @@
+QOpsVersion: 3.0.2
+Sheet:
+  Approved: true
+  Description: ""
+  Id: 48f4f790-e1e4-4cb5-bc48-1486511bdd5a
+  Owner:
+    userDirectory: DVSTS
+    userId: test
+  Published: true
+  Title: Campaigns Old
+SheetProperties:
+  Id: 48f4f790-e1e4-4cb5-bc48-1486511bdd5a
+  Properties:
+    columns: 36
+    customRowBase: 12
+    gridMode: edit
+    gridResolution: large
+    height: 156
+    layoutOptions:
+      extendable: true
+      mobileLayout: LIST
+      sheetMode: RESPONSIVE
+    qChildListDef:
+      qData:
+        title: /title
+    qInfo:
+      qId: 48f4f790-e1e4-4cb5-bc48-1486511bdd5a
+      qType: sheet
+    qMetaDef:
+      description: ""
+      title: Campaigns Old
+    rank: 3.279296875
+    rows: 28
+    showCondition: "0"
+    thumbnail:
+      qStaticContentUrlDef:
+        qUrl: /appcontent/_self/OneOmnia_Omnia_campaigns.png
+...

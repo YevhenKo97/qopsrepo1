@@ -1,0 +1,12 @@
+Children: []
+Id: 14c05c32-96a0-40c2-91bf-5706ba949487
+Name: 
+Properties:
+  childRefId: phuvBwFq
+  qExtendsId: 24e55eae-0477-4823-853a-df56f1bd64ed
+  qInfo:
+    qId: 14c05c32-96a0-40c2-91bf-5706ba949487
+    qType: childObject
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+...

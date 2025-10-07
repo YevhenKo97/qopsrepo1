@@ -1,0 +1,16 @@
+Children: []
+Column: 0
+Height: 2
+Id: ffdpnRR
+Properties:
+  qExtendsId: permissions-extended-top
+  qInfo:
+    qId: ffdpnRR
+    qType: SimpleFieldSelect
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 4
+Title: Permissions
+Type: SimpleFieldSelect
+Width: 8
+...

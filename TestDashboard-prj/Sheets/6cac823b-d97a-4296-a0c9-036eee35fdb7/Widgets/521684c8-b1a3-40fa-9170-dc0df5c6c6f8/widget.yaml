@@ -1,0 +1,16 @@
+Children: []
+Column: 18
+Height: 8
+Id: 521684c8-b1a3-40fa-9170-dc0df5c6c6f8
+Properties:
+  qExtendsId: adbfcbf9-4c39-40a9-ad81-a3caf8df35a6
+  qInfo:
+    qId: 521684c8-b1a3-40fa-9170-dc0df5c6c6f8
+    qType: barchart
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 20
+Title: ='$(vLabel_chart_webinar_dim_per_dim)' & $(vTitle_header)
+Type: barchart
+Width: 18
+...

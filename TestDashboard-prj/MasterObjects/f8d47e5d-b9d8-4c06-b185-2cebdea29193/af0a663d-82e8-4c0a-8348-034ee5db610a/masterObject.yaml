@@ -1,0 +1,47 @@
+Children: []
+Id: af0a663d-82e8-4c0a-8348-034ee5db610a
+Name: 
+Properties:
+  disableNavMenu: false
+  footnote: ""
+  qInfo:
+    qId: af0a663d-82e8-4c0a-8348-034ee5db610a
+    qType: listbox
+  qListObjectDef:
+    disableNavMenu: false
+    footnote: ""
+    qDef:
+      autoSort: true
+      cId: cJJJdR
+      qActiveField: 0
+      qFieldDefs:
+      - Subregion 4
+      qFieldLabels:
+      - Subregion 4
+      qGrouping: N
+      qNumberPresentations: []
+      qSortCriterias:
+      - qExpression: {}
+        qSortByAscii: 1
+        qSortByLoadOrder: 1
+        qSortByNumeric: 1
+        qSortByState: 1
+    qExpressions: []
+    qFrequencyMode: N
+    qInitialDataFetch: []
+    qOtherTotalSpec: {}
+    qShowAlternatives: true
+    showDetails: false
+    showDetailsExpression: false
+    showTitles: true
+    subtitle: ""
+    title: ""
+  qMetaDef: {}
+  showDetails: false
+  showDetailsExpression: false
+  showTitles: true
+  subtitle: ""
+  title: Subregion 4
+  visualization: listbox
+QOpsVersion: 3.0.2
+...

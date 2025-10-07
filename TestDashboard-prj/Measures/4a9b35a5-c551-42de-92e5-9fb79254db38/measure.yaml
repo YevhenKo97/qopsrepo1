@@ -1,0 +1,29 @@
+Id: 4a9b35a5-c551-42de-92e5-9fb79254db38
+Name: 
+Properties:
+  qInfo:
+    qId: 4a9b35a5-c551-42de-92e5-9fb79254db38
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '{<$(vAccount_Type),$(vAccount_Status),$(vRolling Pre 3 month),$(vFunction),$(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis)>}($(vKPI_MC_Email_UniqueClicked))'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Emails Unique Clicked (MC) Pre RQ
+    qLabelExpression: ='$(vLabel_email_unique_clicked)'
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - Marketing Cloud
+    title: Emails Unique Clicked (MC) Pre RQ
+QOpsVersion: 3.0.2
+...

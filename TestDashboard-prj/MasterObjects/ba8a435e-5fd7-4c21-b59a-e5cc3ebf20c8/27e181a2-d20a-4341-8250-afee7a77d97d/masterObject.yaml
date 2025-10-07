@@ -1,0 +1,12 @@
+Children: []
+Id: 27e181a2-d20a-4341-8250-afee7a77d97d
+Name: 
+Properties:
+  childRefId: pqrrdrng
+  qExtendsId: bbc5a7f5-c5e4-443d-a28c-19df7a074bbf
+  qInfo:
+    qId: 27e181a2-d20a-4341-8250-afee7a77d97d
+    qType: childObject
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+...

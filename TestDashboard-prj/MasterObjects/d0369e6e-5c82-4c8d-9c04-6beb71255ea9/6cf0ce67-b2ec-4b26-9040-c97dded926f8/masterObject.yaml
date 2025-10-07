@@ -1,0 +1,13 @@
+Children: []
+Id: 6cf0ce67-b2ec-4b26-9040-c97dded926f8
+Name: 
+Properties:
+  childRefId: qmsBuVA
+  isDefaultPresetApplied: true
+  qExtendsId: cccce530-462a-4196-9386-8c97a9ab7256
+  qInfo:
+    qId: 6cf0ce67-b2ec-4b26-9040-c97dded926f8
+    qType: childObject
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+...

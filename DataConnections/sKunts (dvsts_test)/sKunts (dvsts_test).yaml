@@ -1,0 +1,19 @@
+architecture: "0"
+connectionstring: D:\sKunts\
+logOn: 1
+name: sKunts (dvsts_test)
+owner:
+  userDirectory: DVSTS
+  userId: test
+Properties:
+- customProperties:
+  - name: testEr
+    values:
+    - "+123"
+  server: rds2.dvsts.com
+  tags: []
+QOpsVersion: 3.0.2
+schemaPath: DataConnection
+type: folder
+username: ""
+...

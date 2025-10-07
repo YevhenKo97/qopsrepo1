@@ -1,0 +1,32 @@
+Id: 6b510ad2-c60d-46a1-8daf-1b91c2a6a628
+Name: 
+Properties:
+  qInfo:
+    qId: 6b510ad2-c60d-46a1-8daf-1b91c2a6a628
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: |-
+      //{<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis), $(vFunction), $(vAdditionalConditionsSetAnalysis)>}  $(vKPI_RTE_Email_BounceRate%)
+
+      [Emails Bounced (RTE)] / [Emails Sent (RTE)]
+    qExpressions: []
+    qGrouping: N
+    qLabel: Emails Bounce Rate% (RTE)
+    qLabelExpression: ='$(vLabel_email_bounce)'
+    qNumFormat:
+      qDec: .
+      qFmt: 0.0%
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - RTE
+    title: Emails Bounce Rate% (RTE)
+QOpsVersion: 3.0.2
+...

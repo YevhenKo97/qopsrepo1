@@ -1,0 +1,12 @@
+Children: []
+Id: 20183a80-5e5d-47e5-8875-a32224ee2e94
+Name: 
+Properties:
+  childRefId: vAkrhrY
+  qExtendsId: a133abe1-9b76-41a7-872d-cad8fea8dce6
+  qInfo:
+    qId: 20183a80-5e5d-47e5-8875-a32224ee2e94
+    qType: childObject
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+...

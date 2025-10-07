@@ -1,0 +1,16 @@
+Children: []
+Column: 14
+Height: 3
+Id: earFcJ
+Properties:
+  qExtendsId: 6513a237-dbd4-447e-b3e8-7afb4bb0886f
+  qInfo:
+    qId: earFcJ
+    qType: VizlibKPI
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 4
+Title: ""
+Type: VizlibKPI
+Width: 8
+...

@@ -1,0 +1,52 @@
+Children: []
+Column: 0
+Height: 0
+Id: 03555265-25aa-4491-9be4-252e3b475c10
+Properties:
+  disableNavMenu: false
+  footnote: ""
+  qInfo:
+    qId: 03555265-25aa-4491-9be4-252e3b475c10
+    qType: listbox
+  qListObjectDef:
+    disableNavMenu: false
+    footnote: ""
+    qDef:
+      autoSort: true
+      cId: QjxbUB
+      qActiveField: 0
+      qFieldDefs:
+      - Country
+      qFieldLabels:
+      - Country
+      qGrouping: N
+      qNumberPresentations: []
+      qSortCriterias:
+      - qExpression: {}
+        qSortByAscii: 1
+        qSortByLoadOrder: 1
+        qSortByNumeric: 1
+        qSortByState: 1
+    qExpressions: []
+    qFrequencyMode: N
+    qInitialDataFetch: []
+    qOtherTotalSpec: {}
+    qShowAlternatives: true
+    showDetails: false
+    showDetailsExpression: false
+    showTitles: true
+    subtitle: ""
+    title: ""
+  qMetaDef: {}
+  showDetails: false
+  showDetailsExpression: false
+  showTitles: true
+  subtitle: ""
+  title: Country
+  visualization: listbox
+QOpsVersion: 3.0.2
+Row: 0
+Title: Country
+Type: listbox
+Width: 0
+...

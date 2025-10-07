@@ -1,0 +1,23 @@
+Id: ySAzJuF
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.6855267923494148"
+      hasValueColors: false
+    qFieldDefs:
+    - Segmented
+    qFieldLabels:
+    - Segmented
+    qGrouping: N
+    qLabelExpression: "'Segmented'"
+    title: Segmented
+  qInfo:
+    qId: ySAzJuF
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Segmented
+QOpsVersion: 3.0.2
+...

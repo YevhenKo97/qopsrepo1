@@ -1,0 +1,22 @@
+Id: JvSfJHn
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.41647852270040264"
+      hasValueColors: false
+    qFieldDefs:
+    - Webinar Event ID
+    qFieldLabels:
+    - Webinar Event ID
+    qGrouping: N
+    title: Webinar Event ID
+  qInfo:
+    qId: JvSfJHn
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Webinar Event ID
+QOpsVersion: 3.0.2
+...

@@ -1,0 +1,29 @@
+Id: 9a9453d4-5d5a-4b7a-bea8-deee224f3ec9
+Name: 
+Properties:
+  qInfo:
+    qId: 9a9453d4-5d5a-4b7a-bea8-deee224f3ec9
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '{<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis_Previous),$(vFunction), $(vAdditionalConditionsSetAnalysis),$(=$(vCalendarExclusionSetAnalysis))>}$(vKPI_Webinar_AttendanceRate%)'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Webinar Attendance Rate% Previous
+    qLabelExpression: ='Webinar Attendance Rate% Previous'
+    qNumFormat:
+      qDec: ','
+      qFmt: 0.0%
+      qnDec: 2
+      qThou: .
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - Webinar
+    title: Webinar Attendance Rate% Previous
+QOpsVersion: 3.0.2
+...

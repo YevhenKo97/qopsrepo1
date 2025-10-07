@@ -1,0 +1,45 @@
+Id: b2208596-de1f-4dab-8bae-9043de4fd59a
+Name: 
+Properties:
+  qInfo:
+    qId: b2208596-de1f-4dab-8bae-9043de4fd59a
+    qType: measure
+  qMeasure:
+    coloring:
+      gradient:
+        breakTypes:
+        - false
+        colors:
+        - color: '#e61e50'
+          index: 4
+        - color: '#149b5f'
+          index: 2
+        limits:
+        - 0
+        limitType: absolute
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: |-
+      (({$<$(vAccount_Type),$(vAccount_Status),$(vSetAnalysis_Consent_OnlyEmail),$(vTimeline_Interactions_SetAnalysis_Latest), $(vFunction), $(vAdditionalConditionsSetAnalysis)>} $(vKPI_Consent_OptIn))
+      /({$<$(vAccount_Type),$(vAccount_Status),$(vSetAnalysis_Consent_OnlyEmail),$(vTimeline_Interactions_SetAnalysis_Latest_Previous), $(vFunction), $(vAdditionalConditionsSetAnalysis)>} $(vKPI_Consent_OptIn))-1)
+    qExpressions: []
+    qGrouping: N
+    qLabel: Consent% Opt-In Latest vs. Previous - Email only
+    qLabelExpression: ='vs. previous'
+    qNumFormat:
+      qDec: ','
+      qFmt: 0,0%
+      qnDec: 2
+      qThou: .
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - Consent
+    - My Target
+    - MyT
+    - Opt-In
+    title: Consent% Opt-In Latest vs. Previous - Email only
+QOpsVersion: 3.0.2
+...

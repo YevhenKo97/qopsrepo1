@@ -1,0 +1,25 @@
+Id: 9c079534-353f-4b40-ba92-3ee0c549099c
+Name: 
+Properties:
+  qInfo:
+    qId: 9c079534-353f-4b40-ba92-3ee0c549099c
+    qType: measure
+  qMeasure:
+    coloring: {}
+    numFormatFromTemplate: true
+    qActiveExpression: 0
+    qDef: '{<[Campaign ID]-={$null}>}aggr([Emails First Clicked (MC)],[Date Num],[Campaign ID])'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Campaign Clicked - chart
+    qLabelExpression: ='Clicked'
+    qNumFormat:
+      qnDec: 10
+      qType: U
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Campaign Clicked - chart
+QOpsVersion: 3.0.2
+...

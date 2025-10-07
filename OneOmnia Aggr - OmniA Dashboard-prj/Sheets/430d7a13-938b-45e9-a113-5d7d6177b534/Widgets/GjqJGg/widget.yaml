@@ -1,0 +1,28 @@
+Children:
+- 12b08fc9-c4df-49be-ad62-0564d2e20087
+- 9eecf996-28e8-41bf-9732-440d560c1ebe
+Column: 4
+Height: 5
+Id: GjqJGg
+Properties:
+  disableNavMenu: false
+  footnote: ""
+  qChildListDef:
+    qData:
+      info: /qInfo
+  qInfo:
+    qId: GjqJGg
+    qType: filterpane
+  qMetaDef: {}
+  showDetails: false
+  showDetailsExpression: false
+  showTitles: true
+  subtitle: ""
+  title: RTE
+  visualization: filterpane
+QOpsVersion: 3.0.2
+Row: 4
+Title: RTE
+Type: filterpane
+Width: 4
+...

@@ -1,0 +1,12 @@
+Children: []
+Id: 1fdbcf0b-5d5e-4b58-a868-0e8281f87022
+Name: 
+Properties:
+  childRefId: pGHsStYv
+  qExtendsId: a6a6e82c-a785-4b98-b5d1-4eead78b4975
+  qInfo:
+    qId: 1fdbcf0b-5d5e-4b58-a868-0e8281f87022
+    qType: childObject
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+...

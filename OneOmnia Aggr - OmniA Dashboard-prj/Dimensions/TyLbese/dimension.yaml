@@ -1,0 +1,24 @@
+Id: TyLbese
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.9831569500605035"
+      colorMapRef: TyLbese
+      hasValueColors: false
+    qFieldDefs:
+    - =JourneyName
+    qFieldLabels:
+    - JourneyName
+    qGrouping: N
+    qLabelExpression: "'JourneyName'"
+    title: JourneyName
+  qInfo:
+    qId: TyLbese
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags: []
+    title: JourneyName
+QOpsVersion: 3.0.2
+...

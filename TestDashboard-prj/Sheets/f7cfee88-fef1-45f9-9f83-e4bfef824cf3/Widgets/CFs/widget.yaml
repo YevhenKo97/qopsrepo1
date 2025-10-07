@@ -1,0 +1,16 @@
+Children: []
+Column: 12
+Height: 3
+Id: CFs
+Properties:
+  qExtendsId: 66977dab-32e8-41ba-a4ab-702dede18992
+  qInfo:
+    qId: CFs
+    qType: VizlibKPI
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 5
+Title: ""
+Type: VizlibKPI
+Width: 6
+...

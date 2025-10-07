@@ -1,0 +1,29 @@
+Id: Kjby
+Name: 
+Properties:
+  qInfo:
+    qId: Kjby
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    numFormatFromTemplate: true
+    qActiveExpression: 0
+    qDef: '{<[Campaign ID]-={$null}>}[Webinar Attended]'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Campaign Attended
+    qLabelExpression: ='# HCPs attended'
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Campaign Attended
+QOpsVersion: 3.0.2
+...

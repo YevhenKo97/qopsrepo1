@@ -1,0 +1,28 @@
+Id: 7edb88ee-7c66-4471-9a7a-b2d2280f0bc9
+Name: 
+Properties:
+  qInfo:
+    qId: 7edb88ee-7c66-4471-9a7a-b2d2280f0bc9
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    numFormatFromTemplate: true
+    qActiveExpression: 0
+    qDef: "If([All Interactions] > 1000000, Num([All Interactions] / 1000000, '#,##0.00M'), \r\n    If([All Interactions] > 1000, Num([All Interactions] / 1000, '#,##0.00k'),    \n       Num([All Interactions], '#,##0')))\n       \n      "
+    qExpressions: []
+    qGrouping: N
+    qLabel: All Interactions KPI
+    qLabelExpression: "'All Interactions'"
+    qNumFormat:
+      qDec: .
+      qnDec: 2
+      qThou: ','
+      qType: U
+      qUseThou: 0
+  qMetaDef:
+    description: "'Not affected by Heatmap dimension select'"
+    tags: []
+    title: All Interactions KPI
+QOpsVersion: 3.0.2
+...

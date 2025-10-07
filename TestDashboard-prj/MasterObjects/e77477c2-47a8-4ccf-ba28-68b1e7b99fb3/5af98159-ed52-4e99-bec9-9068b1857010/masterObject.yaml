@@ -1,0 +1,12 @@
+Children: []
+Id: 5af98159-ed52-4e99-bec9-9068b1857010
+Name: 
+Properties:
+  childRefId: mvcFPBF
+  qExtendsId: 2bf5e25f-6723-485a-93a6-f16ad54c20fd
+  qInfo:
+    qId: 5af98159-ed52-4e99-bec9-9068b1857010
+    qType: childObject
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+...

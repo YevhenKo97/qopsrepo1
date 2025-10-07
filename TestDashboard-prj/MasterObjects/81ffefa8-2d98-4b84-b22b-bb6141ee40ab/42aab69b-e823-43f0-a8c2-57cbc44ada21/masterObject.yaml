@@ -1,0 +1,12 @@
+Children: []
+Id: 42aab69b-e823-43f0-a8c2-57cbc44ada21
+Name: 
+Properties:
+  childRefId: pmVynYPj
+  qExtendsId: b4bda36a-8fa9-4cfe-b840-f4067c38bf8e
+  qInfo:
+    qId: 42aab69b-e823-43f0-a8c2-57cbc44ada21
+    qType: childObject
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+...

@@ -1,0 +1,24 @@
+Id: geEzmHy
+Name: 
+Properties:
+  qInfo:
+    qId: geEzmHy
+    qType: measure
+  qMeasure:
+    coloring: {}
+    qActiveExpression: 0
+    qDef: $(vAllEvents) / $(vAllEvents_Total)
+    qExpressions: []
+    qGrouping: N
+    qLabel: All_Interaction_Events
+    qLabelExpression: "'All_Interaction_Events'"
+    qNumFormat:
+      qnDec: 10
+      qType: U
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: All_Interaction_Events
+QOpsVersion: 3.0.2
+...

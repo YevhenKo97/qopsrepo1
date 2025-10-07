@@ -1,0 +1,16 @@
+Children: []
+Column: 18
+Height: 6
+Id: 6a6dc46f-c168-4c36-b088-5fb51bc8792a
+Properties:
+  qExtendsId: df845211-ec03-42d6-bcec-c4f151ab1a66
+  qInfo:
+    qId: 6a6dc46f-c168-4c36-b088-5fb51bc8792a
+    qType: barchart
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 11
+Title: ='$(vLabel_chart_webinar_trend_new_vs_repeat)' & $(vTitle_header)
+Type: barchart
+Width: 18
+...

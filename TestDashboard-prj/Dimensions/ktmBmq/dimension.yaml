@@ -1,0 +1,23 @@
+Id: ktmBmq
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.2995561593344884"
+      hasValueColors: false
+    qFieldDefs:
+    - Territory Type
+    qFieldLabels:
+    - Territory Type
+    qGrouping: N
+    qLabelExpression: "'Territory Type'"
+    title: Territory Type
+  qInfo:
+    qId: ktmBmq
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Territory Type
+QOpsVersion: 3.0.2
+...

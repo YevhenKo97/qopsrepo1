@@ -1,0 +1,30 @@
+Id: mPEHQAS
+Name: 
+Properties:
+  qInfo:
+    qId: mPEHQAS
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: Sum({<_DataSource_F_Web={1}>}VideoView_Qty)
+    qExpressions: []
+    qGrouping: N
+    qLabel: Video Views
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - current
+    - video
+    - web
+    title: Video Views
+QOpsVersion: 3.0.2
+...

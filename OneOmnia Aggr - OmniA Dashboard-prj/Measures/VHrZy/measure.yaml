@@ -1,0 +1,29 @@
+Id: VHrZy
+Name: 
+Properties:
+  qInfo:
+    qId: VHrZy
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    numFormatFromTemplate: true
+    qActiveExpression: 0
+    qDef: '{<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis), $(vFunction), $(vAdditionalConditionsSetAnalysis)>} {<[Campaign ID]-={$null},[_DataSource_F_MC_Email]={1},[_EmailDelivered]={1}>} $(vAllHCP)'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Campaign received
+    qLabelExpression: ='# HCPs received email'
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Campaign received
+QOpsVersion: 3.0.2
+...

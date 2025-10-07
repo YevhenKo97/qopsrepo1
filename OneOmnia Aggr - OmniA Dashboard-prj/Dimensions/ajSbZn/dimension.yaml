@@ -1,0 +1,24 @@
+Id: ajSbZn
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.6736398735503302"
+      colorMapRef: ajSbZn
+      hasValueColors: true
+    qFieldDefs:
+    - Web Visitor Type
+    qFieldLabels:
+    - Web Visitor Type
+    qGrouping: N
+    title: Web Visitor Type
+  qInfo:
+    qId: ajSbZn
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags:
+    - Web
+    title: Web Visitor Type
+QOpsVersion: 3.0.2
+...

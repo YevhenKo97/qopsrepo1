@@ -1,0 +1,53 @@
+Children: []
+Column: 0
+Height: 0
+Id: 6b17aa7e-3b62-4856-bf9a-4b363532e7ed
+Properties:
+  disableNavMenu: false
+  footnote: ""
+  qInfo:
+    qId: 6b17aa7e-3b62-4856-bf9a-4b363532e7ed
+    qType: listbox
+  qListObjectDef:
+    disableNavMenu: false
+    footnote: ""
+    qDef:
+      autoSort: true
+      cId: zNKJuP
+      qActiveField: 0
+      qFieldDefs: []
+      qFieldLabels: []
+      qGrouping: N
+      qNumberPresentations: []
+      qSortCriterias:
+      - qExpression: {}
+        qSortByAscii: 1
+        qSortByLoadOrder: 1
+        qSortByNumeric: 1
+        qSortByState: 1
+    qExpressions: []
+    qFrequencyMode: N
+    qInitialDataFetch: []
+    qLibraryId: qjREp
+    qOtherTotalSpec: {}
+    qShowAlternatives: true
+    showDetails: false
+    showDetailsExpression: false
+    showTitles: true
+    subtitle: ""
+    title: ""
+  qMetaDef: {}
+  showDetails: false
+  showDetailsExpression: false
+  showTitles: true
+  subtitle: ""
+  title:
+    qStringExpression:
+      qExpr: "'HIPE Verified'"
+  visualization: listbox
+QOpsVersion: 3.0.2
+Row: 0
+Title: "'HIPE Verified'"
+Type: listbox
+Width: 0
+...

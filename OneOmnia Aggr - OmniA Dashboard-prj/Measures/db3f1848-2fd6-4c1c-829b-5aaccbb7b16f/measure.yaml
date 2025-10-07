@@ -1,0 +1,29 @@
+Id: db3f1848-2fd6-4c1c-829b-5aaccbb7b16f
+Name: 
+Properties:
+  qInfo:
+    qId: db3f1848-2fd6-4c1c-829b-5aaccbb7b16f
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '{<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis),$(vFunction), $(vAdditionalConditionsSetAnalysis)>}$(vKPI_MC_Email_Clicked)'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Emails First Clicked (MC)
+    qLabelExpression: ='Clicked'
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - Marketing Cloud
+    title: Emails First Clicked (MC)
+QOpsVersion: 3.0.2
+...

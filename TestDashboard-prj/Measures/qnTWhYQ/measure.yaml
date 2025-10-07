@@ -1,0 +1,31 @@
+Id: qnTWhYQ
+Name: 
+Properties:
+  qInfo:
+    qId: qnTWhYQ
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    numFormatFromTemplate: true
+    qActiveExpression: 0
+    qDef: |-
+      1/(1/({<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis_MT6M),$(vFunction),[_Target_Customer_MyTarget_Territory]={1},$(vSectionAccess_Level_SetAnalysis)>}sum(Interaction_CE_Qty)
+      /($(=All_Targeted_HCPs))))
+    qExpressions: []
+    qGrouping: N
+    qLabel: Current R6M HCP Engagement
+    qLabelExpression: "'Current'"
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0.0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Current R6M HCP Engagement
+QOpsVersion: 3.0.2
+...

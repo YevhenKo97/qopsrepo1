@@ -1,0 +1,11 @@
+Children: []
+Id: 87a6fe8f-0b57-4c97-bb35-136d73950ad2
+Name: 
+Properties:
+  qExtendsId: d4fa1c85-b411-4ace-b10f-05bb67f21043
+  qInfo:
+    qId: 87a6fe8f-0b57-4c97-bb35-136d73950ad2
+    qType: childObject
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+...

@@ -1,0 +1,16 @@
+Children: []
+Column: 32
+Height: 3
+Id: eAbmjGM
+Properties:
+  qExtendsId: 09fda13a-8658-4ce6-b061-081520cedfc1
+  qInfo:
+    qId: eAbmjGM
+    qType: filterpane
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 0
+Title: RTE
+Type: filterpane
+Width: 4
+...

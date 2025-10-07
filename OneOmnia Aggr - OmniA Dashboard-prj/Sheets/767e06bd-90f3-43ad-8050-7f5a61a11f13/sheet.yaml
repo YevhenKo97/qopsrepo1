@@ -1,0 +1,33 @@
+QOpsVersion: 3.0.2
+Sheet:
+  Approved: true
+  Description: ""
+  Id: 767e06bd-90f3-43ad-8050-7f5a61a11f13
+  Owner:
+    userDirectory: DVSTS
+    userId: demo
+  Published: true
+  Title: Webinar
+SheetProperties:
+  Id: 767e06bd-90f3-43ad-8050-7f5a61a11f13
+  Properties:
+    columns: 24
+    customRowBase: 12
+    gridMode: edit
+    gridResolution: small
+    layoutOptions:
+      mobileLayout: LIST
+    qChildListDef:
+      qData:
+        title: /title
+    qInfo:
+      qId: 767e06bd-90f3-43ad-8050-7f5a61a11f13
+      qType: sheet
+    qMetaDef:
+      description: ""
+      title: Webinar
+    rank: 7
+    rows: 12
+    thumbnail:
+      qStaticContentUrlDef: {}
+...

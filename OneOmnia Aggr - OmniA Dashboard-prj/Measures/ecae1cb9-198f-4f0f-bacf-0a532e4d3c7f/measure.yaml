@@ -1,0 +1,29 @@
+Id: ecae1cb9-198f-4f0f-bacf-0a532e4d3c7f
+Name: 
+Properties:
+  qInfo:
+    qId: ecae1cb9-198f-4f0f-bacf-0a532e4d3c7f
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: ({<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis_Previous),$(vFunction), $(vAdditionalConditionsSetAnalysis),$(=$(vCalendarExclusionSetAnalysis))>}$(vKPI_MC_Email_OpenRate%))
+    qExpressions: []
+    qGrouping: N
+    qLabel: Emails Open Rate% Previous (MC)
+    qLabelExpression: ='Open Rate% Previous'
+    qNumFormat:
+      qDec: ','
+      qFmt: 0,0%
+      qnDec: 2
+      qThou: .
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - Marketing Cloud
+    title: Emails Open Rate% Previous (MC)
+QOpsVersion: 3.0.2
+...

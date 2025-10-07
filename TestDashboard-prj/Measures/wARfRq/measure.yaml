@@ -1,0 +1,28 @@
+Id: wARfRq
+Name: 
+Properties:
+  qInfo:
+    qId: wARfRq
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '[Journey #HCP Opened]/[Journey #HCP Delivered]'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Journey Opened Rate
+    qLabelExpression: ='$(vLabel_Journeys_HCP_Open_Rate)'
+    qNumFormat:
+      qDec: ','
+      qFmt: 0%
+      qnDec: 2
+      qThou: .
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Journey Opened Rate
+QOpsVersion: 3.0.2
+...

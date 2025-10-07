@@ -1,0 +1,13 @@
+architecture: "0"
+connectionstring: OLEDB CONNECT TO [Provider=SQLOLEDB;Data Source=RDS1\SQLEXPRESS;]
+logOn: 1
+name: RDS1-SQLEXPRESS2 (dvsts_demo)
+owner:
+  userDirectory: DVSTS
+  userId: test
+Properties: []
+QOpsVersion: 3.0.2
+schemaPath: DataConnection
+type: OLEDB
+username: demo
+...

@@ -1,0 +1,31 @@
+Id: 61beab65-cd8e-4b99-b929-50cb2983cc0d
+Name: 
+Properties:
+  qInfo:
+    qId: 61beab65-cd8e-4b99-b929-50cb2983cc0d
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '{<$(vTimeline_Interactions_SetAnalysis_Previous),$(vFunction),$(vAdditionalConditionsSetAnalysis),HIPE_verified_flg={"$(vHIPEselector)"}>}($(vKPI_Video_Views))'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Video Views Previous
+    qLabelExpression: "'$(vLabel_Video_Views)'"
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - pervious
+    - video
+    - web
+    title: Video Views Previous
+QOpsVersion: 3.0.2
+...

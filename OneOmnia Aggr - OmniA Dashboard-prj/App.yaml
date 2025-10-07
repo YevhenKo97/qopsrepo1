@@ -1,0 +1,15 @@
+Description: ""
+Id: 043ee6ad-8874-4869-b0a7-ec71abedf331
+Name: OneOmnia Aggr - OmniA Dashboard
+Owner:
+  name: Demo
+  ownerId: 
+  userDirectory: DVSTS
+Properties: []
+Published: true
+QOpsVersion: 3.0.2
+ReleaseId: 
+Space: 
+Stream: test
+ThumbnailUrl: 
+...

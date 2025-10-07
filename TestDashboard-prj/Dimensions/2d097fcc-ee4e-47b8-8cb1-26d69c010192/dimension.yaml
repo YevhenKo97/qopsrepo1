@@ -1,0 +1,26 @@
+Id: 2d097fcc-ee4e-47b8-8cb1-26d69c010192
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.7716868189473032"
+      colorMapRef: 2d097fcc-ee4e-47b8-8cb1-26d69c010192
+      hasValueColors: false
+    qFieldDefs:
+    - =aggr(only({1<[_Region_Has_F_Web]={1}>} Region), Region)
+    qFieldLabels:
+    - Region - Web
+    qGrouping: N
+    qLabelExpression: ='Region'
+    title: Region
+  qInfo:
+    qId: 2d097fcc-ee4e-47b8-8cb1-26d69c010192
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags:
+    - Asset Country
+    - Web
+    title: Region
+QOpsVersion: 3.0.2
+...

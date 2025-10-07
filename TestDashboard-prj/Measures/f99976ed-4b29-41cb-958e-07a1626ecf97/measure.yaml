@@ -1,0 +1,46 @@
+Id: f99976ed-4b29-41cb-958e-07a1626ecf97
+Name: 
+Properties:
+  qInfo:
+    qId: f99976ed-4b29-41cb-958e-07a1626ecf97
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    numFormatFromTemplate: true
+    qActiveExpression: 0
+    qDef: |-
+      (
+      (
+      {<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis_CE_Latest_R6M),$(vFunction),[_Target_Customer_MyTarget_Territory]={1},$(vAdditionalConditionsSetAnalysis)>}
+      sum({<[_DataSource_Interaction]={1}, [_Interactions_Relevant]={1}>}Interaction_CE_Qty)
+      / ($(=[All_Targeted_HCPs - extented]))
+      )
+      /
+      (
+      {<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis_CE_Latest_Previous_R6M),$(vFunction),$(=$(vCalendarExclusionSetAnalysis)),[_Target_Customer_MyTarget_Territory]={1},$(vAdditionalConditionsSetAnalysis)>}
+      sum({<[_DataSource_Interaction]={1}, [_Interactions_Relevant]={1}>}Interaction_CE_Qty)
+      / $(=[All_Targeted_HCPs - extented])
+      )
+
+
+      )-1
+    qExpressions: []
+    qGrouping: N
+    qLabel: HCP Engagement - % - Extended perm.
+    qLabelExpression: |-
+      ='HCP Engagement Score Growth
+      '
+    qNumFormat:
+      qDec: .
+      qFmt: 0%
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: HCP Engagement - % - Extended perm.
+QOpsVersion: 3.0.2
+...

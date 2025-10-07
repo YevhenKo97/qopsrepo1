@@ -1,0 +1,16 @@
+Children: []
+Column: 31
+Height: 2
+Id: MqHPYmv
+Properties:
+  qExtendsId: 870e3275-ce43-42f9-8b26-7d74d60a581a
+  qInfo:
+    qId: MqHPYmv
+    qType: qlik-variable-input
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 16
+Title: ='$(vLabel_Commercial_Segmentation) By'
+Type: qlik-variable-input
+Width: 5
+...

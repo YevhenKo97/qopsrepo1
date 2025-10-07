@@ -1,0 +1,30 @@
+Id: ea8c1f08-9600-4469-85f6-c627e2c8ac89
+Name: 
+Properties:
+  qInfo:
+    qId: ea8c1f08-9600-4469-85f6-c627e2c8ac89
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '{$<$(vAccount_Type),$(vAccount_Status),$(vSetAnalysis_Consent_OnlyEmail),$(vTimeline_Interactions_SetAnalysis_Latest),$(vFunction), $(vAdditionalConditionsSetAnalysis),_Target_Customer_MyTarget_Territory={1}>} $(vKPI_Consent_OptIn)'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Consent Opt-In Latest MyT Target HCPs - Email only
+    qLabelExpression: ='Target HCPs with Consent (MyT)'
+    qNumFormat:
+      qDec: ','
+      qFmt: '#.##0'
+      qnDec: 2
+      qThou: .
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - Consent
+    - Opt-In
+    title: Consent Opt-In Latest MyT Target HCPs - Email only
+QOpsVersion: 3.0.2
+...

@@ -1,0 +1,16 @@
+Children: []
+Column: 30
+Height: 3
+Id: srwtwa
+Properties:
+  qExtendsId: bd7532d7-c586-4273-a53c-899138566c4d
+  qInfo:
+    qId: srwtwa
+    qType: VizlibKPI
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 4
+Title: ""
+Type: VizlibKPI
+Width: 6
+...

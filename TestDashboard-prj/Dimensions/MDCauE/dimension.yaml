@@ -1,0 +1,25 @@
+Id: MDCauE
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.42773916093910835"
+      colorMapRef: MDCauE
+      hasValueColors: false
+    qFieldDefs:
+    - =[Channel Impact]
+    qFieldLabels:
+    - ""
+    qGrouping: N
+    qLabelExpression: ='Channel Impact'
+    title: Channel Impact
+  qInfo:
+    qId: MDCauE
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags:
+    - Interactions
+    title: Channel Impact
+QOpsVersion: 3.0.2
+...

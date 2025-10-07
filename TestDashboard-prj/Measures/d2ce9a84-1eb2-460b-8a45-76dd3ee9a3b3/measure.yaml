@@ -1,0 +1,29 @@
+Id: d2ce9a84-1eb2-460b-8a45-76dd3ee9a3b3
+Name: 
+Properties:
+  qInfo:
+    qId: d2ce9a84-1eb2-460b-8a45-76dd3ee9a3b3
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '{<$(vTimeline_Interactions_SetAnalysis_Previous),$(vFunction),$(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis),HIPE_verified_flg={"$(vHIPEselector)"}>}($(vKPI_Web_Visits))'
+    qExpressions: []
+    qGrouping: N
+    qLabel: '# Web Visits Previous'
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - Current
+    - Web
+    title: '# Web Visits Previous'
+QOpsVersion: 3.0.2
+...

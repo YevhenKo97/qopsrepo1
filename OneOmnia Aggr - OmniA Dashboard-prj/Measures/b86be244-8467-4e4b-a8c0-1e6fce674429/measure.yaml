@@ -1,0 +1,29 @@
+Id: b86be244-8467-4e4b-a8c0-1e6fce674429
+Name: 
+Properties:
+  qInfo:
+    qId: b86be244-8467-4e4b-a8c0-1e6fce674429
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '{<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis),$(vFunction), $(vAdditionalConditionsSetAnalysis)>}$(vKPI_MC_Email_Bounced)'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Emails Bounced (MC)
+    qLabelExpression: ='$(vLabel_email_bounced)'
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - Marketing Cloud
+    title: Emails Bounced (MC)
+QOpsVersion: 3.0.2
+...

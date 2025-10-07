@@ -1,0 +1,43 @@
+Children: []
+Column: 0
+Height: 0
+Id: mSeadj
+Properties:
+  footnote: ""
+  qInfo:
+    qId: mSeadj
+    qType: listbox
+  qListObjectDef:
+    qDef:
+      autoSort: true
+      cId: JZHLL
+      qActiveField: 0
+      qFieldDefs:
+      - Quarter
+      qFieldLabels:
+      - Quarter
+      qGrouping: N
+      qNumberPresentations: []
+      qSortCriterias:
+      - qExpression: {}
+        qSortByAscii: 1
+        qSortByLoadOrder: 1
+        qSortByNumeric: 1
+        qSortByState: 1
+    qExpressions: []
+    qFrequencyMode: N
+    qInitialDataFetch: []
+    qOtherTotalSpec: {}
+    qShowAlternatives: true
+  qMetaDef: {}
+  showDetails: false
+  showTitles: true
+  subtitle: ""
+  title: Quarter
+  visualization: listbox
+QOpsVersion: 3.0.2
+Row: 0
+Title: Quarter
+Type: listbox
+Width: 0
+...

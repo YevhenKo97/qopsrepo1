@@ -1,0 +1,13 @@
+architecture: "0"
+connectionstring: CUSTOM CONNECT TO "provider=QlikArctiumConnector.exe;host=localhost;"
+logOn: 0
+name: localhost (dvsts_azborovskiy)
+owner:
+  userDirectory: DVSTS
+  userId: test
+Properties: []
+QOpsVersion: 3.0.2
+schemaPath: DataConnection
+type: QlikArctiumConnector.exe
+username: admin
+...

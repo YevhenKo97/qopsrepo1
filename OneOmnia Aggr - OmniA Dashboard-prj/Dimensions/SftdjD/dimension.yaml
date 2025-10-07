@@ -1,0 +1,21 @@
+Id: SftdjD
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.09507307054127945"
+    qFieldDefs:
+    - Country
+    qFieldLabels:
+    - Country
+    qGrouping: N
+    title: Country
+  qInfo:
+    qId: SftdjD
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Country
+QOpsVersion: 3.0.2
+...

@@ -1,0 +1,23 @@
+Children: []
+Id: ColorMapModel_ajSbZn
+Name: 
+Properties:
+  colorMap:
+    autoFill: true
+    colors:
+    - baseColor:
+        color: '#2dbecd'
+        index: 6
+      value: New
+    nul: 
+    oth: 
+    pal: 
+    single: 
+    usePal: true
+  qInfo:
+    qId: ColorMapModel_ajSbZn
+    qType: ColorMap
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+StateNames: 
+...

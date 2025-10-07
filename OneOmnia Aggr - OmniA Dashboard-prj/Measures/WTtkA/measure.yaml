@@ -1,0 +1,26 @@
+Id: WTtkA
+Name: 
+Properties:
+  qInfo:
+    qId: WTtkA
+    qType: measure
+  qMeasure:
+    coloring: {}
+    qActiveExpression: 0
+    qDef: '{<$(vTopXWeb2_Filter)>}$(=$(vFocus_KPI_Web_Formula))'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Web Focus KPI - TopX 2
+    qLabelExpression: ='$(vFocus_KPI_Web)'
+    qNumFormat:
+      qnDec: 10
+      qType: U
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - Current
+    - Web
+    title: Web Focus KPI - TopX 2
+QOpsVersion: 3.0.2
+...

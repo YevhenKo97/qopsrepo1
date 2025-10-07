@@ -1,0 +1,40 @@
+Id: e9b8c3ad-b117-4015-a393-d0aac6c6bd86
+Name: 
+Properties:
+  qInfo:
+    qId: e9b8c3ad-b117-4015-a393-d0aac6c6bd86
+    qType: measure
+  qMeasure:
+    coloring:
+      baseColor:
+        color: '#e61e50'
+        index: 4
+    isCustomFormatted: false
+    numFormatFromTemplate: false
+    qActiveExpression: 0
+    qDef: |-
+      count({$*1<
+      	Account_Cnt=
+          	 P({1<_DataSource_F_Consent={1},$(vTimeline_Interactions_SetAnalysis_Latest_Previous),$(vFunction), $(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis),[Consent Type]={'Opt*In'},$(vAccount_Type),$(vAccount_Status),$(vSetAnalysis_WithoutCallAndChannel),$(vSetAnalysis_WithoutBrand)>} Account_Cnt)
+              *E({1<_DataSource_F_Consent={1},$(vTimeline_Interactions_SetAnalysis_Latest),$(vFunction), $(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis),[Consent Type]={'Opt*In'},$(vAccount_Type),$(vAccount_Status),$(vSetAnalysis_WithoutCallAndChannel),$(vSetAnalysis_WithoutBrand)>} Account_Cnt)
+          >} distinct Account_Cnt) 
+      * -1
+    qExpressions: []
+    qGrouping: N
+    qLabel: Consent Opt-Out NEW - All channels
+    qLabelExpression: ='New Opt-Outs'
+    qNumFormat:
+      qDec: ','
+      qFmt: +#.##0;-#.##0
+      qnDec: 2
+      qThou: .
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - Consent
+    - Opt-In
+    title: Consent Opt-Out NEW - All channels
+QOpsVersion: 3.0.2
+...

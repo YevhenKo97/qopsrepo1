@@ -1,0 +1,29 @@
+Id: b5d348d4-c7a6-4653-a241-93010c3db96b
+Name: 
+Properties:
+  qInfo:
+    qId: b5d348d4-c7a6-4653-a241-93010c3db96b
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '{<$(vTimeline_Interactions_SetAnalysis_Previous), $(vFunction), $(vAdditionalConditionsSetAnalysis)>}$(vKPI_HCP_Validated)/{<$(vTimeline_Interactions_SetAnalysis_Previous), $(vFunction), $(vAdditionalConditionsSetAnalysis), $(=$(vCalendarExclusionSetAnalysis))>}$(vKPI_Webinar_Registered)'
+    qExpressions: []
+    qGrouping: N
+    qLabel: HCP Validated % Previous
+    qLabelExpression: ='HCP Validated% Previous'
+    qNumFormat:
+      qDec: ','
+      qFmt: 0.0%
+      qnDec: 2
+      qThou: .
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - Webinar
+    title: HCP Validated % Previous
+QOpsVersion: 3.0.2
+...

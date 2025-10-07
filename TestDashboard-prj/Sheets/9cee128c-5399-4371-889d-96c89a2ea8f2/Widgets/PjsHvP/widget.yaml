@@ -1,0 +1,16 @@
+Children: []
+Column: 24
+Height: 8
+Id: PjsHvP
+Properties:
+  qExtendsId: e912769c-72c0-4f62-8d91-60729b754ac6
+  qInfo:
+    qId: PjsHvP
+    qType: VizlibLineChart
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 6
+Title: ='Content' & $(vTitle_header)
+Type: VizlibLineChart
+Width: 12
+...

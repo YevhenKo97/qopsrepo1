@@ -1,0 +1,26 @@
+Id: 7c85ab4d-5b59-4cec-8911-faf0464d90bc
+Name: 
+Properties:
+  qInfo:
+    qId: 7c85ab4d-5b59-4cec-8911-faf0464d90bc
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: max({<[_DataSource_F_Web]={1}>}Last_Date_Published)
+    qExpressions: []
+    qGrouping: N
+    qLabel: Last Publish date
+    qLabelExpression: ='Last Publish date'
+    qNumFormat:
+      qFmt: DD/MM/YYYY
+      qnDec: 2
+      qType: D
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Last Publish date
+QOpsVersion: 3.0.2
+...

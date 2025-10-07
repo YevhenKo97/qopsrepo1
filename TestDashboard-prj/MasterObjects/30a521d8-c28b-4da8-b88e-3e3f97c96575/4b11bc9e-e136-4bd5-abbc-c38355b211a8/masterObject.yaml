@@ -1,0 +1,12 @@
+Children: []
+Id: 4b11bc9e-e136-4bd5-abbc-c38355b211a8
+Name: 
+Properties:
+  childRefId: puFmsHmx
+  qExtendsId: 21cda294-c54d-4420-86b1-eed10d623c70
+  qInfo:
+    qId: 4b11bc9e-e136-4bd5-abbc-c38355b211a8
+    qType: childObject
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+...

@@ -1,0 +1,16 @@
+Children: []
+Column: 24
+Height: 8
+Id: fPpQbe
+Properties:
+  qExtendsId: 2c570ada-22f9-4954-9d94-c36881147f59
+  qInfo:
+    qId: fPpQbe
+    qType: table
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 14
+Title: ='$(vLabel_chart_download_watch_table)' & $(vTitle_header)
+Type: table
+Width: 12
+...

@@ -1,0 +1,16 @@
+Children: []
+Column: 12
+Height: 5
+Id: EbpBJn
+Properties:
+  qExtendsId: 5b6f1a6f-d3ac-4236-b301-5709e2df088f
+  qInfo:
+    qId: EbpBJn
+    qType: table
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 17
+Title: ='$(vLabel_Chart_Campaigns_Table)'
+Type: table
+Width: 24
+...

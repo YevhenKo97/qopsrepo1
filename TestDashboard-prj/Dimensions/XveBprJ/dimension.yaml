@@ -1,0 +1,23 @@
+Id: XveBprJ
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.5416824245047784"
+      hasValueColors: false
+    qFieldDefs:
+    - Visitor Region
+    qFieldLabels:
+    - Visitor Region
+    qGrouping: N
+    qLabelExpression: ='Visitor Region'
+    title: Visitor Region
+  qInfo:
+    qId: XveBprJ
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Visitor Region
+QOpsVersion: 3.0.2
+...

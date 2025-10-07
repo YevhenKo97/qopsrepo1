@@ -1,0 +1,29 @@
+Id: 639a294b-7bf4-4260-865d-deae63f47602
+Name: 
+Properties:
+  qInfo:
+    qId: 639a294b-7bf4-4260-865d-deae63f47602
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: Sum({<[_DataSource_F_Web]={1}>} Visit_Qty)
+    qExpressions: []
+    qGrouping: N
+    qLabel: '# Web Visits'
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - Current
+    - Web
+    title: '# Web Visits'
+QOpsVersion: 3.0.2
+...

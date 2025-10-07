@@ -1,0 +1,18 @@
+Definition: |-
+  If('$(vFocus_Dimension_Web_Select)' ='Domain' and $(=$(vFocus_Dimension_Web_Limit)) < 100,'[Web Domain]={' & $(vTopXDomain) & '}',
+  	If('$(vFocus_Dimension_Web_Select)' ='Page Name' and $(=$(vFocus_Dimension_Web_Limit)) < 100, '[Web Page Name]={' & $(vTopXPageName) & '}',Null()))
+Description: 
+IncludeInBookmark: false
+IsScript: false
+Name: vTopXWeb1
+NumberPresentation:
+  qDec: 
+  qFmt: 
+  qnDec: 10
+  qThou: 
+  qType: U
+  qUseThou: 0
+QOpsVersion: 3.0.2
+Tags: []
+Type: variable
+...

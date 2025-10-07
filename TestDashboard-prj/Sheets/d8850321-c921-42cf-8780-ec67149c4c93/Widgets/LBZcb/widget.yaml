@@ -1,0 +1,16 @@
+Children: []
+Column: 29
+Height: 3
+Id: LBZcb
+Properties:
+  qExtendsId: 433d1bf0-6ef5-4482-a81c-bdbc64b28f43
+  qInfo:
+    qId: LBZcb
+    qType: VizlibKPI
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 4
+Title: ""
+Type: VizlibKPI
+Width: 7
+...

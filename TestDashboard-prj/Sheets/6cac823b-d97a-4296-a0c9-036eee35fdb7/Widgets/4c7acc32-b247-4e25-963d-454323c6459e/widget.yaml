@@ -1,0 +1,16 @@
+Children: []
+Column: 0
+Height: 8
+Id: 4c7acc32-b247-4e25-963d-454323c6459e
+Properties:
+  qExtendsId: 51d67849-46ee-4b3c-96ca-9b6274d786d9
+  qInfo:
+    qId: 4c7acc32-b247-4e25-963d-454323c6459e
+    qType: combochart
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 9
+Title: ='$(vLabel_chart_webinar_trend)' & $(vTitle_header)
+Type: combochart
+Width: 18
+...

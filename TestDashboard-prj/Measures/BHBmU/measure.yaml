@@ -1,0 +1,33 @@
+Id: BHBmU
+Name: 
+Properties:
+  qInfo:
+    qId: BHBmU
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: |-
+      ($(vShowSentHeatmap)*[Emails Sent (MC)])
+      +
+      ($(vShowOpenedHeatmap)*[Emails First Opened (MC)])
+      +
+      ($(vShowClickedHeatmap)*[Emails First Clicked (MC)])
+    qExpressions: []
+    qGrouping: N
+    qLabel: Emails (MC) Heatmap
+    qLabelExpression: ='# of Emails ' &if($(vShowSentHeatmap)=1, 'Sent',	if($(vShowOpenedHeatmap)=1, 'Opened', 'Clicked'))
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Emails (MC) Heatmap
+QOpsVersion: 3.0.2
+...

@@ -1,0 +1,22 @@
+Id: NadJM
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.8955878705124889"
+    qFieldDefs:
+    - Asset Country
+    qFieldLabels:
+    - Asset Country
+    qGrouping: N
+    qLabelExpression: ='AssetCountry'
+    title: Asset Country
+  qInfo:
+    qId: NadJM
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Asset Country
+QOpsVersion: 3.0.2
+...

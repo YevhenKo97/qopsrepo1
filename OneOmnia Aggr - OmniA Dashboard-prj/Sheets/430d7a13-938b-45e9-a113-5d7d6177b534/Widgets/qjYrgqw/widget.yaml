@@ -1,0 +1,27 @@
+Children:
+- c185f850-2ffe-458a-a0c6-94b4c0b8c794
+Column: 7
+Height: 2
+Id: qjYrgqw
+Properties:
+  disableNavMenu: false
+  footnote: ""
+  qChildListDef:
+    qData:
+      info: /qInfo
+  qInfo:
+    qId: qjYrgqw
+    qType: filterpane
+  qMetaDef: {}
+  showDetails: false
+  showDetailsExpression: false
+  showTitles: true
+  subtitle: ""
+  title: Journey
+  visualization: filterpane
+QOpsVersion: 3.0.2
+Row: 9
+Title: Journey
+Type: filterpane
+Width: 4
+...

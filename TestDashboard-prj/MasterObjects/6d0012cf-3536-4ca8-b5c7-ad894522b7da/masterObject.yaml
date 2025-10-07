@@ -1,0 +1,180 @@
+Children: []
+Id: 6d0012cf-3536-4ca8-b5c7-ad894522b7da
+Name: 
+Properties:
+  action: []
+  animateNumbers: false
+  animateNumDuration: "500"
+  backgroundcolor: '#FFFFFF'
+  backgroundtransparency: 0
+  bgimage: ""
+  bgtype: color
+  bordercolor: '#000000'
+  borderselector: ""
+  borderstyle: none
+  borderwidth: 1
+  bottomleftradius: 0
+  bottomrightradius: 0
+  customfontfamily: <Type in your Font Name>
+  disableNavMenu: false
+  dropshadow: false
+  extBackgroundColor: transparent
+  extBackgroundtransparency: 0
+  extensionMeta:
+    author: Vizlib Ltd.
+    bundle:
+      description: Vizlib is an advanced extension library for Qlik Sense offering a better way to communicate data by leveraging vizualisations, tables and control components. ........................................................... www.vizlib.com
+      id: vizlib-bundle
+      name: Vizlib Library
+    dependencies:
+      qlik-sense: '>=2.2.4'
+    description: Classic QlikView text object with extended formatting options, HTML support, actions, copy text to clipboard and tooltip features.
+    email: support@vizlib.com
+    homepage: Vizlib.com
+    icon: text
+    iconChar: puzzle
+    IconDefinition: {}
+    iconPath: M14.5,9 L13,9 L13,3.3 C13,3.1 12.9,3 12.7,3 L8,3 L8,1.5 C8,0.7 7.3,0 6.5,0 C5.7,0 5,0.7 5,1.5 L5,3 L0.3,3 C0.1,3 0,3.1 0,3.3 L0,9 L1.5,9 C2.3,9 3,9.7 3,10.5 C3,11.3 2.3,12 1.5,12 L0,12 L0,15.7 C0,15.9 0.1,16 0.3,16 L5,16 L5,14.5 C5,13.7 5.7,13 6.5,13 C7.3,13 8,13.7 8,14.5 L8,16 L12.7,16 C12.9,16 13,15.9 13,15.7 L13,12 L14.5,12 C15.3,12 16,11.3 16,10.5 C16,9.7 15.3,9 14.5,9 Z
+    isLibraryItem: true
+    isThirdParty: true
+    keywords: qlik-sense, visualization
+    license: 2017 © Vizlib Ltd. - All rights reserved.
+    name: " Vizlib Advanced Text Object v1.7.18"
+    preview: VizlibAdvancedTextObject.png
+    previewIconURL: https://dev-conf-qliksense.merckgroup.com/extensions/VizlibAdvancedTextObject/VizlibAdvancedTextObject.png
+    repository: ""
+    src: /extensions/VizlibAdvancedTextObject/VizlibAdvancedTextObject.png
+    tc: http://www.vizlib.com/termsandconditions
+    template: VizlibAdvancedTextObject
+    translationKey: ""
+    type: visualization
+    version: 1.7.18
+    visible: true
+  extStyleMode: true
+  fontcolor: '#1b1b25'
+  fontColorPicker:
+    color: '#1b1b25'
+    index: 12
+  fontfamily: '"QlikView Sans", sans-serif'
+  fontsize: 15
+  fontsizeslider: 15
+  fontstyle: bold
+  footnote: ""
+  horizontalalignment: center
+  iframeurl: http://
+  imagestretch: nostretch
+  masterVersion: 0.96
+  props:
+    about: ""
+    iconpicker: ""
+    icons:
+      showmaximize: false
+      showsnapshot: false
+  qHyperCubeDef:
+    qCalcCond: {}
+    qCalcCondition:
+      qCond: {}
+      qMsg: {}
+    qColumnOrder: []
+    qDimensions: []
+    qDynamicScript: []
+    qExpansionState: []
+    qInitialDataFetch:
+    - qHeight: 0
+      qLeft: 0
+      qTop: 0
+      qWidth: 0
+    qInterColumnSortOrder: []
+    qLayoutExclude:
+      qHyperCubeDef:
+        qCalcCond: {}
+        qCalcCondition:
+          qCond: {}
+          qMsg: {}
+        qColumnOrder: []
+        qDimensions: []
+        qDynamicScript: []
+        qExpansionState: []
+        qInitialDataFetch: []
+        qInterColumnSortOrder: []
+        qMaxStackedCells: 5000
+        qMeasures: []
+        qMode: S
+        qNoOfLeftDims: -1
+        qPseudoDimPos: -1
+        qReductionMode: N
+        qTitle: {}
+    qMaxStackedCells: 5000
+    qMeasures: []
+    qMode: S
+    qNoOfLeftDims: -1
+    qPseudoDimPos: -1
+    qReductionMode: N
+    qTitle: {}
+    showTitles: false
+  qInfo:
+    qId: 6d0012cf-3536-4ca8-b5c7-ad894522b7da
+    qType: masterobject
+  qMetaDef:
+    description: ""
+    tags:
+    - HCP Engagement
+    title: VizLib Text - HCP Engagement
+  radius: 0
+  scroll:
+    usescroll: false
+    x: true
+    y: true
+  show: always
+  showDetails: true
+  showDetailsExpression: false
+  showHideCondition: ""
+  showTitles: false
+  smartEditor: false
+  subtitle: ""
+  text:
+    qStringExpression:
+      qExpr: |-
+        ='<p><strong>'& IF('$(vHCP_Engagement_Heatmap_Measure_Selector)' = 'Engagement growth', 'HCP Engagement score growth ', 'HCP Engagement Score ') &'</strong></p><br />'
+        &
+        '<p><strong>'& IF('$(vHCP_Engagement_Heatmap_Measure_Selector)' = 'Engagement growth', NUM([HCP Engagement - %], '0%'), NUM(hcp_eng_R6M, '0.0')) &'</strong></p>'
+  title: ""
+  topleftradius: 0
+  toprightradius: 0
+  ttp:
+    advancedMode: false
+    animationIn: tada
+    animationOut: fadeOut
+    content: This is my <u>Vizlib</u> <b>Tooltip</b>!
+    contentBackgroundExpr: '#7B7A78'
+    contentColorPickerExpr: '#FFFFFF'
+    delay: "100"
+    enableAnimations: false
+    enabled: false
+    hideDelay: "100"
+    interactiveTooltip: false
+    maxWidth: 30%
+    offsetX: "0"
+    offsetY: "0"
+    position: bottom
+    showArrow: true
+    showOnLoad: false
+    showQuestionMark: true
+    showTitle: false
+    size: small
+    speed: "150"
+    titleBackgroundExpr: '#000000'
+    titleColorPickerExpr: '#FFFFFF'
+    titleContent: My title
+    tooltipMode: hover
+    typeWidth: fixed
+    width: "200"
+  useCommaAsDecimals: false
+  version: 1.7.18
+  verticalalignment: top
+  visualization: VizlibAdvancedTextObject
+  vMeta:
+    creationVersion: 1.7.18
+  wraptext: false
+QOpsVersion: 3.0.2
+...

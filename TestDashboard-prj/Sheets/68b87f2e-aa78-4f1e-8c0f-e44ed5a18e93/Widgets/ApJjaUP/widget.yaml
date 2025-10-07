@@ -1,0 +1,16 @@
+Children: []
+Column: 0
+Height: 10
+Id: ApJjaUP
+Properties:
+  qExtendsId: 394af38b-5173-415a-a4c0-b12b515d84a8
+  qInfo:
+    qId: ApJjaUP
+    qType: pivot-table
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 26
+Title: ='$(vLabel_chart_hcp_engegement_interaction_table)'& $(vTitle_header)
+Type: pivot-table
+Width: 36
+...

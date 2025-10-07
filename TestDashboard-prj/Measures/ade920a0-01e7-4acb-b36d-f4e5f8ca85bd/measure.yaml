@@ -1,0 +1,34 @@
+Id: ade920a0-01e7-4acb-b36d-f4e5f8ca85bd
+Name: 
+Properties:
+  qInfo:
+    qId: ade920a0-01e7-4acb-b36d-f4e5f8ca85bd
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: |+
+      {<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis_CE_Latest_R6M),$(vFunction),[_Target_Customer_MyTarget_Territory]={1},$(vAdditionalConditionsSetAnalysis)>}
+      sum({<[_DataSource_Interaction]={1}, [_Interactions_Relevant]={1}>}Interaction_CE_Qty)
+      / ($(=[All_Targeted_HCPs - Geo Aggr Country - extended]))
+
+
+
+    qExpressions: []
+    qGrouping: N
+    qLabel: hcp_eng_R6M - Geo Aggr Country - extended
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0.0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - Engagement
+    title: hcp_eng_R6M - Geo Aggr Country - extended
+QOpsVersion: 3.0.2
+...

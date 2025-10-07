@@ -1,0 +1,11 @@
+Children: []
+Id: 2dabbade-b0b7-4970-b307-dd745cdd4f15
+Name: 
+Properties:
+  qExtendsId: 6410ac69-6c00-463c-afa7-38763b1021d8
+  qInfo:
+    qId: 2dabbade-b0b7-4970-b307-dd745cdd4f15
+    qType: childObject
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+...

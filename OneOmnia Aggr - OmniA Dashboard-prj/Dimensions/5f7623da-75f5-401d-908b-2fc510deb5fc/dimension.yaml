@@ -1,0 +1,23 @@
+Id: 5f7623da-75f5-401d-908b-2fc510deb5fc
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.6091546421166742"
+      colorMapRef: BWwGwz
+      hasValueColors: false
+    qFieldDefs:
+    - Email Name
+    qFieldLabels:
+    - Email Name
+    qGrouping: N
+    title: Email Name
+  qInfo:
+    qId: 5f7623da-75f5-401d-908b-2fc510deb5fc
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Email Name
+QOpsVersion: 3.0.2
+...

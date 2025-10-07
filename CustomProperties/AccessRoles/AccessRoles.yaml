@@ -1,0 +1,12 @@
+choiceValues:
+- Global
+- RM
+- CM
+description: 
+name: AccessRoles
+objectTypes:
+- App
+privileges: 
+QOpsVersion: 3.0.2
+valueType: Text
+...

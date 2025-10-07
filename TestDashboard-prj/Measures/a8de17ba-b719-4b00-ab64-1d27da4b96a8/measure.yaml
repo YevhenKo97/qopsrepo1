@@ -1,0 +1,29 @@
+Id: a8de17ba-b719-4b00-ab64-1d27da4b96a8
+Name: 
+Properties:
+  qInfo:
+    qId: a8de17ba-b719-4b00-ab64-1d27da4b96a8
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '{<$(vAccount_Type),$(vAccount_Status),$(vCurrentYTD),$(vFunction),$(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis)>}($(vKPI_Webinar_Attended))'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Webinar Attended YTD
+    qLabelExpression: "'$(vLabel_webinar_attended)'"
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - M&D
+    title: Webinar Attended YTD
+QOpsVersion: 3.0.2
+...

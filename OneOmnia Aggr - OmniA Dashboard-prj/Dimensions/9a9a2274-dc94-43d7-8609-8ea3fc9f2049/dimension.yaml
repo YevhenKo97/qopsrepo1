@@ -1,0 +1,23 @@
+Id: 9a9a2274-dc94-43d7-8609-8ea3fc9f2049
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.6550852293652645"
+      colorMapRef: BWwGwz
+      hasValueColors: false
+    qFieldDefs:
+    - Email Subject
+    qFieldLabels:
+    - Email Subject
+    qGrouping: N
+    title: Email Subject
+  qInfo:
+    qId: 9a9a2274-dc94-43d7-8609-8ea3fc9f2049
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Email Subject
+QOpsVersion: 3.0.2
+...

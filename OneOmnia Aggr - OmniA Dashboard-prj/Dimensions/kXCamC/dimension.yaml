@@ -1,0 +1,22 @@
+Id: kXCamC
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.5637609034214313"
+      hasValueColors: false
+    qFieldDefs:
+    - Indication
+    qFieldLabels:
+    - Indication
+    qGrouping: N
+    title: Indication
+  qInfo:
+    qId: kXCamC
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Indication
+QOpsVersion: 3.0.2
+...

@@ -1,0 +1,32 @@
+Id: tPFJSTT
+Name: 
+Properties:
+  qInfo:
+    qId: tPFJSTT
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    numFormatFromTemplate: true
+    qActiveExpression: 0
+    qDef: |-
+      [Campaign Clicked]
+      /
+      [# HCP Campaign Emails Sent]
+    qExpressions: []
+    qGrouping: N
+    qLabel: Campaign Clicked Email Conversion
+    qLabelExpression: ='% HCPs clicked email'
+    qNumFormat:
+      qDec: .
+      qFmt: 0%
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Campaign Clicked Email Conversion
+QOpsVersion: 3.0.2
+...

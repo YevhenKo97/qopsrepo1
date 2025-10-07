@@ -1,0 +1,16 @@
+Children: []
+Column: 0
+Height: 9
+Id: f04463dc-ad04-4667-8416-48a04104e5d1
+Properties:
+  qExtendsId: 45931644-a855-424d-90e4-adf5e1098e88
+  qInfo:
+    qId: f04463dc-ad04-4667-8416-48a04104e5d1
+    qType: VizlibContainer
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 13
+Title: ""
+Type: VizlibContainer
+Width: 25
+...

@@ -1,0 +1,16 @@
+Children: []
+Column: 0
+Height: 9
+Id: baqjEJ
+Properties:
+  qExtendsId: 0fcc0ef4-f4ee-4b1b-ad4f-fd8ba9dad878
+  qInfo:
+    qId: baqjEJ
+    qType: table
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 8
+Title: ='$(vLabel_chart_hcp_engegement_table)'& $(vTitle_header)
+Type: table
+Width: 18
+...

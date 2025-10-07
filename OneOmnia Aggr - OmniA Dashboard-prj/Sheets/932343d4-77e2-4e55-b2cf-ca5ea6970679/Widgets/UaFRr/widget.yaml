@@ -1,0 +1,28 @@
+Children:
+- NpGpK
+- vJrSCr
+Column: 24
+Height: 3
+Id: UaFRr
+Properties:
+  disableNavMenu: false
+  footnote: ""
+  qChildListDef:
+    qData:
+      info: /qInfo
+  qInfo:
+    qId: UaFRr
+    qType: filterpane
+  qMetaDef: {}
+  showDetails: false
+  showDetailsExpression: false
+  showTitles: false
+  subtitle: ""
+  title: ""
+  visualization: filterpane
+QOpsVersion: 3.0.2
+Row: 0
+Title: ""
+Type: filterpane
+Width: 8
+...

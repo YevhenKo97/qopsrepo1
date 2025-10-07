@@ -1,0 +1,29 @@
+Children:
+- fd89da89-4f8d-4019-a023-50460cd4a94e
+- f3340af9-cd80-495e-b5d1-427e192fde26
+- a53f8b5e-e22e-4cf6-b6d7-9568a0b68227
+Column: 0
+Height: 5
+Id: tsDrHPd
+Properties:
+  disableNavMenu: false
+  footnote: ""
+  qChildListDef:
+    qData:
+      info: /qInfo
+  qInfo:
+    qId: tsDrHPd
+    qType: filterpane
+  qMetaDef: {}
+  showDetails: false
+  showDetailsExpression: false
+  showTitles: false
+  subtitle: ""
+  title: ""
+  visualization: filterpane
+QOpsVersion: 3.0.2
+Row: 6
+Title: ""
+Type: filterpane
+Width: 3
+...

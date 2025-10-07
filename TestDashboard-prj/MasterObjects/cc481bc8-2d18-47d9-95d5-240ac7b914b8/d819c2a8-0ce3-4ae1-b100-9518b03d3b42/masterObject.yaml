@@ -1,0 +1,13 @@
+Children: []
+Id: d819c2a8-0ce3-4ae1-b100-9518b03d3b42
+Name: 
+Properties:
+  childRefId: pxRqwFCQ
+  isDefaultPresetApplied: true
+  qExtendsId: d86ba145-8892-4f75-8166-aee0970c9e42
+  qInfo:
+    qId: d819c2a8-0ce3-4ae1-b100-9518b03d3b42
+    qType: childObject
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+...

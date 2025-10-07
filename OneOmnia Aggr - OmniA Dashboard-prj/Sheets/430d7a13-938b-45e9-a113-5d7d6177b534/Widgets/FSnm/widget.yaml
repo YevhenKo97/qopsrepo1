@@ -1,0 +1,29 @@
+Children:
+- 23bd707c-3ec7-4fc0-b72f-509fc309fcd0
+- 090f62e5-e6c9-42bc-a31b-3702716ab89d
+Column: 12
+Height: 3
+Id: FSnm
+Properties:
+  disableNavMenu: false
+  footnote: ""
+  masterVersion: 0.96
+  qChildListDef:
+    qData:
+      info: /qInfo
+  qInfo:
+    qId: FSnm
+    qType: filterpane
+  qMetaDef: {}
+  showDetails: false
+  showDetailsExpression: false
+  showTitles: true
+  subtitle: ""
+  title: Campaign
+  visualization: filterpane
+QOpsVersion: 3.0.2
+Row: 7
+Title: Campaign
+Type: filterpane
+Width: 3
+...

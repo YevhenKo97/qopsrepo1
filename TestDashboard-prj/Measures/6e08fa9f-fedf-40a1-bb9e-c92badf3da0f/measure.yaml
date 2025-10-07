@@ -1,0 +1,50 @@
+Id: 6e08fa9f-fedf-40a1-bb9e-c92badf3da0f
+Name: 
+Properties:
+  qInfo:
+    qId: 6e08fa9f-fedf-40a1-bb9e-c92badf3da0f
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: |-
+      {<Account_Cnt=P({<
+      	[Campaign ID]-={$null, 'None'}
+          ,$(vAccount_Type)
+          ,$(vAccount_Status)
+          ,$(vTimeline_Interactions_SetAnalysis)
+          ,$(vFunction)
+          ,$(vAdditionalConditionsSetAnalysis)
+          ,$(vSectionAccess_Level_SetAnalysis)
+          ,_EmailDelivered={1}
+          ,[_DataSource_F_MC_Email] = {1}
+      >}Account_Cnt)
+          +P({<
+      	[Campaign ID]-={$null,'None'}
+          ,$(vAccount_Type)
+          ,$(vAccount_Status)
+          ,$(vTimeline_Interactions_SetAnalysis)
+          ,$(vFunction)
+          ,$(vAdditionalConditionsSetAnalysis)
+          ,$(vSectionAccess_Level_SetAnalysis)
+          ,_EmailBounced={1}
+          ,[_DataSource_F_MC_Email] = {1}
+      >}Account_Cnt)
+      >} $(vAllHCP)
+    qExpressions: []
+    qGrouping: N
+    qLabel: '# HCP Campaign Emails Sent (MC)'
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: '# HCP Campaign Emails Sent (MC)'
+QOpsVersion: 3.0.2
+...

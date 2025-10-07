@@ -1,0 +1,16 @@
+Children: []
+Column: 0
+Height: 6
+Id: XTpJX
+Properties:
+  qExtendsId: 3eef09ab-3db3-4d96-a8bb-74c0c3611b39
+  qInfo:
+    qId: XTpJX
+    qType: sn-layout-container
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 25
+Title: ""
+Type: sn-layout-container
+Width: 18
+...

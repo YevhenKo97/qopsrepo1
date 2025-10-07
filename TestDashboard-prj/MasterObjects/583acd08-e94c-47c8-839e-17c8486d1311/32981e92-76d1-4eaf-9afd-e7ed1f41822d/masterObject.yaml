@@ -1,0 +1,12 @@
+Children: []
+Id: 32981e92-76d1-4eaf-9afd-e7ed1f41822d
+Name: 
+Properties:
+  childRefId: pZstthXD
+  qExtendsId: 0e74a964-2782-4f2d-972b-5da2304111d5
+  qInfo:
+    qId: 32981e92-76d1-4eaf-9afd-e7ed1f41822d
+    qType: childObject
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+...

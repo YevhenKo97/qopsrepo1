@@ -1,0 +1,16 @@
+Children: []
+Column: 24
+Height: 3
+Id: CzJAWN
+Properties:
+  qExtendsId: 50f65e15-9fea-4490-8afb-258997ad3c7d
+  qInfo:
+    qId: CzJAWN
+    qType: VizlibKPI
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 5
+Title: CSM Service excellence K001
+Type: VizlibKPI
+Width: 4
+...

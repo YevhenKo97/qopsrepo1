@@ -1,0 +1,16 @@
+Children: []
+Column: 18
+Height: 3
+Id: Xvqmem
+Properties:
+  qExtendsId: 1c3bca83-10f4-411b-a581-8e354edaf1da
+  qInfo:
+    qId: Xvqmem
+    qType: VizlibKPI
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 5
+Title: ""
+Type: VizlibKPI
+Width: 5
+...

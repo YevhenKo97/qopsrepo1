@@ -1,0 +1,28 @@
+Id: f4e9e9c0-db87-4a6c-8913-f3c81619ba02
+Name: 
+Properties:
+  qInfo:
+    qId: f4e9e9c0-db87-4a6c-8913-f3c81619ba02
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '[Journey #HCP Clicked - Previous] / [Journey #HCP Delivered - Previous]'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Journey Clicked Rate - Previous
+    qLabelExpression: "'$(vLabel_Journeys_HCP_Clicked_Rate_Previous)'"
+    qNumFormat:
+      qDec: ','
+      qFmt: 0,0%
+      qnDec: 2
+      qThou: .
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Journey Clicked Rate - Previous
+QOpsVersion: 3.0.2
+...

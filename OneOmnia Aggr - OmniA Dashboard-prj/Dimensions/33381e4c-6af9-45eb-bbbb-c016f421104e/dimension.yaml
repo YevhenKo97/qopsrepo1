@@ -1,0 +1,25 @@
+Id: 33381e4c-6af9-45eb-bbbb-c016f421104e
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.22187649448024405"
+      colorMapRef: 33381e4c-6af9-45eb-bbbb-c016f421104e
+    qFieldDefs:
+    - =aggr(only({1<[_DataSource_F_Web]={1}>} [Subregion 3]), [Subregion 3])
+    qFieldLabels:
+    - Subregion 3 - Web
+    qGrouping: N
+    qLabelExpression: ='Subregion 3'
+    title: Subregion 3 - Web
+  qInfo:
+    qId: 33381e4c-6af9-45eb-bbbb-c016f421104e
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags:
+    - Asset Country
+    - Web
+    title: Subregion 3 - Web
+QOpsVersion: 3.0.2
+...

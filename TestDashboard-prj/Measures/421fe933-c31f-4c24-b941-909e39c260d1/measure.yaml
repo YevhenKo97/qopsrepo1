@@ -1,0 +1,29 @@
+Id: 421fe933-c31f-4c24-b941-909e39c260d1
+Name: 
+Properties:
+  qInfo:
+    qId: 421fe933-c31f-4c24-b941-909e39c260d1
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '{<$(vAccount_Type),$(vAccount_Status),$(vRolling 3 month),$(vFunction),$(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis)>}($(vKPI_Webinar_NoWebinars))'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Webinars RQ
+    qLabelExpression: "'$(vLabel_webinars)'"
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - M&D
+    title: Webinars RQ
+QOpsVersion: 3.0.2
+...

@@ -1,0 +1,16 @@
+Children: []
+Column: 25
+Height: 12
+Id: cHbGDL
+Properties:
+  qExtendsId: f9c1e631-dd3f-4752-a30f-629d1ed8efdf
+  qInfo:
+    qId: cHbGDL
+    qType: sn-layout-container
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 10
+Title: "'$(vLabel_chart_mc_email_distribution)'//&' by '&if('$(vFocus_Dimension_MC_Select)'='HCP Segmentation','Commercial Segmentation', '$(vFocus_Dimension_MC_Select)') & $(vTitle_header)"
+Type: sn-layout-container
+Width: 11
+...

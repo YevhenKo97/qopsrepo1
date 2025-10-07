@@ -1,0 +1,16 @@
+Children: []
+Column: 0
+Height: 0
+Id: 88d07e5f-dd48-4e58-8a9a-78577244fe42
+Properties:
+  qExtendsId: 205a426f-51ea-4c4a-b3f1-5e8bc24a241c
+  qInfo:
+    qId: 88d07e5f-dd48-4e58-8a9a-78577244fe42
+    qType: childObject
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 0
+Title: Calendar
+Type: childObject
+Width: 0
+...

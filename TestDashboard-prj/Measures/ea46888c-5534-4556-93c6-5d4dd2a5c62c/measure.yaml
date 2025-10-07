@@ -1,0 +1,36 @@
+Id: ea46888c-5534-4556-93c6-5d4dd2a5c62c
+Name: 
+Properties:
+  qInfo:
+    qId: ea46888c-5534-4556-93c6-5d4dd2a5c62c
+    qType: measure
+  qMeasure:
+    coloring:
+      gradient:
+        breakTypes:
+        - false
+        colors:
+        - color: '#2dbecd'
+          index: 6
+        - color: '#e1c3cd'
+          index: 10
+        limits:
+        - 300
+        limitType: absolute
+    qActiveExpression: 0
+    qDef: '{<$(vTimeline_Interactions_SetAnalysis_Previous),$(vFunction),$(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis),HIPE_verified_flg={"$(vHIPEselector)"}>}($(vKPI_WebRegistration_Activated))'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Web Registrations Activated Previous
+    qNumFormat:
+      qnDec: 10
+      qType: U
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - Current
+    - Web Registrations
+    title: Web Registrations Activated Previous
+QOpsVersion: 3.0.2
+...

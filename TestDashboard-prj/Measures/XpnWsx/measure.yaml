@@ -1,0 +1,29 @@
+Id: XpnWsx
+Name: 
+Properties:
+  qInfo:
+    qId: XpnWsx
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    numFormatFromTemplate: true
+    qActiveExpression: 0
+    qDef: '[Journey #HCP Bounced] / [Journey #HCP Delivered]'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Journey Bounced Rate
+    qLabelExpression: ='$(vLabel_Journeys_HCP_Bounced_Rate)'
+    qNumFormat:
+      qDec: ','
+      qFmt: 0.0%
+      qnDec: 2
+      qThou: .
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Journey Bounced Rate
+QOpsVersion: 3.0.2
+...

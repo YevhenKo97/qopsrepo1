@@ -1,0 +1,272 @@
+Children: []
+Column: 18
+Height: 9
+Id: HJxLjw
+Properties:
+  barGrouping:
+    grouping: grouped
+  color:
+    altLabel: 6fb671cc-9d45-4644-89ca-d134d2273d37
+    auto: true
+    autoMinMax: true
+    byMeasureDef:
+      key: 6fb671cc-9d45-4644-89ca-d134d2273d37
+      label: 6fb671cc-9d45-4644-89ca-d134d2273d37
+      type: libraryItem
+    colorExpression: =$(vLiz_KPI_KAM_CustomerCoverage%_Color)
+    dimensionScheme: "12"
+    expressionIsColor: true
+    expressionLabel: ""
+    formatting:
+      numFormatFromTemplate: true
+    measureMax: 10
+    measureMin: 0
+    measureScheme: sg
+    mode: byExpression
+    paletteColor:
+      index: 1
+    persistent: true
+    reverseScheme: false
+    useBaseColors: off
+    useDimColVal: true
+    useMeasureGradient: true
+  components:
+  - key: general
+    title:
+      main:
+        fontSize: 12px
+      subTitle:
+        fontSize: 11px
+  - key: bar
+    style:
+      strokeWidth: none
+      width: 0.86
+  dataPoint:
+    show: false
+    showBarLabels: true
+    showLabels: true
+    showLineLabels: false
+    showSegmentLabels: false
+    showTotalLabels: true
+  dimensionAxis:
+    axisDisplayMode: auto
+    continuousAuto: true
+    dock: near
+    label: auto
+    maxVisibleItems: 10
+    show: labels
+  disableNavMenu: false
+  footnote: ""
+  gridLine:
+    auto: false
+    spacing: 0
+  legend:
+    dock: right
+    show: true
+    showTitle: true
+  masterVersion: 0.96
+  measureAxis:
+    autoMinMax: true
+    dock: near
+    logarithmic: false
+    max: 1
+    min: 0
+    minMax: minMax
+    show: none
+    spacing: 0.5
+  orientation: vertical
+  preferContinuousAxis: true
+  qHyperCubeDef:
+    qAlwaysFullyExpanded: true
+    qCalcCond: {}
+    qCalcCondition:
+      qCond: {}
+      qMsg: {}
+    qColumnOrder: []
+    qDimensions:
+    - othersLabel: Others
+      qAttributeDimensions: []
+      qAttributeExpressions: []
+      qCalcCond: {}
+      qCalcCondition:
+        qCond: {}
+        qMsg: {}
+      qDef:
+        autoSort: true
+        cId: jJXtZG
+        othersLabel: Others
+        qActiveField: 0
+        qFieldDefs: []
+        qFieldLabels: []
+        qGrouping: N
+        qNumberPresentations: []
+        qSortCriterias:
+        - qExpression: {}
+          qSortByAscii: 1
+          qSortByLoadOrder: 1
+          qSortByNumeric: 1
+      qLibraryId: XQpW
+      qOtherLabel:
+        qv: Others
+      qOtherTotalSpec:
+        qApplyEvenWhenPossiblyWrongResult: true
+        qForceBadValueKeeping: true
+        qOtherCounted:
+          qv: "10"
+        qOtherLimit:
+          qv: "0"
+        qOtherLimitMode: OTHER_GE_LIMIT
+        qOtherMode: OTHER_OFF
+        qOtherSortMode: OTHER_SORT_DESCENDING
+        qReferencedExpression: {}
+        qTotalMode: TOTAL_OFF
+      qTotalLabel: {}
+      title: Segmentation based on Select
+    qDynamicScript: []
+    qExpansionState: []
+    qInitialDataFetch:
+    - qHeight: 500
+      qLeft: 0
+      qTop: 0
+      qWidth: 17
+    qInterColumnSortOrder:
+    - 0
+    - 1
+    qLayoutExclude:
+      qHyperCubeDef:
+        qCalcCond: {}
+        qCalcCondition:
+          qCond: {}
+          qMsg: {}
+        qColumnOrder: []
+        qDimensions: []
+        qDynamicScript: []
+        qExpansionState: []
+        qInitialDataFetch: []
+        qInterColumnSortOrder: []
+        qMaxStackedCells: 5000
+        qMeasures: []
+        qMode: S
+        qNoOfLeftDims: -1
+        qPseudoDimPos: -1
+        qReductionMode: N
+        qTitle: {}
+    qMaxStackedCells: 5000
+    qMeasures:
+    - qAttributeDimensions: []
+      qAttributeExpressions:
+      - id: colorByExpression
+        qAttribute: true
+        qExpression: =$(vLiz_KPI_KAM_CustomerCoverage%_Color)
+      qCalcCond: {}
+      qCalcCondition:
+        qCond: {}
+        qMsg: {}
+      qDef:
+        autoSort: true
+        cId: eanDqZ
+        isCustomFormatted: false
+        numFormatFromTemplate: true
+        qAccumulate: 0
+        qActiveExpression: 0
+        qDef: $(=$(vKPI_CRM_HCPs_OneOmniA_TargetTypeSelection))
+        qExpressions: []
+        qGrouping: N
+        qLabel: KAM Customers Target
+        qLabelExpression: ='Target Customers'
+        qNumFormat:
+          qDec: .
+          qFmt: '#,##0'
+          qnDec: 2
+          qThou: ','
+          qType: F
+          qUseThou: 0
+        qTags: []
+      qMiniChartDef:
+        qAttributeExpressions: []
+        qMaxNumberPoints: -1
+        qOtherTotalSpec:
+          qApplyEvenWhenPossiblyWrongResult: true
+          qForceBadValueKeeping: true
+          qOtherCounted: {}
+          qOtherLimit: {}
+          qOtherLimitMode: OTHER_GT_LIMIT
+          qOtherMode: OTHER_OFF
+          qOtherSortMode: OTHER_SORT_DESCENDING
+          qReferencedExpression: {}
+          qTotalMode: TOTAL_OFF
+        qSortBy:
+          qExpression: {}
+      qSortBy:
+        qExpression: {}
+        qSortByLoadOrder: 1
+        qSortByNumeric: -1
+      qTrendLines: []
+    qMode: S
+    qNoOfLeftDims: -1
+    qPseudoDimPos: -1
+    qReductionMode: N
+    qSuppressMissing: true
+    qTitle: {}
+  qInfo:
+    qId: HJxLjw
+    qType: barchart
+  qLayoutExclude:
+    disabled:
+      masterVersion: 0.96
+      measureAxes:
+      - autoMinMax: true
+        dock: near
+        logarithmic: false
+        max: 1
+        min: 0
+        minMax: minMax
+        show: none
+        spacing: 0.5
+      - autoMinMax: true
+        dock: far
+        max: 10
+        min: 0
+        minMax: min
+        show: all
+        spacing: 1
+      metadata: {}
+      nullMode: gap
+      qExtendsId: ""
+    quarantine: {}
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Target Customers
+  refLine:
+    dimRefLines: []
+    refLines: []
+  script: ""
+  scrollbar: miniChart
+  scrollStartPos: 0
+  showDetails: false
+  showDetailsExpression: false
+  showDisclaimer: true
+  showMiniChartForContinuousAxis: true
+  showTitles: true
+  subtitle: ""
+  title:
+    qStringExpression:
+      qExpr: ='Target Customers ($(vOneOmniA_Target_Type_Selection_Label))'
+  tooltip:
+    auto: true
+    chart:
+      style:
+        size: medium
+    data: {}
+    description: ""
+    hideBasic: false
+    title: ""
+  version: 0.23.1
+  visualization: barchart
+QOpsVersion: 3.0.2
+Row: 9
+Title: ='Target Customers ($(vOneOmniA_Target_Type_Selection_Label))'
+Type: barchart
+Width: 18
+...

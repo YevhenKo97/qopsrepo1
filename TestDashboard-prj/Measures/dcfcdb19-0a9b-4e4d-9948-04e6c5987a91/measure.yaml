@@ -1,0 +1,28 @@
+Id: dcfcdb19-0a9b-4e4d-9948-04e6c5987a91
+Name: 
+Properties:
+  qInfo:
+    qId: dcfcdb19-0a9b-4e4d-9948-04e6c5987a91
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: "sum(IF((\r\nIF(isnull(Aggr({<[Campaign Name] -={'None'}>}[# HCP Campaign Emails Sent], [Campaign Name], Country)),0, Aggr({<[Campaign Name] -={'None'}>}[# HCP Campaign Emails Sent], [Campaign Name], Country))\n+ \nIF(isnull(Aggr({<[Campaign Name] -={'None'}>}[Campaign Registered],[Campaign Name], Country)),0,Aggr({<[Campaign Name] -={'None'}>}[Campaign Registered],[Campaign Name], Country))\n)>0, Aggr({<[Campaign Name] -={'None'}>}[# Web Visits],[Campaign Name], Country),0)) "
+    qExpressions: []
+    qGrouping: N
+    qLabel: Campaign Web Visits KPI
+    qLabelExpression: ='Campaign Web Visits'
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Campaign Web Visits KPI
+QOpsVersion: 3.0.2
+...

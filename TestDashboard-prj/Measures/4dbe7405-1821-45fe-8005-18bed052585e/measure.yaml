@@ -1,0 +1,30 @@
+Id: 4dbe7405-1821-45fe-8005-18bed052585e
+Name: 
+Properties:
+  qInfo:
+    qId: 4dbe7405-1821-45fe-8005-18bed052585e
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    numFormatFromTemplate: true
+    qActiveExpression: 0
+    qDef: '{<Country=P({1<Region=P({1<Country=$::Country>}Region)>}Country)>}[All_Targeted_HCPs]'
+    qExpressions: []
+    qGrouping: N
+    qLabel: All_Targeted_HCPs - Geo Aggr Subregion
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - Engagement
+    - SALSA
+    title: All_Targeted_HCPs - Geo Aggr Subregion
+QOpsVersion: 3.0.2
+...

@@ -1,0 +1,37 @@
+Children: []
+Id: 862a41bc-c7fe-4826-bdb8-9b4e59683549
+Name: 
+Properties:
+  footnote: ""
+  qInfo:
+    qId: 862a41bc-c7fe-4826-bdb8-9b4e59683549
+    qType: listbox
+  qListObjectDef:
+    qDef:
+      autoSort: true
+      cId: avZjhtj
+      qActiveField: 0
+      qFieldDefs: []
+      qFieldLabels: []
+      qGrouping: N
+      qNumberPresentations: []
+      qSortCriterias:
+      - qExpression: {}
+        qSortByAscii: 1
+        qSortByLoadOrder: 1
+        qSortByNumeric: 1
+        qSortByState: 1
+    qExpressions: []
+    qFrequencyMode: N
+    qInitialDataFetch: []
+    qLibraryId: 800e1505-8bd0-4eff-b41f-aa93581bbc87
+    qOtherTotalSpec: {}
+    qShowAlternatives: true
+  qMetaDef: {}
+  showDetails: false
+  showTitles: true
+  subtitle: ""
+  title: Month
+  visualization: listbox
+QOpsVersion: 3.0.2
+...

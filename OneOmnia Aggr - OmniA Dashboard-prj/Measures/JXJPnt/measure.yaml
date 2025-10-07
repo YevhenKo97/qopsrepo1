@@ -1,0 +1,29 @@
+Id: JXJPnt
+Name: 
+Properties:
+  qInfo:
+    qId: JXJPnt
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '{<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis), $(vFunction), $(vAdditionalConditionsSetAnalysis)>} $(vKPI_Webinar_Registered)'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Webinar Registered
+    qLabelExpression: "'$(vLabel_webinar_registration)'"
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - Webinar
+    title: Webinar Registered
+QOpsVersion: 3.0.2
+...

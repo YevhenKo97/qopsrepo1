@@ -1,0 +1,23 @@
+Id: qjREp
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.8005351569890122"
+      hasValueColors: false
+    qFieldDefs:
+    - HIPE Verified
+    qFieldLabels:
+    - HIPE Verified
+    qGrouping: N
+    qLabelExpression: "'HIPE Verified'"
+    title: HIPE Verified
+  qInfo:
+    qId: qjREp
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags: []
+    title: HIPE Verified
+QOpsVersion: 3.0.2
+...

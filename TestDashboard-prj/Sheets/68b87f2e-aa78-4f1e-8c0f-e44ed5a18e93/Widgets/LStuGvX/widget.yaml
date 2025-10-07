@@ -1,0 +1,16 @@
+Children: []
+Column: 18
+Height: 9
+Id: LStuGvX
+Properties:
+  qExtendsId: cc481bc8-2d18-47d9-95d5-240ac7b914b8
+  qInfo:
+    qId: LStuGvX
+    qType: sn-layout-container
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 8
+Title: ='$(vLabel_chart_hcp_engegement_distribution_chart)'
+Type: sn-layout-container
+Width: 18
+...

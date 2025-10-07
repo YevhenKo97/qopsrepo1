@@ -1,0 +1,30 @@
+Id: 639a294b-7bf4-4260-865d-deae63f47602
+Name: 
+Properties:
+  qInfo:
+    qId: 639a294b-7bf4-4260-865d-deae63f47602
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '{<$(vTimeline_Interactions_SetAnalysis),$(vFunction),$(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis),HIPE_verified_flg={"$(vHIPEselector)"}>}($(vKPI_Web_Visits))'
+    qExpressions: []
+    qGrouping: N
+    qLabel: '# Web Visits'
+    qLabelExpression: "'$(vLabel_Web_Visits)'"
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - Current
+    - Web
+    title: '# Web Visits'
+QOpsVersion: 3.0.2
+...

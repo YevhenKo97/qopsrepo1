@@ -1,0 +1,16 @@
+Children: []
+Column: 18
+Height: 11
+Id: JNHpST
+Properties:
+  qExtendsId: 7a45363d-63ee-414a-bc32-127427929b14
+  qInfo:
+    qId: JNHpST
+    qType: VizlibComboChart
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 25
+Title: =Chr(160)&' '&'$(vFocus_Dimension_MC_Select3)' & ' Wise OpenRate & CTR' &' | '&$(vSelected_BUs) &' | $(vFunction_Select)   | ' & $(vSelected_Regions) & '
+Type: VizlibComboChart
+Width: 18
+...

@@ -1,0 +1,37 @@
+QOpsVersion: 3.0.2
+Sheet:
+  Approved: true
+  Description: ""
+  Id: 430d7a13-938b-45e9-a113-5d7d6177b534
+  Owner:
+    userDirectory: DVSTS
+    userId: test
+  Published: true
+  Title: Filters
+SheetProperties:
+  Id: 430d7a13-938b-45e9-a113-5d7d6177b534
+  Properties:
+    columns: 36
+    customRowBase: 12
+    gridMode: edit
+    gridResolution: large
+    height: 112
+    layoutOptions:
+      extendable: true
+      mobileLayout: LIST
+      sheetMode: RESPONSIVE
+    qChildListDef:
+      qData:
+        title: /title
+    qInfo:
+      qId: 430d7a13-938b-45e9-a113-5d7d6177b534
+      qType: sheet
+    qMetaDef:
+      description: ""
+      title: Filters
+    rank: 8
+    rows: 20
+    thumbnail:
+      qStaticContentUrlDef:
+        qUrl: /appcontent/_self/OneOmnia_Omnia_filters.png
+...

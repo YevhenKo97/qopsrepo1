@@ -1,0 +1,37 @@
+Children: []
+Id: f0395f1f-475c-4d4d-9f0d-1a282ffb7319
+Name: 
+Properties:
+  footnote: ""
+  qInfo:
+    qId: f0395f1f-475c-4d4d-9f0d-1a282ffb7319
+    qType: listbox
+  qListObjectDef:
+    qDef:
+      autoSort: true
+      cId: SyzcJLb
+      qActiveField: 0
+      qFieldDefs: []
+      qFieldLabels: []
+      qGrouping: N
+      qNumberPresentations: []
+      qSortCriterias:
+      - qExpression: {}
+        qSortByAscii: 1
+        qSortByLoadOrder: 1
+        qSortByNumeric: 1
+        qSortByState: 1
+    qExpressions: []
+    qFrequencyMode: N
+    qInitialDataFetch: []
+    qLibraryId: XhpJnK
+    qOtherTotalSpec: {}
+    qShowAlternatives: true
+  qMetaDef: {}
+  showDetails: false
+  showTitles: true
+  subtitle: ""
+  title: Global Brand
+  visualization: listbox
+QOpsVersion: 3.0.2
+...

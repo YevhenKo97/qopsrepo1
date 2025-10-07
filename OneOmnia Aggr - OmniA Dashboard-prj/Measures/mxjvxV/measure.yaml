@@ -1,0 +1,29 @@
+Id: mxjvxV
+Name: 
+Properties:
+  qInfo:
+    qId: mxjvxV
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: |
+      IF([# Contacted HCPs - Heatmap] = 0, 0, [All Interactions - Heatmap] / [# Contacted HCPs - Heatmap])
+    qExpressions: []
+    qGrouping: N
+    qLabel: AVG Interactions per HCP - Heatmap
+    qLabelExpression: ='AVG Interactions per HCP'
+    qNumFormat:
+      qDec: ','
+      qFmt: '#.##0,0'
+      qnDec: 2
+      qThou: .
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: AVG Interactions per HCP - Heatmap
+QOpsVersion: 3.0.2
+...

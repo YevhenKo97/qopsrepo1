@@ -1,0 +1,22 @@
+Id: npmPA
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.8821241652694116"
+    qFieldDefs:
+    - Web Page Name
+    qFieldLabels:
+    - Web Page Name
+    qGrouping: N
+    title: Web Page Name
+  qInfo:
+    qId: npmPA
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags:
+    - Web
+    title: Web Page Name
+QOpsVersion: 3.0.2
+...

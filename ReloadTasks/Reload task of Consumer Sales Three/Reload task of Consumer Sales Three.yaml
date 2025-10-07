@@ -1,0 +1,17 @@
+app:
+  id: b67cf41c-e2b9-4450-a2fd-5afc88118182
+  name: Consumer Sales Three
+  stream:
+    name: QOps Tech
+enabled: true
+isManuallyTriggered: false
+isPartialReload: false
+maxRetries: 0
+name: Reload task of Consumer Sales Three
+privileges: 
+Properties: []
+QOpsVersion: 3.0.2
+schemaPath: ReloadTask
+taskSessionTimeout: 1440
+taskType: 0
+...

@@ -1,0 +1,16 @@
+Children: []
+Column: 0
+Height: 9
+Id: GdDjSBR
+Properties:
+  qExtendsId: 73f337e8-c056-4321-805a-b5f81b939e3e
+  qInfo:
+    qId: GdDjSBR
+    qType: VizlibContainer
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 9
+Title: $(vLabel_web_container1)
+Type: VizlibContainer
+Width: 21
+...

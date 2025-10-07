@@ -1,0 +1,319 @@
+Children: []
+Id: df845211-ec03-42d6-bcec-c4f151ab1a66
+Name: 
+Properties:
+  barGrouping:
+    grouping: stacked
+  color:
+    altLabel: ajSbZn
+    auto: false
+    autoMinMax: true
+    byDimDef:
+      key: ajSbZn
+      label: ajSbZn
+      type: libraryItem
+    colorExpression: |-
+      IF('$(vFocus_KPI_Web)' = 'Pageviews',
+      	PICK(MATCH([Web Visitor Type], 'New', 'Repeat'), '#FFC832', '#503291'),
+      IF('$(vFocus_KPI_Web)' = 'Visitors',
+      	PICK(MATCH([Web Visitor Type], 'New', 'Repeat'), '#0F69AF', '#2DBECD'),
+      	PICK(MATCH([Web Visitor Type], 'New', 'Repeat'), '#A5CD50', '#149B5F')
+      ))
+    dimensionScheme: "12"
+    expressionIsColor: true
+    expressionLabel: ""
+    measureMax: 10
+    measureMin: 0
+    measureScheme: sg
+    mode: byExpression
+    paletteColor:
+      index: 6
+    persistent: true
+    reverseScheme: false
+    useBaseColors: off
+    useDimColVal: false
+    useMeasureGradient: true
+  components:
+  - key: bar
+    style:
+      strokeColor:
+        color: '#205891'
+        index: -1
+      strokeWidth: none
+      width: 0.74
+  dataPoint:
+    show: true
+    showBarLabels: true
+    showLabels: true
+    showLineLabels: true
+    showSegmentLabels: false
+    showTotalLabels: true
+  dimensionAxis:
+    axisDisplayMode: auto
+    continuousAuto: false
+    dock: near
+    label: auto
+    maxVisibleItems: 10
+    show: labels
+  footnote: ""
+  gridLine:
+    auto: false
+    spacing: 0
+  hash: 0.741528143524827
+  legend:
+    dock: bottom
+    show: true
+    showTitle: false
+  masterVersion: 0.96
+  measureAxis:
+    autoMinMax: true
+    dock: near
+    logarithmic: false
+    max: 10
+    min: 0
+    minMax: min
+    show: none
+    spacing: 1
+  orientation: vertical
+  preferContinuousAxis: false
+  qHyperCubeDef:
+    customErrorMessage:
+      calcCond: ""
+    qAlwaysFullyExpanded: true
+    qCalcCond:
+      qv: $(vCalculation_Condition_Web)
+    qCalcCondition:
+      qCond:
+        qv: $(vCalculation_Condition_Web)
+      qMsg:
+        qv: ='$(vDisclaimer_Hide_RTE_Web)'
+    qColumnOrder:
+    - 0
+    - 1
+    - 2
+    qDimensions:
+    - qAttributeDimensions: []
+      qAttributeExpressions: []
+      qCalcCond: {}
+      qCalcCondition:
+        qCond: {}
+        qMsg: {}
+      qDef:
+        autoSort: true
+        cId: TukxpM
+        othersLabel: Others
+        qActiveField: 0
+        qFieldDefs: []
+        qFieldLabels: []
+        qGrouping: N
+        qNumberPresentations: []
+        qSortCriterias:
+        - qExpression: {}
+          qSortByAscii: 1
+          qSortByLoadOrder: 1
+          qSortByNumeric: 1
+      qLibraryId: kpPddpY
+      qOtherLabel:
+        qv: Others
+      qOtherTotalSpec:
+        qApplyEvenWhenPossiblyWrongResult: true
+        qForceBadValueKeeping: true
+        qOtherCounted:
+          qv: "10"
+        qOtherLimit:
+          qv: "0"
+        qOtherLimitMode: OTHER_GE_LIMIT
+        qOtherMode: OTHER_OFF
+        qOtherSortMode: OTHER_SORT_DESCENDING
+        qReferencedExpression: {}
+        qTotalMode: TOTAL_OFF
+      qTotalLabel: {}
+    - qAttributeDimensions: []
+      qAttributeExpressions: []
+      qCalcCond: {}
+      qCalcCondition:
+        qCond: {}
+        qMsg: {}
+      qDef:
+        autoSort: false
+        cId: sXLwCTg
+        othersLabel: Others
+        qActiveField: 0
+        qFieldDefs: []
+        qFieldLabels: []
+        qGrouping: N
+        qNumberPresentations: []
+        qSortCriterias:
+        - qExpression:
+            qv: Match([Web Visitor Type], 'Repeat', 'New')
+          qSortByExpression: 1
+          qSortByLoadOrder: 1
+      qLibraryId: ajSbZn
+      qOtherLabel:
+        qv: Others
+      qOtherTotalSpec:
+        qApplyEvenWhenPossiblyWrongResult: true
+        qForceBadValueKeeping: true
+        qOtherCounted:
+          qv: "10"
+        qOtherLimit:
+          qv: "0"
+        qOtherLimitMode: OTHER_GE_LIMIT
+        qOtherMode: OTHER_OFF
+        qOtherSortMode: OTHER_SORT_DESCENDING
+        qReferencedExpression: {}
+        qTotalMode: TOTAL_OFF
+      qTotalLabel: {}
+    qDynamicScript: []
+    qExpansionState: []
+    qInitialDataFetch:
+    - qHeight: 500
+      qLeft: 0
+      qTop: 0
+      qWidth: 17
+    qInterColumnSortOrder:
+    - 0
+    - 2
+    - 1
+    qLayoutExclude:
+      qHyperCubeDef:
+        qCalcCond: {}
+        qCalcCondition:
+          qCond: {}
+          qMsg: {}
+        qColumnOrder: []
+        qDimensions: []
+        qDynamicScript: []
+        qExpansionState: []
+        qInitialDataFetch: []
+        qInterColumnSortOrder: []
+        qMaxStackedCells: 5000
+        qMeasures: []
+        qMode: S
+        qNoOfLeftDims: -1
+        qPseudoDimPos: -1
+        qReductionMode: N
+        qTitle: {}
+    qMaxStackedCells: 5000
+    qMeasures:
+    - qAttributeDimensions: []
+      qAttributeExpressions:
+      - id: colorByExpression
+        qAttribute: true
+        qExpression: |-
+          IF('$(vFocus_KPI_Web)' = 'Pageviews',
+          	PICK(MATCH([Web Visitor Type], 'New', 'Repeat'), '#FFC832', '#503291'),
+          IF('$(vFocus_KPI_Web)' = 'Visitors',
+          	PICK(MATCH([Web Visitor Type], 'New', 'Repeat'), '#0F69AF', '#2DBECD'),
+          	PICK(MATCH([Web Visitor Type], 'New', 'Repeat'), '#A5CD50', '#149B5F')
+          ))
+      qCalcCond: {}
+      qCalcCondition:
+        qCond: {}
+        qMsg: {}
+      qDef:
+        autoSort: true
+        cId: QWN
+        numFormatFromTemplate: true
+        qAccumulate: 0
+        qActiveExpression: 0
+        qExpressions: []
+        qGrouping: N
+        qTags: []
+        quarantine:
+          isCustomFormatted: false
+          qNumFormat: {}
+      qLibraryId: jWRJ
+      qMiniChartDef:
+        qAttributeExpressions: []
+        qMaxNumberPoints: -1
+        qOtherTotalSpec:
+          qApplyEvenWhenPossiblyWrongResult: true
+          qForceBadValueKeeping: true
+          qOtherCounted: {}
+          qOtherLimit: {}
+          qOtherLimitMode: OTHER_GT_LIMIT
+          qOtherMode: OTHER_OFF
+          qOtherSortMode: OTHER_SORT_DESCENDING
+          qReferencedExpression: {}
+          qTotalMode: TOTAL_OFF
+        qSortBy:
+          qExpression: {}
+      qSortBy:
+        qExpression: {}
+        qSortByLoadOrder: 1
+        qSortByNumeric: -1
+      qTrendLines: []
+    qMode: K
+    qNoOfLeftDims: -1
+    qPseudoDimPos: -1
+    qReductionMode: N
+    qSuppressMissing: true
+    qTitle: {}
+  qInfo:
+    qId: df845211-ec03-42d6-bcec-c4f151ab1a66
+    qType: masterobject
+  qLayoutExclude:
+    disabled:
+      measureAxes:
+      - autoMinMax: true
+        dock: near
+        logarithmic: false
+        max: 10
+        min: 0
+        minMax: min
+        show: all
+        spacing: 1
+      - autoMinMax: true
+        dock: far
+        max: 10
+        min: 0
+        minMax: min
+        show: all
+        spacing: 1
+      nullMode: gap
+      qExtendsId: ""
+    quarantine: {}
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Barchart_Trends_Visits_New_VS
+  refLine:
+    refLines: []
+  scrollbar: miniChart
+  scrollStartPos: 0
+  showDetails: false
+  showMiniChartForContinuousAxis: true
+  showTitles: true
+  subtitle:
+    qStringExpression:
+      qExpr: "'$(vSource_web)'"
+  title:
+    qStringExpression:
+      qExpr: ='$(vLabel_chart_webinar_trend_new_vs_repeat)' & $(vTitle_header)
+  tooltip:
+    auto: true
+    data:
+      qHyperCubeDef:
+        qCalcCond: {}
+        qCalcCondition:
+          qCond: {}
+          qMsg: {}
+        qColumnOrder: []
+        qDimensions: []
+        qDynamicScript: []
+        qExpansionState: []
+        qInitialDataFetch: []
+        qInterColumnSortOrder: []
+        qMaxStackedCells: 5000
+        qMeasures: []
+        qMode: S
+        qNoOfLeftDims: -1
+        qPseudoDimPos: -1
+        qReductionMode: N
+        qTitle: {}
+    hideBasic: false
+  version: 1.1.0
+  visualization: barchart
+QOpsVersion: 3.0.2
+...

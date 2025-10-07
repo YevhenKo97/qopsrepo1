@@ -1,0 +1,12 @@
+Children: []
+Id: b64a7d63-570e-4761-8ed8-28e2d207a63e
+Name: 
+Properties:
+  childRefId: KZKLWbu
+  qExtendsId: d86a6a56-e172-4db0-98b4-e9a3e2b9beac
+  qInfo:
+    qId: b64a7d63-570e-4761-8ed8-28e2d207a63e
+    qType: childObject
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+...

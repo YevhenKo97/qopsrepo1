@@ -1,0 +1,30 @@
+Id: 93443046-bde9-4c67-a562-2a35912e727e
+Name: 
+Properties:
+  qInfo:
+    qId: 93443046-bde9-4c67-a562-2a35912e727e
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: |
+      {<$(vAccount_Type),$(vAccount_Status),$(vCurrentYTD),$(vFunction),$(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis)>}($(vKPI_All_Interactions))
+    qExpressions: []
+    qGrouping: N
+    qLabel: All Interactions CY YTD
+    qLabelExpression: "'All Interactions'"
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - M&D
+    title: All Interactions CY YTD
+QOpsVersion: 3.0.2
+...

@@ -1,0 +1,12 @@
+Children: []
+Id: ffc41131-b093-4b79-b1c4-88d7becdca8e
+Name: 
+Properties:
+  childRefId: puxzuqMp
+  qExtendsId: 7a29bf22-91fc-417b-a654-ca517ac7d1e3
+  qInfo:
+    qId: ffc41131-b093-4b79-b1c4-88d7becdca8e
+    qType: childObject
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+...

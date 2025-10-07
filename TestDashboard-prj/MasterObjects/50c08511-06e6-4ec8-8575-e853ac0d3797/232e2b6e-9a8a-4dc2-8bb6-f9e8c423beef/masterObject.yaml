@@ -1,0 +1,13 @@
+Children: []
+Id: 232e2b6e-9a8a-4dc2-8bb6-f9e8c423beef
+Name: 
+Properties:
+  childRefId: uJtkrAU
+  isDefaultPresetApplied: true
+  qExtendsId: 1ed18c6e-83a7-4cce-b7ea-d71b18142d48
+  qInfo:
+    qId: 232e2b6e-9a8a-4dc2-8bb6-f9e8c423beef
+    qType: childObject
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+...

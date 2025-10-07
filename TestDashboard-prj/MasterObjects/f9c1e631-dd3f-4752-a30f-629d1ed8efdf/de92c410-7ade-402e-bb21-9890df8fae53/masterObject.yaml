@@ -1,0 +1,12 @@
+Children: []
+Id: de92c410-7ade-402e-bb21-9890df8fae53
+Name: 
+Properties:
+  childRefId: ptfAWtZR
+  qExtendsId: c2e5f30c-d3cb-45c9-9f26-71b836db2019
+  qInfo:
+    qId: de92c410-7ade-402e-bb21-9890df8fae53
+    qType: childObject
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+...

@@ -1,0 +1,25 @@
+Id: hpNJnPF
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.7740336635048717"
+      colorMapRef: hpNJnPF
+    qFieldDefs:
+    - |-
+      = coalesce([Web page URL],'')
+      &coalesce([Web Page Extension],'')
+    qFieldLabels:
+    - Web Page URL
+    qGrouping: N
+    title: Web Page URL
+  qInfo:
+    qId: hpNJnPF
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags:
+    - Web
+    title: Web Page URL
+QOpsVersion: 3.0.2
+...

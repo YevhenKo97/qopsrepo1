@@ -1,0 +1,46 @@
+Children: []
+Id: 6eff263e-259b-4589-8508-a548195373b1
+Name: 
+Properties:
+  disableNavMenu: false
+  footnote: ""
+  qInfo:
+    qId: 6eff263e-259b-4589-8508-a548195373b1
+    qType: listbox
+  qListObjectDef:
+    disableNavMenu: false
+    footnote: ""
+    qDef:
+      autoSort: false
+      cId: jhvyJjt
+      qActiveField: 0
+      qFieldDefs: []
+      qFieldLabels: []
+      qGrouping: N
+      qNumberPresentations: []
+      qSortCriterias:
+      - qExpression: {}
+        qSortByAscii: -1
+        qSortByLoadOrder: 1
+    qExpressions: []
+    qFrequencyMode: N
+    qInitialDataFetch: []
+    qLibraryId: MUPJcU
+    qOtherTotalSpec: {}
+    qShowAlternatives: true
+    showDetails: false
+    showDetailsExpression: false
+    showTitles: true
+    subtitle: ""
+    title: ""
+  qMetaDef: {}
+  showDetails: false
+  showDetailsExpression: false
+  showTitles: true
+  subtitle: ""
+  title:
+    qStringExpression:
+      qExpr: =If(GetSelectedCount(Targeted)=0,'All HCPs',Targeted)
+  visualization: listbox
+QOpsVersion: 3.0.2
+...

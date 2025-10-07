@@ -1,0 +1,45 @@
+Id: nkmTspy
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.9405256303871887"
+      colorMapRef: nkmTspy
+      hasValueColors: false
+    qFieldDefs:
+    - |-
+      =PICK(MATCH('$(vFocus_Dimension_All_Interactions_Limit_Select)', 'Top 10', 'Top 20', 'Top 30', 'All Countries', 'Region', 'SubRegion', 'Global Brand', 'Business Unit'),
+      Country,
+      Country,
+      Country,
+      Country,
+      Region,
+      $(vSubRegionDrillDown),
+      [Global Brand],
+      [Business Unit]
+      )
+    qFieldLabels:
+    - HeatMap Dimension
+    qGrouping: N
+    qLabelExpression: |-
+      PICK(MATCH('$(vFocus_Dimension_All_Interactions_Limit_Select)', 'Top 10', 'Top 20', 'Top 30', 'All Countries', 'Region', 'SubRegion'//, 'Global Brand', 'Business Unit'
+      ),
+      'Country',
+      'Country',
+      'Country',
+      'Country',
+      'Region',
+      'Subregion'//,
+      //'[Global Brand]',
+      //'[Business Unit]'
+      )
+    title: HeatMap Dimension
+  qInfo:
+    qId: nkmTspy
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags: []
+    title: HeatMap Dimension
+QOpsVersion: 3.0.2
+...

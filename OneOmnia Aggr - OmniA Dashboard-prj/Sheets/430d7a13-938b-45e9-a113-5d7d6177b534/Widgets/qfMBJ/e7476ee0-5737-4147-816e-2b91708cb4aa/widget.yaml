@@ -1,0 +1,52 @@
+Children: []
+Column: 0
+Height: 0
+Id: e7476ee0-5737-4147-816e-2b91708cb4aa
+Properties:
+  disableNavMenu: false
+  footnote: ""
+  qInfo:
+    qId: e7476ee0-5737-4147-816e-2b91708cb4aa
+    qType: listbox
+  qListObjectDef:
+    disableNavMenu: false
+    footnote: ""
+    qDef:
+      autoSort: true
+      cId: gfTgG
+      qActiveField: 0
+      qFieldDefs:
+      - Week Year
+      qFieldLabels:
+      - ""
+      qGrouping: N
+      qNumberPresentations: []
+      qSortCriterias:
+      - qExpression: {}
+        qSortByAscii: 1
+        qSortByLoadOrder: 1
+        qSortByNumeric: 1
+        qSortByState: 1
+    qExpressions: []
+    qFrequencyMode: N
+    qInitialDataFetch: []
+    qOtherTotalSpec: {}
+    qShowAlternatives: true
+    showDetails: false
+    showDetailsExpression: false
+    showTitles: true
+    subtitle: ""
+    title: ""
+  qMetaDef: {}
+  showDetails: false
+  showDetailsExpression: false
+  showTitles: true
+  subtitle: ""
+  title: Week Year
+  visualization: listbox
+QOpsVersion: 3.0.2
+Row: 0
+Title: Week Year
+Type: listbox
+Width: 0
+...

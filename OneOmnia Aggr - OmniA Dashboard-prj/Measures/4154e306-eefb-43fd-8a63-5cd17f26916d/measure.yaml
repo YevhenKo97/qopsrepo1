@@ -1,0 +1,32 @@
+Id: 4154e306-eefb-43fd-8a63-5cd17f26916d
+Name: 
+Properties:
+  qInfo:
+    qId: 4154e306-eefb-43fd-8a63-5cd17f26916d
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: ({<$(vAccount_Type),$(vAccount_Status),$(vSetAnalysis_Consent_OnlyEmail),$(vTimeline_Interactions_SetAnalysis_Latest),$(vFunction), $(vAdditionalConditionsSetAnalysis),_Target_Customer_MyTarget_Territory={1}>} $(vKPI_Consent_OptIn)) / ({<$(vAccount_Type),$(vAccount_Status), $(vFunction), $(vAdditionalConditionsSetAnalysis)>} $(vKPI_Account_Target_MyT_Terr))
+    qExpressions: []
+    qGrouping: N
+    qLabel: Consent% Opt-In Latest MyT Target HCPs - Email only
+    qLabelExpression: ='Target HCPs with Consent (MyT)'
+    qNumFormat:
+      qDec: ','
+      qFmt: 0,0%
+      qnDec: 2
+      qThou: .
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - Consent
+    - My Target
+    - MyT
+    - Opt-In
+    title: Consent% Opt-In Latest MyT Target HCPs - Email only
+QOpsVersion: 3.0.2
+...

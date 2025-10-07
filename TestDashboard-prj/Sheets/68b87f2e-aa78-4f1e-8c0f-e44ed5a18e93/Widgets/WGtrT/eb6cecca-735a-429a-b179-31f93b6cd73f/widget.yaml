@@ -1,0 +1,16 @@
+Children: []
+Column: 0
+Height: 0
+Id: eb6cecca-735a-429a-b179-31f93b6cd73f
+Properties:
+  qExtendsId: 7fec82a7-02ff-4155-8c60-7264c7ac55b8
+  qInfo:
+    qId: eb6cecca-735a-429a-b179-31f93b6cd73f
+    qType: childObject
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 0
+Title: Measure
+Type: childObject
+Width: 0
+...

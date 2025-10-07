@@ -1,0 +1,28 @@
+Id: f0417c6d-b28b-46c4-93fa-013b6abc56d0
+Name: 
+Properties:
+  qInfo:
+    qId: f0417c6d-b28b-46c4-93fa-013b6abc56d0
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: true
+    qActiveExpression: 0
+    qDef: coalesce(NUM({<$(vAccount_Type),$(vAccount_Status),$(vRolling 3 month),$(vFunction),$(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis)>}($(vKPI_RTE_Email_UniqueOpened)/$(vKPI_RTE_Email_Sent)), '+0.0%;-0.0%;_'),' ')
+    qExpressions: []
+    qGrouping: N
+    qLabel: Emails Open Rate% (RTE) RQ
+    qLabelExpression: ='$(vLabel_email_open_rate)'
+    qNumFormat:
+      qDec: .
+      qnDec: 2
+      qThou: ','
+      qType: U
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - M&D
+    title: Emails Open Rate% (RTE) RQ
+QOpsVersion: 3.0.2
+...

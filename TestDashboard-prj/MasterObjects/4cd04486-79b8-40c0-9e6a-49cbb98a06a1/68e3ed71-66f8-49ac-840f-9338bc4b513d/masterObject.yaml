@@ -1,0 +1,12 @@
+Children: []
+Id: 68e3ed71-66f8-49ac-840f-9338bc4b513d
+Name: 
+Properties:
+  childRefId: pLcTpsPZ
+  qExtendsId: 06fb2209-4293-4b51-b789-73b966e5c6af
+  qInfo:
+    qId: 68e3ed71-66f8-49ac-840f-9338bc4b513d
+    qType: childObject
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+...

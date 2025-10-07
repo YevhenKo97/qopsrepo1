@@ -1,0 +1,24 @@
+Id: d88d59f2-f806-4983-ac95-e5631bdca9eb
+Name: 
+Properties:
+  qInfo:
+    qId: d88d59f2-f806-4983-ac95-e5631bdca9eb
+    qType: measure
+  qMeasure:
+    coloring: {}
+    qActiveExpression: 0
+    qDef: "'$(=Aggr(If(Rank([All Interactions RQ]) = 3,Channel),Channel))'"
+    qExpressions: []
+    qGrouping: N
+    qLabel: MDA3
+    qNumFormat:
+      qnDec: 10
+      qType: U
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - M&D
+    title: MDA3
+QOpsVersion: 3.0.2
+...

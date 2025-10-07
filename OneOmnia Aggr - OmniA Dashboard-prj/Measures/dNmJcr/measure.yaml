@@ -1,0 +1,29 @@
+Id: dNmJcr
+Name: 
+Properties:
+  qInfo:
+    qId: dNmJcr
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    numFormatFromTemplate: true
+    qActiveExpression: 0
+    qDef: '{<$(vTimeline_Interactions_SetAnalysis), $(vFunction), $(vAdditionalConditionsSetAnalysis)>}$(vKPI_HCP_Validated)'
+    qExpressions: []
+    qGrouping: N
+    qLabel: '# HCP Validated'
+    qLabelExpression: ='$(vLabel_webinar_verified)'
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: '# HCP Validated'
+QOpsVersion: 3.0.2
+...

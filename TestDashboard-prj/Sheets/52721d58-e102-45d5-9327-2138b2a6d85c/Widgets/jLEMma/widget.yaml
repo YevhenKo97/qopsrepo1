@@ -1,0 +1,16 @@
+Children: []
+Column: 6
+Height: 3
+Id: jLEMma
+Properties:
+  qExtendsId: aeb002a8-d05b-4c00-8eeb-c938fea1df8f
+  qInfo:
+    qId: jLEMma
+    qType: VizlibKPI
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 4
+Title: ""
+Type: VizlibKPI
+Width: 6
+...

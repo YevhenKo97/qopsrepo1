@@ -1,0 +1,18 @@
+Definition: |-
+  If('$(vFocus_Dimension_Web_Select)' = 'Page Name', 'Web Page Name',
+  	If('$(vFocus_Dimension_Web_Select)' = 'Domain', 'Web Domain'))
+Description: 
+IncludeInBookmark: false
+IsScript: false
+Name: vFocus_Dimension_Web
+NumberPresentation:
+  qDec: 
+  qFmt: 
+  qnDec: 10
+  qThou: 
+  qType: U
+  qUseThou: 0
+QOpsVersion: 3.0.2
+Tags: []
+Type: variable
+...

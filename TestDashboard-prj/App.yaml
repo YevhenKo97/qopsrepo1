@@ -1,0 +1,15 @@
+Description: ""
+Id: 65b60cf2-5ab2-491d-9fb2-29d2570228ee
+Name: TestDashboard
+Owner:
+  name: Test
+  ownerId: 
+  userDirectory: DVSTS
+Properties: []
+Published: true
+QOpsVersion: 3.0.2
+ReleaseId: 
+Space: 
+Stream: newstream
+ThumbnailUrl: /appcontent/_self/OneOmia_Omnia.png
+...

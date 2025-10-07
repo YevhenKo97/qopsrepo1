@@ -1,0 +1,16 @@
+Children: []
+Column: 0
+Height: 8
+Id: yJtPpN
+Properties:
+  qExtendsId: 829c6630-e348-4df5-98c5-18e2256b3b16
+  qInfo:
+    qId: yJtPpN
+    qType: VizlibPivotTable
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 14
+Title: ='$(vLabel_chart_key_metrics)' & $(vTitle_header)
+Type: VizlibPivotTable
+Width: 12
+...

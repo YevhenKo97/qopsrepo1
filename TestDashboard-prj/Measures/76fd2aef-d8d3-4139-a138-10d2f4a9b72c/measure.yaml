@@ -1,0 +1,42 @@
+Id: 76fd2aef-d8d3-4139-a138-10d2f4a9b72c
+Name: 
+Properties:
+  qInfo:
+    qId: 76fd2aef-d8d3-4139-a138-10d2f4a9b72c
+    qType: measure
+  qMeasure:
+    coloring:
+      gradient:
+        breakTypes:
+        - false
+        colors:
+        - color: '#e61e50'
+          index: 4
+        - color: '#149b5f'
+          index: 2
+        limits:
+        - 0
+        limitType: absolute
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: |-
+      ((({<$(vAccount_Type),$(vAccount_Status),$(vSetAnalysis_Consent_OnlyEmail),$(vTimeline_Interactions_SetAnalysis_Latest),$(vFunction), $(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis),_Segmented_HCP={1}>} $(vKPI_Consent_OptIn)) / ({<$(vAccount_Type),$(vAccount_Status),$(vFunction), $(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis)>} $(vKPI_Account_Segmented)))
+      / (({<$(vAccount_Type),$(vAccount_Status),$(vSetAnalysis_Consent_OnlyEmail),$(vTimeline_Interactions_SetAnalysis_Latest_Previous),$(vFunction), $(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis),_Segmented_HCP={1}>} $(vKPI_Consent_OptIn)) / ({<$(vAccount_Type),$(vAccount_Status),$(vFunction), $(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis)>} $(vKPI_Account_Segmented))))-1
+    qExpressions: []
+    qGrouping: N
+    qLabel: Consent% Opt-In Latest vs. Previous Segmented HCPs - Email only
+    qLabelExpression: ='vs. previous'
+    qNumFormat:
+      qDec: ','
+      qFmt: 0,0%
+      qnDec: 2
+      qThou: .
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - Consent
+    title: Consent% Opt-In Latest vs. Previous Segmented HCPs - Email only
+QOpsVersion: 3.0.2
+...

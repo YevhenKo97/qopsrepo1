@@ -1,0 +1,16 @@
+Children: []
+Column: 0
+Height: 2
+Id: f52ccc0f-ee41-4cd3-8d94-fc1a4671a1e5
+Properties:
+  qExtendsId: d2e22fbf-f125-43a5-957e-4157a05e6c55
+  qInfo:
+    qId: f52ccc0f-ee41-4cd3-8d94-fc1a4671a1e5
+    qType: qlik-variable-input
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 6
+Title: Focus KPI Web
+Type: qlik-variable-input
+Width: 18
+...

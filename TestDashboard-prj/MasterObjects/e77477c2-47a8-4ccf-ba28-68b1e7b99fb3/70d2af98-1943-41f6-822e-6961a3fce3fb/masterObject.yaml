@@ -1,0 +1,12 @@
+Children: []
+Id: 70d2af98-1943-41f6-822e-6961a3fce3fb
+Name: 
+Properties:
+  childRefId: pQSJZSmj
+  qExtendsId: 0df5ce62-163f-4755-8ccd-4a205be592d9
+  qInfo:
+    qId: 70d2af98-1943-41f6-822e-6961a3fce3fb
+    qType: childObject
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+...

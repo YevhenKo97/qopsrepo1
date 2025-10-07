@@ -1,0 +1,29 @@
+Id: 165d3479-68ce-4a8a-8ad0-48e6492dd3ab
+Name: 
+Properties:
+  qInfo:
+    qId: 165d3479-68ce-4a8a-8ad0-48e6492dd3ab
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    numFormatFromTemplate: true
+    qActiveExpression: 0
+    qDef: coalesce(NUM(([Remote Interactions YTD] / [Remote Interactions LY YTD])-1, '+0.0%;-0.0%;_'),' ')
+    qExpressions: []
+    qGrouping: N
+    qLabel: Remote Interactions Growth % (1)
+    qLabelExpression: "'Remote Interactions'"
+    qNumFormat:
+      qDec: .
+      qnDec: 2
+      qThou: ','
+      qType: U
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - M&D
+    title: Remote Interactions Growth % (1)
+QOpsVersion: 3.0.2
+...

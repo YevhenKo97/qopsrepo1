@@ -1,0 +1,29 @@
+Id: 4a15bbc6-fc12-4bbf-af33-de315adf2e37
+Name: 
+Properties:
+  qInfo:
+    qId: 4a15bbc6-fc12-4bbf-af33-de315adf2e37
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '{<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis),$(vFunction),$(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis)>}($(vKPI_RTE_Email_Total_Opened))'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Emails Opened (RTE)
+    qLabelExpression: ='Opened'
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - RTE
+    title: Emails Opened (RTE)
+QOpsVersion: 3.0.2
+...

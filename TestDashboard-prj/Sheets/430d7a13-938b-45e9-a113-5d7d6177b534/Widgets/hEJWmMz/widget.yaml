@@ -1,0 +1,16 @@
+Children: []
+Column: 0
+Height: 2
+Id: hEJWmMz
+Properties:
+  qExtendsId: de456723-f070-44c0-bd53-25cacd02bbf0
+  qInfo:
+    qId: hEJWmMz
+    qType: qlik-variable-input
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 7
+Title: MyTargetVariableSelector
+Type: qlik-variable-input
+Width: 4
+...

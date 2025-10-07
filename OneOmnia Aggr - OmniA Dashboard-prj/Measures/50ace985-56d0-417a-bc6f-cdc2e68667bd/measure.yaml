@@ -1,0 +1,28 @@
+Id: 50ace985-56d0-417a-bc6f-cdc2e68667bd
+Name: 
+Properties:
+  qInfo:
+    qId: 50ace985-56d0-417a-bc6f-cdc2e68667bd
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: " {<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis_Previous), $(vFunction), $(vAdditionalConditionsSetAnalysis)>} $(vKPI_Journey_Email_Unique_Opened_Sum)"
+    qExpressions: []
+    qGrouping: N
+    qLabel: 'Journey Emails Unique Opened # - Previous'
+    qLabelExpression: "'Journey Emails Unique Opened # - Previous'"
+    qNumFormat:
+      qDec: ','
+      qFmt: '#.##0'
+      qnDec: 2
+      qThou: .
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: 'Journey Emails Unique Opened # - Previous'
+QOpsVersion: 3.0.2
+...

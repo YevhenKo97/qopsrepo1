@@ -1,0 +1,29 @@
+Children:
+- 0a781b88-37fe-484a-96de-6d4ab32b7b37
+- 90d53dea-f35b-476e-b124-59b22b9e979f
+Column: 16
+Height: 3
+Id: xXYg
+Properties:
+  disableNavMenu: false
+  footnote: ""
+  masterVersion: 0.96
+  qChildListDef:
+    qData:
+      info: /qInfo
+  qInfo:
+    qId: xXYg
+    qType: filterpane
+  qMetaDef: {}
+  showDetails: false
+  showDetailsExpression: false
+  showTitles: true
+  subtitle: ""
+  title: Campaign
+  visualization: filterpane
+QOpsVersion: 3.0.2
+Row: 3
+Title: Campaign
+Type: filterpane
+Width: 4
+...

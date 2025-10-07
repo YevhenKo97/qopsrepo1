@@ -1,0 +1,28 @@
+Id: 005ddd93-8e70-42fe-b985-027126a47a85
+Name: 
+Properties:
+  qInfo:
+    qId: 005ddd93-8e70-42fe-b985-027126a47a85
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    numFormatFromTemplate: true
+    qActiveExpression: 0
+    qDef: "If([Remote Interactions - Previous] > 1000000, Num([Remote Interactions - Previous] / 1000000, '#,##0.00M'), \r\n    If([Remote Interactions - Previous] > 1000, Num([Remote Interactions - Previous] / 1000, '#,##0.00k'),    \n       Num([Remote Interactions - Previous], '#,##0')))\n       \n       \n       \n       \n       \n       \n\n"
+    qExpressions: []
+    qGrouping: N
+    qLabel: Remote Interactions KPI - Previous
+    qLabelExpression: "'Remote Interactions - Previous'"
+    qNumFormat:
+      qDec: .
+      qnDec: 2
+      qThou: ','
+      qType: U
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Remote Interactions KPI - Previous
+QOpsVersion: 3.0.2
+...

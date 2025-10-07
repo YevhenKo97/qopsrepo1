@@ -1,0 +1,16 @@
+Children: []
+Column: 0
+Height: 9
+Id: ZVsASY
+Properties:
+  qExtendsId: 4cd04486-79b8-40c0-9e6a-49cbb98a06a1
+  qInfo:
+    qId: ZVsASY
+    qType: sn-layout-container
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 17
+Title: =IF($(vHCP_Engagement_Chart_Selector)=1, '$(vLabel_chart_hcp_engegement_trend)'&' R6M', '$(vLabel_chart_hcp_engegement_trend)')& $(vTitle_header)
+Type: sn-layout-container
+Width: 14
+...

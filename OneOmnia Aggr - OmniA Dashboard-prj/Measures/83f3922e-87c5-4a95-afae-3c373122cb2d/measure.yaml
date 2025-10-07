@@ -1,0 +1,29 @@
+Id: 83f3922e-87c5-4a95-afae-3c373122cb2d
+Name: 
+Properties:
+  qInfo:
+    qId: 83f3922e-87c5-4a95-afae-3c373122cb2d
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '{<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis),$(vFunction), $(vAdditionalConditionsSetAnalysis)>}$(vKPI_MC_Email_BounceRate%)'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Emails Bounce Rate% (MC)
+    qLabelExpression: ='$(vLabel_email_bounced_rate)'
+    qNumFormat:
+      qDec: .
+      qFmt: 0.0%
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - Marketing Cloud
+    title: Emails Bounce Rate% (MC)
+QOpsVersion: 3.0.2
+...

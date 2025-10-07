@@ -1,0 +1,13 @@
+Children: []
+Id: 0902494b-0666-4391-9e1c-9920d8c1a2d0
+Name: 
+Properties:
+  childRefId: pQuujvmp
+  isDefaultPresetApplied: true
+  qExtendsId: b7746f9d-431b-4ca5-820f-31ec5af193fa
+  qInfo:
+    qId: 0902494b-0666-4391-9e1c-9920d8c1a2d0
+    qType: childObject
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+...

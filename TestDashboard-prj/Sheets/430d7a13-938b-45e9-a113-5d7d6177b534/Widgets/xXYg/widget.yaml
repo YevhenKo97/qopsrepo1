@@ -1,0 +1,16 @@
+Children: []
+Column: 12
+Height: 3
+Id: xXYg
+Properties:
+  qExtendsId: 8b8537e2-0137-4591-974b-6aa10c4c9fe4
+  qInfo:
+    qId: xXYg
+    qType: filterpane
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 14
+Title: Campaign
+Type: filterpane
+Width: 4
+...

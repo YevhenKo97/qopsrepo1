@@ -1,0 +1,57 @@
+Id: YsjCjQ
+Name: 
+Properties:
+  qInfo:
+    qId: YsjCjQ
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    numFormatFromTemplate: true
+    qActiveExpression: 0
+    qDef: |-
+      (({<$(vAccount_Type),$(vAccount_Status),Year=,[Month Year]=,Month=,[Month Year Num]={"$(#=Date(Max({$<Timeframe={MTH}>} [Month Year Num])))"},Year={$(=Max({$<Timeframe={MTH}>} Year))},$(vTimeframe_SetAnalysis_MT-6M), $(vFunction),[_Target_Customer_MyTarget_Territory]={1}>} 
+      sum(Interaction_CE_Qty))
+      /
+      count({<$(vAccount_Type),$(vAccount_Status), $(vFunction), [_Target_Customer_MyTarget_Territory]={1},Year=,[Month Year]=,Month=,[_DataSource_Interaction]={1},[_Interactions_Relevant]={1}>} distinct Account_Cnt) 
+      )
+
+
+      /*
+      ({<$(vAccount_Type),$(vAccount_Status),[Month Year Num]={"$(#=Date(Max({$<Timeframe={MTH}>} [Month Year Num])))"},Year={$(=Max({$<Timeframe={MTH}>} Year))},$(vTimeframe_SetAnalysis_MT-6M), $(vFunction),[_Target_Customer_MyTarget_Territory]={1}>} 
+      sum(Interaction_CE_Qty))
+
+      /count({<$(vAccount_Type),$(vAccount_Status), $(vFunction), [_Target_Customer_MyTarget_Territory]={1},Year=,[Month Year]=,Month=,[_DataSource_Interaction]={1},[_Interactions_Relevant]={1}>} distinct Account_Cnt) 
+
+
+
+      /*
+      ({<$(vAccount_Type),$(vAccount_Status),[Date Num]={">=$(#=Monthstart($(vTimeline_Interactions_MaxDate),-5))<=$(vTimeline_Interactions_MaxDate)"},Timeframe={"MTH"}, $(vFunction),[_Target_Customer_MyTarget_Territory]={1}>} 
+      sum(Interaction_CE_Qty))
+      /
+      count({<$(vAccount_Type),$(vAccount_Status), [_Target_Customer_MyTarget_Territory]={1},Year=,[Month Year]=,Month=,[_DataSource_Interaction]={1},[_Interactions_Relevant]={1}>} distinct Account_Cnt) 
+
+
+
+
+
+      /*
+
+      [Month Year Num]={"$(#=Date(Max({$<Timeframe={MTH}>} [Month Year Num])))"},Year={$(=Max({$<Timeframe={MTH}>} Year))},$(vTimeframe_SetAnalysis_MT-6M),
+    qExpressions: []
+    qGrouping: N
+    qLabel: HCP Engagement R6M no total
+    qLabelExpression: ='HCP Engagement R6M'
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0.0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: HCP Engagement R6M no total
+QOpsVersion: 3.0.2
+...

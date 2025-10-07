@@ -1,0 +1,23 @@
+Id: EXEbZ
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.04475454404691526"
+      hasValueColors: false
+    qFieldDefs:
+    - Email Consent
+    qFieldLabels:
+    - Email Consent
+    qGrouping: N
+    qLabelExpression: "'Email Consent'"
+    title: Email Consent
+  qInfo:
+    qId: EXEbZ
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Email Consent
+QOpsVersion: 3.0.2
+...

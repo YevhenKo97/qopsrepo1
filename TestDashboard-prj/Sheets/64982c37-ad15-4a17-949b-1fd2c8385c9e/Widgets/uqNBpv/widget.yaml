@@ -1,0 +1,116 @@
+Children: []
+Column: 12
+Height: 2
+Id: uqNBpv
+Properties:
+  appid: _self
+  background:
+    isUsed: false
+    position: topLeft
+    size: auto
+    url: {}
+  components: 
+  disableNavMenu: false
+  footnote: ""
+  images: []
+  markdown: '**#[%[=[](UZUeRQP)](4)]({"index":1,"color":"#503291"})**'
+  qHyperCubeDef:
+    qCalcCond: {}
+    qCalcCondition:
+      qCond: {}
+      qMsg: {}
+    qColumnOrder: []
+    qDimensions: []
+    qDynamicScript: []
+    qExpansionState: []
+    qInitialDataFetch: []
+    qInterColumnSortOrder:
+    - 0
+    qLayoutExclude:
+      qHyperCubeDef:
+        qCalcCond: {}
+        qCalcCondition:
+          qCond: {}
+          qMsg: {}
+        qColumnOrder: []
+        qDimensions: []
+        qDynamicScript: []
+        qExpansionState: []
+        qInitialDataFetch: []
+        qInterColumnSortOrder: []
+        qMaxStackedCells: 5000
+        qMeasures: []
+        qMode: S
+        qNoOfLeftDims: -1
+        qPseudoDimPos: -1
+        qReductionMode: N
+        qTitle: {}
+    qMaxStackedCells: 5000
+    qMeasures:
+    - qAttributeDimensions: []
+      qAttributeExpressions: []
+      qCalcCond: {}
+      qCalcCondition:
+        qCond: {}
+        qMsg: {}
+      qDef:
+        autoSort: true
+        cId: UZUeRQP
+        numFormatFromTemplate: true
+        qAccumulate: 0
+        qActiveExpression: 0
+        qDef: |+
+          =Num([All Interactions CY YTD] / 1000, '#,##0.00k')  & ' touchpoints YTD ' & '$(=Max(Year))' & ' '& Num((([All Interactions CY YTD] - [All Interactions LY YTD])/ [All Interactions LY YTD]),'0.0%') &' vs LY, ' &  {<$(vChannel_F2F)>} Num((([All Interactions CY YTD] - [All Interactions LY YTD])/ [All Interactions LY YTD]),'0.0%')
+          & ' F2F, Remote Events ' & {<$(vChannel_Remote)>} Num((([All Interactions CY YTD] - [All Interactions LY YTD])/ [All Interactions LY YTD]),'0.0%')   &' vs LY
+
+
+        qExpressions: []
+        qGrouping: N
+        qNumFormat:
+          qnDec: 10
+          qType: U
+          qUseThou: 0
+        qTags: []
+      qMiniChartDef:
+        qAttributeExpressions: []
+        qMaxNumberPoints: -1
+        qOtherTotalSpec:
+          qApplyEvenWhenPossiblyWrongResult: true
+          qForceBadValueKeeping: true
+          qOtherCounted: {}
+          qOtherLimit: {}
+          qOtherLimitMode: OTHER_GT_LIMIT
+          qOtherMode: OTHER_OFF
+          qOtherSortMode: OTHER_SORT_DESCENDING
+          qReferencedExpression: {}
+          qTotalMode: TOTAL_OFF
+        qSortBy:
+          qExpression: {}
+      qSortBy:
+        qExpression: {}
+        qSortByLoadOrder: 1
+        qSortByNumeric: -1
+      qTrendLines: []
+    qMode: S
+    qNoOfLeftDims: -1
+    qPseudoDimPos: -1
+    qReductionMode: N
+    qTitle: {}
+  qInfo:
+    qId: uqNBpv
+    qType: text-image
+  qMetaDef: {}
+  responsive: all
+  script: ""
+  showDetails: false
+  showDetailsExpression: false
+  showTitles: true
+  subtitle: ""
+  title: Top Title 1
+  visualization: text-image
+QOpsVersion: 3.0.2
+Row: 18
+Title: Top Title 1
+Type: text-image
+Width: 12
+...

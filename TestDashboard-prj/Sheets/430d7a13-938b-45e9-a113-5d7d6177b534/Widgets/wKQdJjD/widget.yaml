@@ -1,0 +1,29 @@
+Children:
+- 23aade6a-b56f-49e7-bebd-fa0e96dda79e
+- f6917385-b3c5-4fe0-95e1-717ccf576ee3
+- 5304f265-2bcd-4a0b-9adb-1a3a216cc709
+Column: 14
+Height: 4
+Id: wKQdJjD
+Properties:
+  disableNavMenu: false
+  footnote: ""
+  qChildListDef:
+    qData: {}
+  qInfo:
+    qId: wKQdJjD
+    qType: filterpane
+  qMetaDef: {}
+  showDetails: true
+  showDetailsExpression: false
+  showTitles: true
+  subtitle: ""
+  title: Account
+  version: 0.17.4
+  visualization: filterpane
+QOpsVersion: 3.0.2
+Row: 7
+Title: Account
+Type: filterpane
+Width: 4
+...

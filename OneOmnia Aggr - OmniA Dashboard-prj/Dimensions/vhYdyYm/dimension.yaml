@@ -1,0 +1,24 @@
+Id: vhYdyYm
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.8087988323567559"
+      colorMapRef: vhYdyYm
+    qFieldDefs:
+    - Country
+    qFieldLabels:
+    - Country
+    qGrouping: N
+    qLabelExpression: ='Asset Country'
+    title: Country
+  qInfo:
+    qId: vhYdyYm
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags:
+    - Asset Country
+    title: Country
+QOpsVersion: 3.0.2
+...

@@ -1,0 +1,29 @@
+Id: e3768afe-cd3a-45d5-914a-048f5918510c
+Name: 
+Properties:
+  qInfo:
+    qId: e3768afe-cd3a-45d5-914a-048f5918510c
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    numFormatFromTemplate: true
+    qActiveExpression: 0
+    qDef: '{<_Target_Customer_MyTarget_Territory = {1}, [_DataSource_F_Universe]={1},$(vTerritoryFunction), $(vAccount_Type),$(vAccount_Status),$(vFunction),$(vSectionAccess_Level_SetAnalysis),Year=,[Month Year]=,Month=,Channel=,[Global Brand]=>} count(distinct Account_Cnt)'
+    qExpressions: []
+    qGrouping: N
+    qLabel: hcps_target_no_total
+    qLabelExpression: ='All Targeted HCPs'
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: hcps_target_no_total
+QOpsVersion: 3.0.2
+...

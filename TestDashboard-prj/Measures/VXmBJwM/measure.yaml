@@ -1,0 +1,29 @@
+Id: VXmBJwM
+Name: 
+Properties:
+  qInfo:
+    qId: VXmBJwM
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    numFormatFromTemplate: true
+    qActiveExpression: 0
+    qDef: "num([Journey Emails Unique Opened #]/[Journey Emails Delivered #], '#0%')//num(([Journey Emails Delivered #]/[Journey Emails Unique Opened #])/100"
+    qExpressions: []
+    qGrouping: N
+    qLabel: Journey Emails Open Rate
+    qLabelExpression: "'$(vLabel_Journeys_Emails_Open_Rate)'"
+    qNumFormat:
+      qDec: ','
+      qFmt: 0%
+      qnDec: 2
+      qThou: .
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Journey Emails Open Rate
+QOpsVersion: 3.0.2
+...

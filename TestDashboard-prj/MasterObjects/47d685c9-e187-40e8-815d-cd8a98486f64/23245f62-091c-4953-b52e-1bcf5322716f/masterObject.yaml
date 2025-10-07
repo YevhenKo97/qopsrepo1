@@ -1,0 +1,37 @@
+Children: []
+Id: 23245f62-091c-4953-b52e-1bcf5322716f
+Name: 
+Properties:
+  footnote: ""
+  qInfo:
+    qId: 23245f62-091c-4953-b52e-1bcf5322716f
+    qType: listbox
+  qListObjectDef:
+    qDef:
+      autoSort: true
+      cId: jPVutx
+      qActiveField: 0
+      qFieldDefs: []
+      qFieldLabels: []
+      qGrouping: N
+      qNumberPresentations: []
+      qSortCriterias:
+      - qExpression: {}
+        qSortByAscii: 1
+        qSortByLoadOrder: 1
+        qSortByNumeric: 1
+        qSortByState: 1
+    qExpressions: []
+    qFrequencyMode: N
+    qInitialDataFetch: []
+    qLibraryId: GcdKkQq
+    qOtherTotalSpec: {}
+    qShowAlternatives: true
+  qMetaDef: {}
+  showDetails: false
+  showTitles: true
+  subtitle: ""
+  title: Business Line
+  visualization: listbox
+QOpsVersion: 3.0.2
+...

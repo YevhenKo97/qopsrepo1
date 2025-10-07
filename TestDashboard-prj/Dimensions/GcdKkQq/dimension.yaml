@@ -1,0 +1,25 @@
+Id: GcdKkQq
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.11816065162803291"
+      colorMapRef: GcdKkQq
+      hasValueColors: false
+    qFieldDefs:
+    - =aggr(only({1<$(vSectionAccess_Level_SetAnalysis)>} [Business Unit]), [Business Unit])
+    qFieldLabels:
+    - ='Business Line'
+    qGrouping: N
+    title: Business Line
+  qInfo:
+    qId: GcdKkQq
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags:
+    - Product
+    - Segment
+    title: Business Line
+QOpsVersion: 3.0.2
+...

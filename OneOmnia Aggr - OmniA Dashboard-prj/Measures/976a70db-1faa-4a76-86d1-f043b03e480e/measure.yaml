@@ -1,0 +1,29 @@
+Id: 976a70db-1faa-4a76-86d1-f043b03e480e
+Name: 
+Properties:
+  qInfo:
+    qId: 976a70db-1faa-4a76-86d1-f043b03e480e
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '{<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis),$(vFunction), $(vAdditionalConditionsSetAnalysis),$(=$(vCalendarExclusionSetAnalysis))>}$(vKPI_RTE_Email_DeliveryRate%)'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Emails Delivery Rate% Previous (RTE)
+    qLabelExpression: ='Delivery Rate% Previous'
+    qNumFormat:
+      qDec: ','
+      qFmt: 0.0%
+      qnDec: 2
+      qThou: .
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - RTE
+    title: Emails Delivery Rate% Previous (RTE)
+QOpsVersion: 3.0.2
+...

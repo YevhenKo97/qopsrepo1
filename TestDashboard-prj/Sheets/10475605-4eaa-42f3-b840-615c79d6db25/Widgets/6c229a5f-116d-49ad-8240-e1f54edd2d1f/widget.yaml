@@ -1,0 +1,20 @@
+Children:
+- 70a0b79e-c0e6-4a36-9045-81eebe9fabe9
+- 9c6b88c3-7074-41d6-bb2c-b7f1bdd412d5
+- cf1368f4-04ee-4606-9195-4398b8002eb7
+- 69581c8f-c7fa-4af1-a879-ec8249a804aa
+Column: 0
+Height: 4
+Id: 6c229a5f-116d-49ad-8240-e1f54edd2d1f
+Properties:
+  qExtendsId: 10908455-e752-40c0-a9a9-804abeb206c5
+  qInfo:
+    qId: 6c229a5f-116d-49ad-8240-e1f54edd2d1f
+    qType: sn-layout-container
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 0
+Title: ""
+Type: sn-layout-container
+Width: 18
+...

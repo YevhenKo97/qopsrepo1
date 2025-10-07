@@ -1,0 +1,24 @@
+Id: ASTK
+Name: 
+Properties:
+  qInfo:
+    qId: ASTK
+    qType: measure
+  qMeasure:
+    coloring: {}
+    qActiveExpression: 0
+    qDef: '[Unique Visitors Repeat] / [Unique Visitors]'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Repeat/Unique Visitor Rate
+    qLabelExpression: "'Repeat/Unique Visitor %'"
+    qNumFormat:
+      qnDec: 10
+      qType: U
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Repeat/Unique Visitor Rate
+QOpsVersion: 3.0.2
+...

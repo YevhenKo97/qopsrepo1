@@ -1,0 +1,24 @@
+Children:
+- ab81f88c-e315-4742-a89c-186ed76c5b69
+- 495ef3a0-c87c-4b5a-a3c6-687ebfeb9efb
+- 20f07c9f-9816-4997-b77f-59b0d6c5a239
+- 7211a625-fea0-4ef8-bba9-d77250057948
+- 7bd92e32-6527-4be0-9b2d-f97bfd4806ef
+- e216abc7-95ce-47c9-a56d-65bce41e58de
+- d478f4ae-14da-49c5-b7f3-ef68e53947ad
+- eb6cecca-735a-429a-b179-31f93b6cd73f
+Column: 14
+Height: 9
+Id: WGtrT
+Properties:
+  qExtendsId: 52fdd3a6-6780-4e37-8aa7-b60b002a06d9
+  qInfo:
+    qId: WGtrT
+    qType: sn-layout-container
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 17
+Title: ='$(vLabel_chart_hcp_engegement_heatmap)'& $(vTitle_header)
+Type: sn-layout-container
+Width: 22
+...

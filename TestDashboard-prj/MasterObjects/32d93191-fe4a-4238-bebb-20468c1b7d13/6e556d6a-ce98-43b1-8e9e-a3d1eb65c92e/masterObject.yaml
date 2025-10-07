@@ -1,0 +1,12 @@
+Children: []
+Id: 6e556d6a-ce98-43b1-8e9e-a3d1eb65c92e
+Name: 
+Properties:
+  childRefId: PynSFGE
+  qExtendsId: 3a7eca56-ff93-4581-87b4-e0ddf1a5c547
+  qInfo:
+    qId: 6e556d6a-ce98-43b1-8e9e-a3d1eb65c92e
+    qType: childObject
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+...

@@ -1,0 +1,12 @@
+Children: []
+Id: 8eab05a7-7812-4495-b271-6e3f6128acdb
+Name: 
+Properties:
+  childRefId: DndfpLF
+  qExtendsId: a6a6e82c-a785-4b98-b5d1-4eead78b4975
+  qInfo:
+    qId: 8eab05a7-7812-4495-b271-6e3f6128acdb
+    qType: childObject
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+...

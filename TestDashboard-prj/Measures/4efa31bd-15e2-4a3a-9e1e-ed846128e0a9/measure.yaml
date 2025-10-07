@@ -1,0 +1,29 @@
+Id: 4efa31bd-15e2-4a3a-9e1e-ed846128e0a9
+Name: 
+Properties:
+  qInfo:
+    qId: 4efa31bd-15e2-4a3a-9e1e-ed846128e0a9
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    numFormatFromTemplate: true
+    qActiveExpression: 0
+    qDef: '{<$(vChannel_Remote)>}[All Interactions LY RQ]'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Remote Interactions LY RQ
+    qLabelExpression: "'Remote Interactions'"
+    qNumFormat:
+      qDec: .
+      qnDec: 2
+      qThou: ','
+      qType: U
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - M&D
+    title: Remote Interactions LY RQ
+QOpsVersion: 3.0.2
+...

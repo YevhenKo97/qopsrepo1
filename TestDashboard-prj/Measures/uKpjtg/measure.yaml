@@ -1,0 +1,29 @@
+Id: uKpjtg
+Name: 
+Properties:
+  qInfo:
+    qId: uKpjtg
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    numFormatFromTemplate: true
+    qActiveExpression: 0
+    qDef: "{<$(vAccount_Type),$(vAccount_Status),Month=,[Month Year]=,[Month Year Num]={\"$(#=Date(Addmonths(Max({$<Timeframe={MTH},[_DataSource_Interaction]={1},_Interactions_Relevant={1}>} [Month Year Num]),-12)))\"},Year={$(=Max({$<Timeframe={MTH},[_DataSource_Interaction]={1},_Interactions_Relevant={1}>} Year)-1)},$(vTimeframe_SetAnalysis_MT-6M), $(vFunction),[_Target_Customer_MyTarget_Territory]={1},$(vSectionAccess_Level_SetAnalysis)>} sum(Interaction_CE_Qty)\r\n/\n$(=All_Targeted_HCPs)\n\n\n \n/*\n({<$(vGeneral_Master_SetAnalysis_HCP_eng), $(vAccount_Type),$(vAccount_Status),Month=,[Month Year]=,[Month Year Num]={\"$(#=Date(Addmonths(Max({$<Timeframe={MTH},[_DataSource_Interaction]={1},[_Interactions_Relevant]={1}>} [Month Year Num]),-12)))\"},Year={$(=Max({$<Timeframe={MTH},[_DataSource_Interaction]={1},_Interactions_Relevant={1}>} Year)-1)},$(vTimeframe_SetAnalysis_MT-6M), $(vFunction),[_Target_Customer_MyTarget_Territory]={1}>} \nsum(Interaction_CE_Qty))\n/count({<$(vAccount_Type),$(vAccount_Status), $(vFunction), [_Target_Customer_MyTarget_Territory]={1},Year=,[Month Year]=,Month=,[_DataSource_Interaction]={1},[_Interactions_Relevant]={1}>} distinct Account_Cnt) \n*/\n"
+    qExpressions: []
+    qGrouping: N
+    qLabel: HCP Engagement R6M - prev. no total
+    qLabelExpression: ='HCP Engagement R6M - prev.'
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0.0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: HCP Engagement R6M - prev. no total
+QOpsVersion: 3.0.2
+...

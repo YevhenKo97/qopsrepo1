@@ -1,0 +1,30 @@
+Id: 7280d8c7-f942-4011-9c8a-64fca4f12e37
+Name: 
+Properties:
+  qInfo:
+    qId: 7280d8c7-f942-4011-9c8a-64fca4f12e37
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '{<$(vAccount_Type),$(vAccount_Status),$(vFunction), $(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis),$(vTimeline_Interactions_SetAnalysis),$(vChannel_Type),$(vAccount_TargetType_FFE_SetAnalysis)>} $(vKPI_Interactions_Relevant_Sum) / $(vKPI_Account_Visited_Relevant_Total)'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Avg. Frequency In-Target - based on Timeline
+    qLabelExpression: ='Avg Freq In-Target ($(vOneOmniA_Target_Type_Selection_Label))'
+    qNumFormat:
+      qDec: ','
+      qFmt: '#.##0,0'
+      qnDec: 2
+      qThou: .
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: Interactions from all sources (Calls, RTE, MC)
+    tags:
+    - Commercial
+    - Library
+    title: Avg. Frequency In-Target - based on Timeline
+QOpsVersion: 3.0.2
+...

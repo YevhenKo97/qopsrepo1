@@ -1,0 +1,29 @@
+Id: b51ce108-1e9b-4a1b-8229-502f5205db3a
+Name: 
+Properties:
+  qInfo:
+    qId: b51ce108-1e9b-4a1b-8229-502f5205db3a
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    numFormatFromTemplate: true
+    qActiveExpression: 0
+    qDef: "{<[Exchange Type]={'Direct'}>}[All Interactions RQ]"
+    qExpressions: []
+    qGrouping: N
+    qLabel: Direct Interactions RQ
+    qLabelExpression: "'F2F Interactions'"
+    qNumFormat:
+      qDec: .
+      qnDec: 2
+      qThou: ','
+      qType: U
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - M&D
+    title: Direct Interactions RQ
+QOpsVersion: 3.0.2
+...

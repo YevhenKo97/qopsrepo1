@@ -1,0 +1,23 @@
+Id: ntepVcJ
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.18218698296266145"
+      hasValueColors: false
+    qFieldDefs:
+    - =$(vFocus_Dimension_Interactions)
+    qFieldLabels:
+    - Focus Dimension Interactions
+    qGrouping: N
+    qLabelExpression: ='$(vFocus_Dimension_Interactions)'
+    title: Focus Dimension Interactions
+  qInfo:
+    qId: ntepVcJ
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Focus Dimension Interactions
+QOpsVersion: 3.0.2
+...

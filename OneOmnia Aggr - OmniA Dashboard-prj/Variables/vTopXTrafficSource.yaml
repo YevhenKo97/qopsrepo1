@@ -1,0 +1,16 @@
+Definition: CHR(34) & Concat(Distinct If(aggr(Rank({<$(vTimeline_Interactions_SetAnalysis)>}[Page Views]),[Web Traffic Source]) < $(=$(vFocus_Dimension_Web_LimitTrafficSource)), [Web Traffic Source]),'","') & CHR(34)
+Description: 
+IncludeInBookmark: false
+IsScript: false
+Name: vTopXTrafficSource
+NumberPresentation:
+  qDec: 
+  qFmt: 
+  qnDec: 10
+  qThou: 
+  qType: U
+  qUseThou: 0
+QOpsVersion: 3.0.2
+Tags: []
+Type: variable
+...

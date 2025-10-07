@@ -1,0 +1,3152 @@
+Children: []
+Id: 136100f3-fc68-4b88-8f07-c5cb556bea82
+Name: 
+Properties:
+  actions: []
+  borderColor: '#ffffff'
+  borderColorPicker:
+    color: '#ffffff'
+    index: 14
+  containerBackgroundColor: '#FBFBFB'
+  containerBackgroundColorPicker:
+    color: '#FBFBFB'
+    index: -1
+  containerBackgroundOpacitySlider: 1
+  containerBorderActive:
+    borderSelector: ""
+  containerBorderRadius: 1
+  containerBorderRadiusSlider: 1
+  containerBorderStyle: solid
+  containerBorderWidth: 1
+  containerBorderWidthSlider: 1
+  disableNavMenu: false
+  enableBorder: true
+  enableSnapping: false
+  extensionMeta:
+    author: Vizlib ltd.
+    bundle:
+      description: Vizlib is an advanced extension library for Qlik Sense offering a better way to communicate data by leveraging vizualisations, tables and control components. ........................................................... www.vizlib.com
+      id: vizlib-bundle
+      name: Vizlib Library
+    dependencies:
+      qlik-sense: '>=3.0.x'
+    description: Vizlib KPI Designer is a new approach to a pixel-perfect design KPI of your dashboards on Qlik Sense.
+    email: support@vizlib.com
+    homepage: Vizlib.com
+    icon: kpi
+    iconChar: puzzle
+    iconPath: M14.5,9 L13,9 L13,3.3 C13,3.1 12.9,3 12.7,3 L8,3 L8,1.5 C8,0.7 7.3,0 6.5,0 C5.7,0 5,0.7 5,1.5 L5,3 L0.3,3 C0.1,3 0,3.1 0,3.3 L0,9 L1.5,9 C2.3,9 3,9.7 3,10.5 C3,11.3 2.3,12 1.5,12 L0,12 L0,15.7 C0,15.9 0.1,16 0.3,16 L5,16 L5,14.5 C5,13.7 5.7,13 6.5,13 C7.3,13 8,13.7 8,14.5 L8,16 L12.7,16 C12.9,16 13,15.9 13,15.7 L13,12 L14.5,12 C15.3,12 16,11.3 16,10.5 C16,9.7 15.3,9 14.5,9 Z
+    isLibraryItem: true
+    isThirdParty: true
+    keywords: qlik-sense, visualization
+    license: 2018 © Vizlib Ltd. - All rights reserved.
+    name: " Vizlib KPI Designer v2.3.3"
+    preview: VizlibKPI.png
+    previewIconURL: https://test-qliksense.merckgroup.com/extensions/VizlibKPI/VizlibKPI.png
+    repository: ""
+    tc: http://www.vizlib.com/termsandconditions/
+    template: VizlibKPI
+    translationKey: ""
+    type: visualization
+    version: 2.3.3
+    visible: true
+  footnote: ""
+  hideHeaderOnFocus: true
+  isDefaultPresetApplied: false
+  isDefaultTemplateApplied: true
+  layers:
+  - actions: []
+    arrayIx: 0
+    arrayVisible: true
+    backgroundColor: '#ffffff'
+    backgroundColorOpacity: 100
+    backgroundColorOpacitySlider: 100
+    backgroundColorPicker:
+      color: '#ffffff'
+    barchartProperties:
+      barsBorderColor: '#E6E6E6'
+      barsBorderColorPicker:
+        color: '#E6E6E6'
+      barsBorderWidth: 1
+      barsBorderWidthSlider: 1
+      barsColor: '#2C297A'
+      barsColorPicker:
+        color: '#2C297A'
+      dimension: ""
+      enableBarsBorder: false
+      gridColor: '#E6E6E6'
+      gridColorPicker:
+        color: '#E6E6E6'
+        index: -1
+      measure: ""
+      orientation: vertical
+      qStateName: ""
+      showGrid: false
+      sorting:
+        qExpressionField: ""
+        qSortByAscii: 1
+        qSortByAsciiBoolean: false
+        qSortByExpression: 1
+        qSortByExpressionBoolean: false
+        qSortByFrequency: 1
+        qSortByFrequencyBoolean: false
+        qSortByLoadOrder: 1
+        qSortByLoadOrderBoolean: false
+        qSortByNumeric: 1
+        qSortByNumericBoolean: false
+        qSortByState: 1
+        qSortByStateBoolean: true
+        sortingBy: dimension
+        sortingMode: auto
+    boxplotProperties:
+      boxBorderColor: '#000000'
+      boxBorderColorPicker:
+        color: '#000000'
+        zIndex: -1
+      boxColor: '#d3d3d3'
+      boxColorPicker:
+        color: '#000000'
+        zIndex: -1
+      boxOpacity: "1"
+      boxOrientation: horizontal
+      lineColor: '#3C43B7'
+      lineColorPicker:
+        color: '#3C43B7'
+        zIndex: -1
+      lineOpacity: "1"
+      lineThickness: "1"
+      medianColor: '#000000'
+      medianColorPicker:
+        color: '#000000'
+        zIndex: -1
+      medianOpacity: "1"
+      medianThickness: "1"
+      showBox: true
+      showLine: true
+      showMedian: true
+      showWhisker: true
+      whiskerColor: '#000000'
+      whiskerColorPicker:
+        color: '#000000'
+        zIndex: -1
+      whiskerOpacity: "1"
+      whiskerThickness: "1"
+    bulletChartProperties:
+      actualBarLabelValue: A
+      actualBarValue: 80
+      axisColor: '#E6E6E6'
+      axisColorPicker:
+        color: '#E6E6E6'
+      axisCustomFontFamily: <Type in your Font Name>
+      axisFontColor: '#595959'
+      axisFontColorPicker:
+        color: '#595959'
+      axisFontFamily: QlikView Sans", sans-serif
+      axisFontSize: "9"
+      axisFontSizeSlider: "9"
+      axisPosition: bottom
+      backgroundBarWidth: 100
+      backgroundBarWidthSlider: 100
+      backgroundColor: '#eeeeee'
+      backgroundColorPicker:
+        color: '#eeeeee'
+      backgroundHeight: 100
+      backgroundHeightSlider: 100
+      firstBarColor: '#cccccc'
+      firstBarColorPicker:
+        color: '#cccccc'
+      firstBarHeight: 100
+      firstBarHeightSlider: 100
+      firstBarValue: 80
+      secondBarColor: '#aaaaaa'
+      secondBarColorPicker:
+        color: '#aaaaaa'
+      secondBarHeight: 100
+      secondBarHeightSlider: 100
+      secondBarValue: 60
+      showActualValueBar: true
+      showAxis: false
+      showBackgroundBar: true
+      showFirstBar: true
+      showSecondBar: true
+      showTargetBar: true
+      showValueLabel: false
+      targetBarHeight: 80
+      targetBarHeightSlider: 80
+      targetBarThicknessSlider: 5
+      targetBarValue: 65
+      targetBarWidth: 5
+      targetColor: '#000000'
+      targetColorPicker:
+        color: '#000000'
+      valueBarWidth: 50
+      valueBarWidthSlider: 50
+      valueColor: '#3C43B7'
+      valueColorPicker:
+        color: '#3C43B7'
+      valueLabelCustomFontFamily: <Type in your Font Name>
+      valueLabelFontColor: '#595959'
+      valueLabelFontColorPicker:
+        color: '#595959'
+      valueLabelFontFamily: QlikView Sans", sans-serif
+      valueLabelFontSize: 12
+      valueLabelFontSizeSlider: 12
+      valueLabelPosition: left
+    cId: XUP
+    enableBackgroundColor: false
+    enableCustomPadding: true
+    enableLayerBorder: false
+    gaugeProperties:
+      clockwise: true
+      isPartitionedTickFontStyle: false
+      limits: []
+      needles: []
+      partitionedTickFontStyles: []
+      rangeLimitsMaxValue: 100
+      rangeLimitsMinValue: 0
+      scale: Narrow
+      textFormat:
+        currency: $
+        currencyEnabled: false
+        currencyPosition: prefix
+        customFormat: ""
+        customFormatDec: .
+        customFormatPattern: '#,##0.00'
+        customFormatThou: ','
+        enabled: false
+        format: ',.2s'
+      tickFontColor: '#808080'
+      tickFontColorPicker:
+        color: '#808080'
+        zIndex: -1
+      tickFontSize: 11
+      tickFontSizeSlider: 11
+    hdnHidetextLayerContentTextNegativeFormat: false
+    hdntextLayerContentTextFormat: ',.2s'
+    height: 30
+    htmlLayerProperties:
+      field: Type some HTML...
+    iconBarLayerProperties:
+      iconBarBaseColor: '#BEC0E7'
+      iconBarBaseColorPicker:
+        color: '#BEC0E7'
+      iconBarFitTo: layer
+      iconBarFontSize: 32
+      iconBarFontSizeSlider: 32
+      iconBarHorizontalAlignment: center
+      iconBarIsAutoFontSizeEnabled: true
+      iconBarNumberOfIcons: 10
+      iconBarProgress: 50
+      iconBarProgressColor: '#2C297A'
+      iconBarProgressColorPicker:
+        color: '#2C297A'
+      iconBarProgressStartPosition: top
+      iconBarSwapColor: false
+      iconBarUsedIcon: fa-user
+      iconBarVerticalAlignment: middle
+    iconLayerFontColor: '#808080'
+    iconLayerFontColorPicker:
+      color: '#808080'
+    iconLayerFontSize: 32
+    iconLayerFontSizeSlider: 32
+    iconLayerHorizontalIconAlign: center
+    iconLayerSizeMode: true
+    iconLayerUsedIcon: fa-arrow-up
+    iconLayerVerticalIconAlign: middle
+    imageBackground: ""
+    imageBackgroundUrl: ""
+    imageGeneralScale: "0.5"
+    imageManual: false
+    imageOpacity: "1"
+    imageselector: false
+    imageStretchMode: center
+    imageXScale: "0.5"
+    imageXTransform: "0.5"
+    imageYScale: "0.5"
+    imageYTransform: "0.5"
+    label: Text
+    layerBorderActive:
+      borderSelector: ""
+    layerBorderColor: '#000000'
+    layerBorderColorPicker:
+      color: '#000000'
+    layerBorderRadius: 1
+    layerBorderRadiusSlider: 1
+    layerBorderStyle: solid
+    layerBorderWidth: 1
+    layerBorderWidthSlider: 1
+    layername: layer name
+    linechartProperties:
+      areaColor: '#9DB0FF'
+      areaColorPicker:
+        color: '#9DB0FF'
+        zIndex: -1
+      areaOpacity: "0.4"
+      dimension: ""
+      lineColor: '#2C297A'
+      lineColorPicker:
+        color: '#2C297A'
+        zIndex: -1
+      lineOpacity: "1"
+      lineRepresentationType: area
+      lineThickness: 4
+      lineType: linear
+      measure: ""
+      qStateName: ""
+      showLine: true
+      sorting:
+        qExpressionField: ""
+        qSortByAscii: 1
+        qSortByAsciiBoolean: false
+        qSortByExpression: 1
+        qSortByExpressionBoolean: false
+        qSortByFrequency: 1
+        qSortByFrequencyBoolean: false
+        qSortByLoadOrder: 1
+        qSortByLoadOrderBoolean: false
+        qSortByNumeric: 1
+        qSortByNumericBoolean: false
+        qSortByState: 1
+        qSortByStateBoolean: true
+        sortingBy: dimension
+        sortingMode: auto
+    lineLayer:
+      borderColor: '#B6B6B6'
+      borderColorPicker:
+        color: '#B6B6B6'
+      borderStyle: solid
+      horizontalAlign: center
+      marginSize: 0
+      marginSizeSlider: 0
+      opacity: 100
+      opacitySlider: 100
+      orientation: horizontal
+      radiusSize: 0
+      radiusSizeSlider: 0
+      size: 2
+      sizeSlider: 2
+      verticalAlign: middle
+    masterItemLayer:
+      masterItemId: ""
+      readOnly: true
+    paddingWidth: 5
+    paddingWidthSlider: 5
+    piechartProperties:
+      cornerRadius: 0
+      cornerRadiusSlider: 0
+      dimension: ""
+      fontSizeSlider: 14
+      innerRadius: 0
+      innerRadiusSlider: 0
+      measure: ""
+      offset: 0
+      offsetSlider: 0
+      opacity: 1
+      opacitySlider: 1
+      outerRadius: 1
+      outerRadiusSlider: 1
+      padAngle: 0
+      padAngleSlider: 0
+      pieColor: '#3C43B7'
+      pieColorLabel: '#ffffff'
+      pieColorLabelPicker:
+        color: '#ffffff'
+      pieColorMode: dimension
+      pieColorPicker:
+        color: '#3C43B7'
+      pieOrientation: horizontal
+      position: into
+      qStateName: ""
+      rangeColor: ""
+      showLabels: false
+      showLegend: false
+      sorting:
+        qExpressionField: ""
+        qSortByAscii: 1
+        qSortByAsciiBoolean: false
+        qSortByExpression: 1
+        qSortByExpressionBoolean: false
+        qSortByFrequency: 1
+        qSortByFrequencyBoolean: false
+        qSortByLoadOrder: 1
+        qSortByLoadOrderBoolean: false
+        qSortByNumeric: 1
+        qSortByNumericBoolean: false
+        qSortByState: 1
+        qSortByStateBoolean: true
+        sortingBy: dimension
+        sortingMode: auto
+      strokeColor: '#333'
+      strokeColorPicker:
+        color: '#333'
+      strokeWidth: 0
+      strokeWidthSlider: 0
+    showHideLayer: ""
+    textLayerAutoFitTextEnabled: true
+    textLayerAutoFontSizeEnabled: false
+    textLayerContentCustomFontFamily: <Type in your Font Name>
+    textLayerContentCustomFormatDec: ""
+    textLayerContentCustomFormatPattern: '#,##0.00'
+    textLayerContentCustomFormatThou: ""
+    textLayerContentFontColor: '#808080'
+    textLayerContentFontColorPicker:
+      color: '#808080'
+    textLayerContentFontFamily: '"QlikView Sans", sans-serif'
+    textLayerContentFontSize:
+      qValueExpression:
+        qExpr: "'$(vLabel_font_size_l)'"
+    textLayerContentFontSizeSlider:
+      qValueExpression:
+        qExpr: "'$(vLabel_font_size_l)'"
+    textLayerContentFontStyle: ""
+    textLayerContentIconMargin: 3
+    textLayerContentIconMarginSlider: 3
+    textLayerContentText:
+      qStringExpression:
+        qExpr: "'$(vLabel_email_ctr)'"
+    textLayerContentTextAlign: center
+    textLayerContentTextCurrency: $
+    textLayerContentTextCurrencyEnabled: false
+    textLayerContentTextCurrencyPosition: prefix
+    textLayerContentTextCustomFormat: ""
+    textLayerContentTextFormat: ',.2s'
+    textLayerContentTextFormatEnabled: false
+    textLayerContentTextNegativeFormat: symbol
+    textLayerContentVerticalAlign: middle
+    textLayerEnableIcon: false
+    textLayerEnableTitle: false
+    textLayerEnableTitleIcon: false
+    textLayerIndicatorIconMode: threshold
+    textLayerMainTextIconPosition: row
+    textLayerMainTextIconRepresentation: indicator
+    textLayerTextWrap: true
+    textLayerThreshold:
+      textLayerThresholdDownArrowIconColor: '#ff0000'
+      textLayerThresholdDownArrowIconColorPicker:
+        color: '#ff0000'
+      textLayerThresholdDownArrowIconExpression: fa-arrow-down
+      textLayerThresholdEqualArrowIconColor: '#cccccc'
+      textLayerThresholdEqualArrowIconColorPicker:
+        color: '#cccccc'
+      textLayerThresholdEqualArrowIconExpression: fa-arrow-right
+      textLayerThresholdUpArrowIconColor: '#008000'
+      textLayerThresholdUpArrowIconColorPicker:
+        color: '#008000'
+      textLayerThresholdUpArrowIconExpression: fa-arrow-up
+      textLayerThresholdValue: "0"
+    textLayerTitleCurrency: $
+    textLayerTitleCurrencyEnabled: false
+    textLayerTitleCurrencyPosition: prefix
+    textLayerTitleCustomFontFamily: <Type in your Font Name>
+    textLayerTitleFontColor: '#808080'
+    textLayerTitleFontColorPicker:
+      color: '#808080'
+    textLayerTitleFontFamily: '"QlikView Sans", sans-serif'
+    textLayerTitleFontSize: 24
+    textLayerTitleFontSizeSlider: 24
+    textLayerTitleFontStyle: ""
+    textLayerTitleFormat: ',.3s'
+    textLayerTitleFormatEnabled: false
+    textLayerTitleIconMargin: 3
+    textLayerTitleIconMarginSlider: 3
+    textLayerTitleIconPosition: row
+    textLayerTitleMainTextMargin: 3
+    textLayerTitleMainTextMarginSlider: 3
+    textLayerTitlePosition: top
+    textLayerTitleText: ""
+    textLayerTitleTextAlign: left
+    textLayerTitleTextDisplayMode: wrap
+    textLayerTitleUsedIcon: fa-info-circle
+    tooltip:
+      backgroundColor: '#ffffff'
+      backgroundColorPicker:
+        color: '#ffffff'
+      customFontFamily: <Type in your Font Name>
+      enable: false
+      field: Tooltip text goes here
+      fitContainer: false
+      fontColor: '#808080'
+      fontColorPicker:
+        color: '#808080'
+      fontFamily: '"QlikView Sans", sans-serif'
+      fontSize: 13
+      fontSizeSlider: 13
+      fontStyle: ""
+      mode: false
+      opacity: 1
+      tooltipPosition: top
+    vzbPosComp1:
+    - 0
+    - 0
+    - 30
+    - 30
+    wasExpanded: false
+    width: 100
+    x: -0.43
+    xAxis:
+      color: transparent
+      colorPicker:
+        color: transparent
+        zIndex: -1
+      customFontFamily: <Type in your Font Name>
+      fontFamily: '"QlikView Sans", sans-serif'
+      labelColor: '#2C297A'
+      labelColorPicker:
+        color: '#2C297A'
+        zIndex: -1
+      labelOpacity: 1
+      labelSize: 11
+      labelSizeSlider: 11
+      opacity: 0
+      opacitySlider: 0
+      show: true
+      showLabel: true
+      showTicks: true
+      showTitle: false
+      thickness: 2
+      thicknessSlider: 2
+      ticksColor: '#2C297A'
+      ticksColorPicker:
+        color: '#2C297A'
+        zIndex: -1
+      ticksOpacity: 0.5
+      ticksOpacitySlider: 0.5
+      ticksThickness: 4
+      ticksThicknessSlider: 4
+      titleColor: '#595959'
+      titleColorPicker:
+        color: '#595959'
+        zIndex: -1
+      titleLabel: X Axis Title
+      titleOpacity: 1
+      titleOpacitySlider: 1
+      titleSize: 10
+      titleSizeSlider: 10
+    y: 0.99
+    yAxis:
+      color: '#E6E6E6'
+      colorPicker:
+        color: '#E6E6E6'
+        zIndex: -1
+      customFontFamily: <Type in your Font Name>
+      fontFamily: '"QlikView Sans", sans-serif'
+      labelColor: '#595959'
+      labelColorPicker:
+        color: '#595959'
+        zIndex: -1
+      labelOpacity: 1
+      labelSize: 10
+      labelSizeSlider: 10
+      opacity: 1
+      opacitySlider: 1
+      show: false
+      showLabel: false
+      showTicks: false
+      showTitle: false
+      thickness: 1
+      thicknessSlider: 1
+      ticksColor: '#E6E6E6'
+      ticksColorPicker:
+        color: '#E6E6E6'
+        zIndex: -1
+      ticksOpacity: 1
+      ticksOpacitySlider: 1
+      ticksThickness: 1
+      ticksThicknessSlider: 1
+      titleColor: '#595959'
+      titleColorPicker:
+        color: '#595959'
+        zIndex: -1
+      titleLabel: Y Axis Title
+      titleOpacity: 1
+      titleOpacitySlider: 1
+      titleSize: 10
+      titleSizeSlider: 10
+  - actions: []
+    appid: _self
+    arrayIx: 1
+    arrayVisible: true
+    backgroundColor: '#ffffff'
+    backgroundColorOpacity: 100
+    barchartProperties:
+      barsBorderColor: '#E6E6E6'
+      barsBorderWidth: 1
+      barsColor: '#2C297A'
+      dimension: ""
+      enableBarsBorder: false
+      gridColor: '#E6E6E6'
+      measure: ""
+      orientation: vertical
+      qStateName: ""
+      showGrid: false
+      sorting:
+        qExpression:
+          qv: ""
+        qExpressionField: ""
+        qSortByAscii: 1
+        qSortByAsciiBoolean: false
+        qSortByExpression: 1
+        qSortByExpressionBoolean: false
+        qSortByFrequency: 1
+        qSortByFrequencyBoolean: false
+        qSortByLoadOrder: 1
+        qSortByLoadOrderBoolean: false
+        qSortByNumeric: 1
+        qSortByNumericBoolean: false
+        qSortByState: 1
+        qSortByStateBoolean: true
+        sortingBy: dimension
+        sortingMode: auto
+    bulletChartProperties:
+      actualBarLabelValue: A
+      actualBarValue: 80
+      axisColor: '#E6E6E6'
+      axisCustomFontFamily: <Type in your Font Name>
+      axisFontColor: '#595959'
+      axisFontFamily: QlikView Sans", sans-serif
+      axisFontSize: "9"
+      axisPosition: bottom
+      backgroundBarWidth: 100
+      backgroundColor: '#eeeeee'
+      backgroundHeight: 100
+      firstBarColor: '#cccccc'
+      firstBarHeight: 100
+      firstBarValue: 80
+      secondBarColor: '#aaaaaa'
+      secondBarHeight: 100
+      secondBarValue: 60
+      showActualValueBar: true
+      showAxis: false
+      showBackgroundBar: true
+      showFirstBar: true
+      showSecondBar: true
+      showTargetBar: true
+      showValueLabel: false
+      targetBarHeight: 80
+      targetBarValue: 65
+      targetBarWidth: 5
+      targetColor: '#000000'
+      valueBarWidth: 50
+      valueColor: '#3C43B7'
+      valueLabelCustomFontFamily: <Type in your Font Name>
+      valueLabelFontColor: '#595959'
+      valueLabelFontFamily: QlikView Sans", sans-serif
+      valueLabelFontSize: 12
+      valueLabelPosition: left
+    calculatedBackgroundColor: ""
+    cId: 42147bc3-c8a0-bb68-c567-97fabb65a0ae
+    enableBackgroundColor: false
+    enableCustomPadding: true
+    enableLayerBorder: false
+    gaugeProperties:
+      clockwise: true
+      isPartitionedTickFontStyle: false
+      limits:
+      - color: '#8B9DCD'
+        colorPicker:
+          color: '#8B9DCD'
+          zIndex: -1
+        maxValue: 60
+        minValue: 0
+        name: Limit
+      - color: '#ECA344'
+        colorPicker:
+          color: '#ECA344'
+          zIndex: -1
+        maxValue: 100
+        minValue: 60
+        name: Limit
+      needles:
+      - color: '#808080'
+        colorPicker:
+          color: '#808080'
+          zIndex: -1
+        isLabelShow: false
+        isValueShow: true
+        name: Needle
+        opacity: 1
+        size: 1
+        type: Needle
+        value: 60
+      partitionedTickFontStyles: []
+      rangeLimitsMaxValue: 100
+      rangeLimitsMinValue: 0
+      scale: Narrow
+      textFormat:
+        currency: $
+        currencyEnabled: false
+        currencyPosition: prefix
+        customFormat: ""
+        customFormatDec: .
+        customFormatPattern: '#,##0.00'
+        customFormatThou: ','
+        enabled: false
+        format: ',.2s'
+      tickFontColor: '#808080'
+      tickFontColorPicker:
+        color: '#808080'
+        zIndex: -1
+      tickFontSize: 11
+      tickFontSizeSlider: 11
+    hdntextLayerContentTextFormat: ',.1%'
+    height: 38
+    htmlLayerProperties:
+      field: Type some HTML...
+    iconBarLayerProperties:
+      iconBarBaseColor: '#BEC0E7'
+      iconBarFitTo: layer
+      iconBarFontSize: 32
+      iconBarHorizontalAlignment: center
+      iconBarIsAutoFontSizeEnabled: true
+      iconBarNumberOfIcons: 10
+      iconBarProgress: 50
+      iconBarProgressColor: '#2C297A'
+      iconBarProgressStartPosition: top
+      iconBarUsedIcon: fa-user
+      iconBarVerticalAlignment: middle
+    iconLayerFontColor: '#808080'
+    iconLayerFontColorPicker:
+      color: '#808080'
+    iconLayerFontSize: 32
+    iconLayerHorizontalIconAlign: center
+    iconLayerSizeMode: true
+    iconLayerUsedIcon: fa-arrow-up
+    iconLayerVerticalIconAlign: middle
+    imageBackground: ""
+    imageBackgroundUrl: ""
+    imageGeneralScale: "0.5"
+    imageManual: false
+    imageOpacity: "1"
+    imageselector: false
+    imageStretchMode: center
+    imageXScale: "0.5"
+    imageXTransform: "0.5"
+    imageYScale: "0.5"
+    imageYTransform: "0.5"
+    informWhenReady: false
+    label: Text
+    layerBorderActive:
+      borderSelector: ""
+    layerBorderColor: '#000000'
+    layerBorderColorPicker:
+      color: '#000000'
+    layerBorderRadius: 1
+    layerBorderRadiusSlider: 1
+    layerBorderStyle: solid
+    layerBorderWidth: 1
+    layerBorderWidthSlider: 1
+    layername: KPI1_value
+    linechartProperties:
+      areaColor: '#9DB0FF'
+      areaColorPicker:
+        color: '#9DB0FF'
+        zIndex: -1
+      areaOpacity: "0.4"
+      dimension: ""
+      lineColor: '#2C297A'
+      lineColorPicker:
+        color: '#2C297A'
+        zIndex: -1
+      lineOpacity: "1"
+      lineRepresentationType: area
+      lineThickness: 4
+      lineType: linear
+      measure: ""
+      qStateName: ""
+      showLine: true
+      sorting:
+        qExpression:
+          qv: ""
+        qExpressionField: ""
+        qSortByAscii: 1
+        qSortByAsciiBoolean: false
+        qSortByExpression: 1
+        qSortByExpressionBoolean: false
+        qSortByFrequency: 1
+        qSortByFrequencyBoolean: false
+        qSortByLoadOrder: 1
+        qSortByLoadOrderBoolean: false
+        qSortByNumeric: 1
+        qSortByNumericBoolean: false
+        qSortByState: 1
+        qSortByStateBoolean: true
+        sortingBy: dimension
+        sortingMode: auto
+    lineLayer:
+      borderColor: '#B6B6B6'
+      borderStyle: solid
+      horizontalAlign: center
+      marginSize: 0
+      opacity: 100
+      orientation: horizontal
+      radiusSize: 0
+      size: 2
+      verticalAlign: middle
+    masterItemLayer:
+      image: ""
+      masterItemId: ""
+      readOnly: true
+    paddingWidth: 5
+    paddingWidthSlider: 5
+    piechartProperties:
+      barsBorderColor: '#E6E6E6'
+      barsBorderWidth: 1
+      barsColor: '#3C43B7'
+      cornerRadius: 0
+      dimension: ""
+      enableBarsBorder: false
+      fontSize: 14
+      gridColor: '#E6E6E6'
+      innerRadius: 0
+      measure: ""
+      offset: 0
+      opacity: 1
+      orientation: horizontal
+      outerRadius: 1
+      padAngle: 0
+      pieColor: '#3C43B7'
+      pieColorLabel: '#ffffff'
+      pieColorMode: dimension
+      pieOrientation: horizontal
+      position: into
+      qStateName: ""
+      rangeColor: ""
+      showGrid: false
+      showLabels: false
+      showLegend: false
+      sorting:
+        qExpression:
+          qv: ""
+        qExpressionField: ""
+        qSortByAscii: 1
+        qSortByAsciiBoolean: false
+        qSortByExpression: 1
+        qSortByExpressionBoolean: false
+        qSortByFrequency: 1
+        qSortByFrequencyBoolean: false
+        qSortByLoadOrder: 1
+        qSortByLoadOrderBoolean: false
+        qSortByNumeric: 1
+        qSortByNumericBoolean: false
+        qSortByState: 1
+        qSortByStateBoolean: true
+        sortingBy: dimension
+        sortingMode: auto
+      strokeColor: '#333'
+      strokeWidth: 0
+    showHideLayer: ""
+    textLayerAutoFitTextEnabled: false
+    textLayerAutoFontSizeEnabled: true
+    textLayerContentCustomFontFamily: <Type in your Font Name>
+    textLayerContentCustomFormatDec: .
+    textLayerContentCustomFormatPattern: '#,##0.00'
+    textLayerContentCustomFormatThou: ','
+    textLayerContentFontColor: '#808080'
+    textLayerContentFontColorPicker:
+      color: '#808080'
+    textLayerContentFontFamily: '"QlikView Sans", sans-serif'
+    textLayerContentFontSize: 60
+    textLayerContentFontSizeSlider: 60
+    textLayerContentFontStyle: ""
+    textLayerContentFormattedText: ""
+    textLayerContentIconMargin: 3
+    textLayerContentText:
+      qStringExpression:
+        qExpr: =[Emails CTR% (MC)]
+    textLayerContentTextAlign: center
+    textLayerContentTextCurrency: $
+    textLayerContentTextCurrencyEnabled: false
+    textLayerContentTextCurrencyPosition: prefix
+    textLayerContentTextCustomFormat: ""
+    textLayerContentTextFormat: ',.1%'
+    textLayerContentTextFormatEnabled: true
+    textLayerContentTextNegativeFormat: symbol
+    textLayerContentVerticalAlign: middle
+    textLayerEnableIcon: false
+    textLayerEnableTitle: false
+    textLayerEnableTitleIcon: false
+    textLayerExpressionMode:
+      textLayerIndicatorExpressionModeColor: '#008000'
+      textLayerIndicatorExpressionModeIcon: fa-arrow-up
+    textLayerIndicatorIconMode: threshold
+    textLayerMainTextIconPosition: row
+    textLayerMainTextIconRepresentation: indicator
+    textLayerMainTextUsedIcon: fa-info-circle
+    textLayerTextWrap: true
+    textLayerThreshold:
+      textLayerThresholdDownArrowIconColor: '#ff0000'
+      textLayerThresholdDownArrowIconExpression: fa-arrow-down
+      textLayerThresholdEqualArrowIconColor: '#cccccc'
+      textLayerThresholdEqualArrowIconExpression: fa-arrow-right
+      textLayerThresholdUpArrowIconColor: '#008000'
+      textLayerThresholdUpArrowIconExpression: fa-arrow-up
+      textLayerThresholdValue: "0"
+    textLayerTitleCurrency: $
+    textLayerTitleCurrencyEnabled: false
+    textLayerTitleCustomFontFamily: <Type in your Font Name>
+    textLayerTitleFontColor: '#808080'
+    textLayerTitleFontFamily: '"QlikView Sans", sans-serif'
+    textLayerTitleFontSize: 24
+    textLayerTitleFontStyle: ""
+    textLayerTitleFormat: ',.3s'
+    textLayerTitleFormatEnabled: false
+    textLayerTitleIconMargin: 3
+    textLayerTitleIconPosition: row
+    textLayerTitleMainTextMargin: 3
+    textLayerTitlePosition: top
+    textLayerTitleText: ""
+    textLayerTitleTextAlign: left
+    textLayerTitleTextDisplayMode: wrap
+    textLayerTitleUsedIcon: fa-info-circle
+    tooltip:
+      backgroundColor: '#ffffff'
+      backgroundColorPicker:
+        color: '#ffffff'
+      customFontFamily: <Type in your Font Name>
+      enable: true
+      field:
+        qStringExpression:
+          qExpr: =Num([Emails CTR% (MC)],'0.00%;-0.00%')
+      fitContainer: false
+      fontColor: '#808080'
+      fontColorPicker:
+        color: '#808080'
+      fontFamily: Verdana, Geneva, sans-serif
+      fontSize:
+        qValueExpression:
+          qExpr: $(vKPITooltipFontSize)
+      fontSizeSlider:
+        qValueExpression:
+          qExpr: $(vKPITooltipFontSize)
+      fontStyle: ""
+      mode: false
+      opacity: 1
+      tooltipPosition: bottom
+    tooltipDesigner: 
+    wasExpanded: false
+    width: 60
+    x: 24.78
+    xAxis:
+      color: transparent
+      colorPicker:
+        color: transparent
+        zIndex: -1
+      customFontFamily: <Type in your Font Name>
+      fontFamily: '"QlikView Sans", sans-serif'
+      labelColor: '#2C297A'
+      labelColorPicker:
+        color: '#2C297A'
+        zIndex: -1
+      labelOpacity: 1
+      labelSize: 11
+      opacity: 0
+      show: true
+      showLabel: true
+      showTicks: true
+      showTitle: false
+      thickness: 2
+      ticksColor: '#2C297A'
+      ticksColorPicker:
+        color: '#2C297A'
+        zIndex: -1
+      ticksOpacity: 0.5
+      ticksThickness: 4
+      titleColor: '#595959'
+      titleColorPicker:
+        color: '#595959'
+        zIndex: -1
+      titleLabel: X Axis Title
+      titleOpacity: 1
+      titleSize: 10
+    y: 29.7
+    yAxis:
+      color: '#E6E6E6'
+      colorPicker:
+        color: '#E6E6E6'
+        zIndex: -1
+      customFontFamily: <Type in your Font Name>
+      fontFamily: '"QlikView Sans", sans-serif'
+      labelColor: '#595959'
+      labelColorPicker:
+        color: '#595959'
+        zIndex: -1
+      labelOpacity: 1
+      labelSize: 10
+      opacity: 1
+      show: false
+      showLabel: false
+      showTicks: false
+      showTitle: false
+      thickness: 1
+      ticksColor: '#E6E6E6'
+      ticksColorPicker:
+        color: '#E6E6E6'
+        zIndex: -1
+      ticksOpacity: 1
+      ticksThickness: 1
+      titleColor: '#595959'
+      titleColorPicker:
+        color: '#595959'
+        zIndex: -1
+      titleLabel: Y Axis Title
+      titleOpacity: 1
+      titleSize: 10
+  - actions: []
+    arrayIx: 2
+    arrayVisible: true
+    backgroundColor: '#ffffff'
+    backgroundColorOpacity: 100
+    backgroundColorOpacitySlider: 100
+    backgroundColorPicker:
+      color: '#ffffff'
+    barchartProperties:
+      barsBorderColor: '#E6E6E6'
+      barsBorderColorPicker:
+        color: '#E6E6E6'
+      barsBorderWidth: 1
+      barsBorderWidthSlider: 1
+      barsColor: '#2C297A'
+      barsColorPicker:
+        color: '#2C297A'
+      dimension: ""
+      enableBarsBorder: false
+      gridColor: '#E6E6E6'
+      gridColorPicker:
+        color: '#E6E6E6'
+        index: -1
+      measure: ""
+      orientation: vertical
+      qStateName: ""
+      showGrid: false
+      sorting:
+        qExpressionField: ""
+        qSortByAscii: 1
+        qSortByAsciiBoolean: false
+        qSortByExpression: 1
+        qSortByExpressionBoolean: false
+        qSortByFrequency: 1
+        qSortByFrequencyBoolean: false
+        qSortByLoadOrder: 1
+        qSortByLoadOrderBoolean: false
+        qSortByNumeric: 1
+        qSortByNumericBoolean: false
+        qSortByState: 1
+        qSortByStateBoolean: true
+        sortingBy: dimension
+        sortingMode: auto
+    boxplotProperties:
+      boxBorderColor: '#000000'
+      boxBorderColorPicker:
+        color: '#000000'
+        zIndex: -1
+      boxColor: '#d3d3d3'
+      boxColorPicker:
+        color: '#000000'
+        zIndex: -1
+      boxOpacity: "1"
+      boxOrientation: horizontal
+      lineColor: '#3C43B7'
+      lineColorPicker:
+        color: '#3C43B7'
+        zIndex: -1
+      lineOpacity: "1"
+      lineThickness: "1"
+      medianColor: '#000000'
+      medianColorPicker:
+        color: '#000000'
+        zIndex: -1
+      medianOpacity: "1"
+      medianThickness: "1"
+      showBox: true
+      showLine: true
+      showMedian: true
+      showWhisker: true
+      whiskerColor: '#000000'
+      whiskerColorPicker:
+        color: '#000000'
+        zIndex: -1
+      whiskerOpacity: "1"
+      whiskerThickness: "1"
+    bulletChartProperties:
+      actualBarLabelValue: A
+      actualBarValue: 80
+      axisColor: '#E6E6E6'
+      axisColorPicker:
+        color: '#E6E6E6'
+      axisCustomFontFamily: <Type in your Font Name>
+      axisFontColor: '#595959'
+      axisFontColorPicker:
+        color: '#595959'
+      axisFontFamily: QlikView Sans", sans-serif
+      axisFontSize: "9"
+      axisFontSizeSlider: "9"
+      axisPosition: bottom
+      backgroundBarWidth: 100
+      backgroundBarWidthSlider: 100
+      backgroundColor: '#eeeeee'
+      backgroundColorPicker:
+        color: '#eeeeee'
+      backgroundHeight: 100
+      backgroundHeightSlider: 100
+      firstBarColor: '#cccccc'
+      firstBarColorPicker:
+        color: '#cccccc'
+      firstBarHeight: 100
+      firstBarHeightSlider: 100
+      firstBarValue: 80
+      secondBarColor: '#aaaaaa'
+      secondBarColorPicker:
+        color: '#aaaaaa'
+      secondBarHeight: 100
+      secondBarHeightSlider: 100
+      secondBarValue: 60
+      showActualValueBar: true
+      showAxis: false
+      showBackgroundBar: true
+      showFirstBar: true
+      showSecondBar: true
+      showTargetBar: true
+      showValueLabel: false
+      targetBarHeight: 80
+      targetBarHeightSlider: 80
+      targetBarThicknessSlider: 5
+      targetBarValue: 65
+      targetBarWidth: 5
+      targetColor: '#000000'
+      targetColorPicker:
+        color: '#000000'
+      valueBarWidth: 50
+      valueBarWidthSlider: 50
+      valueColor: '#3C43B7'
+      valueColorPicker:
+        color: '#3C43B7'
+      valueLabelCustomFontFamily: <Type in your Font Name>
+      valueLabelFontColor: '#595959'
+      valueLabelFontColorPicker:
+        color: '#595959'
+      valueLabelFontFamily: QlikView Sans", sans-serif
+      valueLabelFontSize: 12
+      valueLabelFontSizeSlider: 12
+      valueLabelPosition: left
+    cId: LZYbbCV
+    enableBackgroundColor: false
+    enableCustomPadding: true
+    enableLayerBorder: false
+    gaugeProperties:
+      clockwise: true
+      isPartitionedTickFontStyle: false
+      limits: []
+      needles: []
+      partitionedTickFontStyles: []
+      rangeLimitsMaxValue: 100
+      rangeLimitsMinValue: 0
+      scale: Narrow
+      textFormat:
+        currency: $
+        currencyEnabled: false
+        currencyPosition: prefix
+        customFormat: ""
+        customFormatDec: .
+        customFormatPattern: '#,##0.00'
+        customFormatThou: ','
+        enabled: false
+        format: ',.2s'
+      tickFontColor: '#808080'
+      tickFontColorPicker:
+        color: '#808080'
+        zIndex: -1
+      tickFontSize: 11
+      tickFontSizeSlider: 11
+    hdnHidetextLayerContentTextNegativeFormat: false
+    hdntextLayerContentTextFormat: ',.1%'
+    height: 42
+    htmlLayerProperties:
+      field: Type some HTML...
+    iconBarLayerProperties:
+      iconBarBaseColor: '#BEC0E7'
+      iconBarBaseColorPicker:
+        color: '#BEC0E7'
+      iconBarFitTo: layer
+      iconBarFontSize: 32
+      iconBarFontSizeSlider: 32
+      iconBarHorizontalAlignment: center
+      iconBarIsAutoFontSizeEnabled: true
+      iconBarNumberOfIcons: 10
+      iconBarProgress: 50
+      iconBarProgressColor: '#2C297A'
+      iconBarProgressColorPicker:
+        color: '#2C297A'
+      iconBarProgressStartPosition: top
+      iconBarSwapColor: false
+      iconBarUsedIcon: fa-user
+      iconBarVerticalAlignment: middle
+    iconLayerFontColor: '#808080'
+    iconLayerFontColorPicker:
+      color: '#808080'
+    iconLayerFontSize: 32
+    iconLayerFontSizeSlider: 32
+    iconLayerHorizontalIconAlign: center
+    iconLayerSizeMode: true
+    iconLayerUsedIcon: fa-arrow-up
+    iconLayerVerticalIconAlign: middle
+    imageBackground: /appcontent/8c3e8b6d-27d5-4518-a3d3-b997bdb0549c/omnia_click.png
+    imageBackgroundUrl:
+      qStringExpression:
+        qExpr: ='https://merckgroup.$(vDynamicIconpath).qlikcloud.com/extensions/MerckContentLibrary/Images/OneOmnia/omnia_click.png'
+    imageGeneralScale: 1
+    imageManual: false
+    imageOpacity: 1
+    imageselector: false
+    imageStretchMode: center
+    imageXScale: 1
+    imageXTransform: "0.5"
+    imageYScale: 1
+    imageYTransform: "0.5"
+    label: Image
+    layerBorderActive:
+      borderSelector: ""
+    layerBorderColor: '#000000'
+    layerBorderColorPicker:
+      color: '#000000'
+    layerBorderRadius: 1
+    layerBorderRadiusSlider: 1
+    layerBorderStyle: solid
+    layerBorderWidth: 1
+    layerBorderWidthSlider: 1
+    layername: KPI icon1
+    linechartProperties:
+      areaColor: '#9DB0FF'
+      areaColorPicker:
+        color: '#9DB0FF'
+        zIndex: -1
+      areaOpacity: "0.4"
+      dimension: ""
+      lineColor: '#2C297A'
+      lineColorPicker:
+        color: '#2C297A'
+        zIndex: -1
+      lineOpacity: "1"
+      lineRepresentationType: area
+      lineThickness: 4
+      lineType: linear
+      measure: ""
+      qStateName: ""
+      showLine: true
+      sorting:
+        qExpressionField: ""
+        qSortByAscii: 1
+        qSortByAsciiBoolean: false
+        qSortByExpression: 1
+        qSortByExpressionBoolean: false
+        qSortByFrequency: 1
+        qSortByFrequencyBoolean: false
+        qSortByLoadOrder: 1
+        qSortByLoadOrderBoolean: false
+        qSortByNumeric: 1
+        qSortByNumericBoolean: false
+        qSortByState: 1
+        qSortByStateBoolean: true
+        sortingBy: dimension
+        sortingMode: auto
+    lineLayer:
+      borderColor: '#B6B6B6'
+      borderColorPicker:
+        color: '#B6B6B6'
+      borderStyle: solid
+      horizontalAlign: center
+      marginSize: 0
+      marginSizeSlider: 0
+      opacity: 100
+      opacitySlider: 100
+      orientation: horizontal
+      radiusSize: 0
+      radiusSizeSlider: 0
+      size: 2
+      sizeSlider: 2
+      verticalAlign: middle
+    masterItemLayer:
+      masterItemId: ""
+      readOnly: true
+    paddingWidth: 0
+    paddingWidthSlider: 0
+    piechartProperties:
+      cornerRadius: 0
+      cornerRadiusSlider: 0
+      dimension: ""
+      fontSizeSlider: 14
+      innerRadius: 0
+      innerRadiusSlider: 0
+      measure: ""
+      offset: 0
+      offsetSlider: 0
+      opacity: 1
+      opacitySlider: 1
+      outerRadius: 1
+      outerRadiusSlider: 1
+      padAngle: 0
+      padAngleSlider: 0
+      pieColor: '#3C43B7'
+      pieColorLabel: '#ffffff'
+      pieColorLabelPicker:
+        color: '#ffffff'
+      pieColorMode: dimension
+      pieColorPicker:
+        color: '#3C43B7'
+      pieOrientation: horizontal
+      position: into
+      qStateName: ""
+      rangeColor: ""
+      showLabels: false
+      showLegend: false
+      sorting:
+        qExpressionField: ""
+        qSortByAscii: 1
+        qSortByAsciiBoolean: false
+        qSortByExpression: 1
+        qSortByExpressionBoolean: false
+        qSortByFrequency: 1
+        qSortByFrequencyBoolean: false
+        qSortByLoadOrder: 1
+        qSortByLoadOrderBoolean: false
+        qSortByNumeric: 1
+        qSortByNumericBoolean: false
+        qSortByState: 1
+        qSortByStateBoolean: true
+        sortingBy: dimension
+        sortingMode: auto
+      strokeColor: '#333'
+      strokeColorPicker:
+        color: '#333'
+      strokeWidth: 0
+      strokeWidthSlider: 0
+    showHideLayer: ""
+    textLayerAutoFitTextEnabled: true
+    textLayerAutoFontSizeEnabled: true
+    textLayerContentCustomFontFamily: <Type in your Font Name>
+    textLayerContentCustomFormatDec: ""
+    textLayerContentCustomFormatPattern: '#,##0.00'
+    textLayerContentCustomFormatThou: ""
+    textLayerContentFontColor: '#808080'
+    textLayerContentFontColorPicker:
+      color: '#808080'
+    textLayerContentFontFamily: '"QlikView Sans", sans-serif'
+    textLayerContentFontSize: 24
+    textLayerContentFontSizeSlider: 24
+    textLayerContentFontStyle: ""
+    textLayerContentIconMargin: 3
+    textLayerContentIconMarginSlider: 3
+    textLayerContentText:
+      qStringExpression:
+        qExpr: Num(($(vMC_Email_OpenRate%(vTimeline_AllSources,vFocus_Function_SetAnalysis)) / $(vMC_Email_OpenRate%(vTimeline_AllSources_Previous,vFocus_Function_SetAnalysis)))) - 1
+    textLayerContentTextAlign: center
+    textLayerContentTextCurrency: $
+    textLayerContentTextCurrencyEnabled: false
+    textLayerContentTextCurrencyPosition: prefix
+    textLayerContentTextCustomFormat: ""
+    textLayerContentTextFormat: ',.1%'
+    textLayerContentTextFormatEnabled: true
+    textLayerContentTextNegativeFormat: symbol
+    textLayerContentVerticalAlign: top
+    textLayerEnableIcon: false
+    textLayerEnableTitle: false
+    textLayerEnableTitleIcon: false
+    textLayerIndicatorIconMode: threshold
+    textLayerMainTextIconPosition: row
+    textLayerMainTextIconRepresentation: indicator
+    textLayerTextWrap: true
+    textLayerThreshold:
+      textLayerThresholdDownArrowIconColor: '#ff0000'
+      textLayerThresholdDownArrowIconColorPicker:
+        color: '#ff0000'
+      textLayerThresholdDownArrowIconExpression: fa-arrow-down
+      textLayerThresholdEqualArrowIconColor: '#cccccc'
+      textLayerThresholdEqualArrowIconColorPicker:
+        color: '#cccccc'
+      textLayerThresholdEqualArrowIconExpression: fa-arrow-right
+      textLayerThresholdUpArrowIconColor: '#008000'
+      textLayerThresholdUpArrowIconColorPicker:
+        color: '#008000'
+      textLayerThresholdUpArrowIconExpression: fa-arrow-up
+      textLayerThresholdValue: "0"
+    textLayerTitleCurrency: $
+    textLayerTitleCurrencyEnabled: false
+    textLayerTitleCurrencyPosition: prefix
+    textLayerTitleCustomFontFamily: <Type in your Font Name>
+    textLayerTitleFontColor: '#808080'
+    textLayerTitleFontColorPicker:
+      color: '#808080'
+    textLayerTitleFontFamily: '"QlikView Sans", sans-serif'
+    textLayerTitleFontSize: 24
+    textLayerTitleFontSizeSlider: 24
+    textLayerTitleFontStyle: ""
+    textLayerTitleFormat: ',.3s'
+    textLayerTitleFormatEnabled: false
+    textLayerTitleIconMargin: 3
+    textLayerTitleIconMarginSlider: 3
+    textLayerTitleIconPosition: row
+    textLayerTitleMainTextMargin: 3
+    textLayerTitleMainTextMarginSlider: 3
+    textLayerTitlePosition: top
+    textLayerTitleText: ""
+    textLayerTitleTextAlign: left
+    textLayerTitleTextDisplayMode: wrap
+    textLayerTitleUsedIcon: fa-info-circle
+    tooltip:
+      backgroundColor: '#ffffff'
+      backgroundColorPicker:
+        color: '#ffffff'
+      customFontFamily: <Type in your Font Name>
+      enable: true
+      field:
+        qStringExpression:
+          qExpr: vtooltip_email_m3_click_through_rate
+      fitContainer: true
+      fontColor: '#808080'
+      fontColorPicker:
+        color: '#808080'
+      fontFamily: '"QlikView Sans", sans-serif'
+      fontSize: 15
+      fontSizeSlider: 15
+      fontStyle: ""
+      mode: false
+      opacity: 1
+      tooltipPosition: bottom
+    vzbPosComp1:
+    - 0
+    - 0
+    - 30
+    - 30
+    wasExpanded: false
+    width: 22
+    x: 1
+    xAxis:
+      color: transparent
+      colorPicker:
+        color: transparent
+        zIndex: -1
+      customFontFamily: <Type in your Font Name>
+      fontFamily: '"QlikView Sans", sans-serif'
+      labelColor: '#2C297A'
+      labelColorPicker:
+        color: '#2C297A'
+        zIndex: -1
+      labelOpacity: 1
+      labelSize: 11
+      labelSizeSlider: 11
+      opacity: 0
+      opacitySlider: 0
+      show: true
+      showLabel: true
+      showTicks: true
+      showTitle: false
+      thickness: 2
+      thicknessSlider: 2
+      ticksColor: '#2C297A'
+      ticksColorPicker:
+        color: '#2C297A'
+        zIndex: -1
+      ticksOpacity: 0.5
+      ticksOpacitySlider: 0.5
+      ticksThickness: 4
+      ticksThicknessSlider: 4
+      titleColor: '#595959'
+      titleColorPicker:
+        color: '#595959'
+        zIndex: -1
+      titleLabel: X Axis Title
+      titleOpacity: 1
+      titleOpacitySlider: 1
+      titleSize: 10
+      titleSizeSlider: 10
+    y: 23
+    yAxis:
+      color: '#E6E6E6'
+      colorPicker:
+        color: '#E6E6E6'
+        zIndex: -1
+      customFontFamily: <Type in your Font Name>
+      fontFamily: '"QlikView Sans", sans-serif'
+      labelColor: '#595959'
+      labelColorPicker:
+        color: '#595959'
+        zIndex: -1
+      labelOpacity: 1
+      labelSize: 10
+      labelSizeSlider: 10
+      opacity: 1
+      opacitySlider: 1
+      show: false
+      showLabel: false
+      showTicks: false
+      showTitle: false
+      thickness: 1
+      thicknessSlider: 1
+      ticksColor: '#E6E6E6'
+      ticksColorPicker:
+        color: '#E6E6E6'
+        zIndex: -1
+      ticksOpacity: 1
+      ticksOpacitySlider: 1
+      ticksThickness: 1
+      ticksThicknessSlider: 1
+      titleColor: '#595959'
+      titleColorPicker:
+        color: '#595959'
+        zIndex: -1
+      titleLabel: Y Axis Title
+      titleOpacity: 1
+      titleOpacitySlider: 1
+      titleSize: 10
+      titleSizeSlider: 10
+  - actions: []
+    appid: _self
+    arrayIx: 3
+    arrayVisible: true
+    backgroundColor: '#ffffff'
+    backgroundColorOpacity: 100
+    backgroundColorOpacitySlider: 100
+    backgroundColorPicker:
+      color: '#ffffff'
+    barchartProperties:
+      barsBorderColor: '#E6E6E6'
+      barsBorderColorPicker:
+        color: '#E6E6E6'
+      barsBorderWidth: 1
+      barsBorderWidthSlider: 1
+      barsColor: '#2C297A'
+      barsColorPicker:
+        color: '#2C297A'
+      dimension: ""
+      enableBarsBorder: false
+      gridColor: '#E6E6E6'
+      gridColorPicker:
+        color: '#E6E6E6'
+        index: -1
+      measure: ""
+      orientation: vertical
+      qStateName: ""
+      showGrid: false
+      sorting:
+        qExpressionField: ""
+        qSortByAscii: 1
+        qSortByAsciiBoolean: false
+        qSortByExpression: 1
+        qSortByExpressionBoolean: false
+        qSortByFrequency: 1
+        qSortByFrequencyBoolean: false
+        qSortByLoadOrder: 1
+        qSortByLoadOrderBoolean: false
+        qSortByNumeric: 1
+        qSortByNumericBoolean: false
+        qSortByState: 1
+        qSortByStateBoolean: true
+        sortingBy: dimension
+        sortingMode: auto
+    boxplotProperties:
+      boxBorderColor: '#000000'
+      boxBorderColorPicker:
+        color: '#000000'
+        zIndex: -1
+      boxColor: '#d3d3d3'
+      boxColorPicker:
+        color: '#000000'
+        zIndex: -1
+      boxOpacity: "1"
+      boxOrientation: horizontal
+      lineColor: '#3C43B7'
+      lineColorPicker:
+        color: '#3C43B7'
+        zIndex: -1
+      lineOpacity: "1"
+      lineThickness: "1"
+      medianColor: '#000000'
+      medianColorPicker:
+        color: '#000000'
+        zIndex: -1
+      medianOpacity: "1"
+      medianThickness: "1"
+      showBox: true
+      showLine: true
+      showMedian: true
+      showWhisker: true
+      whiskerColor: '#000000'
+      whiskerColorPicker:
+        color: '#000000'
+        zIndex: -1
+      whiskerOpacity: "1"
+      whiskerThickness: "1"
+    bulletChartProperties:
+      actualBarLabelValue: A
+      actualBarValue: 80
+      axisColor: '#E6E6E6'
+      axisColorPicker:
+        color: '#E6E6E6'
+      axisCustomFontFamily: <Type in your Font Name>
+      axisFontColor: '#595959'
+      axisFontColorPicker:
+        color: '#595959'
+      axisFontFamily: QlikView Sans", sans-serif
+      axisFontSize: "9"
+      axisFontSizeSlider: "9"
+      axisPosition: bottom
+      backgroundBarWidth: 100
+      backgroundBarWidthSlider: 100
+      backgroundColor: '#eeeeee'
+      backgroundColorPicker:
+        color: '#eeeeee'
+      backgroundHeight: 100
+      backgroundHeightSlider: 100
+      firstBarColor: '#cccccc'
+      firstBarColorPicker:
+        color: '#cccccc'
+      firstBarHeight: 100
+      firstBarHeightSlider: 100
+      firstBarValue: 80
+      secondBarColor: '#aaaaaa'
+      secondBarColorPicker:
+        color: '#aaaaaa'
+      secondBarHeight: 100
+      secondBarHeightSlider: 100
+      secondBarValue: 60
+      showActualValueBar: true
+      showAxis: false
+      showBackgroundBar: true
+      showFirstBar: true
+      showSecondBar: true
+      showTargetBar: true
+      showValueLabel: false
+      targetBarHeight: 80
+      targetBarHeightSlider: 80
+      targetBarThicknessSlider: 5
+      targetBarValue: 65
+      targetBarWidth: 5
+      targetColor: '#000000'
+      targetColorPicker:
+        color: '#000000'
+      valueBarWidth: 50
+      valueBarWidthSlider: 50
+      valueColor: '#3C43B7'
+      valueColorPicker:
+        color: '#3C43B7'
+      valueLabelCustomFontFamily: <Type in your Font Name>
+      valueLabelFontColor: '#595959'
+      valueLabelFontColorPicker:
+        color: '#595959'
+      valueLabelFontFamily: QlikView Sans", sans-serif
+      valueLabelFontSize: 12
+      valueLabelFontSizeSlider: 12
+      valueLabelPosition: left
+    cId: LUHndH
+    enableBackgroundColor: false
+    enableCustomPadding: true
+    enableLayerBorder: false
+    gaugeProperties:
+      clockwise: true
+      isPartitionedTickFontStyle: false
+      limits: []
+      needles: []
+      partitionedTickFontStyles: []
+      rangeLimitsMaxValue: 100
+      rangeLimitsMinValue: 0
+      scale: Narrow
+      textFormat:
+        currency: $
+        currencyEnabled: false
+        currencyPosition: prefix
+        customFormat: ""
+        customFormatDec: .
+        customFormatPattern: '#,##0.00'
+        customFormatThou: ','
+        enabled: false
+        format: ',.2s'
+      tickFontColor: '#808080'
+      tickFontColorPicker:
+        color: '#808080'
+        zIndex: -1
+      tickFontSize: 11
+      tickFontSizeSlider: 11
+    hdnHidetextLayerContentTextNegativeFormat: false
+    hdntextLayerContentTextFormat: ',.2s'
+    height: 50
+    htmlLayerProperties:
+      field: Type some HTML...
+    iconBarLayerProperties:
+      iconBarBaseColor: '#BEC0E7'
+      iconBarBaseColorPicker:
+        color: '#BEC0E7'
+      iconBarFitTo: layer
+      iconBarFontSize: 32
+      iconBarFontSizeSlider: 32
+      iconBarHorizontalAlignment: center
+      iconBarIsAutoFontSizeEnabled: true
+      iconBarNumberOfIcons: 10
+      iconBarProgress: 50
+      iconBarProgressColor: '#2C297A'
+      iconBarProgressColorPicker:
+        color: '#2C297A'
+      iconBarProgressStartPosition: top
+      iconBarSwapColor: false
+      iconBarUsedIcon: fa-user
+      iconBarVerticalAlignment: middle
+    iconLayerFontColor:
+      qStringExpression:
+        qExpr: |+
+          =if(
+
+
+          ([Emails CTR% (MC)] - [Emails CTR% Previous (MC)])
+
+
+          >0, '$(vArrowColorGreen)', '$(vArrowColorRed)')
+
+
+
+    iconLayerFontColorPicker:
+      color:
+        qStringExpression:
+          qExpr: |+
+            =if(
+
+
+            ([Emails CTR% (MC)] - [Emails CTR% Previous (MC)])
+
+
+            >0, '$(vArrowColorGreen)', '$(vArrowColorRed)')
+
+
+
+      index: -1
+    iconLayerFontSize: 32
+    iconLayerFontSizeSlider: 32
+    iconLayerHorizontalIconAlign: center
+    iconLayerSizeMode: true
+    iconLayerUsedIcon:
+      qStringExpression:
+        qExpr: |
+          =if(
+
+          ([Emails CTR% (MC)] - [Emails CTR% Previous (MC)])
+
+          >0, 'fa-arrow-up', 'fa-arrow-down')
+    iconLayerUsedIconPicker:
+      qStringExpression:
+        qExpr: |
+          =if(
+
+          ([Emails CTR% (MC)] - [Emails CTR% Previous (MC)])
+
+          >0, 'fa-arrow-up', 'fa-arrow-down')
+    iconLayerVerticalIconAlign: middle
+    imageBackground: ""
+    imageBackgroundUrl: ""
+    imageGeneralScale: "0.5"
+    imageManual: false
+    imageOpacity: "1"
+    imageselector: false
+    imageStretchMode: center
+    imageXScale: "0.5"
+    imageXTransform: "0.5"
+    imageYScale: "0.5"
+    imageYTransform: "0.5"
+    label: Text
+    layerBorderActive:
+      borderSelector: ""
+    layerBorderColor: '#000000'
+    layerBorderColorPicker:
+      color: '#000000'
+    layerBorderRadius: 1
+    layerBorderRadiusSlider: 1
+    layerBorderStyle: solid
+    layerBorderWidth: 1
+    layerBorderWidthSlider: 1
+    layername: KPI1_arrow
+    linechartProperties:
+      areaColor: '#9DB0FF'
+      areaColorPicker:
+        color: '#9DB0FF'
+        zIndex: -1
+      areaOpacity: "0.4"
+      dimension: ""
+      lineColor: '#2C297A'
+      lineColorPicker:
+        color: '#2C297A'
+        zIndex: -1
+      lineOpacity: "1"
+      lineRepresentationType: area
+      lineThickness: 4
+      lineType: linear
+      measure: ""
+      qStateName: ""
+      showLine: true
+      sorting:
+        qExpressionField: ""
+        qSortByAscii: 1
+        qSortByAsciiBoolean: false
+        qSortByExpression: 1
+        qSortByExpressionBoolean: false
+        qSortByFrequency: 1
+        qSortByFrequencyBoolean: false
+        qSortByLoadOrder: 1
+        qSortByLoadOrderBoolean: false
+        qSortByNumeric: 1
+        qSortByNumericBoolean: false
+        qSortByState: 1
+        qSortByStateBoolean: true
+        sortingBy: dimension
+        sortingMode: auto
+    lineLayer:
+      borderColor: '#B6B6B6'
+      borderColorPicker:
+        color: '#B6B6B6'
+      borderStyle: solid
+      horizontalAlign: center
+      marginSize: 0
+      marginSizeSlider: 0
+      opacity: 100
+      opacitySlider: 100
+      orientation: horizontal
+      radiusSize: 0
+      radiusSizeSlider: 0
+      size: 2
+      sizeSlider: 2
+      verticalAlign: middle
+    masterItemLayer:
+      masterItemId: ""
+      readOnly: true
+    paddingWidth: 5
+    paddingWidthSlider: 5
+    piechartProperties:
+      cornerRadius: 0
+      cornerRadiusSlider: 0
+      dimension: ""
+      fontSizeSlider: 14
+      innerRadius: 0
+      innerRadiusSlider: 0
+      measure: ""
+      offset: 0
+      offsetSlider: 0
+      opacity: 1
+      opacitySlider: 1
+      outerRadius: 1
+      outerRadiusSlider: 1
+      padAngle: 0
+      padAngleSlider: 0
+      pieColor: '#3C43B7'
+      pieColorLabel: '#ffffff'
+      pieColorLabelPicker:
+        color: '#ffffff'
+      pieColorMode: dimension
+      pieColorPicker:
+        color: '#3C43B7'
+      pieOrientation: horizontal
+      position: into
+      qStateName: ""
+      rangeColor: ""
+      showLabels: false
+      showLegend: false
+      sorting:
+        qExpressionField: ""
+        qSortByAscii: 1
+        qSortByAsciiBoolean: false
+        qSortByExpression: 1
+        qSortByExpressionBoolean: false
+        qSortByFrequency: 1
+        qSortByFrequencyBoolean: false
+        qSortByLoadOrder: 1
+        qSortByLoadOrderBoolean: false
+        qSortByNumeric: 1
+        qSortByNumericBoolean: false
+        qSortByState: 1
+        qSortByStateBoolean: true
+        sortingBy: dimension
+        sortingMode: auto
+      strokeColor: '#333'
+      strokeColorPicker:
+        color: '#333'
+      strokeWidth: 0
+      strokeWidthSlider: 0
+    showHideLayer: ""
+    textLayerAutoFitTextEnabled: true
+    textLayerAutoFontSizeEnabled: false
+    textLayerContentCustomFontFamily: <Type in your Font Name>
+    textLayerContentCustomFormatDec: ""
+    textLayerContentCustomFormatPattern: '#,##0.00'
+    textLayerContentCustomFormatThou: ""
+    textLayerContentFontColor:
+      qStringExpression:
+        qExpr: |-
+          =if(
+
+
+          ([Emails CTR% (MC)] - [Emails CTR% Previous (MC)])
+
+
+          >0, '$(vArrowColorGreen)', '$(vArrowColorRed)')
+    textLayerContentFontColorPicker:
+      color:
+        qStringExpression:
+          qExpr: |-
+            =if(
+
+
+            ([Emails CTR% (MC)] - [Emails CTR% Previous (MC)])
+
+
+            >0, '$(vArrowColorGreen)', '$(vArrowColorRed)')
+      index: -1
+    textLayerContentFontFamily: '"QlikView Sans", sans-serif'
+    textLayerContentFontSize: 25
+    textLayerContentFontSizeSlider: 25
+    textLayerContentFontStyle: ""
+    textLayerContentIconMargin: 3
+    textLayerContentIconMarginSlider: 3
+    textLayerContentText:
+      qStringExpression:
+        qExpr: =pick(sign(alt([Emails CTR% (MC)] / [Emails CTR% Previous (MC)]-1))+2,'$(vDown_arrow)',' ','$(vUp_arrow)')
+    textLayerContentTextAlign: center
+    textLayerContentTextCurrency: $
+    textLayerContentTextCurrencyEnabled: false
+    textLayerContentTextCurrencyPosition: prefix
+    textLayerContentTextCustomFormat: ""
+    textLayerContentTextFormat: ',.2s'
+    textLayerContentTextFormatEnabled: false
+    textLayerContentTextNegativeFormat: symbol
+    textLayerContentVerticalAlign: middle
+    textLayerEnableIcon: false
+    textLayerEnableTitle: false
+    textLayerEnableTitleIcon: false
+    textLayerIndicatorIconMode: threshold
+    textLayerMainTextIconPosition: row
+    textLayerMainTextIconRepresentation: indicator
+    textLayerTextWrap: true
+    textLayerThreshold:
+      textLayerThresholdDownArrowIconColor: '#ff0000'
+      textLayerThresholdDownArrowIconColorPicker:
+        color: '#ff0000'
+      textLayerThresholdDownArrowIconExpression: fa-arrow-down
+      textLayerThresholdEqualArrowIconColor: '#cccccc'
+      textLayerThresholdEqualArrowIconColorPicker:
+        color: '#cccccc'
+      textLayerThresholdEqualArrowIconExpression: fa-arrow-right
+      textLayerThresholdUpArrowIconColor: '#008000'
+      textLayerThresholdUpArrowIconColorPicker:
+        color: '#008000'
+      textLayerThresholdUpArrowIconExpression: fa-arrow-up
+      textLayerThresholdValue: "0"
+    textLayerTitleCurrency: $
+    textLayerTitleCurrencyEnabled: false
+    textLayerTitleCurrencyPosition: prefix
+    textLayerTitleCustomFontFamily: <Type in your Font Name>
+    textLayerTitleFontColor: '#808080'
+    textLayerTitleFontColorPicker:
+      color: '#808080'
+    textLayerTitleFontFamily: '"QlikView Sans", sans-serif'
+    textLayerTitleFontSize: 24
+    textLayerTitleFontSizeSlider: 24
+    textLayerTitleFontStyle: ""
+    textLayerTitleFormat: ',.3s'
+    textLayerTitleFormatEnabled: false
+    textLayerTitleIconMargin: 3
+    textLayerTitleIconMarginSlider: 3
+    textLayerTitleIconPosition: row
+    textLayerTitleMainTextMargin: 3
+    textLayerTitleMainTextMarginSlider: 3
+    textLayerTitlePosition: top
+    textLayerTitleText: ""
+    textLayerTitleTextAlign: left
+    textLayerTitleTextDisplayMode: wrap
+    textLayerTitleUsedIcon: fa-info-circle
+    tooltip:
+      backgroundColor: '#ffffff'
+      backgroundColorPicker:
+        color: '#ffffff'
+      customFontFamily: <Type in your Font Name>
+      enable: false
+      field: Tooltip text goes here
+      fitContainer: false
+      fontColor: '#808080'
+      fontColorPicker:
+        color: '#808080'
+      fontFamily: '"QlikView Sans", sans-serif'
+      fontSize: 13
+      fontSizeSlider: 13
+      fontStyle: ""
+      mode: false
+      opacity: 1
+      tooltipPosition: top
+    vzbPosComp1:
+    - 0
+    - 0
+    - 30
+    - 30
+    wasExpanded: false
+    width: 15
+    x: 83.87
+    xAxis:
+      color: transparent
+      colorPicker:
+        color: transparent
+        zIndex: -1
+      customFontFamily: <Type in your Font Name>
+      fontFamily: '"QlikView Sans", sans-serif'
+      labelColor: '#2C297A'
+      labelColorPicker:
+        color: '#2C297A'
+        zIndex: -1
+      labelOpacity: 1
+      labelSize: 11
+      labelSizeSlider: 11
+      opacity: 0
+      opacitySlider: 0
+      show: true
+      showLabel: true
+      showTicks: true
+      showTitle: false
+      thickness: 2
+      thicknessSlider: 2
+      ticksColor: '#2C297A'
+      ticksColorPicker:
+        color: '#2C297A'
+        zIndex: -1
+      ticksOpacity: 0.5
+      ticksOpacitySlider: 0.5
+      ticksThickness: 4
+      ticksThicknessSlider: 4
+      titleColor: '#595959'
+      titleColorPicker:
+        color: '#595959'
+        zIndex: -1
+      titleLabel: X Axis Title
+      titleOpacity: 1
+      titleOpacitySlider: 1
+      titleSize: 10
+      titleSizeSlider: 10
+    y: 25.21
+    yAxis:
+      color: '#E6E6E6'
+      colorPicker:
+        color: '#E6E6E6'
+        zIndex: -1
+      customFontFamily: <Type in your Font Name>
+      fontFamily: '"QlikView Sans", sans-serif'
+      labelColor: '#595959'
+      labelColorPicker:
+        color: '#595959'
+        zIndex: -1
+      labelOpacity: 1
+      labelSize: 10
+      labelSizeSlider: 10
+      opacity: 1
+      opacitySlider: 1
+      show: false
+      showLabel: false
+      showTicks: false
+      showTitle: false
+      thickness: 1
+      thicknessSlider: 1
+      ticksColor: '#E6E6E6'
+      ticksColorPicker:
+        color: '#E6E6E6'
+        zIndex: -1
+      ticksOpacity: 1
+      ticksOpacitySlider: 1
+      ticksThickness: 1
+      ticksThicknessSlider: 1
+      titleColor: '#595959'
+      titleColorPicker:
+        color: '#595959'
+        zIndex: -1
+      titleLabel: Y Axis Title
+      titleOpacity: 1
+      titleOpacitySlider: 1
+      titleSize: 10
+      titleSizeSlider: 10
+  - actions: []
+    arrayIx: 4
+    arrayVisible: true
+    backgroundColor: '#ffffff'
+    backgroundColorOpacity: 100
+    backgroundColorOpacitySlider: 100
+    backgroundColorPicker:
+      color: '#ffffff'
+    barchartProperties:
+      barsBorderColor: '#E6E6E6'
+      barsBorderColorPicker:
+        color: '#E6E6E6'
+      barsBorderWidth: 1
+      barsBorderWidthSlider: 1
+      barsColor: '#2C297A'
+      barsColorPicker:
+        color: '#2C297A'
+      dimension: ""
+      enableBarsBorder: false
+      gridColor: '#E6E6E6'
+      gridColorPicker:
+        color: '#E6E6E6'
+        index: -1
+      measure: ""
+      orientation: vertical
+      qStateName: ""
+      showGrid: false
+      sorting:
+        qExpressionField: ""
+        qSortByAscii: 1
+        qSortByAsciiBoolean: false
+        qSortByExpression: 1
+        qSortByExpressionBoolean: false
+        qSortByFrequency: 1
+        qSortByFrequencyBoolean: false
+        qSortByLoadOrder: 1
+        qSortByLoadOrderBoolean: false
+        qSortByNumeric: 1
+        qSortByNumericBoolean: false
+        qSortByState: 1
+        qSortByStateBoolean: true
+        sortingBy: dimension
+        sortingMode: auto
+    boxplotProperties:
+      boxBorderColor: '#000000'
+      boxBorderColorPicker:
+        color: '#000000'
+        zIndex: -1
+      boxColor: '#d3d3d3'
+      boxColorPicker:
+        color: '#000000'
+        zIndex: -1
+      boxOpacity: "1"
+      boxOrientation: horizontal
+      lineColor: '#3C43B7'
+      lineColorPicker:
+        color: '#3C43B7'
+        zIndex: -1
+      lineOpacity: "1"
+      lineThickness: "1"
+      medianColor: '#000000'
+      medianColorPicker:
+        color: '#000000'
+        zIndex: -1
+      medianOpacity: "1"
+      medianThickness: "1"
+      showBox: true
+      showLine: true
+      showMedian: true
+      showWhisker: true
+      whiskerColor: '#000000'
+      whiskerColorPicker:
+        color: '#000000'
+        zIndex: -1
+      whiskerOpacity: "1"
+      whiskerThickness: "1"
+    bulletChartProperties:
+      actualBarLabelValue: A
+      actualBarValue: 80
+      axisColor: '#E6E6E6'
+      axisColorPicker:
+        color: '#E6E6E6'
+      axisCustomFontFamily: <Type in your Font Name>
+      axisFontColor: '#595959'
+      axisFontColorPicker:
+        color: '#595959'
+      axisFontFamily: QlikView Sans", sans-serif
+      axisFontSize: "9"
+      axisFontSizeSlider: "9"
+      axisPosition: bottom
+      backgroundBarWidth: 100
+      backgroundBarWidthSlider: 100
+      backgroundColor: '#eeeeee'
+      backgroundColorPicker:
+        color: '#eeeeee'
+      backgroundHeight: 100
+      backgroundHeightSlider: 100
+      firstBarColor: '#cccccc'
+      firstBarColorPicker:
+        color: '#cccccc'
+      firstBarHeight: 100
+      firstBarHeightSlider: 100
+      firstBarValue: 80
+      secondBarColor: '#aaaaaa'
+      secondBarColorPicker:
+        color: '#aaaaaa'
+      secondBarHeight: 100
+      secondBarHeightSlider: 100
+      secondBarValue: 60
+      showActualValueBar: true
+      showAxis: false
+      showBackgroundBar: true
+      showFirstBar: true
+      showSecondBar: true
+      showTargetBar: true
+      showValueLabel: false
+      targetBarHeight: 80
+      targetBarHeightSlider: 80
+      targetBarThicknessSlider: 5
+      targetBarValue: 65
+      targetBarWidth: 5
+      targetColor: '#000000'
+      targetColorPicker:
+        color: '#000000'
+      valueBarWidth: 50
+      valueBarWidthSlider: 50
+      valueColor: '#3C43B7'
+      valueColorPicker:
+        color: '#3C43B7'
+      valueLabelCustomFontFamily: <Type in your Font Name>
+      valueLabelFontColor: '#595959'
+      valueLabelFontColorPicker:
+        color: '#595959'
+      valueLabelFontFamily: QlikView Sans", sans-serif
+      valueLabelFontSize: 12
+      valueLabelFontSizeSlider: 12
+      valueLabelPosition: left
+    cId: caqKJwh
+    enableBackgroundColor: false
+    enableCustomPadding: true
+    enableLayerBorder: false
+    gaugeProperties:
+      clockwise: true
+      isPartitionedTickFontStyle: false
+      limits: []
+      needles: []
+      partitionedTickFontStyles: []
+      rangeLimitsMaxValue: 100
+      rangeLimitsMinValue: 0
+      scale: Narrow
+      textFormat:
+        currency: $
+        currencyEnabled: false
+        currencyPosition: prefix
+        customFormat: ""
+        customFormatDec: .
+        customFormatPattern: '#,##0.00'
+        customFormatThou: ','
+        enabled: false
+        format: ',.2s'
+      tickFontColor: '#808080'
+      tickFontColorPicker:
+        color: '#808080'
+        zIndex: -1
+      tickFontSize: 11
+      tickFontSizeSlider: 11
+    hdnHidetextLayerContentTextNegativeFormat: false
+    hdntextLayerContentTextFormat: ',.1%'
+    height: 30.26
+    htmlLayerProperties:
+      field: Type some HTML...
+    iconBarLayerProperties:
+      iconBarBaseColor: '#BEC0E7'
+      iconBarBaseColorPicker:
+        color: '#BEC0E7'
+      iconBarFitTo: layer
+      iconBarFontSize: 32
+      iconBarFontSizeSlider: 32
+      iconBarHorizontalAlignment: center
+      iconBarIsAutoFontSizeEnabled: true
+      iconBarNumberOfIcons: 10
+      iconBarProgress: 50
+      iconBarProgressColor: '#2C297A'
+      iconBarProgressColorPicker:
+        color: '#2C297A'
+      iconBarProgressStartPosition: top
+      iconBarSwapColor: false
+      iconBarUsedIcon: fa-user
+      iconBarVerticalAlignment: middle
+    iconLayerFontColor: '#808080'
+    iconLayerFontColorPicker:
+      color: '#808080'
+    iconLayerFontSize: 32
+    iconLayerFontSizeSlider: 32
+    iconLayerHorizontalIconAlign: center
+    iconLayerSizeMode: true
+    iconLayerUsedIcon: fa-arrow-up
+    iconLayerVerticalIconAlign: middle
+    imageBackground: ""
+    imageBackgroundUrl: ""
+    imageGeneralScale: "0.5"
+    imageManual: false
+    imageOpacity: "1"
+    imageselector: false
+    imageStretchMode: center
+    imageXScale: "0.5"
+    imageXTransform: "0.5"
+    imageYScale: "0.5"
+    imageYTransform: "0.5"
+    label: Text
+    layerBorderActive:
+      borderSelector: ""
+    layerBorderColor: '#000000'
+    layerBorderColorPicker:
+      color: '#000000'
+    layerBorderRadius: 1
+    layerBorderRadiusSlider: 1
+    layerBorderStyle: solid
+    layerBorderWidth: 1
+    layerBorderWidthSlider: 1
+    layername: KPI1 compare
+    linechartProperties:
+      areaColor: '#9DB0FF'
+      areaColorPicker:
+        color: '#9DB0FF'
+        zIndex: -1
+      areaOpacity: "0.4"
+      dimension: ""
+      lineColor: '#2C297A'
+      lineColorPicker:
+        color: '#2C297A'
+        zIndex: -1
+      lineOpacity: "1"
+      lineRepresentationType: area
+      lineThickness: 4
+      lineType: linear
+      measure: ""
+      qStateName: ""
+      showLine: true
+      sorting:
+        qExpressionField: ""
+        qSortByAscii: 1
+        qSortByAsciiBoolean: false
+        qSortByExpression: 1
+        qSortByExpressionBoolean: false
+        qSortByFrequency: 1
+        qSortByFrequencyBoolean: false
+        qSortByLoadOrder: 1
+        qSortByLoadOrderBoolean: false
+        qSortByNumeric: 1
+        qSortByNumericBoolean: false
+        qSortByState: 1
+        qSortByStateBoolean: true
+        sortingBy: dimension
+        sortingMode: auto
+    lineLayer:
+      borderColor: '#B6B6B6'
+      borderColorPicker:
+        color: '#B6B6B6'
+      borderStyle: solid
+      horizontalAlign: center
+      marginSize: 0
+      marginSizeSlider: 0
+      opacity: 100
+      opacitySlider: 100
+      orientation: horizontal
+      radiusSize: 0
+      radiusSizeSlider: 0
+      size: 2
+      sizeSlider: 2
+      verticalAlign: middle
+    masterItemLayer:
+      masterItemId: ""
+      readOnly: true
+    paddingWidth: 5
+    paddingWidthSlider: 5
+    piechartProperties:
+      cornerRadius: 0
+      cornerRadiusSlider: 0
+      dimension: ""
+      fontSizeSlider: 14
+      innerRadius: 0
+      innerRadiusSlider: 0
+      measure: ""
+      offset: 0
+      offsetSlider: 0
+      opacity: 1
+      opacitySlider: 1
+      outerRadius: 1
+      outerRadiusSlider: 1
+      padAngle: 0
+      padAngleSlider: 0
+      pieColor: '#3C43B7'
+      pieColorLabel: '#ffffff'
+      pieColorLabelPicker:
+        color: '#ffffff'
+      pieColorMode: dimension
+      pieColorPicker:
+        color: '#3C43B7'
+      pieOrientation: horizontal
+      position: into
+      qStateName: ""
+      rangeColor: ""
+      showLabels: false
+      showLegend: false
+      sorting:
+        qExpressionField: ""
+        qSortByAscii: 1
+        qSortByAsciiBoolean: false
+        qSortByExpression: 1
+        qSortByExpressionBoolean: false
+        qSortByFrequency: 1
+        qSortByFrequencyBoolean: false
+        qSortByLoadOrder: 1
+        qSortByLoadOrderBoolean: false
+        qSortByNumeric: 1
+        qSortByNumericBoolean: false
+        qSortByState: 1
+        qSortByStateBoolean: true
+        sortingBy: dimension
+        sortingMode: auto
+      strokeColor: '#333'
+      strokeColorPicker:
+        color: '#333'
+      strokeWidth: 0
+      strokeWidthSlider: 0
+    showHideLayer: ""
+    textLayerAutoFitTextEnabled: false
+    textLayerAutoFontSizeEnabled: true
+    textLayerContentCustomFontFamily: <Type in your Font Name>
+    textLayerContentCustomFormatDec: .
+    textLayerContentCustomFormatPattern: 0,00%
+    textLayerContentCustomFormatThou: ','
+    textLayerContentFontColor: '#808080'
+    textLayerContentFontColorPicker:
+      color: '#808080'
+    textLayerContentFontFamily: '"QlikView Sans", sans-serif'
+    textLayerContentFontSize: 24
+    textLayerContentFontSizeSlider: 24
+    textLayerContentFontStyle: ""
+    textLayerContentIconMargin: 3
+    textLayerContentIconMarginSlider: 3
+    textLayerContentText:
+      qStringExpression:
+        qExpr: =coalesce(NUM(([Emails CTR% (MC)] - [Emails CTR% Previous (MC)])*100, '+0.0pp;-0.0pp;_'),' ')
+    textLayerContentTextAlign: center
+    textLayerContentTextCurrency: $
+    textLayerContentTextCurrencyEnabled: false
+    textLayerContentTextCurrencyPosition: prefix
+    textLayerContentTextCustomFormat: ""
+    textLayerContentTextFormat: ',.1%'
+    textLayerContentTextFormatEnabled: false
+    textLayerContentTextNegativeFormat: symbol
+    textLayerContentVerticalAlign: middle
+    textLayerEnableIcon: false
+    textLayerEnableTitle: false
+    textLayerEnableTitleIcon: false
+    textLayerIndicatorIconMode: threshold
+    textLayerMainTextIconPosition: row
+    textLayerMainTextIconRepresentation: indicator
+    textLayerTextWrap: true
+    textLayerThreshold:
+      textLayerThresholdDownArrowIconColor: '#ff0000'
+      textLayerThresholdDownArrowIconColorPicker:
+        color: '#ff0000'
+      textLayerThresholdDownArrowIconExpression: fa-arrow-down
+      textLayerThresholdEqualArrowIconColor: '#cccccc'
+      textLayerThresholdEqualArrowIconColorPicker:
+        color: '#cccccc'
+      textLayerThresholdEqualArrowIconExpression: fa-arrow-right
+      textLayerThresholdUpArrowIconColor: '#008000'
+      textLayerThresholdUpArrowIconColorPicker:
+        color: '#008000'
+      textLayerThresholdUpArrowIconExpression: fa-arrow-up
+      textLayerThresholdValue: "0"
+    textLayerTitleCurrency: $
+    textLayerTitleCurrencyEnabled: false
+    textLayerTitleCurrencyPosition: prefix
+    textLayerTitleCustomFontFamily: <Type in your Font Name>
+    textLayerTitleFontColor: '#808080'
+    textLayerTitleFontColorPicker:
+      color: '#808080'
+    textLayerTitleFontFamily: '"QlikView Sans", sans-serif'
+    textLayerTitleFontSize: 24
+    textLayerTitleFontSizeSlider: 24
+    textLayerTitleFontStyle: ""
+    textLayerTitleFormat: ',.3s'
+    textLayerTitleFormatEnabled: false
+    textLayerTitleIconMargin: 3
+    textLayerTitleIconMarginSlider: 3
+    textLayerTitleIconPosition: row
+    textLayerTitleMainTextMargin: 3
+    textLayerTitleMainTextMarginSlider: 3
+    textLayerTitlePosition: top
+    textLayerTitleText: ""
+    textLayerTitleTextAlign: left
+    textLayerTitleTextDisplayMode: wrap
+    textLayerTitleUsedIcon: fa-info-circle
+    tooltip:
+      backgroundColor: '#ffffff'
+      backgroundColorPicker:
+        color: '#ffffff'
+      customFontFamily: <Type in your Font Name>
+      enable: true
+      field:
+        qStringExpression:
+          qExpr: |-
+            ='<P align="left">'&'Current' & '&nbsp;&nbsp;' &':&nbsp;&nbsp;'&Num([Emails CTR% (MC)],'0.00%')& '<BR>' &
+            'Previous' & '&nbsp;' &':&nbsp;&nbsp;'&Num([Emails CTR% Previous (MC)],'0.00%')& '<BR>' &
+            pick(sign(alt([Emails CTR% (MC)] / [Emails CTR% Previous (MC)]-1))+2,'Decline&nbsp;&nbsp;&thinsp;:',' ','Growth&nbsp;&nbsp;&thinsp;:')&coalesce(NUM(([Emails CTR% (MC)] - [Emails CTR% Previous (MC)])*100, '+0.00pp;-0.00pp;_'),' ')
+      fitContainer: false
+      fontColor: '#808080'
+      fontColorPicker:
+        color: '#808080'
+      fontFamily: Verdana, Geneva, sans-serif
+      fontSize: 14
+      fontSizeSlider: 14
+      fontStyle: ""
+      mode: false
+      opacity: 1
+      tooltipPosition: bottom
+    vzbPosComp1:
+    - 0
+    - 0
+    - 30
+    - 30
+    wasExpanded: false
+    width: 50.26
+    x: 49.16
+    xAxis:
+      color: transparent
+      colorPicker:
+        color: transparent
+        zIndex: -1
+      customFontFamily: <Type in your Font Name>
+      fontFamily: '"QlikView Sans", sans-serif'
+      labelColor: '#2C297A'
+      labelColorPicker:
+        color: '#2C297A'
+        zIndex: -1
+      labelOpacity: 1
+      labelSize: 11
+      labelSizeSlider: 11
+      opacity: 0
+      opacitySlider: 0
+      show: true
+      showLabel: true
+      showTicks: true
+      showTitle: false
+      thickness: 2
+      thicknessSlider: 2
+      ticksColor: '#2C297A'
+      ticksColorPicker:
+        color: '#2C297A'
+        zIndex: -1
+      ticksOpacity: 0.5
+      ticksOpacitySlider: 0.5
+      ticksThickness: 4
+      ticksThicknessSlider: 4
+      titleColor: '#595959'
+      titleColorPicker:
+        color: '#595959'
+        zIndex: -1
+      titleLabel: X Axis Title
+      titleOpacity: 1
+      titleOpacitySlider: 1
+      titleSize: 10
+      titleSizeSlider: 10
+    y: 69.31
+    yAxis:
+      color: '#E6E6E6'
+      colorPicker:
+        color: '#E6E6E6'
+        zIndex: -1
+      customFontFamily: <Type in your Font Name>
+      fontFamily: '"QlikView Sans", sans-serif'
+      labelColor: '#595959'
+      labelColorPicker:
+        color: '#595959'
+        zIndex: -1
+      labelOpacity: 1
+      labelSize: 10
+      labelSizeSlider: 10
+      opacity: 1
+      opacitySlider: 1
+      show: false
+      showLabel: false
+      showTicks: false
+      showTitle: false
+      thickness: 1
+      thicknessSlider: 1
+      ticksColor: '#E6E6E6'
+      ticksColorPicker:
+        color: '#E6E6E6'
+        zIndex: -1
+      ticksOpacity: 1
+      ticksOpacitySlider: 1
+      ticksThickness: 1
+      ticksThicknessSlider: 1
+      titleColor: '#595959'
+      titleColorPicker:
+        color: '#595959'
+        zIndex: -1
+      titleLabel: Y Axis Title
+      titleOpacity: 1
+      titleOpacitySlider: 1
+      titleSize: 10
+      titleSizeSlider: 10
+  - actions: []
+    arrayIx: 5
+    arrayVisible: true
+    backgroundColor: '#ffffff'
+    backgroundColorOpacity: 100
+    backgroundColorOpacitySlider: 100
+    backgroundColorPicker:
+      color: '#ffffff'
+    barchartProperties:
+      barsBorderColor: '#E6E6E6'
+      barsBorderColorPicker:
+        color: '#E6E6E6'
+      barsBorderWidth: 1
+      barsBorderWidthSlider: 1
+      barsColor: '#2C297A'
+      barsColorPicker:
+        color: '#2C297A'
+      dimension: ""
+      enableBarsBorder: false
+      gridColor: '#E6E6E6'
+      gridColorPicker:
+        color: '#E6E6E6'
+        index: -1
+      measure: ""
+      orientation: vertical
+      qStateName: ""
+      showGrid: false
+      sorting:
+        qExpressionField: ""
+        qSortByAscii: 1
+        qSortByAsciiBoolean: false
+        qSortByExpression: 1
+        qSortByExpressionBoolean: false
+        qSortByFrequency: 1
+        qSortByFrequencyBoolean: false
+        qSortByLoadOrder: 1
+        qSortByLoadOrderBoolean: false
+        qSortByNumeric: 1
+        qSortByNumericBoolean: false
+        qSortByState: 1
+        qSortByStateBoolean: true
+        sortingBy: dimension
+        sortingMode: auto
+    boxplotProperties:
+      boxBorderColor: '#000000'
+      boxBorderColorPicker:
+        color: '#000000'
+        zIndex: -1
+      boxColor: '#d3d3d3'
+      boxColorPicker:
+        color: '#000000'
+        zIndex: -1
+      boxOpacity: "1"
+      boxOrientation: horizontal
+      lineColor: '#3C43B7'
+      lineColorPicker:
+        color: '#3C43B7'
+        zIndex: -1
+      lineOpacity: "1"
+      lineThickness: "1"
+      medianColor: '#000000'
+      medianColorPicker:
+        color: '#000000'
+        zIndex: -1
+      medianOpacity: "1"
+      medianThickness: "1"
+      showBox: true
+      showLine: true
+      showMedian: true
+      showWhisker: true
+      whiskerColor: '#000000'
+      whiskerColorPicker:
+        color: '#000000'
+        zIndex: -1
+      whiskerOpacity: "1"
+      whiskerThickness: "1"
+    bulletChartProperties:
+      actualBarLabelValue: A
+      actualBarValue: 80
+      axisColor: '#E6E6E6'
+      axisColorPicker:
+        color: '#E6E6E6'
+      axisCustomFontFamily: <Type in your Font Name>
+      axisFontColor: '#595959'
+      axisFontColorPicker:
+        color: '#595959'
+      axisFontFamily: QlikView Sans", sans-serif
+      axisFontSize: "9"
+      axisFontSizeSlider: "9"
+      axisPosition: bottom
+      backgroundBarWidth: 100
+      backgroundBarWidthSlider: 100
+      backgroundColor: '#eeeeee'
+      backgroundColorPicker:
+        color: '#eeeeee'
+      backgroundHeight: 100
+      backgroundHeightSlider: 100
+      firstBarColor: '#cccccc'
+      firstBarColorPicker:
+        color: '#cccccc'
+      firstBarHeight: 100
+      firstBarHeightSlider: 100
+      firstBarValue: 80
+      secondBarColor: '#aaaaaa'
+      secondBarColorPicker:
+        color: '#aaaaaa'
+      secondBarHeight: 100
+      secondBarHeightSlider: 100
+      secondBarValue: 60
+      showActualValueBar: true
+      showAxis: false
+      showBackgroundBar: true
+      showFirstBar: true
+      showSecondBar: true
+      showTargetBar: true
+      showValueLabel: false
+      targetBarHeight: 80
+      targetBarHeightSlider: 80
+      targetBarThicknessSlider: 5
+      targetBarValue: 65
+      targetBarWidth: 5
+      targetColor: '#000000'
+      targetColorPicker:
+        color: '#000000'
+      valueBarWidth: 50
+      valueBarWidthSlider: 50
+      valueColor: '#3C43B7'
+      valueColorPicker:
+        color: '#3C43B7'
+      valueLabelCustomFontFamily: <Type in your Font Name>
+      valueLabelFontColor: '#595959'
+      valueLabelFontColorPicker:
+        color: '#595959'
+      valueLabelFontFamily: QlikView Sans", sans-serif
+      valueLabelFontSize: 12
+      valueLabelFontSizeSlider: 12
+      valueLabelPosition: left
+    cId: 6405c193-9362-e7f7-4343-8baa8582dd3a
+    enableBackgroundColor: false
+    enableCustomPadding: true
+    enableLayerBorder: false
+    gaugeProperties:
+      clockwise: true
+      isPartitionedTickFontStyle: false
+      limits: []
+      needles: []
+      partitionedTickFontStyles: []
+      rangeLimitsMaxValue: 100
+      rangeLimitsMinValue: 0
+      scale: Narrow
+      textFormat:
+        currency: $
+        currencyEnabled: false
+        currencyPosition: prefix
+        customFormat: ""
+        customFormatDec: .
+        customFormatPattern: '#,##0.00'
+        customFormatThou: ','
+        enabled: false
+        format: ',.2s'
+      tickFontColor: '#808080'
+      tickFontColorPicker:
+        color: '#808080'
+        zIndex: -1
+      tickFontSize: 11
+      tickFontSizeSlider: 11
+    hdnHidetextLayerContentTextNegativeFormat: false
+    hdntextLayerContentTextFormat: ',.1%'
+    height: 30
+    htmlLayerProperties:
+      field: Type some HTML...
+    iconBarLayerProperties:
+      iconBarBaseColor: '#BEC0E7'
+      iconBarBaseColorPicker:
+        color: '#BEC0E7'
+      iconBarFitTo: layer
+      iconBarFontSize: 32
+      iconBarFontSizeSlider: 32
+      iconBarHorizontalAlignment: center
+      iconBarIsAutoFontSizeEnabled: true
+      iconBarNumberOfIcons: 10
+      iconBarProgress: 50
+      iconBarProgressColor: '#2C297A'
+      iconBarProgressColorPicker:
+        color: '#2C297A'
+      iconBarProgressStartPosition: top
+      iconBarSwapColor: false
+      iconBarUsedIcon: fa-user
+      iconBarVerticalAlignment: middle
+    iconLayerFontColor: '#808080'
+    iconLayerFontColorPicker:
+      color: '#808080'
+    iconLayerFontSize: 32
+    iconLayerFontSizeSlider: 32
+    iconLayerHorizontalIconAlign: center
+    iconLayerSizeMode: true
+    iconLayerUsedIcon: fa-arrow-up
+    iconLayerVerticalIconAlign: middle
+    imageBackground: ""
+    imageBackgroundUrl: ""
+    imageGeneralScale: "0.5"
+    imageManual: false
+    imageOpacity: "1"
+    imageselector: false
+    imageStretchMode: center
+    imageXScale: "0.5"
+    imageXTransform: "0.5"
+    imageYScale: "0.5"
+    imageYTransform: "0.5"
+    label: Text
+    layerBorderActive:
+      borderSelector: ""
+    layerBorderColor: '#000000'
+    layerBorderColorPicker:
+      color: '#000000'
+    layerBorderRadius: 1
+    layerBorderRadiusSlider: 1
+    layerBorderStyle: solid
+    layerBorderWidth: 1
+    layerBorderWidthSlider: 1
+    layername: KPI1 period
+    linechartProperties:
+      areaColor: '#9DB0FF'
+      areaColorPicker:
+        color: '#9DB0FF'
+        zIndex: -1
+      areaOpacity: "0.4"
+      dimension: ""
+      lineColor: '#2C297A'
+      lineColorPicker:
+        color: '#2C297A'
+        zIndex: -1
+      lineOpacity: "1"
+      lineRepresentationType: area
+      lineThickness: 4
+      lineType: linear
+      measure: ""
+      qStateName: ""
+      showLine: true
+      sorting:
+        qExpressionField: ""
+        qSortByAscii: 1
+        qSortByAsciiBoolean: false
+        qSortByExpression: 1
+        qSortByExpressionBoolean: false
+        qSortByFrequency: 1
+        qSortByFrequencyBoolean: false
+        qSortByLoadOrder: 1
+        qSortByLoadOrderBoolean: false
+        qSortByNumeric: 1
+        qSortByNumericBoolean: false
+        qSortByState: 1
+        qSortByStateBoolean: true
+        sortingBy: dimension
+        sortingMode: auto
+    lineLayer:
+      borderColor: '#B6B6B6'
+      borderColorPicker:
+        color: '#B6B6B6'
+      borderStyle: solid
+      horizontalAlign: center
+      marginSize: 0
+      marginSizeSlider: 0
+      opacity: 100
+      opacitySlider: 100
+      orientation: horizontal
+      radiusSize: 0
+      radiusSizeSlider: 0
+      size: 2
+      sizeSlider: 2
+      verticalAlign: middle
+    masterItemLayer:
+      masterItemId: ""
+      readOnly: true
+    paddingWidth: 5
+    paddingWidthSlider: 5
+    piechartProperties:
+      cornerRadius: 0
+      cornerRadiusSlider: 0
+      dimension: ""
+      fontSizeSlider: 14
+      innerRadius: 0
+      innerRadiusSlider: 0
+      measure: ""
+      offset: 0
+      offsetSlider: 0
+      opacity: 1
+      opacitySlider: 1
+      outerRadius: 1
+      outerRadiusSlider: 1
+      padAngle: 0
+      padAngleSlider: 0
+      pieColor: '#3C43B7'
+      pieColorLabel: '#ffffff'
+      pieColorLabelPicker:
+        color: '#ffffff'
+      pieColorMode: dimension
+      pieColorPicker:
+        color: '#3C43B7'
+      pieOrientation: horizontal
+      position: into
+      qStateName: ""
+      rangeColor: ""
+      showLabels: false
+      showLegend: false
+      sorting:
+        qExpressionField: ""
+        qSortByAscii: 1
+        qSortByAsciiBoolean: false
+        qSortByExpression: 1
+        qSortByExpressionBoolean: false
+        qSortByFrequency: 1
+        qSortByFrequencyBoolean: false
+        qSortByLoadOrder: 1
+        qSortByLoadOrderBoolean: false
+        qSortByNumeric: 1
+        qSortByNumericBoolean: false
+        qSortByState: 1
+        qSortByStateBoolean: true
+        sortingBy: dimension
+        sortingMode: auto
+      strokeColor: '#333'
+      strokeColorPicker:
+        color: '#333'
+      strokeWidth: 0
+      strokeWidthSlider: 0
+    showHideLayer: ""
+    textLayerAutoFitTextEnabled: false
+    textLayerAutoFontSizeEnabled: false
+    textLayerContentCustomFontFamily: <Type in your Font Name>
+    textLayerContentCustomFormatDec: .
+    textLayerContentCustomFormatPattern: 0,00%
+    textLayerContentCustomFormatThou: ','
+    textLayerContentFontColor: '#808080'
+    textLayerContentFontColorPicker:
+      color: '#808080'
+    textLayerContentFontFamily: '"QlikView Sans", sans-serif'
+    textLayerContentFontSize:
+      qValueExpression:
+        qExpr: "'$(vLabel_font_size_s)'"
+    textLayerContentFontSizeSlider:
+      qValueExpression:
+        qExpr: "'$(vLabel_font_size_s)'"
+    textLayerContentFontStyle: ""
+    textLayerContentIconMargin: 3
+    textLayerContentIconMarginSlider: 3
+    textLayerContentText:
+      qStringExpression:
+        qExpr: =If($(=$(vPeriod_CalculatePreviousPeriod)) <> 1, ' ',If([Emails CTR% Previous (MC)] = 0, 'Previous n/a', ' vs. Previous') & TimeShow2)
+    textLayerContentTextAlign: center
+    textLayerContentTextCurrency: $
+    textLayerContentTextCurrencyEnabled: false
+    textLayerContentTextCurrencyPosition: prefix
+    textLayerContentTextCustomFormat: ""
+    textLayerContentTextFormat: ',.1%'
+    textLayerContentTextFormatEnabled: false
+    textLayerContentTextNegativeFormat: symbol
+    textLayerContentVerticalAlign: middle
+    textLayerEnableIcon: false
+    textLayerEnableTitle: false
+    textLayerEnableTitleIcon: false
+    textLayerIndicatorIconMode: threshold
+    textLayerMainTextIconPosition: row
+    textLayerMainTextIconRepresentation: indicator
+    textLayerTextWrap: true
+    textLayerThreshold:
+      textLayerThresholdDownArrowIconColor: '#ff0000'
+      textLayerThresholdDownArrowIconColorPicker:
+        color: '#ff0000'
+      textLayerThresholdDownArrowIconExpression: fa-arrow-down
+      textLayerThresholdEqualArrowIconColor: '#cccccc'
+      textLayerThresholdEqualArrowIconColorPicker:
+        color: '#cccccc'
+      textLayerThresholdEqualArrowIconExpression: fa-arrow-right
+      textLayerThresholdUpArrowIconColor: '#008000'
+      textLayerThresholdUpArrowIconColorPicker:
+        color: '#008000'
+      textLayerThresholdUpArrowIconExpression: fa-arrow-up
+      textLayerThresholdValue: "0"
+    textLayerTitleCurrency: $
+    textLayerTitleCurrencyEnabled: false
+    textLayerTitleCurrencyPosition: prefix
+    textLayerTitleCustomFontFamily: <Type in your Font Name>
+    textLayerTitleFontColor: '#808080'
+    textLayerTitleFontColorPicker:
+      color: '#808080'
+    textLayerTitleFontFamily: '"QlikView Sans", sans-serif'
+    textLayerTitleFontSize: 24
+    textLayerTitleFontSizeSlider: 24
+    textLayerTitleFontStyle: ""
+    textLayerTitleFormat: ',.3s'
+    textLayerTitleFormatEnabled: false
+    textLayerTitleIconMargin: 3
+    textLayerTitleIconMarginSlider: 3
+    textLayerTitleIconPosition: row
+    textLayerTitleMainTextMargin: 3
+    textLayerTitleMainTextMarginSlider: 3
+    textLayerTitlePosition: top
+    textLayerTitleText: ""
+    textLayerTitleTextAlign: left
+    textLayerTitleTextDisplayMode: wrap
+    textLayerTitleUsedIcon: fa-info-circle
+    tooltip:
+      backgroundColor: '#ffffff'
+      backgroundColorPicker:
+        color: '#ffffff'
+      customFontFamily: <Type in your Font Name>
+      enable: false
+      field: Tooltip text goes here
+      fitContainer: false
+      fontColor: '#808080'
+      fontColorPicker:
+        color: '#808080'
+      fontFamily: '"QlikView Sans", sans-serif'
+      fontSize: 13
+      fontSizeSlider: 13
+      fontStyle: ""
+      mode: false
+      opacity: 1
+      tooltipPosition: top
+    vzbPosComp1:
+    - 0
+    - 0
+    - 30
+    - 30
+    wasExpanded: false
+    width: 50
+    x: 0
+    xAxis:
+      color: transparent
+      colorPicker:
+        color: transparent
+        zIndex: -1
+      customFontFamily: <Type in your Font Name>
+      fontFamily: '"QlikView Sans", sans-serif'
+      labelColor: '#2C297A'
+      labelColorPicker:
+        color: '#2C297A'
+        zIndex: -1
+      labelOpacity: 1
+      labelSize: 11
+      labelSizeSlider: 11
+      opacity: 0
+      opacitySlider: 0
+      show: true
+      showLabel: true
+      showTicks: true
+      showTitle: false
+      thickness: 2
+      thicknessSlider: 2
+      ticksColor: '#2C297A'
+      ticksColorPicker:
+        color: '#2C297A'
+        zIndex: -1
+      ticksOpacity: 0.5
+      ticksOpacitySlider: 0.5
+      ticksThickness: 4
+      ticksThicknessSlider: 4
+      titleColor: '#595959'
+      titleColorPicker:
+        color: '#595959'
+        zIndex: -1
+      titleLabel: X Axis Title
+      titleOpacity: 1
+      titleOpacitySlider: 1
+      titleSize: 10
+      titleSizeSlider: 10
+    y: 69.55
+    yAxis:
+      color: '#E6E6E6'
+      colorPicker:
+        color: '#E6E6E6'
+        zIndex: -1
+      customFontFamily: <Type in your Font Name>
+      fontFamily: '"QlikView Sans", sans-serif'
+      labelColor: '#595959'
+      labelColorPicker:
+        color: '#595959'
+        zIndex: -1
+      labelOpacity: 1
+      labelSize: 10
+      labelSizeSlider: 10
+      opacity: 1
+      opacitySlider: 1
+      show: false
+      showLabel: false
+      showTicks: false
+      showTitle: false
+      thickness: 1
+      thicknessSlider: 1
+      ticksColor: '#E6E6E6'
+      ticksColorPicker:
+        color: '#E6E6E6'
+        zIndex: -1
+      ticksOpacity: 1
+      ticksOpacitySlider: 1
+      ticksThickness: 1
+      ticksThicknessSlider: 1
+      titleColor: '#595959'
+      titleColorPicker:
+        color: '#595959'
+        zIndex: -1
+      titleLabel: Y Axis Title
+      titleOpacity: 1
+      titleOpacitySlider: 1
+      titleSize: 10
+      titleSizeSlider: 10
+  masterVersion: 0.96
+  presets: false
+  props:
+    about: ""
+  qHyperCubeDef:
+    qCalcCond: {}
+    qCalcCondition:
+      qCond: {}
+      qMsg: {}
+    qColumnOrder: []
+    qDimensions: []
+    qDynamicScript: []
+    qExpansionState: []
+    qInitialDataFetch:
+    - qHeight: 0
+      qLeft: 0
+      qTop: 0
+      qWidth: 0
+    qInterColumnSortOrder: []
+    qLayoutExclude:
+      qHyperCubeDef:
+        qCalcCond: {}
+        qCalcCondition:
+          qCond: {}
+          qMsg: {}
+        qColumnOrder: []
+        qDimensions: []
+        qDynamicScript: []
+        qExpansionState: []
+        qInitialDataFetch: []
+        qInterColumnSortOrder: []
+        qMaxStackedCells: 5000
+        qMeasures: []
+        qMode: S
+        qNoOfLeftDims: -1
+        qPseudoDimPos: -1
+        qReductionMode: N
+        qTitle: {}
+    qMaxStackedCells: 5000
+    qMeasures: []
+    qMode: S
+    qNoOfLeftDims: -1
+    qPseudoDimPos: -1
+    qReductionMode: N
+    qTitle: {}
+  qInfo:
+    qId: 136100f3-fc68-4b88-8f07-c5cb556bea82
+    qType: masterobject
+  qMetaDef:
+    description: ""
+    tags: []
+    title: KPI_CTR_MC
+  rescaleObjectOnResize: true
+  savePreset: false
+  search: ""
+  showDetails: false
+  showDetailsExpression: false
+  showFullScreenIcon: false
+  showLayersLines: false
+  showSnapshotIcon: false
+  showTitles: false
+  showTooltipEdit: true
+  snappingSize: 5
+  snappingSizeSlider: 5
+  subtitle: ""
+  title: ""
+  version: 1.18.3
+  visualization: VizlibKPI
+  viztipsConnectionExpression: ""
+  viztipsReady: true
+  vMeta:
+    creationVersion: 2.3.3
+QOpsVersion: 3.0.2
+...

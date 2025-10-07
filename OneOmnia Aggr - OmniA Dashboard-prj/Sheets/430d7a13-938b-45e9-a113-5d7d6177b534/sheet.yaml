@@ -1,0 +1,33 @@
+QOpsVersion: 3.0.2
+Sheet:
+  Approved: true
+  Description: ""
+  Id: 430d7a13-938b-45e9-a113-5d7d6177b534
+  Owner:
+    userDirectory: DVSTS
+    userId: demo
+  Published: true
+  Title: Mashup Filters
+SheetProperties:
+  Id: 430d7a13-938b-45e9-a113-5d7d6177b534
+  Properties:
+    columns: 24
+    customRowBase: 12
+    gridMode: edit
+    gridResolution: small
+    layoutOptions:
+      mobileLayout: LIST
+    qChildListDef:
+      qData:
+        title: /title
+    qInfo:
+      qId: 430d7a13-938b-45e9-a113-5d7d6177b534
+      qType: sheet
+    qMetaDef:
+      description: ""
+      title: Mashup Filters
+    rank: 8
+    rows: 12
+    thumbnail:
+      qStaticContentUrlDef: {}
+...

@@ -1,0 +1,16 @@
+Definition: "{<$(vTimeline_Interactions_SetAnalysis), $(vFunction)>}CHR(34) & Concat(Distinct If(aggr(Rank([Page Views]),[Web Domain]) < $(=$(vFocus_Dimension_Web_Limit)), [Web Domain]),'\",\"') & CHR(34)"
+Description: 
+IncludeInBookmark: false
+IsScript: false
+Name: vTopXDomain
+NumberPresentation:
+  qDec: 
+  qFmt: 
+  qnDec: 10
+  qThou: 
+  qType: U
+  qUseThou: 0
+QOpsVersion: 3.0.2
+Tags: []
+Type: variable
+...

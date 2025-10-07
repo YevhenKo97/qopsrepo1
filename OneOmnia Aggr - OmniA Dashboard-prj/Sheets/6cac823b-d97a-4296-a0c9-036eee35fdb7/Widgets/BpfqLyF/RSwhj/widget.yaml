@@ -1,0 +1,45 @@
+Children: []
+Column: 0
+Height: 0
+Id: RSwhj
+Properties:
+  disableNavMenu: false
+  footnote: ""
+  qInfo:
+    qId: RSwhj
+    qType: listbox
+  qListObjectDef:
+    qDef:
+      autoSort: true
+      cId: PyADGL
+      qActiveField: 0
+      qFieldDefs:
+      - Time
+      qFieldLabels:
+      - ""
+      qGrouping: N
+      qNumberPresentations: []
+      qSortCriterias:
+      - qExpression: {}
+        qSortByAscii: 1
+        qSortByLoadOrder: 1
+        qSortByNumeric: 1
+        qSortByState: 1
+    qExpressions: []
+    qFrequencyMode: N
+    qInitialDataFetch: []
+    qOtherTotalSpec: {}
+    qShowAlternatives: true
+  qMetaDef: {}
+  showDetails: false
+  showDetailsExpression: false
+  showTitles: true
+  subtitle: ""
+  title: Time Period
+  visualization: listbox
+QOpsVersion: 3.0.2
+Row: 0
+Title: Time Period
+Type: listbox
+Width: 0
+...

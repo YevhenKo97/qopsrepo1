@@ -1,0 +1,16 @@
+Children: []
+Column: 0
+Height: 0
+Id: cfd66a60-9df2-4a9a-8745-9d85dae56e1f
+Properties:
+  qExtendsId: 5caac4af-9bde-4133-92aa-7544fe4e82a0
+  qInfo:
+    qId: cfd66a60-9df2-4a9a-8745-9d85dae56e1f
+    qType: map
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 0
+Title: "=chr(160)&' '&'$(vFocus_KPI_Web) vs. previous period by Asset Country ' &' | '&$(vSelected_BUs) & ' | $(vFocus_Function_Label) | ' & $(vSelected_Regions) & ' "
+Type: map
+Width: 0
+...

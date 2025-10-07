@@ -1,0 +1,26 @@
+Id: hJmQyq
+Name: 
+Properties:
+  qInfo:
+    qId: hJmQyq
+    qType: measure
+  qMeasure:
+    coloring: {}
+    qActiveExpression: 0
+    qDef: '{<[Web Domain]={$(=$(vTopXDomain))}>}$(=$(vFocus_KPI_Web_Formula))'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Web Focus KPI - TopX 1
+    qLabelExpression: ='$(vFocus_KPI_Web)'
+    qNumFormat:
+      qnDec: 10
+      qType: U
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - Current
+    - Web
+    title: Web Focus KPI - TopX 1
+QOpsVersion: 3.0.2
+...

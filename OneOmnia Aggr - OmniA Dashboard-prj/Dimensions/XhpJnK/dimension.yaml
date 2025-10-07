@@ -1,0 +1,22 @@
+Id: XhpJnK
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.28755043550556025"
+    qFieldDefs:
+    - Global Brand
+    qFieldLabels:
+    - Global Brand
+    qGrouping: N
+    title: Global Brand
+  qInfo:
+    qId: XhpJnK
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags:
+    - Product
+    title: Global Brand
+QOpsVersion: 3.0.2
+...

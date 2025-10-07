@@ -1,0 +1,28 @@
+Id: a901fcd2-4bcd-4bac-be47-0b45dc8df293
+Name: 
+Properties:
+  qInfo:
+    qId: a901fcd2-4bcd-4bac-be47-0b45dc8df293
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: ([All Interactions - Heatmap]*(rand()))
+    qExpressions: []
+    qGrouping: N
+    qLabel: Engagement
+    qLabelExpression: ='Engagement'
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0.0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Engagement
+QOpsVersion: 3.0.2
+...

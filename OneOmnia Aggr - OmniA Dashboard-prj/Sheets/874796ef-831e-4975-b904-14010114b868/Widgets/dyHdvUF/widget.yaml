@@ -1,0 +1,29 @@
+Children:
+- fa944979-bfb4-4bc4-83e7-4c1ff98ebae8
+- dff6a67a-fe1f-4915-b38f-01be6faff52a
+- 6cff64b5-d09c-47de-bcc3-a7e0c6602f64
+Column: 0
+Height: 3
+Id: dyHdvUF
+Properties:
+  disableNavMenu: false
+  footnote: ""
+  qChildListDef:
+    qData:
+      info: /qInfo
+  qInfo:
+    qId: dyHdvUF
+    qType: filterpane
+  qMetaDef: {}
+  showDetails: false
+  showDetailsExpression: false
+  showTitles: false
+  subtitle: ""
+  title: ""
+  visualization: filterpane
+QOpsVersion: 3.0.2
+Row: 21
+Title: ""
+Type: filterpane
+Width: 4
+...

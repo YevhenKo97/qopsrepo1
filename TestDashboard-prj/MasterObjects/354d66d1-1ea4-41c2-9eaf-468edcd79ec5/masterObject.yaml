@@ -1,0 +1,32 @@
+Children:
+- 092b22cc-9155-417f-8c6b-2e632aec1f98
+- a95fdea5-3c7f-491b-8e16-2ae8413b5146
+- 2426ceed-2352-4df2-81e0-550e9784f2f0
+- 6155da6e-47c2-4535-b987-79c5b72fef56
+- 7e5e136b-1ef7-4f48-8a94-73b7941cd48f
+- 88e094e1-f9c6-4bed-a6a2-835f9e2d6fb9
+- aa3523bf-b221-46a3-b3cd-a41ada90e73e
+Id: 354d66d1-1ea4-41c2-9eaf-468edcd79ec5
+Name: 
+Properties:
+  disableNavMenu: false
+  footnote: ""
+  masterVersion: 0.96
+  qChildListDef:
+    qData:
+      info: /qInfo
+  qInfo:
+    qId: 354d66d1-1ea4-41c2-9eaf-468edcd79ec5
+    qType: masterobject
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Filter_MC_Email
+  showDetails: false
+  showDetailsExpression: false
+  showTitles: true
+  subtitle: ""
+  title: MC Email
+  visualization: filterpane
+QOpsVersion: 3.0.2
+...

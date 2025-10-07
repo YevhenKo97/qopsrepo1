@@ -1,0 +1,29 @@
+Id: 092218c6-c34d-45bd-a687-8a02fe30f423
+Name: 
+Properties:
+  qInfo:
+    qId: 092218c6-c34d-45bd-a687-8a02fe30f423
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '{<$(vTimeline_Interactions_SetAnalysis_Previous),$(vFunction),$(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis),HIPE_verified_flg={"$(vHIPEselector)"}>}($(vKPI_Unique_Visitors_Repeat))'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Unique Visitors Repeat Previous
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - Current
+    - Web
+    title: Unique Visitors Repeat Previous
+QOpsVersion: 3.0.2
+...

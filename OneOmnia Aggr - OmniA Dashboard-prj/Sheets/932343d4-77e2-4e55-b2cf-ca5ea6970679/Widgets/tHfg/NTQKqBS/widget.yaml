@@ -1,0 +1,42 @@
+Children: []
+Column: 0
+Height: 0
+Id: NTQKqBS
+Properties:
+  footnote: ""
+  qInfo:
+    qId: NTQKqBS
+    qType: listbox
+  qListObjectDef:
+    qDef:
+      autoSort: true
+      cId: wGrafP
+      qActiveField: 0
+      qFieldDefs: []
+      qFieldLabels: []
+      qGrouping: N
+      qNumberPresentations: []
+      qSortCriterias:
+      - qExpression: {}
+        qSortByAscii: 1
+        qSortByLoadOrder: 1
+        qSortByNumeric: 1
+        qSortByState: 1
+    qExpressions: []
+    qFrequencyMode: N
+    qInitialDataFetch: []
+    qLibraryId: qheSY
+    qOtherTotalSpec: {}
+    qShowAlternatives: true
+  qMetaDef: {}
+  showDetails: false
+  showTitles: true
+  subtitle: ""
+  title: Year
+  visualization: listbox
+QOpsVersion: 3.0.2
+Row: 0
+Title: Year
+Type: listbox
+Width: 0
+...

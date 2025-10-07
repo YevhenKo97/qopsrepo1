@@ -1,0 +1,13 @@
+Children: []
+Id: ad7cb829-7674-43af-8cda-892baa158e49
+Name: 
+Properties:
+  childRefId: pqzwsquQ
+  isDefaultPresetApplied: true
+  qExtendsId: a6a6e82c-a785-4b98-b5d1-4eead78b4975
+  qInfo:
+    qId: ad7cb829-7674-43af-8cda-892baa158e49
+    qType: childObject
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+...

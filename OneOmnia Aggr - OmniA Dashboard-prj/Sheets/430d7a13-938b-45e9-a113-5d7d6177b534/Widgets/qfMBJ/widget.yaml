@@ -1,0 +1,32 @@
+Children:
+- 3c3dc128-8031-4ed5-9942-ec3a486bdca7
+- 4c761566-00fe-488d-8f5c-c92449be1f52
+- bd533552-da99-4418-bac6-512a0398d7c1
+- cdf789ff-a4b1-4284-85cf-1ff6353b9423
+- e7476ee0-5737-4147-816e-2b91708cb4aa
+- f882caf9-d019-46bc-8aa0-0315306d3192
+Column: 0
+Height: 4
+Id: qfMBJ
+Properties:
+  disableNavMenu: false
+  footnote: ""
+  qChildListDef:
+    qData:
+      info: /qInfo
+  qInfo:
+    qId: qfMBJ
+    qType: filterpane
+  qMetaDef: {}
+  showDetails: false
+  showDetailsExpression: false
+  showTitles: true
+  subtitle: ""
+  title: Time
+  visualization: filterpane
+QOpsVersion: 3.0.2
+Row: 0
+Title: Time
+Type: filterpane
+Width: 4
+...

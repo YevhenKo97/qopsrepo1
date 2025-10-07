@@ -1,0 +1,52 @@
+Children: []
+Column: 0
+Height: 0
+Id: 9428d323-ad6b-4a4c-ad9e-004d7a91714c
+Properties:
+  disableNavMenu: false
+  footnote: ""
+  qInfo:
+    qId: 9428d323-ad6b-4a4c-ad9e-004d7a91714c
+    qType: listbox
+  qListObjectDef:
+    disableNavMenu: false
+    footnote: ""
+    qDef:
+      autoSort: true
+      cId: kHtB
+      qActiveField: 0
+      qFieldDefs:
+      - Business Unit
+      qFieldLabels:
+      - Business Unit
+      qGrouping: N
+      qNumberPresentations: []
+      qSortCriterias:
+      - qExpression: {}
+        qSortByAscii: 1
+        qSortByLoadOrder: 1
+        qSortByNumeric: 1
+        qSortByState: 1
+    qExpressions: []
+    qFrequencyMode: N
+    qInitialDataFetch: []
+    qOtherTotalSpec: {}
+    qShowAlternatives: true
+    showDetails: false
+    showDetailsExpression: false
+    showTitles: true
+    subtitle: ""
+    title: ""
+  qMetaDef: {}
+  showDetails: false
+  showDetailsExpression: false
+  showTitles: true
+  subtitle: ""
+  title: Business Unit
+  visualization: listbox
+QOpsVersion: 3.0.2
+Row: 0
+Title: Business Unit
+Type: listbox
+Width: 0
+...

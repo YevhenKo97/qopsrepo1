@@ -1,0 +1,13 @@
+Children: []
+Id: 103d508c-97f4-4966-9e47-db4d940fe6c2
+Name: 
+Properties:
+  childRefId: pqjxkvJN
+  isDefaultPresetApplied: true
+  qExtendsId: 5ae88f35-ba6e-4737-9436-554da193c491
+  qInfo:
+    qId: 103d508c-97f4-4966-9e47-db4d940fe6c2
+    qType: childObject
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+...

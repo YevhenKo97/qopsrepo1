@@ -1,0 +1,12 @@
+Children: []
+Id: 5f279afa-cf59-42d6-87f8-cbc86cf8c408
+Name: 
+Properties:
+  childRefId: pqvUQqKH
+  qExtendsId: b289a606-3b37-4153-8870-4c53ec37c76d
+  qInfo:
+    qId: 5f279afa-cf59-42d6-87f8-cbc86cf8c408
+    qType: childObject
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+...

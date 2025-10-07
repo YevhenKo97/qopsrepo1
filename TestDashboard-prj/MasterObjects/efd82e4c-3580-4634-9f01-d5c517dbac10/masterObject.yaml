@@ -1,0 +1,29 @@
+Children:
+- 1057726a-80e7-4582-abf8-483eb6231e5e
+- 2569da87-7516-4ce5-8d24-15be8fc66f4b
+- 9d68aa45-058e-44f9-b497-8cd3b871877d
+- b69ef3c4-2f0e-45a5-accd-96ddb16e300f
+Id: efd82e4c-3580-4634-9f01-d5c517dbac10
+Name: 
+Properties:
+  disableNavMenu: false
+  footnote: ""
+  masterVersion: 0.96
+  qChildListDef:
+    qData:
+      info: /qInfo
+  qInfo:
+    qId: efd82e4c-3580-4634-9f01-d5c517dbac10
+    qType: masterobject
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Filter_Webinar
+  showDetails: false
+  showDetailsExpression: false
+  showTitles: true
+  subtitle: ""
+  title: Webinar
+  visualization: filterpane
+QOpsVersion: 3.0.2
+...

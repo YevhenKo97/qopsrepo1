@@ -1,0 +1,23 @@
+Id: 5edadae0-e6a4-49c9-8142-3b78effdd2ff
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.9275077627222876"
+      colorMapRef: kXCamC
+      hasValueColors: false
+    qFieldDefs:
+    - Topic
+    qFieldLabels:
+    - Topic
+    qGrouping: N
+    title: Topic
+  qInfo:
+    qId: 5edadae0-e6a4-49c9-8142-3b78effdd2ff
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Topic
+QOpsVersion: 3.0.2
+...

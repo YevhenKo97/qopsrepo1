@@ -1,0 +1,37 @@
+QOpsVersion: 3.0.2
+Sheet:
+  Approved: true
+  Description: ""
+  Id: 07b3419a-a35f-4e95-9148-de4cacb335d3
+  Owner:
+    userDirectory: DVSTS
+    userId: test
+  Published: true
+  Title: Corp emails
+SheetProperties:
+  Id: 07b3419a-a35f-4e95-9148-de4cacb335d3
+  Properties:
+    columns: 36
+    customRowBase: 12
+    gridMode: edit
+    gridResolution: large
+    height: 211
+    layoutOptions:
+      extendable: true
+      mobileLayout: LIST
+      sheetMode: RESPONSIVE
+    qChildListDef:
+      qData:
+        title: /title
+    qInfo:
+      qId: 07b3419a-a35f-4e95-9148-de4cacb335d3
+      qType: sheet
+    qMetaDef:
+      description: ""
+      title: Corp emails
+    rank: -2.0625
+    rows: 38
+    thumbnail:
+      qStaticContentUrlDef:
+        qUrl: /appcontent/_self/OneOmnia_Omnia_corp_emails.png
+...

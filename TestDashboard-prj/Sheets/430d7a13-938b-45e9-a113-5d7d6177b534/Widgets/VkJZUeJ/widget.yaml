@@ -1,0 +1,16 @@
+Children: []
+Column: 0
+Height: 2
+Id: VkJZUeJ
+Properties:
+  qExtendsId: 868354c7-1112-42f3-b07c-88de102f4c9d
+  qInfo:
+    qId: VkJZUeJ
+    qType: qlik-variable-input
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 0
+Title: Period
+Type: qlik-variable-input
+Width: 8
+...

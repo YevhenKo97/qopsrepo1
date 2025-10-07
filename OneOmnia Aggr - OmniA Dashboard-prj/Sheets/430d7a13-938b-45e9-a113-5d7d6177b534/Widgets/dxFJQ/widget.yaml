@@ -1,0 +1,33 @@
+Children:
+- 73ba5fa0-40a1-415a-beeb-7f5a204f4f45
+- 71bbb645-05de-48e8-a5f1-97d0fa750730
+- f8dbd957-50fd-4022-94a8-98a7e9f8e1ce
+- de9877fa-4b25-412c-8f72-8337915cf809
+- 49a2defe-c750-4a77-936c-5901e50f0658
+- d4410070-1a9c-4ef9-84ff-7338d8859d01
+- ed345af2-1bf3-4ee1-b64c-7a447a2bb222
+Column: 10
+Height: 6
+Id: dxFJQ
+Properties:
+  disableNavMenu: false
+  footnote: ""
+  qChildListDef:
+    qData:
+      info: /qInfo
+  qInfo:
+    qId: dxFJQ
+    qType: filterpane
+  qMetaDef: {}
+  showDetails: false
+  showDetailsExpression: false
+  showTitles: true
+  subtitle: ""
+  title: MC Email
+  visualization: filterpane
+QOpsVersion: 3.0.2
+Row: 0
+Title: MC Email
+Type: filterpane
+Width: 4
+...

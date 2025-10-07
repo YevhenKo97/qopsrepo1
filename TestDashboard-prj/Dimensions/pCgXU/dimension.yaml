@@ -1,0 +1,24 @@
+Id: pCgXU
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.6263589169244161"
+      hasValueColors: false
+    qFieldDefs:
+    - Cycle Name
+    - Cycle Name Orig
+    - Territory Global BU
+    qFieldLabels: []
+    qGrouping: H
+    title: Cycle Drilldown Region (MCCP)
+  qInfo:
+    qId: pCgXU
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags:
+    - Cycle Plan
+    title: Cycle Drilldown Region (MCCP)
+QOpsVersion: 3.0.2
+...

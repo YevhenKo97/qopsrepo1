@@ -1,0 +1,29 @@
+Children:
+- 14fc6f0e-d4ba-4421-bd3b-d132f5b4a8ac
+- bcb38c21-4cc1-46a2-8de0-35f559c33c31
+- c43f4d9d-8960-4a85-a01d-bddb53adeebd
+- c63177b1-ca7d-47ee-90ae-4f0ea91bb469
+Id: 23382e70-34a2-443f-a70d-2979cf29b893
+Name: 
+Properties:
+  disableNavMenu: false
+  footnote: ""
+  masterVersion: 0.96
+  qChildListDef:
+    qData:
+      info: /qInfo
+  qInfo:
+    qId: 23382e70-34a2-443f-a70d-2979cf29b893
+    qType: masterobject
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Filter_Web
+  showDetails: false
+  showDetailsExpression: false
+  showTitles: true
+  subtitle: ""
+  title: Web
+  visualization: filterpane
+QOpsVersion: 3.0.2
+...

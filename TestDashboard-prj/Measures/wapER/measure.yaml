@@ -1,0 +1,28 @@
+Id: wapER
+Name: 
+Properties:
+  qInfo:
+    qId: wapER
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: |
+      max({<[_DataSource_F_Web]={1}>}Last_Date_UserLogin)
+    qExpressions: []
+    qGrouping: N
+    qLabel: Last Login Date
+    qLabelExpression: ='Last Login Date'
+    qNumFormat:
+      qFmt: DD/MM/YYYY
+      qnDec: 2
+      qType: D
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - Web
+    title: Last Login Date
+QOpsVersion: 3.0.2
+...

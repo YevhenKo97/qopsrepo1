@@ -1,0 +1,24 @@
+Id: EaazGW
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.5403921739447266"
+    qFieldDefs:
+    - Business Unit
+    qFieldLabels:
+    - Business Unit (Asset)
+    qGrouping: N
+    qLabelExpression: ='Business Unit'
+    title: Business Unit (Asset)
+  qInfo:
+    qId: EaazGW
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags:
+    - Asset Segment
+    - Segment
+    title: Business Unit (Asset)
+QOpsVersion: 3.0.2
+...

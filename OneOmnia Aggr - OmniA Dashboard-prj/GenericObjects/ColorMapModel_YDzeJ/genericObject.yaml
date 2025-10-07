@@ -1,0 +1,39 @@
+Children: []
+Id: ColorMapModel_YDzeJ
+Name: 
+Properties:
+  colorMap:
+    autoFill: true
+    colors:
+    - baseColor:
+        color: '#a5cd50'
+        index: 7
+      value: Manual (E)mail
+    - baseColor:
+        color: '#149b5f'
+        index: 2
+      value: MC Email
+    - baseColor:
+        color: '#14b2eb'
+        index: -1
+      value: Messaging
+    - baseColor:
+        color: '#eb3c96'
+        index: 8
+      value: Phone Call
+    - baseColor:
+        color: '#59e4a6'
+        index: -1
+      value: RTE
+    nul: 
+    oth: 
+    pal: 
+    single: 
+    usePal: true
+  qInfo:
+    qId: ColorMapModel_YDzeJ
+    qType: ColorMap
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+StateNames: 
+...

@@ -1,0 +1,12 @@
+Children: []
+Id: c6250537-6839-4b2d-bfcc-f9ba3a3d51e5
+Name: 
+Properties:
+  childRefId: huESGrC
+  qExtendsId: 9449d312-ac53-4269-86de-fdf6fbbb8e03
+  qInfo:
+    qId: c6250537-6839-4b2d-bfcc-f9ba3a3d51e5
+    qType: childObject
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+...

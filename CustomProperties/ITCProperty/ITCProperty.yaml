@@ -1,0 +1,13 @@
+choiceValues:
+- val1
+- val2
+- val3
+description: ""
+name: ITCProperty
+objectTypes:
+- App
+- Extension
+privileges: 
+QOpsVersion: 3.0.2
+valueType: Text
+...

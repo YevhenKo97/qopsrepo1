@@ -1,0 +1,28 @@
+Id: 534c1e5f-c86a-41d4-8e53-573e9463c52a
+Name: 
+Properties:
+  qInfo:
+    qId: 534c1e5f-c86a-41d4-8e53-573e9463c52a
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: "{<Channel-={\r\n'$(=Aggr(If(Rank([All Interactions RQ]) = 1,Channel),Channel))',\n'$(=Aggr(If(Rank([All Interactions RQ]) = 2,Channel),Channel))',\n'$(=Aggr(If(Rank([All Interactions RQ]) = 3,Channel),Channel))',\n'$(=Aggr(If(Rank([All Interactions RQ]) = 4,Channel),Channel))',\n'$(=Aggr(If(Rank([All Interactions RQ]) = 5,Channel),Channel))'}>}Text(Num([All Interactions RQ],'#,##0')) "
+    qExpressions: []
+    qGrouping: N
+    qLabel: MDB6
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - M&D
+    title: MDB6
+QOpsVersion: 3.0.2
+...

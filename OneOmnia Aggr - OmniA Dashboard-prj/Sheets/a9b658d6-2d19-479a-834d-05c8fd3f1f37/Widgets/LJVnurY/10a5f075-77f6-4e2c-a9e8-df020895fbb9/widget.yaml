@@ -1,0 +1,52 @@
+Children: []
+Column: 0
+Height: 0
+Id: 10a5f075-77f6-4e2c-a9e8-df020895fbb9
+Properties:
+  disableNavMenu: false
+  footnote: ""
+  qInfo:
+    qId: 10a5f075-77f6-4e2c-a9e8-df020895fbb9
+    qType: listbox
+  qListObjectDef:
+    disableNavMenu: false
+    footnote: ""
+    qDef:
+      autoSort: true
+      cId: vkJuuv
+      qActiveField: 0
+      qFieldDefs:
+      - Function
+      qFieldLabels:
+      - Function
+      qGrouping: N
+      qNumberPresentations: []
+      qSortCriterias:
+      - qExpression: {}
+        qSortByAscii: 1
+        qSortByLoadOrder: 1
+        qSortByNumeric: 1
+        qSortByState: 1
+    qExpressions: []
+    qFrequencyMode: N
+    qInitialDataFetch: []
+    qOtherTotalSpec: {}
+    qShowAlternatives: true
+    showDetails: false
+    showDetailsExpression: false
+    showTitles: true
+    subtitle: ""
+    title: ""
+  qMetaDef: {}
+  showDetails: false
+  showDetailsExpression: false
+  showTitles: true
+  subtitle: ""
+  title: Function
+  visualization: listbox
+QOpsVersion: 3.0.2
+Row: 0
+Title: Function
+Type: listbox
+Width: 0
+...

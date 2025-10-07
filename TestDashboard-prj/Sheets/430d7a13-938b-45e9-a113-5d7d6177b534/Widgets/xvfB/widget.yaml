@@ -1,0 +1,27 @@
+Children:
+- 6b17aa7e-3b62-4856-bf9a-4b363532e7ed
+Column: 9
+Height: 2
+Id: xvfB
+Properties:
+  disableNavMenu: false
+  footnote: ""
+  qChildListDef:
+    qData:
+      info: /qInfo
+  qInfo:
+    qId: xvfB
+    qType: filterpane
+  qMetaDef: {}
+  showDetails: false
+  showDetailsExpression: false
+  showTitles: true
+  subtitle: ""
+  title: HIPE Verified?
+  visualization: filterpane
+QOpsVersion: 3.0.2
+Row: 7
+Title: HIPE Verified?
+Type: filterpane
+Width: 5
+...

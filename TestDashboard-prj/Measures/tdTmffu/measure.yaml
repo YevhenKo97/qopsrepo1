@@ -1,0 +1,24 @@
+Id: tdTmffu
+Name: 
+Properties:
+  qInfo:
+    qId: tdTmffu
+    qType: measure
+  qMeasure:
+    coloring: {}
+    qActiveExpression: 0
+    qDef: " {<$(vTimeline_Interactions_SetAnalysis), $(vFunction), $(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis), $(vTopXCountries_All_Interactions_SetAnalysis)>}  $(vKPI_Remote_Interactions)"
+    qExpressions: []
+    qGrouping: N
+    qLabel: Remote Interactions - Heatmap
+    qLabelExpression: ='Remote Interactions'
+    qNumFormat:
+      qnDec: 10
+      qType: U
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Remote Interactions - Heatmap
+QOpsVersion: 3.0.2
+...

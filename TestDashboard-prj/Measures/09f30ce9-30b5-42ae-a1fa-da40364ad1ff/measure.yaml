@@ -1,0 +1,29 @@
+Id: 09f30ce9-30b5-42ae-a1fa-da40364ad1ff
+Name: 
+Properties:
+  qInfo:
+    qId: 09f30ce9-30b5-42ae-a1fa-da40364ad1ff
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: "{<[Campaign ID]-={$null, 'None'}>}[Webinars]"
+    qExpressions: []
+    qGrouping: N
+    qLabel: Campaign Webinars
+    qLabelExpression: ='Webinars'
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - Campaigns
+    title: Campaign Webinars
+QOpsVersion: 3.0.2
+...

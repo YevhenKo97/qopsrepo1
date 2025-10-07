@@ -1,0 +1,23 @@
+Id: MSteT
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.32800429887734417"
+      hasValueColors: false
+    qFieldDefs:
+    - Web Page Language
+    qFieldLabels:
+    - Web Page Language
+    qGrouping: N
+    qLabelExpression: "'Web Page Language'"
+    title: Web Page Language
+  qInfo:
+    qId: MSteT
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Web Page Language
+QOpsVersion: 3.0.2
+...

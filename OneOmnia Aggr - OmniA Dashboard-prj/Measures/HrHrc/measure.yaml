@@ -1,0 +1,29 @@
+Id: HrHrc
+Name: 
+Properties:
+  qInfo:
+    qId: HrHrc
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    numFormatFromTemplate: true
+    qActiveExpression: 0
+    qDef: ([AVG Interactions per HCP - Heatmap]/[AVG Interactions per HCP - previous])-1
+    qExpressions: []
+    qGrouping: N
+    qLabel: AVG Interactions - %
+    qLabelExpression: ='AVG Interactions - %'
+    qNumFormat:
+      qDec: .
+      qFmt: 0.0%
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: AVG Interactions - %
+QOpsVersion: 3.0.2
+...

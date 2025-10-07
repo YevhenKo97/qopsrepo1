@@ -1,0 +1,29 @@
+Id: LZcdwj
+Name: 
+Properties:
+  qInfo:
+    qId: LZcdwj
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '{<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis),$(vFunction),$(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis)>}($(vKPI_MC_Email_Sent))'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Emails Sent (MC)
+    qLabelExpression: ='$(vLabel_email_sent)'
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - Marketing Cloud
+    title: Emails Sent (MC)
+QOpsVersion: 3.0.2
+...

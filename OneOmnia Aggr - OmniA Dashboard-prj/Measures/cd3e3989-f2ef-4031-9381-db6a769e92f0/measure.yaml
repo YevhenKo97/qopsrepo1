@@ -1,0 +1,29 @@
+Id: cd3e3989-f2ef-4031-9381-db6a769e92f0
+Name: 
+Properties:
+  qInfo:
+    qId: cd3e3989-f2ef-4031-9381-db6a769e92f0
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '{<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis),$(vFunction), $(vAdditionalConditionsSetAnalysis)>}$(vKPI_MC_Email_Unsubscribed)'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Emails Unsubscribed (MC)
+    qLabelExpression: ='$(vLabel_email_unsubscribe)'
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - Marketing Cloud
+    title: Emails Unsubscribed (MC)
+QOpsVersion: 3.0.2
+...

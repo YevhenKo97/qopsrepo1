@@ -1,0 +1,24 @@
+Id: DddZgKc
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.680878865208556"
+      colorMapRef: DddZgKc
+    qFieldDefs:
+    - ='$(vFocus_Dimension_Web_Country_Select)'
+    qFieldLabels:
+    - Web Focus Country
+    qGrouping: N
+    qLabelExpression: =If('$(vFocus_Dimension_Web_Country_Select)'='Asset Country','Asset Country','Visitor Country')
+    title: Web Focus Country
+  qInfo:
+    qId: DddZgKc
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags:
+    - Web
+    title: Web Focus Country
+QOpsVersion: 3.0.2
+...

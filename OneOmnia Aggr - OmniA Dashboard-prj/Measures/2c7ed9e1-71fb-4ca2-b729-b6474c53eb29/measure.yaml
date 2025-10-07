@@ -1,0 +1,29 @@
+Id: 2c7ed9e1-71fb-4ca2-b729-b6474c53eb29
+Name: 
+Properties:
+  qInfo:
+    qId: 2c7ed9e1-71fb-4ca2-b729-b6474c53eb29
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    numFormatFromTemplate: true
+    qActiveExpression: 0
+    qDef: '{<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis), $(vFunction), $(vAdditionalConditionsSetAnalysis), _DataSource_F_RTE_Email={1}>} $(vKPI_Email_Templates)'
+    qExpressions: []
+    qGrouping: N
+    qLabel: =RTE Email Template
+    qLabelExpression: ='$(vLabel_Email_Templates)'
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: =RTE Email Template
+QOpsVersion: 3.0.2
+...

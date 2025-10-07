@@ -1,0 +1,151 @@
+Children:
+- 20183a80-5e5d-47e5-8875-a32224ee2e94
+- 2dabbade-b0b7-4970-b307-dd745cdd4f15
+- 34bf5058-2185-4cd4-8981-d03be6c89414
+- 87a6fe8f-0b57-4c97-bb35-136d73950ad2
+- 8bed6bb7-f9f4-4c24-8769-64def9bf4625
+- dd58b6f5-5a56-4ca5-8765-8e303b5655f7
+- ddd19a1c-0410-46f9-8a46-555643ba7132
+- e11a3f8f-f17f-4757-9ccc-0a78a663a91f
+- c80b816e-b0e1-4011-bc50-d47347ebe385
+- d56d4b01-d8f2-4c8e-a0d7-f754602ce150
+- ca774c37-4b90-466d-baf4-e1856bad44f0
+- 0db90f62-73b3-47dc-a33f-cffd1a0140e6
+Id: 52fdd3a6-6780-4e37-8aa7-b60b002a06d9
+Name: 
+Properties:
+  components: []
+  constrainToContainer: true
+  disableNavMenu: false
+  extensionMeta:
+    author: QlikTech International AB
+    bundle:
+      description: |-
+        This is a set of supported objects that will facilitate dashboard creation in Qlik Sense. These can be used in addition to the objects found under "Charts".
+
+        For limitations and support conditions, see the documentation.
+      id: qlik-dashboard-bundle
+      name: Qlik Dashboard bundle
+    description: The layout container object has a canvas that can hold multiple objects. In this container you can freely move objects around, as well as position the objects on top of each other or overlapping.
+    icon: layout-container
+    iconChar: puzzle
+    IconDefinition: {}
+    iconPath: M14.5,9 L13,9 L13,3.3 C13,3.1 12.9,3 12.7,3 L8,3 L8,1.5 C8,0.7 7.3,0 6.5,0 C5.7,0 5,0.7 5,1.5 L5,3 L0.3,3 C0.1,3 0,3.1 0,3.3 L0,9 L1.5,9 C2.3,9 3,9.7 3,10.5 C3,11.3 2.3,12 1.5,12 L0,12 L0,15.7 C0,15.9 0.1,16 0.3,16 L5,16 L5,14.5 C5,13.7 5.7,13 6.5,13 C7.3,13 8,13.7 8,14.5 L8,16 L12.7,16 C12.9,16 13,15.9 13,15.7 L13,12 L14.5,12 C15.3,12 16,11.3 16,10.5 C16,9.7 15.3,9 14.5,9 Z
+    installer: QlikExtensionBundler
+    isLibraryItem: true
+    isThirdParty: true
+    name: Layout container
+    supernova: true
+    template: sn-layout-container
+    translationKey: ""
+    type: visualization
+    version: 3.1.4
+    visible: true
+  footnote: ""
+  gridColumnCount: 36
+  gridRowCount: 24
+  masterVersion: 0.96
+  objects:
+  - bounds:
+      height: 12.5
+      width: 19.44444
+      x: 80.55556
+      y: 87.5
+    childRefId: psvDJwyn
+    condition:
+      qValueExpression: {}
+    label: Viz Lib Button - HCP Engagement Selector 3
+  - bounds:
+      height: 16.66667
+      width: 19.44444
+      x: 0
+      y: 0
+    childRefId: KrwJpsJ
+    condition:
+      qValueExpression: {}
+    label: KPI
+  - bounds:
+      height: 16.66667
+      width: 16.66667
+      x: 83.33333
+      y: 0
+    childRefId: NnyrtPK
+    condition:
+      qValueExpression: {}
+    label: Measure
+  - bounds:
+      height: 16.66667
+      width: 16.66667
+      x: 47.22222
+      y: 0
+    childRefId: tjrZkTp
+    condition:
+      qValueExpression: {}
+    label: Vertical
+  - bounds:
+      height: 16.66667
+      width: 19.44444
+      x: 63.88889
+      y: 0
+    childRefId: pMVqeGpV
+    condition:
+      qValueExpression: {}
+    label: Horizontal
+  - bounds:
+      height: 75
+      width: 100
+      x: 0
+      y: 16.66667
+    childRefId: vAkrhrY
+    condition:
+      qValueExpression:
+        qExpr: =$(vHCPEngagementChartTableSelector3)=1
+    label: Heatmap
+  - bounds:
+      height: 75
+      width: 100
+      x: 0
+      y: 16.66667
+    childRefId: pKrrhfTk
+    condition:
+      qValueExpression:
+        qExpr: ==$(vHCPEngagementChartTableSelector3)=2
+    label: Viz Lib Pivot - HCP Engagement Heatmap Table
+  - bounds:
+      height: 25
+      width: 36.11112
+      x: 19.44444
+      y: 0
+    childRefId: uJjrmvF
+    condition:
+      qValueExpression: {}
+    label: Viz Lib Table - Heatmap legend
+  qChildListDef:
+    qData:
+      childRefId: /childRefId
+      qExtendsId: /qExtendsId
+      title: /title
+      visualization: /visualization
+  qInfo:
+    qId: 52fdd3a6-6780-4e37-8aa7-b60b002a06d9
+    qType: masterobject
+  qMetaDef:
+    description: ""
+    tags:
+    - Web
+    title: Layout Container - HCP Engagement Heatmap
+  showDetails: false
+  showDetailsExpression: false
+  showGridLines: true
+  showTitles: true
+  snapToGrid: true
+  subtitle:
+    qStringExpression:
+      qExpr: "'$(vSource_HCPEngagement)'"
+  title:
+    qStringExpression:
+      qExpr: ='$(vLabel_chart_hcp_engegement_heatmap)'& $(vTitle_header)
+  version: 3.1.4
+  visualization: sn-layout-container
+QOpsVersion: 3.0.2
+...

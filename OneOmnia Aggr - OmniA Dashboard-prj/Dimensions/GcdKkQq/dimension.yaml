@@ -1,0 +1,23 @@
+Id: GcdKkQq
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.7985887609795188"
+    qFieldDefs:
+    - Business Line
+    qFieldLabels:
+    - Business Line
+    qGrouping: N
+    title: Business Line
+  qInfo:
+    qId: GcdKkQq
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags:
+    - Product
+    - Segment
+    title: Business Line
+QOpsVersion: 3.0.2
+...

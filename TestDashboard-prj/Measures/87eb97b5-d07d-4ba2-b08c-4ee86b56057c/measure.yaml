@@ -1,0 +1,29 @@
+Id: 87eb97b5-d07d-4ba2-b08c-4ee86b56057c
+Name: 
+Properties:
+  qInfo:
+    qId: 87eb97b5-d07d-4ba2-b08c-4ee86b56057c
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '{<$(vTimeline_Interactions_SetAnalysis_Previous),$(vFunction),$(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis),HIPE_verified_flg={"$(vHIPEselector)"}>}($(vKPI_Page_Views))'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Page Views Previous
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - Current
+    - Web
+    title: Page Views Previous
+QOpsVersion: 3.0.2
+...

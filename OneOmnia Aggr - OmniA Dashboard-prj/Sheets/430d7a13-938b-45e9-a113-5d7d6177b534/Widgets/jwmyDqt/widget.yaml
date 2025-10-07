@@ -1,0 +1,31 @@
+Children:
+- 90eb1db8-9d1e-48a1-b958-50dc70d5245c
+- f271431d-4ee1-46e4-9f97-fd9c7f522a1a
+- 4a1dd5c0-7153-438b-8f82-e81f35abb5c4
+- 3cc35e47-5716-4b8d-a469-373ee950ba25
+Column: 20
+Height: 7
+Id: jwmyDqt
+Properties:
+  disableNavMenu: false
+  footnote: ""
+  masterVersion: 0.96
+  qChildListDef:
+    qData:
+      info: /qInfo
+  qInfo:
+    qId: jwmyDqt
+    qType: filterpane
+  qMetaDef: {}
+  showDetails: false
+  showDetailsExpression: false
+  showTitles: true
+  subtitle: ""
+  title: Web
+  visualization: filterpane
+QOpsVersion: 3.0.2
+Row: 0
+Title: Web
+Type: filterpane
+Width: 4
+...

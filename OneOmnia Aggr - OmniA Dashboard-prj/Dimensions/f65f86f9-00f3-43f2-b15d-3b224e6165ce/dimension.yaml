@@ -1,0 +1,23 @@
+Id: f65f86f9-00f3-43f2-b15d-3b224e6165ce
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.7777470413990049"
+      colorMapRef: LgQXBCc
+      hasValueColors: false
+    qFieldDefs:
+    - Cycle End Date
+    qFieldLabels:
+    - Cycle End Date
+    qGrouping: N
+    title: Cycle End Date
+  qInfo:
+    qId: f65f86f9-00f3-43f2-b15d-3b224e6165ce
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Cycle End Date
+QOpsVersion: 3.0.2
+...

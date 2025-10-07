@@ -1,0 +1,27 @@
+Children:
+- a463d06d-3db5-47a7-b0f5-6d2808662599
+Column: 0
+Height: 2
+Id: VhyPr
+Properties:
+  disableNavMenu: false
+  footnote: ""
+  qChildListDef:
+    qData:
+      info: /qInfo
+  qInfo:
+    qId: VhyPr
+    qType: filterpane
+  qMetaDef: {}
+  showDetails: false
+  showDetailsExpression: false
+  showTitles: false
+  subtitle: ""
+  title: ""
+  visualization: filterpane
+QOpsVersion: 3.0.2
+Row: 0
+Title: ""
+Type: filterpane
+Width: 3
+...

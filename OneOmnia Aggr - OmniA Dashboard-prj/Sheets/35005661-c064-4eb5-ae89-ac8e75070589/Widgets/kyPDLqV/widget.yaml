@@ -1,0 +1,27 @@
+Children:
+- 9406177a-28ec-48e8-866c-bf376214f109
+Column: 0
+Height: 3
+Id: kyPDLqV
+Properties:
+  disableNavMenu: false
+  footnote: ""
+  qChildListDef:
+    qData:
+      info: /qInfo
+  qInfo:
+    qId: kyPDLqV
+    qType: filterpane
+  qMetaDef: {}
+  showDetails: false
+  showDetailsExpression: false
+  showTitles: false
+  subtitle: ""
+  title: ""
+  visualization: filterpane
+QOpsVersion: 3.0.2
+Row: 11
+Title: ""
+Type: filterpane
+Width: 3
+...

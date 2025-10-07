@@ -1,0 +1,33 @@
+QOpsVersion: 3.0.2
+Sheet:
+  Approved: true
+  Description: ""
+  Id: 1a33dbd3-5c78-452d-86e0-565c8a59233e
+  Owner:
+    userDirectory: DVSTS
+    userId: demo
+  Published: true
+  Title: webinars
+SheetProperties:
+  Id: 1a33dbd3-5c78-452d-86e0-565c8a59233e
+  Properties:
+    columns: 24
+    customRowBase: 12
+    gridMode: edit
+    gridResolution: small
+    layoutOptions:
+      mobileLayout: LIST
+    qChildListDef:
+      qData:
+        title: /title
+    qInfo:
+      qId: 1a33dbd3-5c78-452d-86e0-565c8a59233e
+      qType: sheet
+    qMetaDef:
+      description: ""
+      title: webinars
+    rank: 5
+    rows: 12
+    thumbnail:
+      qStaticContentUrlDef: {}
+...

@@ -1,0 +1,23 @@
+Id: 5b1b0188-5649-435a-8ff8-e50e6218ec92
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.13386996582264143"
+      colorMapRef: 5b1b0188-5649-435a-8ff8-e50e6218ec92
+    qFieldDefs:
+    - =Region
+    qFieldLabels:
+    - Region
+    qGrouping: N
+    title: Region
+  qInfo:
+    qId: 5b1b0188-5649-435a-8ff8-e50e6218ec92
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags:
+    - Asset Country
+    title: Region
+QOpsVersion: 3.0.2
+...

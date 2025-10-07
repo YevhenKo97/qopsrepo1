@@ -1,0 +1,27 @@
+Children:
+- bf0456dd-61b2-4f07-8db7-68d8a769fcc0
+Column: 27
+Height: 2
+Id: pAPzy
+Properties:
+  disableNavMenu: false
+  footnote: ""
+  qChildListDef:
+    qData:
+      info: /qInfo
+  qInfo:
+    qId: pAPzy
+    qType: filterpane
+  qMetaDef: {}
+  showDetails: false
+  showDetailsExpression: false
+  showTitles: true
+  subtitle: ""
+  title: Commercial Segmentation By
+  visualization: filterpane
+QOpsVersion: 3.0.2
+Row: 3
+Title: Commercial Segmentation By
+Type: filterpane
+Width: 9
+...

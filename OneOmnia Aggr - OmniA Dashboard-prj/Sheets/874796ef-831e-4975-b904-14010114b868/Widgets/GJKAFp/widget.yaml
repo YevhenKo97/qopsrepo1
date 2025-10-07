@@ -1,0 +1,263 @@
+Children: []
+Column: 15
+Height: 2
+Id: GJKAFp
+Properties:
+  disableNavMenu: false
+  extensionMeta:
+    author: Alexander Nerush <ale.nerush@gmail.com>
+    bundle:
+      description: This is a set of supported objects that expands the visualization capabilities of Qlik Sense. These can be used in addition to the objects found under 'Charts'. For support conditions and limitations, see the documentation.
+      id: qlik-visualization-bundle
+      name: Qlik Visualization bundle
+    dependencies:
+      qlik-sense: '>=5.5.x'
+    description: |-
+      A tiled chart that shows one KPI per dimension value and measure.
+      Version: 0.109.0
+    homepage: https://github.com/alner/qsSimpleKPI
+    icon: kpi
+    iconChar: puzzle
+    iconPath: M14.5,9 L13,9 L13,3.3 C13,3.1 12.9,3 12.7,3 L8,3 L8,1.5 C8,0.7 7.3,0 6.5,0 C5.7,0 5,0.7 5,1.5 L5,3 L0.3,3 C0.1,3 0,3.1 0,3.3 L0,9 L1.5,9 C2.3,9 3,9.7 3,10.5 C3,11.3 2.3,12 1.5,12 L0,12 L0,15.7 C0,15.9 0.1,16 0.3,16 L5,16 L5,14.5 C5,13.7 5.7,13 6.5,13 C7.3,13 8,13.7 8,14.5 L8,16 L12.7,16 C12.9,16 13,15.9 13,15.7 L13,12 L14.5,12 C15.3,12 16,11.3 16,10.5 C16,9.7 15.3,9 14.5,9 Z
+    installer: QlikExtensionBundler
+    isLibraryItem: true
+    isThirdParty: true
+    keywords: qlik-sense, visualization
+    license: MIT
+    name: Multi KPI
+    preview: multikpi.png
+    previewIconURL: https://test-qliksense.merckgroup.com/extensions/qlik-multi-kpi/multikpi.png
+    repository: https://github.com/alner/qsSimpleKPI
+    template: qlik-multi-kpi
+    translationKey: ""
+    type: visualization
+    version: 0.109.0
+    visible: true
+  footnote: ""
+  options:
+    backgroundColor:
+      color: '#ffffff'
+      index: 14
+    dimCenteredLabels: false
+    dimDivideBy: auto
+    dimensionsOrientation: horizontal
+    dimHideBorders: false
+    dimHideInternalBorders: false
+    dimHideLabels: false
+    dimLabelOrientation: top attached
+    dimLabelSize: small
+    dimShowAs: segment
+    divideBy: two
+    labelOrder: first
+    labelOrientation: horizontal
+    size: small
+    styles: |-
+      .statistic.statistic-0 {
+          min-width: 70% !important;
+          flex-basis: 70% !important;
+      }
+      .statistic.statistic-1 {
+          min-width: 30% !important;
+          flex-basis: 30% !important;
+      }
+    verticalAlign: center-aligned-items
+  qHyperCubeDef:
+    qCalcCond: {}
+    qCalcCondition:
+      qCond: {}
+      qMsg: {}
+    qColumnOrder: []
+    qDimensions: []
+    qDynamicScript: []
+    qExpansionState: []
+    qInitialDataFetch:
+    - qHeight: 80
+      qLeft: 0
+      qTop: 0
+      qWidth: 16
+    qInterColumnSortOrder:
+    - 0
+    - 1
+    qLayoutExclude:
+      qHyperCubeDef:
+        qCalcCond: {}
+        qCalcCondition:
+          qCond: {}
+          qMsg: {}
+        qColumnOrder: []
+        qDimensions: []
+        qDynamicScript: []
+        qExpansionState: []
+        qInitialDataFetch: []
+        qInterColumnSortOrder: []
+        qMaxStackedCells: 5000
+        qMeasures: []
+        qMode: S
+        qNoOfLeftDims: -1
+        qPseudoDimPos: -1
+        qReductionMode: N
+        qTitle: {}
+    qMaxStackedCells: 5000
+    qMeasures:
+    - qAttributeDimensions: []
+      qAttributeExpressions:
+      - qAttribute: true
+      qCalcCond: {}
+      qCalcCondition:
+        qCond: {}
+        qMsg: {}
+      qDef:
+        autoFormatTemplate: 0A
+        autoSort: true
+        cId: WfTgztM
+        conditionalValueColor: false
+        embeddedItem: ""
+        fontStyles: ""
+        groupByDimension: false
+        groupByDimensionValue: ""
+        hideLabel: false
+        hideValue: false
+        iconOrder: first
+        iconPosition: label
+        iconSize: ""
+        infographic: false
+        kpiLink: ""
+        labelColor:
+          color: '#595959'
+          index: 20
+        labelOrder: first
+        labelOrientation: ""
+        numFormatFromTemplate: true
+        ovParams: false
+        qAccumulate: 0
+        qActiveExpression: 0
+        qExpressions: []
+        qGrouping: N
+        qTags: []
+        quarantine:
+          isCustomFormatted: false
+          qNumFormat: {}
+        size: " "
+        textAlignment: center
+        useLink: false
+        valueColor:
+          color: '#595959'
+          index: 20
+        valueIcon: ""
+      qLibraryId: pNhQmmA
+      qMiniChartDef:
+        qAttributeExpressions: []
+        qMaxNumberPoints: -1
+        qOtherTotalSpec:
+          qApplyEvenWhenPossiblyWrongResult: true
+          qForceBadValueKeeping: true
+          qOtherCounted: {}
+          qOtherLimit: {}
+          qOtherLimitMode: OTHER_GT_LIMIT
+          qOtherMode: OTHER_OFF
+          qOtherSortMode: OTHER_SORT_DESCENDING
+          qReferencedExpression: {}
+          qTotalMode: TOTAL_OFF
+        qSortBy:
+          qExpression: {}
+      qSortBy:
+        qExpression: {}
+        qSortByLoadOrder: 1
+        qSortByNumeric: -1
+      qTrendLines: []
+      sheetLink: ""
+    - qAttributeDimensions: []
+      qAttributeExpressions:
+      - qAttribute: true
+      qCalcCond: {}
+      qCalcCondition:
+        qCond: {}
+        qMsg: {}
+      qDef:
+        autoFormatTemplate: 0A
+        autoSort: true
+        cId: TPFsZj
+        conditionalValueColor: true
+        embeddedItem: ""
+        fontStyles: italic
+        groupByDimension: false
+        groupByDimensionValue: ""
+        hideLabel: true
+        hideValue: false
+        iconOrder: first
+        iconPosition: value
+        iconSize: normal
+        infographic: false
+        kpiLink: ""
+        labelColor:
+          color: '#595959'
+          index: 20
+        labelOrder: first
+        labelOrientation: ""
+        numFormatFromTemplate: true
+        ovParams: true
+        qAccumulate: 0
+        qActiveExpression: 0
+        qExpressions: []
+        qGrouping: N
+        qTags: []
+        quarantine:
+          isCustomFormatted: false
+          qNumFormat: {}
+        size: mini
+        textAlignment: center
+        useLink: false
+        valueColor:
+          color: '#595959'
+          index: 20
+        valueIcon:
+          qStringExpression:
+            qExpr: |-
+              =If( ({$<$(vSetAnalysis_Consent_OnlyEmail),$(vTimeline_Interactions_SetAnalysis_Latest)>} $(vKPI_Consent_OptIn))
+              		/ ({$<$(vSetAnalysis_Consent_OnlyEmail),$(vTimeline_Interactions_SetAnalysis_Latest_Previous)>} $(vKPI_Consent_OptIn))
+              >= 1, 'lui-icon lui-icon--triangle-top', 'lui-icon lui-icon--triangle-bottom')
+      qLibraryId: b2208596-de1f-4dab-8bae-9043de4fd59a
+      qMiniChartDef:
+        qAttributeExpressions: []
+        qMaxNumberPoints: -1
+        qOtherTotalSpec:
+          qApplyEvenWhenPossiblyWrongResult: true
+          qForceBadValueKeeping: true
+          qOtherCounted: {}
+          qOtherLimit: {}
+          qOtherLimitMode: OTHER_GT_LIMIT
+          qOtherMode: OTHER_OFF
+          qOtherSortMode: OTHER_SORT_DESCENDING
+          qReferencedExpression: {}
+          qTotalMode: TOTAL_OFF
+        qSortBy:
+          qExpression: {}
+      qSortBy:
+        qExpression: {}
+        qSortByLoadOrder: 1
+        qSortByNumeric: -1
+      qTrendLines: []
+      sheetLink: ""
+    qMode: S
+    qNoOfLeftDims: -1
+    qPseudoDimPos: -1
+    qReductionMode: N
+    qTitle: {}
+  qInfo:
+    qId: GJKAFp
+    qType: qlik-multi-kpi
+  qMetaDef: {}
+  script: ""
+  showDetails: true
+  showDetailsExpression: false
+  showTitles: false
+  subtitle: ""
+  title: HCPs with Consent
+  version: 1.4
+  visualization: qlik-multi-kpi
+QOpsVersion: 3.0.2
+Row: 18
+Title: HCPs with Consent
+Type: qlik-multi-kpi
+Width: 12
+...

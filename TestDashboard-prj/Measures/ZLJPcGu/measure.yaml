@@ -1,0 +1,29 @@
+Id: ZLJPcGu
+Name: 
+Properties:
+  qInfo:
+    qId: ZLJPcGu
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    numFormatFromTemplate: true
+    qActiveExpression: 0
+    qDef: ([# Contacted HCPs - Heatmap]/[# Contacted HCPs - Heatmap - Previous])-1
+    qExpressions: []
+    qGrouping: N
+    qLabel: Contacted HCPs - %
+    qLabelExpression: ='Contacted HCPs - %'
+    qNumFormat:
+      qDec: .
+      qFmt: 0.0%
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Contacted HCPs - %
+QOpsVersion: 3.0.2
+...

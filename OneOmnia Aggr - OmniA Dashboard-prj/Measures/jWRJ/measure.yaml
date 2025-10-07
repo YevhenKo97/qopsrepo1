@@ -1,0 +1,26 @@
+Id: jWRJ
+Name: 
+Properties:
+  qInfo:
+    qId: jWRJ
+    qType: measure
+  qMeasure:
+    coloring: {}
+    qActiveExpression: 0
+    qDef: $(=$(vFocus_KPI_Web_Formula)) + Sum({1<$(vTimeline_Interactions_SetAnalysis)>} 0)
+    qExpressions: []
+    qGrouping: N
+    qLabel: Web Focus KPI
+    qLabelExpression: ='$(vFocus_KPI_Web)'
+    qNumFormat:
+      qnDec: 10
+      qType: U
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - Current
+    - Web
+    title: Web Focus KPI
+QOpsVersion: 3.0.2
+...

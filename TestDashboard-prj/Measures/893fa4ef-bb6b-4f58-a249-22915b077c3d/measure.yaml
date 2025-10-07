@@ -1,0 +1,29 @@
+Id: 893fa4ef-bb6b-4f58-a249-22915b077c3d
+Name: 
+Properties:
+  qInfo:
+    qId: 893fa4ef-bb6b-4f58-a249-22915b077c3d
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    numFormatFromTemplate: true
+    qActiveExpression: 0
+    qDef: '{<$(vChannel_F2F)>}[All Interactions RQ]'
+    qExpressions: []
+    qGrouping: N
+    qLabel: F2F Interactions RQ
+    qLabelExpression: "'F2F Interactions'"
+    qNumFormat:
+      qDec: .
+      qnDec: 2
+      qThou: ','
+      qType: U
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - M&D
+    title: F2F Interactions RQ
+QOpsVersion: 3.0.2
+...

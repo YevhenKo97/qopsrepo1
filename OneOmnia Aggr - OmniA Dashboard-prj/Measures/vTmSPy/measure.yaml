@@ -1,0 +1,30 @@
+Id: vTmSPy
+Name: 
+Properties:
+  qInfo:
+    qId: vTmSPy
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    numFormatFromTemplate: true
+    qActiveExpression: 0
+    qDef: |
+      {<$(vTopXCountries_All_Interactions_SetAnalysis)>} [All Interactions]
+    qExpressions: []
+    qGrouping: N
+    qLabel: All Interactions - Heatmap
+    qLabelExpression: "'All Interactions'"
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: "'Used in heatmap as it's affected by Heatmap dimension select'"
+    tags: []
+    title: All Interactions - Heatmap
+QOpsVersion: 3.0.2
+...

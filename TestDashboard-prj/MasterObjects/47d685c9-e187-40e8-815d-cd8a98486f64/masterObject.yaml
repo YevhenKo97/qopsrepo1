@@ -1,0 +1,30 @@
+Children:
+- 2030ef04-b30c-4784-bee6-2d30574f35a8
+- 23245f62-091c-4953-b52e-1bcf5322716f
+- 26d0b966-b0c8-4705-ac10-d65cfedcc84a
+- f0395f1f-475c-4d4d-9f0d-1a282ffb7319
+Id: 47d685c9-e187-40e8-815d-cd8a98486f64
+Name: 
+Properties:
+  footnote: ""
+  masterVersion: 0.96
+  qChildListDef:
+    qData:
+      info: /qInfo
+  qInfo:
+    qId: 47d685c9-e187-40e8-815d-cd8a98486f64
+    qType: masterobject
+  qMetaDef:
+    description: ""
+    tags:
+    - Filter
+    - Product
+    - Segment
+    title: Filter - Product
+  showDetails: false
+  showTitles: false
+  subtitle: ""
+  title: ""
+  visualization: filterpane
+QOpsVersion: 3.0.2
+...

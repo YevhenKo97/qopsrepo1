@@ -1,0 +1,40 @@
+Id: 4d90fbb5-496a-4cb5-89e0-bac125535ff6
+Name: 
+Properties:
+  qInfo:
+    qId: 4d90fbb5-496a-4cb5-89e0-bac125535ff6
+    qType: measure
+  qMeasure:
+    coloring:
+      gradient:
+        breakTypes:
+        - false
+        colors:
+        - color: '#e61e50'
+          index: 4
+        - color: '#149b5f'
+          index: 2
+        limits:
+        - 0.85
+        limitType: absolute
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '{<$(vAccount_Type),$(vAccount_Status),$(vFunction), $(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis),$(vTimeline_Interactions_SetAnalysis)>} $(vKPI_Attainment_Standard)'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Attainment Standard - based on Timeline
+    qLabelExpression: ='Attainment Standard'
+    qNumFormat:
+      qDec: ','
+      qFmt: 0,0%
+      qnDec: 2
+      qThou: .
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: Account Level
+    tags:
+    - Attainment
+    title: Attainment Standard - based on Timeline
+QOpsVersion: 3.0.2
+...

@@ -1,0 +1,30 @@
+Children:
+- 837b50e0-1666-4115-b358-fb7c51283624
+- 1c7ca1ee-2f5f-41bc-a33b-1ffc26fbe8bc
+- b82c6b30-4178-4798-8f83-e375cb47225a
+- 8ee3a45e-5719-487e-9689-dfdae8a87793
+Column: 21
+Height: 5
+Id: 13173cc6-a7be-45a9-8c93-abf62c6fa0bf
+Properties:
+  disableNavMenu: false
+  footnote: ""
+  qChildListDef:
+    qData:
+      info: /qInfo
+  qInfo:
+    qId: 13173cc6-a7be-45a9-8c93-abf62c6fa0bf
+    qType: filterpane
+  qMetaDef: {}
+  showDetails: false
+  showDetailsExpression: false
+  showTitles: false
+  subtitle: ""
+  title: ""
+  visualization: filterpane
+QOpsVersion: 3.0.2
+Row: 0
+Title: ""
+Type: filterpane
+Width: 6
+...

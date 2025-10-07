@@ -1,0 +1,99 @@
+Children:
+- 328c71a2-f0b6-4c0a-b9a1-afb9b218c817
+- 2f8998f4-b44c-4831-8710-0a7c7ab83627
+- 1d10a113-5bec-4fb9-b515-92e0ce9f4216
+Id: 6704c593-5122-49a9-8322-5fbc202acd9a
+Name: 
+Properties:
+  appid: _self
+  components:
+  - key: general
+  constrainToContainer: true
+  disableNavMenu: false
+  extensionMeta:
+    author: QlikTech International AB
+    bundle:
+      description: |-
+        This is a set of supported objects that will facilitate dashboard creation in Qlik Sense. These can be used in addition to the objects found under "Charts".
+
+        For limitations and support conditions, see the documentation.
+      id: qlik-dashboard-bundle
+      name: Qlik Dashboard bundle
+    description: The layout container object has a canvas that can hold multiple objects. In this container you can freely move objects around, as well as position the objects on top of each other or overlapping.
+    icon: layout-container
+    iconChar: puzzle
+    IconDefinition: {}
+    iconPath: M14.5,9 L13,9 L13,3.3 C13,3.1 12.9,3 12.7,3 L8,3 L8,1.5 C8,0.7 7.3,0 6.5,0 C5.7,0 5,0.7 5,1.5 L5,3 L0.3,3 C0.1,3 0,3.1 0,3.3 L0,9 L1.5,9 C2.3,9 3,9.7 3,10.5 C3,11.3 2.3,12 1.5,12 L0,12 L0,15.7 C0,15.9 0.1,16 0.3,16 L5,16 L5,14.5 C5,13.7 5.7,13 6.5,13 C7.3,13 8,13.7 8,14.5 L8,16 L12.7,16 C12.9,16 13,15.9 13,15.7 L13,12 L14.5,12 C15.3,12 16,11.3 16,10.5 C16,9.7 15.3,9 14.5,9 Z
+    installer: QlikExtensionBundler
+    isLibraryItem: true
+    isThirdParty: true
+    name: Layout container
+    supernova: true
+    template: sn-layout-container
+    translationKey: ""
+    type: visualization
+    version: 3.1.4
+    visible: true
+  footnote: ""
+  gridColumnCount: 36
+  gridRowCount: 24
+  masterVersion: 0.96
+  objects:
+  - bounds:
+      height: 12.5
+      width: 25
+      x: 75
+      y: 87.5
+    childRefId: pwrndUrf
+    condition:
+      qValueExpression: {}
+    label: Viz Lib Button - Campaign Conversion Selector
+  - bounds:
+      height: 87.5
+      width: 100
+      x: 0
+      y: 0
+    childRefId: pPwPDMLY
+    condition:
+      qValueExpression:
+        qExpr: =$(vCampaignChartTableSelector)=2
+    label: Pivot - Campaigns Conversion
+  - bounds:
+      height: 87.5
+      width: 100
+      x: 0
+      y: 0
+    childRefId: ptPesDqN
+    condition:
+      qValueExpression:
+        qExpr: =$(vCampaignChartTableSelector)=1
+    label: Funnel - Campaigns Conversion
+  qChildListDef:
+    qData:
+      childRefId: /childRefId
+      qExtendsId: /qExtendsId
+      title: /title
+      visualization: /visualization
+  qInfo:
+    qId: 6704c593-5122-49a9-8322-5fbc202acd9a
+    qType: masterobject
+  qMetaDef:
+    description: ""
+    tags:
+    - Campaigns
+    title: Layout Container - Campaigns Conversion
+  showDetails: false
+  showDetailsExpression: false
+  showGridLines: true
+  showTitles: true
+  snapToGrid: true
+  subtitle:
+    qStringExpression:
+      qExpr: "'$(vSource_Campaigns)'"
+  title:
+    qStringExpression:
+      qExpr: "'$(vLabel_Chart_Campaigns_Conversion)' & $(vTitle_header)"
+  version: 3.1.4
+  visualization: sn-layout-container
+QOpsVersion: 3.0.2
+...

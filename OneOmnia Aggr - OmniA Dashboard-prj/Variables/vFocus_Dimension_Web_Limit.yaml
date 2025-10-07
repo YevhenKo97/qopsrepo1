@@ -1,0 +1,16 @@
+Definition: If('$(vFocus_Dimension_Web_Limit_Select)' = 'Top 10', 11, 100000000)
+Description: 
+IncludeInBookmark: false
+IsScript: false
+Name: vFocus_Dimension_Web_Limit
+NumberPresentation:
+  qDec: 
+  qFmt: 
+  qnDec: 10
+  qThou: 
+  qType: U
+  qUseThou: 0
+QOpsVersion: 3.0.2
+Tags: []
+Type: variable
+...

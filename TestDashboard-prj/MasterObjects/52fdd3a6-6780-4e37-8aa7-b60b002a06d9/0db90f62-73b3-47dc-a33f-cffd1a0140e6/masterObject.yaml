@@ -1,0 +1,13 @@
+Children: []
+Id: 0db90f62-73b3-47dc-a33f-cffd1a0140e6
+Name: 
+Properties:
+  childRefId: psvDJwyn
+  isDefaultPresetApplied: true
+  qExtendsId: bcb54596-9451-4d7b-896b-5ff5d9f41658
+  qInfo:
+    qId: 0db90f62-73b3-47dc-a33f-cffd1a0140e6
+    qType: childObject
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+...

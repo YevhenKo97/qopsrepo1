@@ -1,0 +1,12 @@
+choiceValues:
+- Dashboard-bundle
+- Visualization-bundle
+- QOps bundle
+description: ""
+name: ExtensionBundle
+objectTypes:
+- Extension
+privileges: 
+QOpsVersion: 3.0.2
+valueType: Text
+...

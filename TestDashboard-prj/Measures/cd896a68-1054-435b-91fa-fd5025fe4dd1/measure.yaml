@@ -1,0 +1,32 @@
+Id: cd896a68-1054-435b-91fa-fd5025fe4dd1
+Name: 
+Properties:
+  qInfo:
+    qId: cd896a68-1054-435b-91fa-fd5025fe4dd1
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: |-
+      ({<$(vAccount_Type),$(vAccount_Status),$(vFunction), $(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis),$(vTimeline_Interactions_SetAnalysis),$(vChannel_Type),$(vAccount_TargetType_FFE_SetAnalysis)>} $(vKPI_Interactions_Relevant_Sum))
+      / ({<$(vAccount_Type),$(vAccount_Status),$(vFunction), $(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis),$(vTimeline_Interactions_SetAnalysis),$(vChannel_Type)>} $(vKPI_Interactions_Relevant_Sum))
+    qExpressions: []
+    qGrouping: N
+    qLabel: Interactions Target% Commercial SUM - based on Timeline and Target Type Select (1)
+    qLabelExpression: ='Interactions in Target%'
+    qNumFormat:
+      qDec: ','
+      qFmt: 0,0%
+      qnDec: 2
+      qThou: .
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: Interactions from all sources (Calls, RTE, MC) to target accounts
+    tags:
+    - Commercial
+    - Library
+    title: Interactions Target% Commercial SUM - based on Timeline and Target Type Select (1)
+QOpsVersion: 3.0.2
+...

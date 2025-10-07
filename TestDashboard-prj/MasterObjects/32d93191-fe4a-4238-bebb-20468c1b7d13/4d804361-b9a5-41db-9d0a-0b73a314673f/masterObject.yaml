@@ -1,0 +1,12 @@
+Children: []
+Id: 4d804361-b9a5-41db-9d0a-0b73a314673f
+Name: 
+Properties:
+  childRefId: SLutBDX
+  qExtendsId: 887ab9ba-f146-4d96-a7c1-b65c6e63e2e1
+  qInfo:
+    qId: 4d804361-b9a5-41db-9d0a-0b73a314673f
+    qType: childObject
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+...

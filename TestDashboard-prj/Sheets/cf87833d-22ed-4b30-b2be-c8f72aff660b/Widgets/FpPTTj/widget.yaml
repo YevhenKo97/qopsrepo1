@@ -1,0 +1,16 @@
+Children: []
+Column: 24
+Height: 9
+Id: FpPTTj
+Properties:
+  qExtendsId: d28aed1d-78ae-4a4c-8a87-99303910aca1
+  qInfo:
+    qId: FpPTTj
+    qType: sn-layout-container
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 8
+Title: ='$(vLabel_chart_rte_email_distribution)' & $(vTitle_header)
+Type: sn-layout-container
+Width: 12
+...

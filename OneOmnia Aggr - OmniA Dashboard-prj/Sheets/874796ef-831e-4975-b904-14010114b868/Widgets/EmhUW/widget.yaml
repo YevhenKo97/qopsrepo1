@@ -1,0 +1,30 @@
+Children:
+- 179887dd-3974-4be0-a24b-02019762aa3b
+- 29d684ed-fe27-435b-bff0-cfcb2bdf8641
+- 59975c81-6379-48ca-9105-983bfb0d2a29
+- 03555265-25aa-4491-9be4-252e3b475c10
+Column: 0
+Height: 4
+Id: EmhUW
+Properties:
+  disableNavMenu: false
+  footnote: ""
+  qChildListDef:
+    qData:
+      info: /qInfo
+  qInfo:
+    qId: EmhUW
+    qType: filterpane
+  qMetaDef: {}
+  showDetails: false
+  showDetailsExpression: false
+  showTitles: false
+  subtitle: ""
+  title: ""
+  visualization: filterpane
+QOpsVersion: 3.0.2
+Row: 12
+Title: ""
+Type: filterpane
+Width: 4
+...

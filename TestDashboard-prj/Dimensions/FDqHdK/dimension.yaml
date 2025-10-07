@@ -1,0 +1,23 @@
+Id: FDqHdK
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.6026004809219232"
+      hasValueColors: false
+    qFieldDefs:
+    - HCP Country
+    qFieldLabels:
+    - ""
+    qGrouping: N
+    qLabelExpression: ='HCP Country'
+    title: HCP Country
+  qInfo:
+    qId: FDqHdK
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags: []
+    title: HCP Country
+QOpsVersion: 3.0.2
+...

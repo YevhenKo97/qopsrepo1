@@ -1,0 +1,267 @@
+Children: []
+Id: 6394b95a-c84a-49e0-9b69-9d1c37dae268
+Name: 
+Properties:
+  barGrouping:
+    grouping: stacked
+  color:
+    altLabel: DMHJgF
+    auto: true
+    autoMinMax: true
+    byDimDef:
+      key: DMHJgF
+      label: DMHJgF
+      type: libraryItem
+    byMeasureDef:
+      activeMeasureIndex: 0
+      key: EJYyJR
+      label: EJYyJR
+      type: libraryItem
+    dimensionScheme: "12"
+    expressionIsColor: true
+    expressionLabel: ""
+    formatting:
+      numFormatFromTemplate: true
+      qNumFormat: 
+      quarantine:
+        isCustomFormatted: false
+        qNumFormat: {}
+    measureMax: 10
+    measureMin: 0
+    measureScheme: sg
+    mode: primary
+    paletteColor:
+      index: 6
+    persistent: false
+    reverseScheme: false
+    useBaseColors: off
+    useDimColVal: true
+    useMeasureGradient: true
+  components: []
+  dataPoint:
+    showLabels: true
+    showSegmentLabels: false
+    showTotalLabels: true
+  dimensionAxis:
+    axisDisplayMode: auto
+    continuousAuto: true
+    dock: near
+    label: auto
+    maxVisibleItems: 10
+    show: labels
+  disableNavMenu: false
+  footnote: ""
+  gridLine:
+    auto: false
+    spacing: 0
+  legend:
+    dock: auto
+    show: true
+    showTitle: false
+  masterVersion: 0.96
+  measureAxis:
+    autoMinMax: true
+    dock: near
+    max: 10
+    min: 0
+    minMax: min
+    show: none
+    spacing: 1
+  orientation: vertical
+  preferContinuousAxis: true
+  qHyperCubeDef:
+    qCalcCond: {}
+    qCalcCondition:
+      qCond: {}
+      qMsg: {}
+    qColumnOrder: []
+    qDimensions:
+    - qAttributeDimensions: []
+      qAttributeExpressions: []
+      qCalcCond: {}
+      qCalcCondition:
+        qCond: {}
+        qMsg: {}
+      qDef:
+        autoSort: true
+        cId: EnhUG
+        othersLabel: Others
+        qActiveField: 0
+        qFieldDefs: []
+        qFieldLabels: []
+        qGrouping: N
+        qNumberPresentations: []
+        qSortCriterias:
+        - qExpression: {}
+          qSortByAscii: 1
+          qSortByLoadOrder: 1
+          qSortByNumeric: 1
+      qLibraryId: DMHJgF
+      qOtherLabel:
+        qv: Others
+      qOtherTotalSpec:
+        qApplyEvenWhenPossiblyWrongResult: true
+        qForceBadValueKeeping: true
+        qOtherCounted:
+          qv: "10"
+        qOtherLimit:
+          qv: "0"
+        qOtherLimitMode: OTHER_GE_LIMIT
+        qOtherMode: OTHER_OFF
+        qOtherSortMode: OTHER_SORT_DESCENDING
+        qReferencedExpression: {}
+        qTotalMode: TOTAL_OFF
+      qTotalLabel: {}
+    qDynamicScript: []
+    qExpansionState: []
+    qInitialDataFetch:
+    - qHeight: 500
+      qLeft: 0
+      qTop: 0
+      qWidth: 17
+    qInterColumnSortOrder:
+    - 0
+    - 1
+    - 2
+    qLayoutExclude:
+      qHyperCubeDef:
+        qCalcCond: {}
+        qCalcCondition:
+          qCond: {}
+          qMsg: {}
+        qColumnOrder: []
+        qDimensions: []
+        qDynamicScript: []
+        qExpansionState: []
+        qInitialDataFetch: []
+        qInterColumnSortOrder: []
+        qMaxStackedCells: 5000
+        qMeasures: []
+        qMode: S
+        qNoOfLeftDims: -1
+        qPseudoDimPos: -1
+        qReductionMode: N
+        qTitle: {}
+    qMaxStackedCells: 5000
+    qMeasures:
+    - $$hashKey: object:32683
+      qAttributeDimensions: []
+      qAttributeExpressions: []
+      qCalcCond: {}
+      qCalcCondition:
+        qCond: {}
+        qMsg: {}
+      qDef:
+        autoSort: true
+        cId: pdhTxpX
+        numFormatFromTemplate: true
+        qAccumulate: 0
+        qActiveExpression: 0
+        qExpressions: []
+        qGrouping: N
+        qTags: []
+        quarantine:
+          isCustomFormatted: false
+          qNumFormat: {}
+      qLibraryId: EJYyJR
+      qMiniChartDef:
+        qAttributeExpressions: []
+        qMaxNumberPoints: -1
+        qOtherTotalSpec:
+          qApplyEvenWhenPossiblyWrongResult: true
+          qForceBadValueKeeping: true
+          qOtherCounted: {}
+          qOtherLimit: {}
+          qOtherLimitMode: OTHER_GT_LIMIT
+          qOtherMode: OTHER_OFF
+          qOtherSortMode: OTHER_SORT_DESCENDING
+          qReferencedExpression: {}
+          qTotalMode: TOTAL_OFF
+        qSortBy:
+          qExpression: {}
+      qSortBy:
+        qExpression: {}
+        qSortByLoadOrder: 1
+        qSortByNumeric: -1
+      qTrendLines: []
+    - qAttributeDimensions: []
+      qAttributeExpressions: []
+      qCalcCond: {}
+      qCalcCondition:
+        qCond: {}
+        qMsg: {}
+      qDef:
+        autoSort: true
+        cId: YhJmBy
+        numFormatFromTemplate: true
+        qAccumulate: 0
+        qActiveExpression: 0
+        qExpressions: []
+        qGrouping: N
+        qTags: []
+        quarantine:
+          isCustomFormatted: false
+          qNumFormat: {}
+      qLibraryId: b7563833-f785-4439-b21d-e017d7419e00
+      qMiniChartDef:
+        qAttributeExpressions: []
+        qMaxNumberPoints: -1
+        qOtherTotalSpec:
+          qApplyEvenWhenPossiblyWrongResult: true
+          qForceBadValueKeeping: true
+          qOtherCounted: {}
+          qOtherLimit: {}
+          qOtherLimitMode: OTHER_GT_LIMIT
+          qOtherMode: OTHER_OFF
+          qOtherSortMode: OTHER_SORT_DESCENDING
+          qReferencedExpression: {}
+          qTotalMode: TOTAL_OFF
+        qSortBy:
+          qExpression: {}
+      qSortBy:
+        qExpression: {}
+        qSortByLoadOrder: 1
+        qSortByNumeric: -1
+      qTrendLines: []
+    qMode: S
+    qNoOfLeftDims: -1
+    qPseudoDimPos: -1
+    qReductionMode: N
+    qSuppressMissing: true
+    qTitle: {}
+  qInfo:
+    qId: 6394b95a-c84a-49e0-9b69-9d1c37dae268
+    qType: masterobject
+  qMetaDef:
+    description: ""
+    tags:
+    - Mouse-Over
+    title: Earned vs. Planned Interactions in MCCP
+  refLine:
+    dimRefLines: []
+    refLines: []
+  script: ""
+  scrollbar: miniChart
+  scrollStartPos: 0
+  showDetails: false
+  showDetailsExpression: false
+  showDisclaimer: true
+  showMiniChartForContinuousAxis: true
+  showTitles: true
+  subtitle: ""
+  title:
+    qStringExpression:
+      qExpr: "'Earned vs. Planned Interactions in MCCP'"
+  tooltip:
+    auto: true
+    chart:
+      style:
+        size: medium
+    data: {}
+    description: ""
+    hideBasic: false
+    title: ""
+  version: 1.28.0
+  visualization: barchart
+QOpsVersion: 3.0.2
+...

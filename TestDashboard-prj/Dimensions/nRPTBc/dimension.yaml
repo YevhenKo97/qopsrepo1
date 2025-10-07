@@ -1,0 +1,24 @@
+Id: nRPTBc
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.4037002471631572"
+      colorMapRef: nRPTBc
+      hasValueColors: false
+    qFieldDefs:
+    - =[Campaign Name]
+    qFieldLabels:
+    - Campaign Name
+    qGrouping: N
+    qLabelExpression: ='Campaign Name'
+    title: Campaign Name
+  qInfo:
+    qId: nRPTBc
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Campaign Name
+QOpsVersion: 3.0.2
+...

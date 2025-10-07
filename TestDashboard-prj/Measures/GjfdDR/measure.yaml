@@ -1,0 +1,32 @@
+Id: GjfdDR
+Name: 
+Properties:
+  qInfo:
+    qId: GjfdDR
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    numFormatFromTemplate: true
+    qActiveExpression: 0
+    qDef: |-
+      [Campaign received]
+      /
+      [# HCP Campaign Emails Sent]
+    qExpressions: []
+    qGrouping: N
+    qLabel: Campaign Received Email Conversion
+    qLabelExpression: ='% HCPs received email'
+    qNumFormat:
+      qDec: .
+      qFmt: 0%
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Campaign Received Email Conversion
+QOpsVersion: 3.0.2
+...

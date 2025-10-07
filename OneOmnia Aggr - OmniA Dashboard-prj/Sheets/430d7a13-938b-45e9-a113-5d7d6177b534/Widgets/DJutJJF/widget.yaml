@@ -1,0 +1,30 @@
+Children:
+- c44bc406-6dcd-4e17-b5a2-a4c90a43e1d1
+- 391d28e5-cffb-49bb-8ad4-d21a6d9b56e1
+- 0cbdf176-ae40-4094-b524-f54262c1887b
+- e3dcc061-a33b-4401-beab-8dcb95ad5c2b
+Column: 20
+Height: 5
+Id: DJutJJF
+Properties:
+  disableNavMenu: false
+  footnote: ""
+  qChildListDef:
+    qData:
+      info: /qInfo
+  qInfo:
+    qId: DJutJJF
+    qType: filterpane
+  qMetaDef: {}
+  showDetails: false
+  showDetailsExpression: false
+  showTitles: true
+  subtitle: ""
+  title: Segmenation
+  visualization: filterpane
+QOpsVersion: 3.0.2
+Row: 7
+Title: Segmenation
+Type: filterpane
+Width: 4
+...

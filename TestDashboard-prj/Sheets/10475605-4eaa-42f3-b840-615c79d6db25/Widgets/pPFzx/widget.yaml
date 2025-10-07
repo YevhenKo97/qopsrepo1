@@ -1,0 +1,16 @@
+Children: []
+Column: 0
+Height: 13
+Id: pPFzx
+Properties:
+  qExtendsId: 6704c593-5122-49a9-8322-5fbc202acd9a
+  qInfo:
+    qId: pPFzx
+    qType: sn-layout-container
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 9
+Title: "'$(vLabel_Chart_Campaigns_Conversion)' & $(vTitle_header)"
+Type: sn-layout-container
+Width: 12
+...

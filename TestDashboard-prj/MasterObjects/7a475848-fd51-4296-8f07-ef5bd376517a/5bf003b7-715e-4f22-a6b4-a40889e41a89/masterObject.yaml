@@ -1,0 +1,13 @@
+Children: []
+Id: 5bf003b7-715e-4f22-a6b4-a40889e41a89
+Name: 
+Properties:
+  childRefId: pakqpqkP
+  isDefaultPresetApplied: true
+  qExtendsId: a6a6e82c-a785-4b98-b5d1-4eead78b4975
+  qInfo:
+    qId: 5bf003b7-715e-4f22-a6b4-a40889e41a89
+    qType: childObject
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+...

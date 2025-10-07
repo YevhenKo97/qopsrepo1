@@ -1,0 +1,31 @@
+Children:
+- 6750c074-6a98-490d-841a-13ed2b9664ae
+- b012e4aa-c4ec-4f40-9bcc-91d840865d03
+- 51fe3711-e841-4250-b84b-d0ec987226a6
+- 452ecb69-e6fe-4c07-b1ad-db39eeaa27c7
+- 0c59006b-7cec-4e1c-a311-3d58acca1901
+- 2665fa80-10bc-4c0f-9ae1-5048ab15bbf2
+Id: 56bc8630-777a-4b7e-b7da-0be49cf73911
+Name: 
+Properties:
+  disableNavMenu: false
+  footnote: ""
+  masterVersion: 0.96
+  qChildListDef:
+    qData:
+      info: /qInfo
+  qInfo:
+    qId: 56bc8630-777a-4b7e-b7da-0be49cf73911
+    qType: masterobject
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Geo Email
+  showDetails: false
+  showDetailsExpression: false
+  showTitles: true
+  subtitle: ""
+  title: Geo Email
+  visualization: filterpane
+QOpsVersion: 3.0.2
+...

@@ -1,0 +1,13 @@
+Children: []
+Id: c1689de5-ff58-47ca-a813-9affa1814277
+Name: 
+Properties:
+  childRefId: pUsLwvaf
+  isDefaultPresetApplied: true
+  qExtendsId: c7bbb7d3-2a23-49c9-b4e5-3039609265e9
+  qInfo:
+    qId: c1689de5-ff58-47ca-a813-9affa1814277
+    qType: childObject
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+...

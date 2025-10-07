@@ -1,0 +1,24 @@
+Id: 5527b9b8-5237-4028-a0a7-3534be69e8f4
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.32819738094809536"
+      colorMapRef: 5527b9b8-5237-4028-a0a7-3534be69e8f4
+      hasValueColors: false
+    qFieldDefs:
+    - Subregion 1
+    qFieldLabels:
+    - Subregion 1
+    qGrouping: N
+    qLabelExpression: "'Subregion'"
+    title: Subregion 1
+  qInfo:
+    qId: 5527b9b8-5237-4028-a0a7-3534be69e8f4
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Subregion 1
+QOpsVersion: 3.0.2
+...

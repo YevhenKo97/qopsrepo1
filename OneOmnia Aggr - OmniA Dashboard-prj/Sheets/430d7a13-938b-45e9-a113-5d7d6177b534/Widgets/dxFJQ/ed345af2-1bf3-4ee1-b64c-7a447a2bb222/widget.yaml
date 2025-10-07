@@ -1,0 +1,52 @@
+Children: []
+Column: 0
+Height: 0
+Id: ed345af2-1bf3-4ee1-b64c-7a447a2bb222
+Properties:
+  disableNavMenu: false
+  footnote: ""
+  qInfo:
+    qId: ed345af2-1bf3-4ee1-b64c-7a447a2bb222
+    qType: listbox
+  qListObjectDef:
+    disableNavMenu: false
+    footnote: ""
+    qDef:
+      autoSort: true
+      cId: njPpt
+      qActiveField: 0
+      qFieldDefs:
+      - GlobalTopic
+      qFieldLabels:
+      - ""
+      qGrouping: N
+      qNumberPresentations: []
+      qSortCriterias:
+      - qExpression: {}
+        qSortByAscii: 1
+        qSortByLoadOrder: 1
+        qSortByNumeric: 1
+        qSortByState: 1
+    qExpressions: []
+    qFrequencyMode: N
+    qInitialDataFetch: []
+    qOtherTotalSpec: {}
+    qShowAlternatives: true
+    showDetails: false
+    showDetailsExpression: false
+    showTitles: true
+    subtitle: ""
+    title: ""
+  qMetaDef: {}
+  showDetails: false
+  showDetailsExpression: false
+  showTitles: true
+  subtitle: ""
+  title: 'Tag: Glogal topic'
+  visualization: listbox
+QOpsVersion: 3.0.2
+Row: 0
+Title: 'Tag: Glogal topic'
+Type: listbox
+Width: 0
+...

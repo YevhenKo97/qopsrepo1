@@ -1,0 +1,29 @@
+Id: dce26160-93f4-46a5-ac1d-54eff1ffe28e
+Name: 
+Properties:
+  qInfo:
+    qId: dce26160-93f4-46a5-ac1d-54eff1ffe28e
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '{<$(vTimeline_Interactions_SetAnalysis_Previous),$(vFunction), $(vAdditionalConditionsSetAnalysis),$(=$(vCalendarExclusionSetAnalysis))>}$(vKPI_RTE_Email_UnsubscribeRate%)'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Emails Unsubscribed Rate% previous (RTE)
+    qLabelExpression: ='Unsubscribed Rate% Previous'
+    qNumFormat:
+      qDec: ','
+      qFmt: 0.00%
+      qnDec: 2
+      qThou: .
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - RTE
+    title: Emails Unsubscribed Rate% previous (RTE)
+QOpsVersion: 3.0.2
+...

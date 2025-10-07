@@ -1,0 +1,32 @@
+Id: xBsyE
+Name: 
+Properties:
+  qInfo:
+    qId: xBsyE
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    numFormatFromTemplate: true
+    qActiveExpression: 0
+    qDef: |-
+      {<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis),$(vFunction),$(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis),[_Target_Customer_MyTarget_Territory]={1}>}
+      (sum(Interaction_CE_Qty)
+      /($(=All_Targeted_HCPs)))
+    qExpressions: []
+    qGrouping: N
+    qLabel: Current HCP Engagement Trend
+    qLabelExpression: "'Current'"
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0.0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Current HCP Engagement Trend
+QOpsVersion: 3.0.2
+...

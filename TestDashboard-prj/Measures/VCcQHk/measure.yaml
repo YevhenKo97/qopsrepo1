@@ -1,0 +1,29 @@
+Id: VCcQHk
+Name: 
+Properties:
+  qInfo:
+    qId: VCcQHk
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    numFormatFromTemplate: true
+    qActiveExpression: 0
+    qDef: hcp_eng_nototal
+    qExpressions: []
+    qGrouping: N
+    qLabel: HCP Engagement Score
+    qLabelExpression: "'HCP Engagement Score'"
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0.0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: HCP Engagement Score
+QOpsVersion: 3.0.2
+...

@@ -1,0 +1,16 @@
+Children: []
+Column: 24
+Height: 3
+Id: QFmcEK
+Properties:
+  qExtendsId: 92124bd5-b251-40bc-8774-76143082de6c
+  qInfo:
+    qId: QFmcEK
+    qType: VizlibKPI
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 4
+Title: ""
+Type: VizlibKPI
+Width: 6
+...

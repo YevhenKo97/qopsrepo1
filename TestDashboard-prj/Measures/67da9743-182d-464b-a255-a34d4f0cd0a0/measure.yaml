@@ -1,0 +1,34 @@
+Id: 67da9743-182d-464b-a255-a34d4f0cd0a0
+Name: 
+Properties:
+  qInfo:
+    qId: 67da9743-182d-464b-a255-a34d4f0cd0a0
+    qType: measure
+  qMeasure:
+    coloring:
+      baseColor:
+        color: '#9072cf'
+        index: 36
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '{<$(vAccount_Type),$(vAccount_Status),$(vFunction), $(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis),$(vTimeline_Interactions_SetAnalysis),$(vChannel_Type),$(vAccount_TargetType_FFE_SetAnalysis)>} Sum(Aggr(If($(vKPI_Interactions_Relevant_Sum) = 2, 1, 0), Account_Cnt))'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Frequency Band - 2 Visits
+    qLabelExpression: ='2'
+    qNumFormat:
+      qDec: ','
+      qFmt: '#.##0'
+      qnDec: 2
+      qThou: .
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - Accounts
+    - Commercial
+    - Library
+    title: Frequency Band - 2 Visits
+QOpsVersion: 3.0.2
+...

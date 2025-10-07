@@ -1,0 +1,29 @@
+Id: ae3a7798-59ac-4192-a4e5-055db72776b2
+Name: 
+Properties:
+  qInfo:
+    qId: ae3a7798-59ac-4192-a4e5-055db72776b2
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '{<$(vAccount_Type),$(vAccount_Status),$(vRolling 6 month),$(vFunction),$(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis)>}($(vKPI_MC_Email_OpenRate%))'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Emails Open Rate% (MC) RQ6
+    qLabelExpression: ='$(vLabel_email_open_rate)'
+    qNumFormat:
+      qDec: .
+      qFmt: 0%
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: MC
+    tags:
+    - Marketing Cloud
+    title: Emails Open Rate% (MC) RQ6
+QOpsVersion: 3.0.2
+...

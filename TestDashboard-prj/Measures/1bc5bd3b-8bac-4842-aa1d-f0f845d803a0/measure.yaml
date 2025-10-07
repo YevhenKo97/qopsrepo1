@@ -1,0 +1,28 @@
+Id: 1bc5bd3b-8bac-4842-aa1d-f0f845d803a0
+Name: 
+Properties:
+  qInfo:
+    qId: 1bc5bd3b-8bac-4842-aa1d-f0f845d803a0
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    numFormatFromTemplate: true
+    qActiveExpression: 0
+    qDef: =$(vNumKM($(#=[All Interactions - Previous]),0.00))
+    qExpressions: []
+    qGrouping: N
+    qLabel: All Interactions KPI - Previous
+    qLabelExpression: "'All Interactions Previous'"
+    qNumFormat:
+      qDec: .
+      qnDec: 2
+      qThou: ','
+      qType: U
+      qUseThou: 0
+  qMetaDef:
+    description: "'Not affected by Heatmap dimension select'"
+    tags: []
+    title: All Interactions KPI - Previous
+QOpsVersion: 3.0.2
+...

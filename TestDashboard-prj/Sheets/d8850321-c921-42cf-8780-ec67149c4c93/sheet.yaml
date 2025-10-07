@@ -1,0 +1,37 @@
+QOpsVersion: 3.0.2
+Sheet:
+  Approved: true
+  Description: ""
+  Id: d8850321-c921-42cf-8780-ec67149c4c93
+  Owner:
+    userDirectory: DVSTS
+    userId: test
+  Published: true
+  Title: Corp journeys
+SheetProperties:
+  Id: d8850321-c921-42cf-8780-ec67149c4c93
+  Properties:
+    columns: 36
+    customRowBase: 12
+    gridMode: edit
+    gridResolution: large
+    height: 150
+    layoutOptions:
+      extendable: true
+      mobileLayout: LIST
+      sheetMode: RESPONSIVE
+    qChildListDef:
+      qData:
+        title: /title
+    qInfo:
+      qId: d8850321-c921-42cf-8780-ec67149c4c93
+      qType: sheet
+    qMetaDef:
+      description: ""
+      title: Corp journeys
+    rank: -1.9375
+    rows: 27
+    thumbnail:
+      qStaticContentUrlDef:
+        qUrl: /appcontent/_self/OneOmnia_Omnia_corp_emails_journeys.png
+...

@@ -1,0 +1,1595 @@
+Children: []
+Column: 0
+Height: 9
+Id: pKdmJdP
+Properties:
+  components:
+  - key: bar
+    style:
+      strokeColor:
+        color: '#205891'
+        index: -1
+      strokeWidth: none
+      width: 0.74
+  disableNavMenu: false
+  footnote:
+    qStringExpression:
+      qExpr: ='$(vWebinar_Footnote_Details_Table)'
+  masterVersion: 0.96
+  qHyperCubeDef:
+    columnWidths:
+    - - 512
+    - - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+    customErrorMessage:
+      calcCond: ""
+    qCalcCond: {}
+    qCalcCondition:
+      qCond: {}
+      qMsg:
+        qv: ='Please select at least one Country or Account country or Account to show the data'
+    qColumnOrder:
+    - 0
+    - 1
+    - 2
+    qDimensions:
+    - qAttributeDimensions: []
+      qAttributeExpressions:
+      - qAttribute: true
+      - qAttribute: true
+      qCalcCond: {}
+      qCalcCondition:
+        qCond:
+          qv: =SubStringCount(concat(field_Webinar,'|'), 'Region')
+        qMsg: {}
+      qDef:
+        autoSort: true
+        cId: GjtjZb
+        othersLabel: Others
+        qActiveField: 0
+        qFieldDefs: []
+        qFieldLabels: []
+        qGrouping: N
+        qNumberPresentations: []
+        qSortCriterias:
+        - qExpression: {}
+          qSortByAscii: 1
+          qSortByLoadOrder: 1
+          qSortByNumeric: 1
+        textAlign:
+          align: left
+          auto: true
+      qLibraryId: 258c207c-534d-4d5e-99b5-4cf58270199a
+      qNullSuppression: true
+      qOtherLabel:
+        qv: Others
+      qOtherTotalSpec:
+        qApplyEvenWhenPossiblyWrongResult: true
+        qForceBadValueKeeping: true
+        qOtherCounted:
+          qv: "10"
+        qOtherLimit:
+          qv: "0"
+        qOtherLimitMode: OTHER_GE_LIMIT
+        qOtherMode: OTHER_OFF
+        qOtherSortMode: OTHER_SORT_DESCENDING
+        qReferencedExpression: {}
+        qTotalMode: TOTAL_EXPR
+      qTotalLabel:
+        qv: Totals
+    - qAttributeDimensions: []
+      qAttributeExpressions:
+      - qAttribute: true
+      - qAttribute: true
+      qCalcCond: {}
+      qCalcCondition:
+        qCond:
+          qv: =SubStringCount(concat(field_Webinar,'|'), 'Subregion 1')
+        qMsg: {}
+      qDef:
+        autoSort: true
+        cId: CQTHzjJ
+        othersLabel: Others
+        qActiveField: 0
+        qFieldDefs: []
+        qFieldLabels: []
+        qGrouping: N
+        qNumberPresentations: []
+        qSortCriterias:
+        - qExpression: {}
+          qSortByAscii: 1
+          qSortByLoadOrder: 1
+          qSortByNumeric: 1
+        textAlign:
+          align: left
+          auto: true
+      qLibraryId: 3c2c6946-4359-4b8c-bce3-2fad9e79db06
+      qNullSuppression: true
+      qOtherLabel:
+        qv: Others
+      qOtherTotalSpec:
+        qApplyEvenWhenPossiblyWrongResult: true
+        qForceBadValueKeeping: true
+        qOtherCounted:
+          qv: "10"
+        qOtherLimit:
+          qv: "0"
+        qOtherLimitMode: OTHER_GE_LIMIT
+        qOtherMode: OTHER_OFF
+        qOtherSortMode: OTHER_SORT_DESCENDING
+        qReferencedExpression: {}
+        qTotalMode: TOTAL_EXPR
+      qTotalLabel:
+        qv: Totals
+    - qAttributeDimensions: []
+      qAttributeExpressions:
+      - qAttribute: true
+      - qAttribute: true
+      qCalcCond: {}
+      qCalcCondition:
+        qCond:
+          qv: =SubStringCount(concat(field_Webinar,'|'), 'Country')
+        qMsg: {}
+      qDef:
+        autoSort: true
+        cId: RYQTKt
+        othersLabel: Others
+        qActiveField: 0
+        qFieldDefs: []
+        qFieldLabels: []
+        qGrouping: N
+        qNumberPresentations: []
+        qSortCriterias:
+        - qExpression: {}
+          qSortByAscii: 1
+          qSortByLoadOrder: 1
+          qSortByNumeric: 1
+        textAlign:
+          align: left
+          auto: true
+      qLibraryId: daf64fda-12e2-4b85-bb58-84944933f7ec
+      qNullSuppression: true
+      qOtherLabel:
+        qv: Others
+      qOtherTotalSpec:
+        qApplyEvenWhenPossiblyWrongResult: true
+        qForceBadValueKeeping: true
+        qOtherCounted:
+          qv: "10"
+        qOtherLimit:
+          qv: "0"
+        qOtherLimitMode: OTHER_GE_LIMIT
+        qOtherMode: OTHER_OFF
+        qOtherSortMode: OTHER_SORT_DESCENDING
+        qReferencedExpression: {}
+        qTotalMode: TOTAL_EXPR
+      qTotalLabel:
+        qv: Totals
+    - qAttributeDimensions: []
+      qAttributeExpressions:
+      - qAttribute: true
+      - qAttribute: true
+      qCalcCond: {}
+      qCalcCondition:
+        qCond:
+          qv: =SubStringCount(concat(field_Webinar,'|'), 'Email name')
+        qMsg: {}
+      qDef:
+        autoSort: true
+        cId: feqmpVQ
+        othersLabel: Others
+        qActiveField: 0
+        qFieldDefs: []
+        qFieldLabels: []
+        qGrouping: N
+        qNumberPresentations: []
+        qSortCriterias:
+        - qExpression: {}
+          qSortByAscii: 1
+          qSortByLoadOrder: 1
+          qSortByNumeric: 1
+        textAlign:
+          align: left
+          auto: true
+      qLibraryId: 5f7623da-75f5-401d-908b-2fc510deb5fc
+      qNullSuppression: true
+      qOtherLabel:
+        qv: Others
+      qOtherTotalSpec:
+        qApplyEvenWhenPossiblyWrongResult: true
+        qForceBadValueKeeping: true
+        qOtherCounted:
+          qv: "10"
+        qOtherLimit:
+          qv: "0"
+        qOtherLimitMode: OTHER_GE_LIMIT
+        qOtherMode: OTHER_OFF
+        qOtherSortMode: OTHER_SORT_DESCENDING
+        qReferencedExpression: {}
+        qTotalMode: TOTAL_EXPR
+      qTotalLabel:
+        qv: Totals
+    - qAttributeDimensions: []
+      qAttributeExpressions:
+      - qAttribute: true
+      - qAttribute: true
+      qCalcCond: {}
+      qCalcCondition:
+        qCond:
+          qv: =SubStringCount(concat(field_Webinar,'|'), 'Email subject')
+        qMsg: {}
+      qDef:
+        autoSort: true
+        cId: vXmZ
+        othersLabel: Others
+        qActiveField: 0
+        qFieldDefs: []
+        qFieldLabels: []
+        qGrouping: N
+        qNumberPresentations: []
+        qSortCriterias:
+        - qExpression: {}
+          qSortByAscii: 1
+          qSortByLoadOrder: 1
+          qSortByNumeric: 1
+        textAlign:
+          align: left
+          auto: true
+      qLibraryId: 9a9a2274-dc94-43d7-8609-8ea3fc9f2049
+      qNullSuppression: true
+      qOtherLabel:
+        qv: Others
+      qOtherTotalSpec:
+        qApplyEvenWhenPossiblyWrongResult: true
+        qForceBadValueKeeping: true
+        qOtherCounted:
+          qv: "10"
+        qOtherLimit:
+          qv: "0"
+        qOtherLimitMode: OTHER_GE_LIMIT
+        qOtherMode: OTHER_OFF
+        qOtherSortMode: OTHER_SORT_DESCENDING
+        qReferencedExpression: {}
+        qTotalMode: TOTAL_EXPR
+      qTotalLabel:
+        qv: Totals
+    - qAttributeDimensions: []
+      qAttributeExpressions:
+      - qAttribute: true
+      - qAttribute: true
+      qCalcCond: {}
+      qCalcCondition:
+        qCond:
+          qv: =SubStringCount(concat(field_Webinar,'|'), 'Campaign ID')
+        qMsg: {}
+      qDef:
+        autoSort: true
+        cId: gDpSAm
+        othersLabel: Others
+        qActiveField: 0
+        qFieldDefs: []
+        qFieldLabels: []
+        qGrouping: N
+        qNumberPresentations: []
+        qSortCriterias:
+        - qExpression: {}
+          qSortByAscii: 1
+          qSortByLoadOrder: 1
+          qSortByNumeric: 1
+        textAlign:
+          align: left
+          auto: true
+      qLibraryId: pVdcNPh
+      qNullSuppression: true
+      qOtherLabel:
+        qv: Others
+      qOtherTotalSpec:
+        qApplyEvenWhenPossiblyWrongResult: true
+        qForceBadValueKeeping: true
+        qOtherCounted:
+          qv: "10"
+        qOtherLimit:
+          qv: "0"
+        qOtherLimitMode: OTHER_GE_LIMIT
+        qOtherMode: OTHER_OFF
+        qOtherSortMode: OTHER_SORT_DESCENDING
+        qReferencedExpression: {}
+        qTotalMode: TOTAL_EXPR
+      qTotalLabel:
+        qv: Totals
+    - qAttributeDimensions: []
+      qAttributeExpressions:
+      - qAttribute: true
+      - qAttribute: true
+      qCalcCond: {}
+      qCalcCondition:
+        qCond:
+          qv: =SubStringCount(concat(field_Webinar,'|'), 'BU')
+        qMsg: {}
+      qDef:
+        autoSort: true
+        cId: ZNvhedA
+        othersLabel: Others
+        qActiveField: 0
+        qFieldDefs: []
+        qFieldLabels: []
+        qGrouping: N
+        qNumberPresentations: []
+        qSortCriterias:
+        - qExpression: {}
+          qSortByAscii: 1
+          qSortByLoadOrder: 1
+          qSortByNumeric: 1
+        textAlign:
+          align: left
+          auto: true
+      qLibraryId: b98eb891-7118-447e-9829-bb3fd65a43ed
+      qOtherLabel:
+        qv: Others
+      qOtherTotalSpec:
+        qApplyEvenWhenPossiblyWrongResult: true
+        qForceBadValueKeeping: true
+        qOtherCounted:
+          qv: "10"
+        qOtherLimit:
+          qv: "0"
+        qOtherLimitMode: OTHER_GE_LIMIT
+        qOtherMode: OTHER_OFF
+        qOtherSortMode: OTHER_SORT_DESCENDING
+        qReferencedExpression: {}
+        qTotalMode: TOTAL_EXPR
+      qTotalLabel:
+        qv: Totals
+    - qAttributeDimensions: []
+      qAttributeExpressions:
+      - qAttribute: true
+      - qAttribute: true
+      qCalcCond: {}
+      qCalcCondition:
+        qCond:
+          qv: =SubStringCount(concat(field_Webinar,'|'), 'Therapeutic area')
+        qMsg: {}
+      qDef:
+        autoSort: true
+        cId: DPtLhuc
+        othersLabel: Others
+        qActiveField: 0
+        qFieldDefs: []
+        qFieldLabels: []
+        qGrouping: N
+        qNumberPresentations: []
+        qSortCriterias:
+        - qExpression: {}
+          qSortByAscii: 1
+          qSortByLoadOrder: 1
+          qSortByNumeric: 1
+        textAlign:
+          align: left
+          auto: true
+      qLibraryId: HtZGcZR
+      qNullSuppression: true
+      qOtherLabel:
+        qv: Others
+      qOtherTotalSpec:
+        qApplyEvenWhenPossiblyWrongResult: true
+        qForceBadValueKeeping: true
+        qOtherCounted:
+          qv: "10"
+        qOtherLimit:
+          qv: "0"
+        qOtherLimitMode: OTHER_GE_LIMIT
+        qOtherMode: OTHER_OFF
+        qOtherSortMode: OTHER_SORT_DESCENDING
+        qReferencedExpression: {}
+        qTotalMode: TOTAL_EXPR
+      qTotalLabel:
+        qv: Totals
+    - qAttributeDimensions: []
+      qAttributeExpressions:
+      - qAttribute: true
+      - qAttribute: true
+      qCalcCond: {}
+      qCalcCondition:
+        qCond:
+          qv: =SubStringCount(concat(field_Webinar,'|'), 'Speciality')
+        qMsg: {}
+      qDef:
+        autoSort: true
+        cId: cpgRpb
+        othersLabel: Others
+        qActiveField: 0
+        qFieldDefs: []
+        qFieldLabels: []
+        qGrouping: N
+        qNumberPresentations: []
+        qSortCriterias:
+        - qExpression: {}
+          qSortByAscii: 1
+          qSortByLoadOrder: 1
+          qSortByNumeric: 1
+        textAlign:
+          align: left
+          auto: true
+      qLibraryId: pGpEu
+      qNullSuppression: true
+      qOtherLabel:
+        qv: Others
+      qOtherTotalSpec:
+        qApplyEvenWhenPossiblyWrongResult: true
+        qForceBadValueKeeping: true
+        qOtherCounted:
+          qv: "10"
+        qOtherLimit:
+          qv: "0"
+        qOtherLimitMode: OTHER_GE_LIMIT
+        qOtherMode: OTHER_OFF
+        qOtherSortMode: OTHER_SORT_DESCENDING
+        qReferencedExpression: {}
+        qTotalMode: TOTAL_EXPR
+      qTotalLabel:
+        qv: Totals
+    - qAttributeDimensions: []
+      qAttributeExpressions:
+      - qAttribute: true
+      - qAttribute: true
+      qCalcCond: {}
+      qCalcCondition:
+        qCond:
+          qv: =SubStringCount(concat(field_Webinar,'|'), 'Merck speciality')
+        qMsg: {}
+      qDef:
+        autoSort: true
+        cId: JXcQmp
+        othersLabel: Others
+        qActiveField: 0
+        qFieldDefs: []
+        qFieldLabels: []
+        qGrouping: N
+        qNumberPresentations: []
+        qSortCriterias:
+        - qExpression: {}
+          qSortByAscii: 1
+          qSortByLoadOrder: 1
+          qSortByNumeric: 1
+        textAlign:
+          align: left
+          auto: true
+      qLibraryId: c2da2328-5304-4cb6-a8e2-9fe43f1f384d
+      qNullSuppression: true
+      qOtherLabel:
+        qv: Others
+      qOtherTotalSpec:
+        qApplyEvenWhenPossiblyWrongResult: true
+        qForceBadValueKeeping: true
+        qOtherCounted:
+          qv: "10"
+        qOtherLimit:
+          qv: "0"
+        qOtherLimitMode: OTHER_GE_LIMIT
+        qOtherMode: OTHER_OFF
+        qOtherSortMode: OTHER_SORT_DESCENDING
+        qReferencedExpression: {}
+        qTotalMode: TOTAL_EXPR
+      qTotalLabel:
+        qv: Totals
+    - qAttributeDimensions: []
+      qAttributeExpressions:
+      - qAttribute: true
+      - qAttribute: true
+      qCalcCond: {}
+      qCalcCondition:
+        qCond:
+          qv: =SubStringCount(concat(field_Webinar,'|'), 'Segmented')
+        qMsg: {}
+      qDef:
+        autoSort: true
+        cId: TAxGCtP
+        othersLabel: Others
+        qActiveField: 0
+        qFieldDefs: []
+        qFieldLabels: []
+        qGrouping: N
+        qNumberPresentations: []
+        qSortCriterias:
+        - qExpression: {}
+          qSortByAscii: 1
+          qSortByLoadOrder: 1
+          qSortByNumeric: 1
+        textAlign:
+          align: left
+          auto: true
+      qLibraryId: ySAzJuF
+      qOtherLabel:
+        qv: Others
+      qOtherTotalSpec:
+        qApplyEvenWhenPossiblyWrongResult: true
+        qForceBadValueKeeping: true
+        qOtherCounted:
+          qv: "10"
+        qOtherLimit:
+          qv: "0"
+        qOtherLimitMode: OTHER_GE_LIMIT
+        qOtherMode: OTHER_OFF
+        qOtherSortMode: OTHER_SORT_DESCENDING
+        qReferencedExpression: {}
+        qTotalMode: TOTAL_EXPR
+      qTotalLabel:
+        qv: Totals
+    - qAttributeDimensions: []
+      qAttributeExpressions:
+      - qAttribute: true
+      - qAttribute: true
+      qCalcCond: {}
+      qCalcCondition:
+        qCond:
+          qv: =SubStringCount(concat(field_Webinar,'|'), 'Targeted (my target)')
+        qMsg: {}
+      qDef:
+        autoSort: true
+        cId: MJNHzz
+        othersLabel: Others
+        qActiveField: 0
+        qFieldDefs: []
+        qFieldLabels: []
+        qGrouping: N
+        qNumberPresentations: []
+        qSortCriterias:
+        - qExpression: {}
+          qSortByAscii: 1
+          qSortByLoadOrder: 1
+          qSortByNumeric: 1
+        textAlign:
+          align: left
+          auto: true
+      qLibraryId: MUPJcU
+      qOtherLabel:
+        qv: Others
+      qOtherTotalSpec:
+        qApplyEvenWhenPossiblyWrongResult: true
+        qForceBadValueKeeping: true
+        qOtherCounted:
+          qv: "10"
+        qOtherLimit:
+          qv: "0"
+        qOtherLimitMode: OTHER_GE_LIMIT
+        qOtherMode: OTHER_OFF
+        qOtherSortMode: OTHER_SORT_DESCENDING
+        qReferencedExpression: {}
+        qTotalMode: TOTAL_EXPR
+      qTotalLabel:
+        qv: Totals
+    - qAttributeDimensions: []
+      qAttributeExpressions:
+      - qAttribute: true
+      - qAttribute: true
+      qCalcCond: {}
+      qCalcCondition:
+        qCond:
+          qv: =SubStringCount(concat(field_Webinar,'|'), 'Commercial segmentation')
+        qMsg: {}
+      qDef:
+        autoSort: true
+        cId: tSmbgM
+        othersLabel: Others
+        qActiveField: 0
+        qFieldDefs: []
+        qFieldLabels: []
+        qGrouping: N
+        qNumberPresentations: []
+        qSortCriterias:
+        - qExpression: {}
+          qSortByAscii: 1
+          qSortByLoadOrder: 1
+          qSortByNumeric: 1
+        textAlign:
+          align: left
+          auto: true
+      qLibraryId: fEeu
+      qNullSuppression: true
+      qOtherLabel:
+        qv: Others
+      qOtherTotalSpec:
+        qApplyEvenWhenPossiblyWrongResult: true
+        qForceBadValueKeeping: true
+        qOtherCounted:
+          qv: "10"
+        qOtherLimit:
+          qv: "0"
+        qOtherLimitMode: OTHER_GE_LIMIT
+        qOtherMode: OTHER_OFF
+        qOtherSortMode: OTHER_SORT_DESCENDING
+        qReferencedExpression: {}
+        qTotalMode: TOTAL_EXPR
+      qTotalLabel:
+        qv: Totals
+    - qAttributeDimensions: []
+      qAttributeExpressions:
+      - qAttribute: true
+      - qAttribute: true
+      qCalcCond: {}
+      qCalcCondition:
+        qCond:
+          qv: =SubStringCount(concat(field_Webinar,'|'), 'Digital segmentation')
+        qMsg: {}
+      qDef:
+        autoSort: true
+        cId: AJEmYJ
+        othersLabel: Others
+        qActiveField: 0
+        qFieldDefs: []
+        qFieldLabels: []
+        qGrouping: N
+        qNumberPresentations: []
+        qSortCriterias:
+        - qExpression: {}
+          qSortByAscii: 1
+          qSortByLoadOrder: 1
+          qSortByNumeric: 1
+        textAlign:
+          align: left
+          auto: true
+      qLibraryId: dmmWHwb
+      qOtherLabel:
+        qv: Others
+      qOtherTotalSpec:
+        qApplyEvenWhenPossiblyWrongResult: true
+        qForceBadValueKeeping: true
+        qOtherCounted:
+          qv: "10"
+        qOtherLimit:
+          qv: "0"
+        qOtherLimitMode: OTHER_GE_LIMIT
+        qOtherMode: OTHER_OFF
+        qOtherSortMode: OTHER_SORT_DESCENDING
+        qReferencedExpression: {}
+        qTotalMode: TOTAL_EXPR
+      qTotalLabel:
+        qv: Totals
+    - qAttributeDimensions: []
+      qAttributeExpressions:
+      - qAttribute: true
+      - qAttribute: true
+      qCalcCond: {}
+      qCalcCondition:
+        qCond:
+          qv: =SubStringCount(concat(field_Webinar,'|'), 'Behavior segmentation')
+        qMsg: {}
+      qDef:
+        autoSort: true
+        cId: jPeUBNA
+        othersLabel: Others
+        qActiveField: 0
+        qFieldDefs: []
+        qFieldLabels: []
+        qGrouping: N
+        qNumberPresentations: []
+        qSortCriterias:
+        - qExpression: {}
+          qSortByAscii: 1
+          qSortByLoadOrder: 1
+          qSortByNumeric: 1
+        textAlign:
+          align: left
+          auto: true
+      qLibraryId: b1d64cd6-c123-4a92-9c61-63f45aa0ca0d
+      qOtherLabel:
+        qv: Others
+      qOtherTotalSpec:
+        qApplyEvenWhenPossiblyWrongResult: true
+        qForceBadValueKeeping: true
+        qOtherCounted:
+          qv: "10"
+        qOtherLimit:
+          qv: "0"
+        qOtherLimitMode: OTHER_GE_LIMIT
+        qOtherMode: OTHER_OFF
+        qOtherSortMode: OTHER_SORT_DESCENDING
+        qReferencedExpression: {}
+        qTotalMode: TOTAL_EXPR
+      qTotalLabel:
+        qv: Totals
+    - qAttributeDimensions: []
+      qAttributeExpressions:
+      - qAttribute: true
+      - qAttribute: true
+      qCalcCond: {}
+      qCalcCondition:
+        qCond:
+          qv: =SubStringCount(concat(field_Webinar,'|'), 'Medical tier')
+        qMsg: {}
+      qDef:
+        autoSort: true
+        cId: ePHceq
+        othersLabel: Others
+        qActiveField: 0
+        qFieldDefs: []
+        qFieldLabels: []
+        qGrouping: N
+        qNumberPresentations: []
+        qSortCriterias:
+        - qExpression: {}
+          qSortByAscii: 1
+          qSortByLoadOrder: 1
+          qSortByNumeric: 1
+        textAlign:
+          align: left
+          auto: true
+      qLibraryId: jPEeBK
+      qOtherLabel:
+        qv: Others
+      qOtherTotalSpec:
+        qApplyEvenWhenPossiblyWrongResult: true
+        qForceBadValueKeeping: true
+        qOtherCounted:
+          qv: "10"
+        qOtherLimit:
+          qv: "0"
+        qOtherLimitMode: OTHER_GE_LIMIT
+        qOtherMode: OTHER_OFF
+        qOtherSortMode: OTHER_SORT_DESCENDING
+        qReferencedExpression: {}
+        qTotalMode: TOTAL_EXPR
+      qTotalLabel:
+        qv: Totals
+    - qAttributeDimensions: []
+      qAttributeExpressions:
+      - qAttribute: true
+      - qAttribute: true
+      qCalcCond: {}
+      qCalcCondition:
+        qCond:
+          qv: =SubStringCount(concat(field_Webinar,'|'), 'Email Consent')
+        qMsg: {}
+      qDef:
+        autoSort: true
+        cId: BhxjjZ
+        othersLabel: Others
+        qActiveField: 0
+        qFieldDefs: []
+        qFieldLabels: []
+        qGrouping: N
+        qNumberPresentations: []
+        qSortCriterias:
+        - qExpression: {}
+          qSortByAscii: 1
+          qSortByLoadOrder: 1
+          qSortByNumeric: 1
+        textAlign:
+          align: left
+          auto: true
+      qLibraryId: EXEbZ
+      qOtherLabel:
+        qv: Others
+      qOtherTotalSpec:
+        qApplyEvenWhenPossiblyWrongResult: true
+        qForceBadValueKeeping: true
+        qOtherCounted:
+          qv: "10"
+        qOtherLimit:
+          qv: "0"
+        qOtherLimitMode: OTHER_GE_LIMIT
+        qOtherMode: OTHER_OFF
+        qOtherSortMode: OTHER_SORT_DESCENDING
+        qReferencedExpression: {}
+        qTotalMode: TOTAL_EXPR
+      qTotalLabel:
+        qv: Totals
+    - qAttributeDimensions: []
+      qAttributeExpressions:
+      - qAttribute: true
+      - qAttribute: true
+      qCalcCond: {}
+      qCalcCondition:
+        qCond:
+          qv: =SubStringCount(concat(field_Webinar,'|'), 'Month year')
+        qMsg: {}
+      qDef:
+        autoSort: true
+        cId: JNpJ
+        othersLabel: Others
+        qActiveField: 0
+        qFieldDefs: []
+        qFieldLabels: []
+        qGrouping: N
+        qNumberPresentations: []
+        qSortCriterias:
+        - qExpression: {}
+          qSortByAscii: 1
+          qSortByLoadOrder: 1
+          qSortByNumeric: 1
+        textAlign:
+          align: left
+          auto: true
+      qLibraryId: cd76fcf4-62fa-4ab9-a933-3cbd4b79612a
+      qOtherLabel:
+        qv: Others
+      qOtherTotalSpec:
+        qApplyEvenWhenPossiblyWrongResult: true
+        qForceBadValueKeeping: true
+        qOtherCounted:
+          qv: "10"
+        qOtherLimit:
+          qv: "0"
+        qOtherLimitMode: OTHER_GE_LIMIT
+        qOtherMode: OTHER_OFF
+        qOtherSortMode: OTHER_SORT_DESCENDING
+        qReferencedExpression: {}
+        qTotalMode: TOTAL_EXPR
+      qTotalLabel:
+        qv: Totals
+    - qAttributeDimensions: []
+      qAttributeExpressions:
+      - qAttribute: true
+      - qAttribute: true
+      qCalcCond: {}
+      qCalcCondition:
+        qCond:
+          qv: =SubStringCount(concat(field_Webinar,'|'), 'Webinar Event Title')
+        qMsg: {}
+      qDef:
+        autoSort: true
+        cId: xsQLXh
+        othersLabel: Others
+        qActiveField: 0
+        qFieldDefs: []
+        qFieldLabels: []
+        qGrouping: N
+        qNumberPresentations: []
+        qSortCriterias:
+        - qExpression: {}
+          qSortByAscii: 1
+          qSortByLoadOrder: 1
+          qSortByNumeric: 1
+        textAlign:
+          align: left
+          auto: true
+      qLibraryId: TwysVJ
+      qOtherLabel:
+        qv: Others
+      qOtherTotalSpec:
+        qApplyEvenWhenPossiblyWrongResult: true
+        qForceBadValueKeeping: true
+        qOtherCounted:
+          qv: "10"
+        qOtherLimit:
+          qv: "0"
+        qOtherLimitMode: OTHER_GE_LIMIT
+        qOtherMode: OTHER_OFF
+        qOtherSortMode: OTHER_SORT_DESCENDING
+        qReferencedExpression: {}
+        qTotalMode: TOTAL_EXPR
+      qTotalLabel:
+        qv: Totals
+    - qAttributeDimensions: []
+      qAttributeExpressions:
+      - qAttribute: true
+      - qAttribute: true
+      qCalcCond: {}
+      qCalcCondition:
+        qCond:
+          qv: =SubStringCount(concat(field_Webinar,'|'), 'Webinar Name')
+        qMsg: {}
+      qDef:
+        autoSort: true
+        cId: PCJmA
+        othersLabel: Others
+        qActiveField: 0
+        qFieldDefs: []
+        qFieldLabels: []
+        qGrouping: N
+        qNumberPresentations: []
+        qSortCriterias:
+        - qExpression: {}
+          qSortByAscii: 1
+          qSortByLoadOrder: 1
+          qSortByNumeric: 1
+        textAlign:
+          align: left
+          auto: true
+      qLibraryId: 87233b48-1ad9-47b9-b50d-d0036397948a
+      qOtherLabel:
+        qv: Others
+      qOtherTotalSpec:
+        qApplyEvenWhenPossiblyWrongResult: true
+        qForceBadValueKeeping: true
+        qOtherCounted:
+          qv: "10"
+        qOtherLimit:
+          qv: "0"
+        qOtherLimitMode: OTHER_GE_LIMIT
+        qOtherMode: OTHER_OFF
+        qOtherSortMode: OTHER_SORT_DESCENDING
+        qReferencedExpression: {}
+        qTotalMode: TOTAL_EXPR
+      qTotalLabel:
+        qv: Totals
+    - qAttributeDimensions: []
+      qAttributeExpressions:
+      - qAttribute: true
+      - qAttribute: true
+      qCalcCond: {}
+      qCalcCondition:
+        qCond:
+          qv: =SubStringCount(concat(field_Webinar,'|'), 'Zoom ID')
+        qMsg: {}
+      qDef:
+        autoSort: true
+        cId: bMvxh
+        othersLabel: Others
+        qActiveField: 0
+        qFieldDefs: []
+        qFieldLabels:
+        - ""
+        qGrouping: N
+        qNumberPresentations: []
+        qSortCriterias:
+        - qExpression: {}
+          qSortByAscii: 1
+          qSortByLoadOrder: 1
+          qSortByNumeric: 1
+        textAlign:
+          align: left
+          auto: true
+      qLibraryId: pCmWX
+      qOtherLabel:
+        qv: Others
+      qOtherTotalSpec:
+        qApplyEvenWhenPossiblyWrongResult: true
+        qForceBadValueKeeping: true
+        qOtherCounted:
+          qv: "10"
+        qOtherLimit:
+          qv: "0"
+        qOtherLimitMode: OTHER_GE_LIMIT
+        qOtherMode: OTHER_OFF
+        qOtherSortMode: OTHER_SORT_DESCENDING
+        qReferencedExpression: {}
+        qTotalMode: TOTAL_EXPR
+      qTotalLabel:
+        qv: Totals
+    - qAttributeDimensions: []
+      qAttributeExpressions:
+      - qAttribute: true
+      - qAttribute: true
+      qCalcCond: {}
+      qCalcCondition:
+        qCond:
+          qv: =SubStringCount(concat(field_Webinar,'|'), 'Hipe Verified')
+        qMsg: {}
+      qDef:
+        autoSort: true
+        cId: FCsgCt
+        othersLabel: Others
+        qActiveField: 0
+        qFieldDefs: []
+        qFieldLabels: []
+        qGrouping: N
+        qNumberPresentations: []
+        qSortCriterias:
+        - qExpression: {}
+          qSortByAscii: 1
+          qSortByLoadOrder: 1
+          qSortByNumeric: 1
+        textAlign:
+          align: left
+          auto: true
+      qLibraryId: qjREp
+      qOtherLabel:
+        qv: Others
+      qOtherTotalSpec:
+        qApplyEvenWhenPossiblyWrongResult: true
+        qForceBadValueKeeping: true
+        qOtherCounted:
+          qv: "10"
+        qOtherLimit:
+          qv: "0"
+        qOtherLimitMode: OTHER_GE_LIMIT
+        qOtherMode: OTHER_OFF
+        qOtherSortMode: OTHER_SORT_DESCENDING
+        qReferencedExpression: {}
+        qTotalMode: TOTAL_EXPR
+      qTotalLabel:
+        qv: Totals
+    qDynamicScript: []
+    qExpansionState:
+    - qPos:
+        qDimName: Campaign Name
+        qElemNo: []
+        qElemValues: []
+    - qPos:
+        qDimName: Region
+        qElemNo: []
+        qElemValues: []
+    - qPos:
+        qDimName: Country
+        qElemNo:
+        - 11
+        qElemValues:
+        - BEphcGFuAA==
+    - qPos:
+        qDimName: Webinar Platform
+        qElemNo: []
+        qElemValues: []
+    - qPos:
+        qDimName: Webinar Name
+        qElemNo: []
+        qElemValues: []
+    - qPos:
+        qDimName: Webinar_Platform_Meeting_Id
+        qElemNo: []
+        qElemValues: []
+    - qPos:
+        qDimName: Webinar Type
+        qElemNo: []
+        qElemValues: []
+    - qPos:
+        qDimName: Business Unit
+        qElemNo: []
+        qElemValues: []
+    - qPos:
+        qDimName: Business Line
+        qElemNo: []
+        qElemValues: []
+    - qPos:
+        qDimName: Segmented
+        qElemNo: []
+        qElemValues: []
+    - qPos:
+        qDimName: Targeted
+        qElemNo: []
+        qElemValues: []
+    - qPos:
+        qDimName: HCP Segmentation
+        qElemNo: []
+        qElemValues: []
+    - qPos:
+        qDimName: Digital Segmentation
+        qElemNo: []
+        qElemValues: []
+    - qPos:
+        qDimName: Behavioral Segmentation
+        qElemNo: []
+        qElemValues: []
+    - qPos:
+        qDimName: Specialty Merck
+        qElemNo: []
+        qElemValues: []
+    - qPos:
+        qDimName: Email Consent
+        qElemNo: []
+        qElemValues: []
+    - qPos:
+        qDimName: Month Year
+        qElemNo: []
+        qElemValues: []
+    qIndentMode: true
+    qInitialDataFetch:
+    - qHeight: 50
+      qLeft: 0
+      qTop: 0
+      qWidth: 50
+    qInterColumnSortOrder:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 17
+    - 18
+    - 19
+    - 20
+    - 21
+    - -1
+    qLayoutExclude:
+      qHyperCubeDef:
+        qCalcCond: {}
+        qCalcCondition:
+          qCond: {}
+          qMsg: {}
+        qColumnOrder: []
+        qDimensions: []
+        qDynamicScript: []
+        qExpansionState: []
+        qInitialDataFetch: []
+        qInterColumnSortOrder: []
+        qMaxStackedCells: 5000
+        qMeasures: []
+        qMode: S
+        qNoOfLeftDims: -1
+        qPseudoDimPos: -1
+        qReductionMode: N
+        qTitle: {}
+    qMaxStackedCells: 5000
+    qMeasures:
+    - qAttributeDimensions: []
+      qAttributeExpressions:
+      - qAttribute: true
+      - qAttribute: true
+      qCalcCond: {}
+      qCalcCondition:
+        qCond:
+          qv: =SubStringCount(concat(kpi_Webinar,'|'), 'Webinars')
+        qMsg: {}
+      qDef:
+        autoSort: true
+        cId: wAvCDa
+        numFormatFromTemplate: true
+        qAccumulate: 0
+        qActiveExpression: 0
+        qExpressions: []
+        qGrouping: N
+        qTags: []
+        quarantine:
+          isCustomFormatted: false
+          qNumFormat: {}
+        textAlign:
+          align: left
+          auto: true
+      qLibraryId: bdb0ed53-2153-405e-a366-681150d30278
+      qMiniChartDef:
+        qAttributeExpressions: []
+        qMaxNumberPoints: -1
+        qOtherTotalSpec:
+          qApplyEvenWhenPossiblyWrongResult: true
+          qForceBadValueKeeping: true
+          qOtherCounted: {}
+          qOtherLimit: {}
+          qOtherLimitMode: OTHER_GT_LIMIT
+          qOtherMode: OTHER_OFF
+          qOtherSortMode: OTHER_SORT_DESCENDING
+          qReferencedExpression: {}
+          qTotalMode: TOTAL_OFF
+        qSortBy:
+          qExpression: {}
+      qSortBy:
+        qExpression: {}
+        qSortByLoadOrder: 1
+        qSortByNumeric: -1
+      qTrendLines: []
+    - qAttributeDimensions: []
+      qAttributeExpressions:
+      - qAttribute: true
+      - qAttribute: true
+      qCalcCond: {}
+      qCalcCondition:
+        qCond:
+          qv: =SubStringCount(concat(kpi_Webinar,'|'), 'Registrations')
+        qMsg: {}
+      qDef:
+        autoSort: true
+        cId: mgpkpWM
+        numFormatFromTemplate: true
+        qAccumulate: 0
+        qActiveExpression: 0
+        qExpressions: []
+        qGrouping: N
+        qTags: []
+        quarantine:
+          isCustomFormatted: false
+          qNumFormat: {}
+        textAlign:
+          align: left
+          auto: true
+      qLibraryId: JXJPnt
+      qMiniChartDef:
+        qAttributeExpressions: []
+        qMaxNumberPoints: -1
+        qOtherTotalSpec:
+          qApplyEvenWhenPossiblyWrongResult: true
+          qForceBadValueKeeping: true
+          qOtherCounted: {}
+          qOtherLimit: {}
+          qOtherLimitMode: OTHER_GT_LIMIT
+          qOtherMode: OTHER_OFF
+          qOtherSortMode: OTHER_SORT_DESCENDING
+          qReferencedExpression: {}
+          qTotalMode: TOTAL_OFF
+        qSortBy:
+          qExpression: {}
+      qSortBy:
+        qExpression: {}
+        qSortByLoadOrder: 1
+        qSortByNumeric: -1
+      qTrendLines: []
+    - qAttributeDimensions: []
+      qAttributeExpressions:
+      - qAttribute: true
+      - qAttribute: true
+      qCalcCond: {}
+      qCalcCondition:
+        qCond:
+          qv: =SubStringCount(concat(kpi_Webinar,'|'), 'Attendence')
+        qMsg: {}
+      qDef:
+        autoSort: true
+        cId: mLzVu
+        numFormatFromTemplate: true
+        qAccumulate: 0
+        qActiveExpression: 0
+        qExpressions: []
+        qGrouping: N
+        qTags: []
+        quarantine:
+          isCustomFormatted: false
+          qNumFormat: {}
+        textAlign:
+          align: left
+          auto: true
+      qLibraryId: adba3bf1-0cc4-494a-878f-4ef2ffaf20dd
+      qMiniChartDef:
+        qAttributeExpressions: []
+        qMaxNumberPoints: -1
+        qOtherTotalSpec:
+          qApplyEvenWhenPossiblyWrongResult: true
+          qForceBadValueKeeping: true
+          qOtherCounted: {}
+          qOtherLimit: {}
+          qOtherLimitMode: OTHER_GT_LIMIT
+          qOtherMode: OTHER_OFF
+          qOtherSortMode: OTHER_SORT_DESCENDING
+          qReferencedExpression: {}
+          qTotalMode: TOTAL_OFF
+        qSortBy:
+          qExpression: {}
+      qSortBy:
+        qExpression: {}
+        qSortByLoadOrder: 1
+        qSortByNumeric: -1
+      qTrendLines: []
+    - qAttributeDimensions: []
+      qAttributeExpressions:
+      - qAttribute: true
+      - qAttribute: true
+      qCalcCond: {}
+      qCalcCondition:
+        qCond:
+          qv: =SubStringCount(concat(kpi_Webinar,'|'), 'Live Attendance Rate %')
+        qMsg: {}
+      qDef:
+        autoSort: true
+        cId: kAfgHJ
+        numFormatFromTemplate: true
+        qAccumulate: 0
+        qActiveExpression: 0
+        qExpressions: []
+        qGrouping: N
+        qTags: []
+        quarantine:
+          isCustomFormatted: false
+          qNumFormat: {}
+        textAlign:
+          align: left
+          auto: true
+      qLibraryId: 20c3056c-3df7-47fa-8a8f-7390c7ca8c7d
+      qMiniChartDef:
+        qAttributeExpressions: []
+        qMaxNumberPoints: -1
+        qOtherTotalSpec:
+          qApplyEvenWhenPossiblyWrongResult: true
+          qForceBadValueKeeping: true
+          qOtherCounted: {}
+          qOtherLimit: {}
+          qOtherLimitMode: OTHER_GT_LIMIT
+          qOtherMode: OTHER_OFF
+          qOtherSortMode: OTHER_SORT_DESCENDING
+          qReferencedExpression: {}
+          qTotalMode: TOTAL_OFF
+        qSortBy:
+          qExpression: {}
+      qSortBy:
+        qExpression: {}
+        qSortByLoadOrder: 1
+        qSortByNumeric: -1
+      qTrendLines: []
+    - qAttributeDimensions: []
+      qAttributeExpressions:
+      - qAttribute: true
+      - qAttribute: true
+      qCalcCond: {}
+      qCalcCondition:
+        qCond:
+          qv: =SubStringCount(concat(kpi_Webinar,'|'), 'Attendence >50% time')
+        qMsg: {}
+      qDef:
+        autoSort: true
+        cId: fRUfdj
+        numFormatFromTemplate: true
+        qAccumulate: 0
+        qActiveExpression: 0
+        qExpressions: []
+        qGrouping: N
+        qTags: []
+        quarantine:
+          isCustomFormatted: false
+          qNumFormat:
+            qDec: .
+            qFmt: 0.0%
+            qnDec: 2
+            qThou: ','
+            qType: F
+            qUseThou: 0
+        textAlign:
+          align: left
+          auto: true
+      qLibraryId: jJqdLZE
+      qMiniChartDef:
+        qAttributeExpressions: []
+        qMaxNumberPoints: -1
+        qOtherTotalSpec:
+          qApplyEvenWhenPossiblyWrongResult: true
+          qForceBadValueKeeping: true
+          qOtherCounted: {}
+          qOtherLimit: {}
+          qOtherLimitMode: OTHER_GT_LIMIT
+          qOtherMode: OTHER_OFF
+          qOtherSortMode: OTHER_SORT_DESCENDING
+          qReferencedExpression: {}
+          qTotalMode: TOTAL_OFF
+        qSortBy:
+          qExpression: {}
+      qSortBy:
+        qExpression: {}
+        qSortByLoadOrder: 1
+        qSortByNumeric: -1
+      qTrendLines: []
+    - qAttributeDimensions: []
+      qAttributeExpressions:
+      - qAttribute: true
+      - qAttribute: true
+      qCalcCond: {}
+      qCalcCondition:
+        qCond:
+          qv: =SubStringCount(concat(kpi_Webinar,'|'), 'On demand view')
+        qMsg: {}
+      qDef:
+        autoSort: true
+        cId: qbnvJv
+        numFormatFromTemplate: true
+        qAccumulate: 0
+        qActiveExpression: 0
+        qExpressions: []
+        qGrouping: N
+        qTags: []
+        quarantine:
+          isCustomFormatted: false
+          qNumFormat: {}
+        textAlign:
+          align: left
+          auto: true
+      qLibraryId: PFDu
+      qMiniChartDef:
+        qAttributeExpressions: []
+        qMaxNumberPoints: -1
+        qOtherTotalSpec:
+          qApplyEvenWhenPossiblyWrongResult: true
+          qForceBadValueKeeping: true
+          qOtherCounted: {}
+          qOtherLimit: {}
+          qOtherLimitMode: OTHER_GT_LIMIT
+          qOtherMode: OTHER_OFF
+          qOtherSortMode: OTHER_SORT_DESCENDING
+          qReferencedExpression: {}
+          qTotalMode: TOTAL_OFF
+        qSortBy:
+          qExpression: {}
+      qSortBy:
+        qExpression: {}
+        qSortByLoadOrder: 1
+        qSortByNumeric: -1
+      qTrendLines: []
+    - qAttributeDimensions: []
+      qAttributeExpressions:
+      - qAttribute: true
+      - qAttribute: true
+      qCalcCond: {}
+      qCalcCondition:
+        qCond:
+          qv: =SubStringCount(concat(kpi_WHCP Validated')
+        qMsg: {}
+      qDef:
+        autoSort: true
+        cId: webFj
+        numFormatFromTemplate: true
+        qAccumulate: 0
+        qActiveExpression: 0
+        qExpressions: []
+        qGrouping: N
+        qTags: []
+        quarantine:
+          isCustomFormatted: false
+          qNumFormat:
+            qDec: .
+            qFmt: '#,##0'
+            qnDec: 2
+            qThou: ','
+            qType: F
+            qUseThou: 0
+        textAlign:
+          align: left
+          auto: true
+      qLibraryId: dNmJcr
+      qMiniChartDef:
+        qAttributeExpressions: []
+        qMaxNumberPoints: -1
+        qOtherTotalSpec:
+          qApplyEvenWhenPossiblyWrongResult: true
+          qForceBadValueKeeping: true
+          qOtherCounted: {}
+          qOtherLimit: {}
+          qOtherLimitMode: OTHER_GT_LIMIT
+          qOtherMode: OTHER_OFF
+          qOtherSortMode: OTHER_SORT_DESCENDING
+          qReferencedExpression: {}
+          qTotalMode: TOTAL_OFF
+        qSortBy:
+          qExpression: {}
+      qSortBy:
+        qExpression: {}
+        qSortByLoadOrder: 1
+        qSortByNumeric: -1
+      qTrendLines: []
+    qMode: P
+    qNoOfLeftDims: 22
+    qPseudoDimPos: -1
+    qReductionMode: N
+    qShowTotalsAbove: true
+    qSortbyYValue: -1
+    qSuppressMissing: true
+    qSuppressZero: true
+    qTitle: {}
+  qInfo:
+    qId: pKdmJdP
+    qType: pivot-table
+  qLayoutExclude:
+    disabled:
+      barGrouping:
+        grouping: grouped
+      color:
+        auto: true
+        autoMinMax: true
+        dimensionScheme: "12"
+        expressionIsColor: true
+        expressionLabel: ""
+        measureMax: 10
+        measureMin: 0
+        measureScheme: sg
+        mode: primary
+        paletteColor:
+          index: 6
+        persistent: true
+        reverseScheme: false
+        useBaseColors: off
+        useDimColVal: true
+        useMeasureGradient: true
+      dataPoint:
+        show: true
+        showBarLabels: true
+        showLabels: true
+        showLineLabels: true
+        showSegmentLabels: true
+        showTotalLabels: true
+      dimensionAxis:
+        axisDisplayMode: auto
+        continuousAuto: false
+        dock: near
+        label: auto
+        maxVisibleItems: 10
+        show: labels
+      gridLine:
+        auto: false
+        spacing: 0
+      legend:
+        dock: bottom
+        show: true
+        showTitle: false
+      measureAxes:
+      - autoMinMax: true
+        dock: near
+        logarithmic: false
+        max: 10
+        min: 0
+        minMax: min
+        show: all
+        spacing: 1
+      - autoMinMax: true
+        dock: far
+        max: 10
+        min: 0
+        minMax: min
+        show: all
+        spacing: 1
+      measureAxis:
+        max: 10
+        min: 0
+      nullMode: gap
+      orientation: vertical
+      preferContinuousAxis: false
+      qExtendsId: ""
+      refLine:
+        refLines: []
+      scrollbar: miniChart
+      scrollStartPos: 1
+      showMiniChartForContinuousAxis: true
+      tooltip:
+        auto: true
+        data:
+          qHyperCubeDef:
+            qCalcCond: {}
+            qCalcCondition:
+              qCond: {}
+              qMsg: {}
+            qColumnOrder: []
+            qDimensions: []
+            qDynamicScript: []
+            qExpansionState: []
+            qInitialDataFetch: []
+            qInterColumnSortOrder: []
+            qMaxStackedCells: 5000
+            qMeasures: []
+            qMode: S
+            qNoOfLeftDims: -1
+            qPseudoDimPos: -1
+            qReductionMode: N
+            qTitle: {}
+        hideBasic: false
+      version: 1.1.0
+    quarantine:
+      interColSortOrder:
+      - 0
+      - 1
+      - 2
+      - 3
+      supportedAutoMinMax:
+        measureAxis.max: 10
+        measureAxis.min: 0
+  qMetaDef: {}
+  search:
+    sorting: auto
+  showDetails: false
+  showDetailsExpression: false
+  showTitles: true
+  subtitle:
+    qStringExpression:
+      qExpr: "'$(vSource_Webinar)'"
+  title:
+    qStringExpression:
+      qExpr: ='$(vLabel_chart_webinar_webinar_details)'& $(vTitle_header)
+  visualization: pivot-table
+QOpsVersion: 3.0.2
+Row: 12
+Title: ='$(vLabel_chart_webinar_webinar_details)'& $(vTitle_header)
+Type: pivot-table
+Width: 24
+...

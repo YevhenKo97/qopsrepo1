@@ -1,0 +1,39 @@
+Children: []
+Id: 7a122300-6fbb-4d85-b932-f8c6bdaeaff8
+Name: 
+Properties:
+  footnote: ""
+  qInfo:
+    qId: 7a122300-6fbb-4d85-b932-f8c6bdaeaff8
+    qType: listbox
+  qListObjectDef:
+    qDef:
+      autoSort: true
+      cId: mQxzK
+      qActiveField: 0
+      qFieldDefs: []
+      qFieldLabels: []
+      qGrouping: N
+      qNumberPresentations: []
+      qSortCriterias:
+      - qExpression: {}
+        qSortByAscii: 1
+        qSortByLoadOrder: 1
+        qSortByNumeric: 1
+        qSortByState: 1
+    qExpressions: []
+    qFrequencyMode: N
+    qInitialDataFetch: []
+    qLibraryId: 2d097fcc-ee4e-47b8-8cb1-26d69c010192
+    qOtherTotalSpec: {}
+    qShowAlternatives: true
+  qMetaDef: {}
+  showDetails: false
+  showTitles: true
+  subtitle: ""
+  title:
+    qStringExpression:
+      qExpr: ='Region'
+  visualization: listbox
+QOpsVersion: 3.0.2
+...

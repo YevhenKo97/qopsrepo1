@@ -1,0 +1,30 @@
+Children:
+- c2162474-ea53-4953-9894-c75441c46854
+- 418fcea5-212a-491b-9061-2af83d228ecc
+- 734df1be-92c1-41ce-9784-b60e38205754
+- fc77c933-de3c-44ac-b4d8-a6e9de3b22d8
+Column: 16
+Height: 3
+Id: xmEeT
+Properties:
+  disableNavMenu: false
+  footnote: ""
+  qChildListDef:
+    qData:
+      info: /qInfo
+  qInfo:
+    qId: xmEeT
+    qType: filterpane
+  qMetaDef: {}
+  showDetails: false
+  showDetailsExpression: false
+  showTitles: true
+  subtitle: ""
+  title: Webinar
+  visualization: filterpane
+QOpsVersion: 3.0.2
+Row: 0
+Title: Webinar
+Type: filterpane
+Width: 4
+...

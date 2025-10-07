@@ -1,0 +1,29 @@
+Id: 9149fb6d-0275-4ed5-b20e-091b339fa8a8
+Name: 
+Properties:
+  qInfo:
+    qId: 9149fb6d-0275-4ed5-b20e-091b339fa8a8
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    numFormatFromTemplate: true
+    qActiveExpression: 0
+    qDef: '{<$(vChannel_F2F)>}[All Interactions CY YTD]'
+    qExpressions: []
+    qGrouping: N
+    qLabel: F2F Interactions YTD
+    qLabelExpression: "'F2F Interactions'"
+    qNumFormat:
+      qDec: .
+      qnDec: 2
+      qThou: ','
+      qType: U
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - M&D
+    title: F2F Interactions YTD
+QOpsVersion: 3.0.2
+...

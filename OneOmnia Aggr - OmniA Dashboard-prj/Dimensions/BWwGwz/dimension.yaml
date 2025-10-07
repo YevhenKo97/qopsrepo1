@@ -1,0 +1,22 @@
+Id: BWwGwz
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.08064042427969853"
+      hasValueColors: false
+    qFieldDefs:
+    - Country
+    qFieldLabels:
+    - Country
+    qGrouping: N
+    title: Country
+  qInfo:
+    qId: BWwGwz
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Country
+QOpsVersion: 3.0.2
+...

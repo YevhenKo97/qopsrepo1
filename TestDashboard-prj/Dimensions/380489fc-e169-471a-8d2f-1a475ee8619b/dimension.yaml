@@ -1,0 +1,24 @@
+Id: 380489fc-e169-471a-8d2f-1a475ee8619b
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.6026843835144617"
+      colorMapRef: upwMJkc
+    qFieldDefs:
+    - Web Domain Public/Private
+    qFieldLabels:
+    - Web Domain Public/Private
+    qGrouping: N
+    title: Web Domain Public/Private
+  qInfo:
+    qId: 380489fc-e169-471a-8d2f-1a475ee8619b
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags:
+    - Web
+    - Web Domain
+    title: Web Domain Public/Private
+QOpsVersion: 3.0.2
+...

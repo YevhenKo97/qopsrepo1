@@ -1,0 +1,20 @@
+Definition: |-
+  If('$(vFocus_Dimension_Web_Select2)' ='Referrer Type'  and $(=$(vFocus_Dimension_Web_LimitTrafficSource)) < 100
+  	,'[Web Referrer Type]={' & $(vTopXReffererType) & '}'
+      ,If('$(vFocus_Dimension_Web_Select2)' ='Traffic Source'  and $(=$(vFocus_Dimension_Web_LimitTrafficSource)) < 100
+      	, '[Web Traffic Source]={' & $(vTopXTrafficSource) & '}'))
+Description: 
+IncludeInBookmark: false
+IsScript: false
+Name: vTopXWeb2
+NumberPresentation:
+  qDec: 
+  qFmt: 
+  qnDec: 10
+  qThou: 
+  qType: U
+  qUseThou: 0
+QOpsVersion: 3.0.2
+Tags: []
+Type: variable
+...

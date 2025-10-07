@@ -1,0 +1,24 @@
+Id: EmPS
+Name: 
+Properties:
+  qInfo:
+    qId: EmPS
+    qType: measure
+  qMeasure:
+    coloring: {}
+    qActiveExpression: 0
+    qDef: $(vAllEvents) / $(vAllEvents) - 1
+    qExpressions: []
+    qGrouping: N
+    qLabel: All_Voulme_Interactions_Events%
+    qLabelExpression: "'All_Voulme_Interactions_Events%'"
+    qNumFormat:
+      qnDec: 10
+      qType: U
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: All_Voulme_Interactions_Events%
+QOpsVersion: 3.0.2
+...

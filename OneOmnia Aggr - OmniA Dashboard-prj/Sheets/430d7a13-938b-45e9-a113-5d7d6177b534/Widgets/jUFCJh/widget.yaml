@@ -1,0 +1,32 @@
+Children:
+- d538c313-f6b0-4c40-bc2d-16c423857308
+- 95bb4a9f-ebef-49a5-81d7-008f18ae4416
+- 335763f8-2294-445b-b0ff-8d82a8461bdb
+- 6b500d3f-db20-4ed9-ada3-49b5a37d54bf
+- 35f9b27c-a1bf-49bc-a5ec-77cfb2fdef85
+- c615a9e4-4e18-401c-ac32-fdee408bf7c5
+Column: 5
+Height: 4
+Id: jUFCJh
+Properties:
+  disableNavMenu: false
+  footnote: ""
+  qChildListDef:
+    qData:
+      info: /qInfo
+  qInfo:
+    qId: jUFCJh
+    qType: filterpane
+  qMetaDef: {}
+  showDetails: false
+  showDetailsExpression: false
+  showTitles: true
+  subtitle: ""
+  title: Geo
+  visualization: filterpane
+QOpsVersion: 3.0.2
+Row: 0
+Title: Geo
+Type: filterpane
+Width: 4
+...

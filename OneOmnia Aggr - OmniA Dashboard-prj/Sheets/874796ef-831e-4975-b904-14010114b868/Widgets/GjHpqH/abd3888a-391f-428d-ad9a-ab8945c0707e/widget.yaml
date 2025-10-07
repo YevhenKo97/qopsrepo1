@@ -1,0 +1,52 @@
+Children: []
+Column: 0
+Height: 0
+Id: abd3888a-391f-428d-ad9a-ab8945c0707e
+Properties:
+  disableNavMenu: false
+  footnote: ""
+  qInfo:
+    qId: abd3888a-391f-428d-ad9a-ab8945c0707e
+    qType: listbox
+  qListObjectDef:
+    disableNavMenu: false
+    footnote: ""
+    qDef:
+      autoSort: true
+      cId: EpKKmj
+      qActiveField: 0
+      qFieldDefs:
+      - Territory Global BU
+      qFieldLabels:
+      - Territory Global BU
+      qGrouping: N
+      qNumberPresentations: []
+      qSortCriterias:
+      - qExpression: {}
+        qSortByAscii: 1
+        qSortByLoadOrder: 1
+        qSortByNumeric: 1
+        qSortByState: 1
+    qExpressions: []
+    qFrequencyMode: N
+    qInitialDataFetch: []
+    qOtherTotalSpec: {}
+    qShowAlternatives: true
+    showDetails: false
+    showDetailsExpression: false
+    showTitles: true
+    subtitle: ""
+    title: ""
+  qMetaDef: {}
+  showDetails: false
+  showDetailsExpression: false
+  showTitles: true
+  subtitle: ""
+  title: Territory Global BU
+  visualization: listbox
+QOpsVersion: 3.0.2
+Row: 0
+Title: Territory Global BU
+Type: listbox
+Width: 0
+...

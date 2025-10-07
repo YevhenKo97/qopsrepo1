@@ -1,0 +1,16 @@
+Children: []
+Column: 8
+Height: 2
+Id: pfQFRfk
+Properties:
+  qExtendsId: ec944ea3-2bca-4214-aeb2-4c86eb0a57c3
+  qInfo:
+    qId: pfQFRfk
+    qType: qlik-date-picker
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 0
+Title: Calendar
+Type: qlik-date-picker
+Width: 7
+...

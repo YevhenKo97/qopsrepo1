@@ -1,0 +1,89 @@
+Children: []
+Id: ColorMapModel_DZwF
+Name: 
+Properties:
+  colorMap:
+    autoFill: true
+    colors:
+    - baseColor:
+        color: '#503291'
+        index: 1
+      value: F2F Visit
+    - baseColor:
+        color: '#a5cd50'
+        index: 7
+      value: Manual (E)mail
+    - baseColor:
+        color: '#149b5f'
+        index: 2
+      value: Corp. Email
+    - baseColor:
+        color: '#14b2eb'
+        index: -1
+      value: Messaging
+    - baseColor:
+        color: '#eb3c96'
+        index: 8
+      value: Phone Call
+    - baseColor:
+        color: '#FFC832'
+        index: -1
+      value: Remote Call
+    - baseColor:
+        color: '#59e4a6'
+        index: -1
+      value: RTE
+    - baseColor:
+        color: '#0F69AF'
+        index: -1
+      value: Webinar
+    - baseColor:
+        color: '#0c02af'
+        index: -1
+      value: Web
+    - baseColor:
+        color: '#FFC832'
+        index: -1
+      value: Remote Meeting
+    - baseColor:
+        color: '#149b5f'
+        index: 2
+      value: MC Email
+    - baseColor:
+        color: '#503291'
+        index: 1
+      value: F2F
+    - baseColor:
+        color: '#FFC832'
+        index: -1
+      value: Remote
+    - baseColor:
+        color: '#503291'
+        index: 1
+      value: Direct
+    - baseColor:
+        color: '#FFC832'
+        index: -1
+      value: Indirect
+    - baseColor:
+        color: '#FFC832'
+        index: -1
+      value: Digital
+    - baseColor:
+        color: '#503291'
+        index: 1
+      value: Traditional
+    nul: 
+    oth: 
+    pal: 
+    single:
+      color: none
+      index: 0
+    usePal: 
+  qInfo:
+    qId: ColorMapModel_DZwF
+    qType: ColorMap
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+StateNames: 
+...

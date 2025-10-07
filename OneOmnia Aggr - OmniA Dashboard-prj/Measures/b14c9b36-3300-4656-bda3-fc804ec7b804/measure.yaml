@@ -1,0 +1,29 @@
+Id: b14c9b36-3300-4656-bda3-fc804ec7b804
+Name: 
+Properties:
+  qInfo:
+    qId: b14c9b36-3300-4656-bda3-fc804ec7b804
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '{<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis),$(vFunction), $(vAdditionalConditionsSetAnalysis)>}$(vKPI_MC_Email_UnsubscribeRate%)'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Emails Unsubscribed Rate% (MC)
+    qLabelExpression: ='$(vLabel_email_unsubscribe_rate)'
+    qNumFormat:
+      qDec: .
+      qFmt: 0.00%
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - Marketing Cloud
+    title: Emails Unsubscribed Rate% (MC)
+QOpsVersion: 3.0.2
+...

@@ -1,0 +1,12 @@
+Children: []
+Id: 1f5c41ce-7685-4cc3-b4fd-03cd1c76482e
+Name: 
+Properties:
+  childRefId: pTEttJXg
+  qExtendsId: 67b082bf-b9e0-4a8f-a46d-3bdd6135f345
+  qInfo:
+    qId: 1f5c41ce-7685-4cc3-b4fd-03cd1c76482e
+    qType: childObject
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+...

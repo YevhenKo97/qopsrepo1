@@ -1,0 +1,24 @@
+Id: dtLGhsu
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.9346325137978393"
+      colorMapRef: dtLGhsu
+    qFieldDefs:
+    - Web Domain
+    - Web Page Name
+    - Web Page Language
+    qFieldLabels: []
+    qGrouping: H
+    qLabelExpression: "'Domain > Page > Language'"
+    title: Web Domain
+  qInfo:
+    qId: dtLGhsu
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Web Domain
+QOpsVersion: 3.0.2
+...

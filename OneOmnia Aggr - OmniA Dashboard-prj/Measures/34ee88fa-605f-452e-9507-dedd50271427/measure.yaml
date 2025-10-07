@@ -1,0 +1,29 @@
+Id: 34ee88fa-605f-452e-9507-dedd50271427
+Name: 
+Properties:
+  qInfo:
+    qId: 34ee88fa-605f-452e-9507-dedd50271427
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: |
+      {<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis_Previous), $(vFunction), $(vAdditionalConditionsSetAnalysis), $(vTopXCountries_All_Interactions_SetAnalysis)>} $(vAllHCP)
+    qExpressions: []
+    qGrouping: N
+    qLabel: '# Contacted HCPs - Heatmap - Previous'
+    qLabelExpression: ='# Contacted HCPs - Previous'
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: '# Contacted HCPs - Heatmap - Previous'
+QOpsVersion: 3.0.2
+...

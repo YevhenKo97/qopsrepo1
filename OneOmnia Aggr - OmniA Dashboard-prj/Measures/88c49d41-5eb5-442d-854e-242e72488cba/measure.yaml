@@ -1,0 +1,28 @@
+Id: 88c49d41-5eb5-442d-854e-242e72488cba
+Name: 
+Properties:
+  qInfo:
+    qId: 88c49d41-5eb5-442d-854e-242e72488cba
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '{<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis), $(vFunction), $(vAdditionalConditionsSetAnalysis)>} $(vAllHCP)'
+    qExpressions: []
+    qGrouping: N
+    qLabel: '# Contacted HCPs'
+    qLabelExpression: ='# Contacted HCPs'
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: '# Contacted HCPs'
+QOpsVersion: 3.0.2
+...

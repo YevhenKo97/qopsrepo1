@@ -1,0 +1,28 @@
+Id: mJsbnJV
+Name: 
+Properties:
+  qInfo:
+    qId: mJsbnJV
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '[Journey Emails Unique Clicked #]/[Journey Emails Delivered #]'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Journey Emails Click-Throught Rate
+    qLabelExpression: "'Journey Emails Click-Throught Rate'"
+    qNumFormat:
+      qDec: ','
+      qFmt: 0,0%
+      qnDec: 2
+      qThou: .
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Journey Emails Click-Throught Rate
+QOpsVersion: 3.0.2
+...

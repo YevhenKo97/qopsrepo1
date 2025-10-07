@@ -1,0 +1,24 @@
+Id: BmdE
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.15387384285528172"
+      hasValueColors: false
+    qFieldDefs:
+    - =$(=$(vFocus_Dimension_Campaign))
+    qFieldLabels:
+    - ""
+    qGrouping: N
+    qLabelExpression: =PURGECHAR(Replace('$(=$(vFocus_Dimension_Campaign))', 'Segmentation HCP Account Region', 'Economic Segmentation'),'[]')
+    title: Campaign Details Table Dimension
+  qInfo:
+    qId: BmdE
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags:
+    - Campaigns
+    title: Campaign Details Table Dimension
+QOpsVersion: 3.0.2
+...

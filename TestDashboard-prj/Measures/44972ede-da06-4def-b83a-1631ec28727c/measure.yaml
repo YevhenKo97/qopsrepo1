@@ -1,0 +1,30 @@
+Id: 44972ede-da06-4def-b83a-1631ec28727c
+Name: 
+Properties:
+  qInfo:
+    qId: 44972ede-da06-4def-b83a-1631ec28727c
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: |
+      {<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis_Previous),$(vFunction), $(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis)>}$(vKPI_RTE_Email_Sent)
+    qExpressions: []
+    qGrouping: N
+    qLabel: Emails Sent (RTE) Previous
+    qLabelExpression: "'Emails Sent Previous (RTE)'"
+    qNumFormat:
+      qDec: ','
+      qFmt: '#.##0'
+      qnDec: 2
+      qThou: .
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - RTE
+    title: Emails Sent (RTE) Previous
+QOpsVersion: 3.0.2
+...

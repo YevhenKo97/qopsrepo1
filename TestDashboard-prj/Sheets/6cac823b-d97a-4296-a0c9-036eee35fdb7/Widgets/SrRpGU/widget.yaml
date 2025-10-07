@@ -1,0 +1,16 @@
+Children: []
+Column: 0
+Height: 8
+Id: SrRpGU
+Properties:
+  qExtendsId: 4ac21162-aeb2-4c73-b5b0-4f66472e0582
+  qInfo:
+    qId: SrRpGU
+    qType: barchart
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 20
+Title: ='$(vLabel_chart_webinar_vs_domain)' & $(vTitle_header)
+Type: barchart
+Width: 18
+...

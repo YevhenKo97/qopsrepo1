@@ -1,0 +1,30 @@
+Id: 78c9aebc-f3fa-4014-b951-03cc27dee57d
+Name: 
+Properties:
+  qInfo:
+    qId: 78c9aebc-f3fa-4014-b951-03cc27dee57d
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: |
+      {<$(vAccount_Type),$(vAccount_Status),$(vRolling 16 month), $(vFunction), $(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis), $(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis)>}$(vKPI_All_Interactions_Total)
+    qExpressions: []
+    qGrouping: N
+    qLabel: All Interactions Total RQ 16
+    qLabelExpression: "'All Interactions'"
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - M&D
+    title: All Interactions Total RQ 16
+QOpsVersion: 3.0.2
+...

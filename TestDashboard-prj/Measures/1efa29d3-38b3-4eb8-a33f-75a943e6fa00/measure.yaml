@@ -1,0 +1,40 @@
+Id: 1efa29d3-38b3-4eb8-a33f-75a943e6fa00
+Name: 
+Properties:
+  qInfo:
+    qId: 1efa29d3-38b3-4eb8-a33f-75a943e6fa00
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    numFormatFromTemplate: true
+    qActiveExpression: 0
+    qDef: |-
+      {<Account_Cnt=P({<
+      	[Campaign ID]-={$null, 'None'}
+          ,$(vAccount_Type)
+          ,$(vAccount_Status)
+          ,$(vTimeline_Interactions_SetAnalysis)
+          ,$(vFunction)
+          ,$(vAdditionalConditionsSetAnalysis)
+          ,$(vSectionAccess_Level_SetAnalysis)
+          ,Email_Total_Clicked_Qty={">0"}
+          ,[_DataSource_F_MC_Email]={1}
+      >}Account_Cnt)
+      >}($(vAllHCP))
+    qExpressions: []
+    qGrouping: N
+    qLabel: Campaign Clicked (MC)
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Campaign Clicked (MC)
+QOpsVersion: 3.0.2
+...

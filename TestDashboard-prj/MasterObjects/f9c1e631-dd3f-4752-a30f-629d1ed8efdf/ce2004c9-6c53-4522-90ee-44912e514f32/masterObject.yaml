@@ -1,0 +1,12 @@
+Children: []
+Id: ce2004c9-6c53-4522-90ee-44912e514f32
+Name: 
+Properties:
+  childRefId: pUfUhAqH
+  qExtendsId: 7130de94-dfa8-4dd4-8661-3a0aee39df82
+  qInfo:
+    qId: ce2004c9-6c53-4522-90ee-44912e514f32
+    qType: childObject
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+...

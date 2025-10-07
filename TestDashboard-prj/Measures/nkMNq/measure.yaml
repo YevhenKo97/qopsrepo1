@@ -1,0 +1,32 @@
+Id: nkMNq
+Name: 
+Properties:
+  qInfo:
+    qId: nkMNq
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    numFormatFromTemplate: true
+    qActiveExpression: 0
+    qDef: |-
+      [Campaign Attended]
+      /
+      [# HCP Campaign Emails Sent]
+    qExpressions: []
+    qGrouping: N
+    qLabel: Campaign Attended HCPs Conversion
+    qLabelExpression: ='% HCPs attended'
+    qNumFormat:
+      qDec: .
+      qFmt: 0%
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Campaign Attended HCPs Conversion
+QOpsVersion: 3.0.2
+...

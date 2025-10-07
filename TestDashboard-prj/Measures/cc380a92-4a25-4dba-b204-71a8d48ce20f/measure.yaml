@@ -1,0 +1,28 @@
+Id: cc380a92-4a25-4dba-b204-71a8d48ce20f
+Name: 
+Properties:
+  qInfo:
+    qId: cc380a92-4a25-4dba-b204-71a8d48ce20f
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: "{<Channel={'$(=Aggr(If(Rank([All Interactions RQ]) = 1,Channel),Channel))'}>}Text(Num([All Interactions RQ],'#,##0'))"
+    qExpressions: []
+    qGrouping: N
+    qLabel: MDB1
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - M&D
+    title: MDB1
+QOpsVersion: 3.0.2
+...

@@ -1,0 +1,29 @@
+Id: PFDu
+Name: 
+Properties:
+  qInfo:
+    qId: PFDu
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    numFormatFromTemplate: true
+    qActiveExpression: 0
+    qDef: '{<$(vTimeline_Interactions_SetAnalysis), $(vFunction), $(vAdditionalConditionsSetAnalysis), VideoWatched_Cnt={1}, [_DataSource_F_Webinars]={1}>}Count(Webinar_Participants_Qty)'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Webinar On Demand Views
+    qLabelExpression: ='On Demand Views'
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Webinar On Demand Views
+QOpsVersion: 3.0.2
+...

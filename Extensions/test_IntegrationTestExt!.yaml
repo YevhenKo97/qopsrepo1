@@ -1,0 +1,5 @@
+name: test_IntegrationTestExt!
+Properties: []
+qopsExtensionType: QlikSense
+QOpsVersion: 3.0.2
+...

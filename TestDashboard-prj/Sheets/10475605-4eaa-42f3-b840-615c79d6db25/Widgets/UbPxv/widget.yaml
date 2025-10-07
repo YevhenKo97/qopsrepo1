@@ -1,0 +1,16 @@
+Children: []
+Column: 16
+Height: 3
+Id: UbPxv
+Properties:
+  qExtendsId: 4cf9c70f-cd58-4f5a-80c5-b92181224822
+  qInfo:
+    qId: UbPxv
+    qType: VizlibKPI
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 5
+Title: CSM Service excellence K001
+Type: VizlibKPI
+Width: 4
+...

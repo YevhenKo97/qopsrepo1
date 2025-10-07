@@ -1,0 +1,16 @@
+Children: []
+Column: 24
+Height: 9
+Id: uKZU
+Properties:
+  qExtendsId: e7b20a2a-29c5-4681-b518-0fc4b960d5e4
+  qInfo:
+    qId: uKZU
+    qType: qlik-funnel-chart-ext
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 9
+Title: ='$(vLabel_Chart_Campaigns_Conversion)' & $(vTitle_header)
+Type: qlik-funnel-chart-ext
+Width: 12
+...

@@ -1,0 +1,16 @@
+Definition: 
+Description: 
+IncludeInBookmark: false
+IsScript: false
+Name: vFocus_Dimension_Web_Country_Select
+NumberPresentation:
+  qDec: 
+  qFmt: 
+  qnDec: 10
+  qThou: 
+  qType: U
+  qUseThou: 0
+QOpsVersion: 3.0.2
+Tags: []
+Type: variable
+...

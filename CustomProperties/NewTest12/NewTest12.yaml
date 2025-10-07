@@ -1,0 +1,10 @@
+choiceValues:
+- "0987654321"
+- TestProp2
+description: TestDesc
+name: NewTest12
+objectTypes: []
+privileges: 
+QOpsVersion: 3.0.2
+valueType: Text
+...

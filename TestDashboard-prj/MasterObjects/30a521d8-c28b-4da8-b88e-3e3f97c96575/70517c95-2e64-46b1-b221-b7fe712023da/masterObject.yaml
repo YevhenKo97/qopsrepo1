@@ -1,0 +1,12 @@
+Children: []
+Id: 70517c95-2e64-46b1-b221-b7fe712023da
+Name: 
+Properties:
+  childRefId: pFZqwuYp
+  qExtendsId: 7025dba5-b788-4b67-ba3a-c66905bee7a7
+  qInfo:
+    qId: 70517c95-2e64-46b1-b221-b7fe712023da
+    qType: childObject
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+...

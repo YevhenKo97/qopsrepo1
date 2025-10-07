@@ -1,0 +1,28 @@
+Id: c5c1cf03-c00f-4ad9-81f9-b9096db05097
+Name: 
+Properties:
+  qInfo:
+    qId: c5c1cf03-c00f-4ad9-81f9-b9096db05097
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: " {<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis_Previous), $(vFunction), $(vAdditionalConditionsSetAnalysis)>} $(vKPI_Journey_Opened_HCP_Count)"
+    qExpressions: []
+    qGrouping: N
+    qLabel: 'Journey #HCP Opened - Previous'
+    qLabelExpression: "'Journey #HCP Opened - Previous'"
+    qNumFormat:
+      qDec: ','
+      qFmt: '#.##0'
+      qnDec: 2
+      qThou: .
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: 'Journey #HCP Opened - Previous'
+QOpsVersion: 3.0.2
+...

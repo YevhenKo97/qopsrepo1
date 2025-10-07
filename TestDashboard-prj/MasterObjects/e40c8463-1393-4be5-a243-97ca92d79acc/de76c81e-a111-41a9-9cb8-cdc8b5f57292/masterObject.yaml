@@ -1,0 +1,40 @@
+Children: []
+Id: de76c81e-a111-41a9-9cb8-cdc8b5f57292
+Name: 
+Properties:
+  disableNavMenu: false
+  footnote: ""
+  qInfo:
+    qId: de76c81e-a111-41a9-9cb8-cdc8b5f57292
+    qType: listbox
+  qListObjectDef:
+    qDef:
+      autoSort: true
+      cId: aYjpD
+      qActiveField: 0
+      qFieldDefs:
+      - Campaign Source
+      qFieldLabels:
+      - ""
+      qGrouping: N
+      qNumberPresentations: []
+      qSortCriterias:
+      - qExpression: {}
+        qSortByAscii: 1
+        qSortByLoadOrder: 1
+        qSortByNumeric: 1
+        qSortByState: 1
+    qExpressions: []
+    qFrequencyMode: N
+    qInitialDataFetch: []
+    qOtherTotalSpec: {}
+    qShowAlternatives: true
+  qMetaDef: {}
+  showDetails: false
+  showDetailsExpression: false
+  showTitles: true
+  subtitle: ""
+  title: Campaign Source
+  visualization: listbox
+QOpsVersion: 3.0.2
+...

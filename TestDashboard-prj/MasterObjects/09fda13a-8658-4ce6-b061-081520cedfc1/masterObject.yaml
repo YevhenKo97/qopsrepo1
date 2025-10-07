@@ -1,0 +1,27 @@
+Children:
+- ff88a8c7-ba24-43a9-acbd-8ad917fd085a
+- 3df7248b-4d0d-45fd-a114-3c4625ae4eb6
+Id: 09fda13a-8658-4ce6-b061-081520cedfc1
+Name: 
+Properties:
+  disableNavMenu: false
+  footnote: ""
+  masterVersion: 0.96
+  qChildListDef:
+    qData:
+      info: /qInfo
+  qInfo:
+    qId: 09fda13a-8658-4ce6-b061-081520cedfc1
+    qType: masterobject
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Filter_RTE
+  showDetails: false
+  showDetailsExpression: false
+  showTitles: true
+  subtitle: ""
+  title: RTE
+  visualization: filterpane
+QOpsVersion: 3.0.2
+...

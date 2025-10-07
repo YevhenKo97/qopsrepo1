@@ -1,0 +1,24 @@
+Id: gnmdks
+Name: 
+Properties:
+  qInfo:
+    qId: gnmdks
+    qType: measure
+  qMeasure:
+    coloring: {}
+    qActiveExpression: 0
+    qDef: Rank(Total ([Web Bounce Rate%]))
+    qExpressions: []
+    qGrouping: N
+    qLabel: Rank Bounce Rate
+    qLabelExpression: ='Rank Bounce Rate'
+    qNumFormat:
+      qnDec: 10
+      qType: U
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Rank Bounce Rate
+QOpsVersion: 3.0.2
+...

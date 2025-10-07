@@ -1,0 +1,28 @@
+Id: PPvFuvM
+Name: 
+Properties:
+  qInfo:
+    qId: PPvFuvM
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '{<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis), $(vFunction), $(vAdditionalConditionsSetAnalysis), $(vAdditionalConditionsSetAnalysis)>}$(vKPI_All_Interactions)'
+    qExpressions: []
+    qGrouping: N
+    qLabel: All Interactions
+    qLabelExpression: "'All Interactions'"
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: All Interactions
+QOpsVersion: 3.0.2
+...

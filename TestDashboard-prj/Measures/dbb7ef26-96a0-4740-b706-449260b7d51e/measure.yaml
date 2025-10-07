@@ -1,0 +1,29 @@
+Id: dbb7ef26-96a0-4740-b706-449260b7d51e
+Name: 
+Properties:
+  qInfo:
+    qId: dbb7ef26-96a0-4740-b706-449260b7d51e
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '{<$(vAccount_Type),$(vAccount_Status),[Date Num]={"<=$(=Num(floor(monthend(addmonths(max({<Timeframe={MTH}>}[Date Num]),-4)))))>=$(=Num(Floor(monthstart(addmonths(max({<Timeframe={MTH}>}[Date Num]),-6)))))"},Timeframe={MTH},$(vFunction), $(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis)>}$(vKPI_MC_Email_Unsubscribed)'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Emails Unsubscribed (MC) Pre RQ
+    qLabelExpression: ='$(vLabel_email_unsubscribe)'
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - Marketing Cloud
+    title: Emails Unsubscribed (MC) Pre RQ
+QOpsVersion: 3.0.2
+...

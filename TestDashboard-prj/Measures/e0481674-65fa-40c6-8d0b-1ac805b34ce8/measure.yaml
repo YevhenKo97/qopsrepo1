@@ -1,0 +1,38 @@
+Id: e0481674-65fa-40c6-8d0b-1ac805b34ce8
+Name: 
+Properties:
+  qInfo:
+    qId: e0481674-65fa-40c6-8d0b-1ac805b34ce8
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: |-
+      Text(Num(
+      ({<Channel-={
+      '$(=Aggr(If(Rank([All Interactions RQ]) = 1,Channel),Channel))',
+      '$(=Aggr(If(Rank([All Interactions RQ]) = 2,Channel),Channel))',
+      '$(=Aggr(If(Rank([All Interactions RQ]) = 3,Channel),Channel))',
+      '$(=Aggr(If(Rank([All Interactions RQ]) = 4,Channel),Channel))',
+      '$(=Aggr(If(Rank([All Interactions RQ]) = 5,Channel),Channel))'}>}[All Interactions RQ])
+      /
+      ({<Channel-={'Web'}>} [All Interactions Total RQ])
+      ,'0.0%;0.0%'))
+    qExpressions: []
+    qGrouping: N
+    qLabel: MDC6
+    qNumFormat:
+      qDec: .
+      qFmt: 0.0%
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - M&D
+    title: MDC6
+QOpsVersion: 3.0.2
+...

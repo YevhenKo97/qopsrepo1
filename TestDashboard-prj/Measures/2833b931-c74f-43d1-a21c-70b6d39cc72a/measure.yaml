@@ -1,0 +1,29 @@
+Id: 2833b931-c74f-43d1-a21c-70b6d39cc72a
+Name: 
+Properties:
+  qInfo:
+    qId: 2833b931-c74f-43d1-a21c-70b6d39cc72a
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '{<$(vAccount_Type),$(vAccount_Status),$(vRolling 6 month),$(vFunction),$(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis)>}($(vKPI_MC_Email_Sent))'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Emails Sent (MC) RQ6
+    qLabelExpression: ='$(vLabel_email_sent)'
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - Marketing Cloud
+    title: Emails Sent (MC) RQ6
+QOpsVersion: 3.0.2
+...

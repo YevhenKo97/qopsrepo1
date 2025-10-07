@@ -1,0 +1,12 @@
+Children: []
+Id: 30894f79-cf19-45d7-aa37-ea3062305c89
+Name: 
+Properties:
+  childRefId: pDaPpyrG
+  qExtendsId: db37b4a7-67c3-4558-abab-7f2ddc1731e1
+  qInfo:
+    qId: 30894f79-cf19-45d7-aa37-ea3062305c89
+    qType: childObject
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+...

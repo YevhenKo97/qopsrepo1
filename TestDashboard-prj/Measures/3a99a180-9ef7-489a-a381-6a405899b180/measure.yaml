@@ -1,0 +1,29 @@
+Id: 3a99a180-9ef7-489a-a381-6a405899b180
+Name: 
+Properties:
+  qInfo:
+    qId: 3a99a180-9ef7-489a-a381-6a405899b180
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: num([Emails Unique Opened (RTE) Previous] / [Emails Delivered (RTE) - Previous], '##0%')
+    qExpressions: []
+    qGrouping: N
+    qLabel: Emails Open Rate% Previous (RTE)
+    qLabelExpression: ='Open Rate% Previous'
+    qNumFormat:
+      qDec: ','
+      qFmt: 0%
+      qnDec: 2
+      qThou: .
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - RTE
+    title: Emails Open Rate% Previous (RTE)
+QOpsVersion: 3.0.2
+...

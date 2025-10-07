@@ -1,0 +1,16 @@
+Children: []
+Column: 20
+Height: 10
+Id: FxVekWj
+Properties:
+  qExtendsId: 57693dc7-68da-4c51-9ae1-621e8700c519
+  qInfo:
+    qId: FxVekWj
+    qType: sn-layout-container
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 8
+Title: "'$(vLabel_chart_journeys_distribution)' & $(vTitle_header)"
+Type: sn-layout-container
+Width: 16
+...

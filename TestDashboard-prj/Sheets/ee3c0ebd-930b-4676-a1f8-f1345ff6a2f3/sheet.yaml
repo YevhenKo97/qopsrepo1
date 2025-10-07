@@ -1,0 +1,36 @@
+QOpsVersion: 3.0.2
+Sheet:
+  Approved: true
+  Description: ""
+  Id: ee3c0ebd-930b-4676-a1f8-f1345ff6a2f3
+  Owner:
+    userDirectory: DVSTS
+    userId: test
+  Published: true
+  Title: Channel Overview / Marketing Manager
+SheetProperties:
+  Id: ee3c0ebd-930b-4676-a1f8-f1345ff6a2f3
+  Properties:
+    columns: 36
+    customRowBase: 12
+    gridMode: edit
+    gridResolution: large
+    height: 186
+    layoutOptions:
+      extendable: true
+      mobileLayout: LIST
+      sheetMode: RESPONSIVE
+    qChildListDef:
+      qData:
+        title: /title
+    qInfo:
+      qId: ee3c0ebd-930b-4676-a1f8-f1345ff6a2f3
+      qType: sheet
+    qMetaDef:
+      description: ""
+      title: Channel Overview / Marketing Manager
+    rank: -2.4375
+    rows: 31
+    thumbnail:
+      qStaticContentUrlDef: {}
+...

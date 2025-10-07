@@ -1,0 +1,18 @@
+Definition: |-
+  =IF($1 - $2 = 0, ' ',
+  	if($1 - $2 >0, '+', '-') & num(fabs(($1 - $2)/$1), '0.0%'))
+Description: 
+IncludeInBookmark: false
+IsScript: false
+Name: vtest
+NumberPresentation:
+  qDec: 
+  qFmt: 
+  qnDec: 10
+  qThou: 
+  qType: U
+  qUseThou: 0
+QOpsVersion: 3.0.2
+Tags: []
+Type: variable
+...

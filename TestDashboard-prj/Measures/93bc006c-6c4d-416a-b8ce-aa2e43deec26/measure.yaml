@@ -1,0 +1,24 @@
+Id: 93bc006c-6c4d-416a-b8ce-aa2e43deec26
+Name: 
+Properties:
+  qInfo:
+    qId: 93bc006c-6c4d-416a-b8ce-aa2e43deec26
+    qType: measure
+  qMeasure:
+    coloring: {}
+    qActiveExpression: 0
+    qDef: '{<$(vChannel_Remote)>}[All Interactions LY YTD]'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Remote Interactions LY YTD
+    qLabelExpression: "'Remote Interactions'"
+    qNumFormat:
+      qnDec: 10
+      qType: U
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Remote Interactions LY YTD
+QOpsVersion: 3.0.2
+...

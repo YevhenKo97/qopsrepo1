@@ -1,0 +1,12 @@
+Children: []
+Id: 262a5c2a-99ec-40b1-9d15-91135be74441
+Name: 
+Properties:
+  childRefId: pVsTByuu
+  qExtendsId: 761128fa-b8dd-4dcd-88ce-ffde978ef2b1
+  qInfo:
+    qId: 262a5c2a-99ec-40b1-9d15-91135be74441
+    qType: childObject
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+...

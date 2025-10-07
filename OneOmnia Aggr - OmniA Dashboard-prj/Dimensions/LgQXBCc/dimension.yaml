@@ -1,0 +1,22 @@
+Id: LgQXBCc
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.13924518729500224"
+      hasValueColors: false
+    qFieldDefs:
+    - Cycle Name
+    qFieldLabels:
+    - Cycle Name
+    qGrouping: N
+    title: Cycle Name
+  qInfo:
+    qId: LgQXBCc
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Cycle Name
+QOpsVersion: 3.0.2
+...

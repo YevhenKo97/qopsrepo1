@@ -1,0 +1,30 @@
+Children:
+- 7e909bbd-6037-4e52-a84c-a5d6ac5e27ef
+- ef3972d4-7ce9-43bd-86f7-d6e97edcdd88
+- 5bb9ab6e-30d5-4ecc-b302-8f539a17d40c
+- 5c456b6a-425d-4508-abd0-660b1e075430
+Column: 15
+Height: 5
+Id: bbLmCBY
+Properties:
+  disableNavMenu: false
+  footnote: ""
+  qChildListDef:
+    qData:
+      info: /qInfo
+  qInfo:
+    qId: bbLmCBY
+    qType: filterpane
+  qMetaDef: {}
+  showDetails: false
+  showDetailsExpression: false
+  showTitles: false
+  subtitle: ""
+  title: ""
+  visualization: filterpane
+QOpsVersion: 3.0.2
+Row: 0
+Title: ""
+Type: filterpane
+Width: 6
+...

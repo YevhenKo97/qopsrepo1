@@ -1,0 +1,28 @@
+Id: fCNytD
+Name: 
+Properties:
+  qInfo:
+    qId: fCNytD
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '{<$(vAccount_Type),$(vAccount_Status),$(vFunction),$(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis),[_Target_Customer_MyTarget_Territory]={1},[_Interactions_Relevant]={1},$(vTimeline_Interactions_SetAnalysis_CE_Latest_Previous_R6M),$(=$(vCalendarExclusionSetAnalysis))>}($(vKPI_All_Interactions))'
+    qExpressions: []
+    qGrouping: N
+    qLabel: All targeted interactions - previous
+    qLabelExpression: "'All targeted interactions - previous'"
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: All targeted interactions - previous
+QOpsVersion: 3.0.2
+...

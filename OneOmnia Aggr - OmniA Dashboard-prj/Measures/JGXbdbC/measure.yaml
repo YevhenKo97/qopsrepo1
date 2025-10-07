@@ -1,0 +1,28 @@
+Id: JGXbdbC
+Name: 
+Properties:
+  qInfo:
+    qId: JGXbdbC
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: " {<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis), $(vFunction), $(vAdditionalConditionsSetAnalysis)>} $(vKPI_Journey_Email_Unique_Clicked_Sum)"
+    qExpressions: []
+    qGrouping: N
+    qLabel: 'Journey Emails Unique Clicked #'
+    qLabelExpression: "'Journey Emails Unique Clicked #'"
+    qNumFormat:
+      qDec: ','
+      qFmt: '#.##0'
+      qnDec: 2
+      qThou: .
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: 'Journey Emails Unique Clicked #'
+QOpsVersion: 3.0.2
+...

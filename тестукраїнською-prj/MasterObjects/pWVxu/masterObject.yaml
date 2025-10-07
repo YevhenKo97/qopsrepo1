@@ -1,0 +1,23 @@
+Children:
+- f3099074-edc3-4f14-ba81-c2748fd20a4e
+Id: pWVxu
+Name: 
+Properties:
+  footnote: ""
+  masterVersion: 0.96
+  metadata: {}
+  qChildListDef:
+    qData:
+      info: /qInfo
+  qInfo:
+    qId: pWVxu
+    qType: masterobject
+  qMetaDef:
+    tags: []
+    title: Filter by Sales Rep
+  showTitles: false
+  subtitle: ""
+  title: ""
+  visualization: filterpane
+QOpsVersion: 3.0.2
+...

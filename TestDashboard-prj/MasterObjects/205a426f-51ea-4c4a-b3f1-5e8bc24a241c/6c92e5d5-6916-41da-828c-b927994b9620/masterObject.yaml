@@ -1,0 +1,37 @@
+Children: []
+Id: 6c92e5d5-6916-41da-828c-b927994b9620
+Name: 
+Properties:
+  footnote: ""
+  qInfo:
+    qId: 6c92e5d5-6916-41da-828c-b927994b9620
+    qType: listbox
+  qListObjectDef:
+    qDef:
+      autoSort: true
+      cId: gppPmKb
+      qActiveField: 0
+      qFieldDefs: []
+      qFieldLabels: []
+      qGrouping: N
+      qNumberPresentations: []
+      qSortCriterias:
+      - qExpression: {}
+        qSortByAscii: 1
+        qSortByLoadOrder: 1
+        qSortByNumeric: 1
+        qSortByState: 1
+    qExpressions: []
+    qFrequencyMode: N
+    qInitialDataFetch: []
+    qLibraryId: f0269c8f-5d6e-46dd-bd9a-d343a6d9d95c
+    qOtherTotalSpec: {}
+    qShowAlternatives: true
+  qMetaDef: {}
+  showDetails: false
+  showTitles: true
+  subtitle: ""
+  title: Week Year
+  visualization: listbox
+QOpsVersion: 3.0.2
+...

@@ -1,0 +1,23 @@
+Id: qhDvPEm
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.4639611171419047"
+      colorMapRef: qhDvPEm
+    qFieldDefs:
+    - Visitor Country
+    qFieldLabels:
+    - Web Visitor Country
+    qGrouping: N
+    title: Web Visitor Country
+  qInfo:
+    qId: qhDvPEm
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags:
+    - Web
+    title: Web Visitor Country
+QOpsVersion: 3.0.2
+...

@@ -1,0 +1,29 @@
+Id: fd9acb73-9293-44f7-912c-55901dd3c6e6
+Name: 
+Properties:
+  qInfo:
+    qId: fd9acb73-9293-44f7-912c-55901dd3c6e6
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '{<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis),$(vFunction), $(vAdditionalConditionsSetAnalysis)>}$(vKPI_RTE_Email_DeliveryRate%)'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Emails Delivery Rate% (RTE)
+    qLabelExpression: ='Delivery Rate%'
+    qNumFormat:
+      qDec: ','
+      qFmt: 0.0%
+      qnDec: 2
+      qThou: .
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - RTE
+    title: Emails Delivery Rate% (RTE)
+QOpsVersion: 3.0.2
+...

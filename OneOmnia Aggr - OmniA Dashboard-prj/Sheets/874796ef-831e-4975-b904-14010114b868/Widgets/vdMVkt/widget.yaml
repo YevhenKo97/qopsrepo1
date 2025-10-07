@@ -1,0 +1,137 @@
+Children: []
+Column: 9
+Height: 2
+Id: vdMVkt
+Properties:
+  components: []
+  disableNavMenu: true
+  fontSize: M
+  footnote: ""
+  layoutBehavior: relative
+  openUrlInNewTab: true
+  qHyperCubeDef:
+    qCalcCond: {}
+    qCalcCondition:
+      qCond: {}
+      qMsg: {}
+    qColumnOrder: []
+    qDimensions: []
+    qDynamicScript: []
+    qExpansionState: []
+    qInitialDataFetch:
+    - qHeight: 10
+      qLeft: 0
+      qTop: 0
+      qWidth: 500
+    qInterColumnSortOrder:
+    - 0
+    qLayoutExclude:
+      qHyperCubeDef:
+        qCalcCond: {}
+        qCalcCondition:
+          qCond: {}
+          qMsg: {}
+        qColumnOrder: []
+        qDimensions: []
+        qDynamicScript: []
+        qExpansionState: []
+        qInitialDataFetch: []
+        qInterColumnSortOrder: []
+        qMaxStackedCells: 5000
+        qMeasures: []
+        qMode: S
+        qNoOfLeftDims: -1
+        qPseudoDimPos: -1
+        qReductionMode: N
+        qTitle: {}
+    qMaxStackedCells: 5000
+    qMeasures:
+    - qAttributeDimensions: []
+      qAttributeExpressions: []
+      qCalcCond: {}
+      qCalcCondition:
+        qCond: {}
+        qMsg: {}
+      qDef:
+        autoSort: true
+        cId: zHRPA
+        conditionalColoring:
+          paletteSingleColor:
+            color: '#503291'
+            index: -1
+          segments:
+            limits: []
+            paletteColors:
+            - color: '#503291'
+              index: -1
+          singleColor: 3
+          useBaseColors: true
+          useConditionalColoring: false
+        measureAxis:
+          max: 100
+          min: 0
+        numFormatFromTemplate: true
+        qAccumulate: 0
+        qActiveExpression: 0
+        qExpressions: []
+        qGrouping: N
+        qTags: []
+        quarantine:
+          isCustomFormatted: false
+          qNumFormat: {}
+      qLibraryId: XSsS
+      qMiniChartDef:
+        qAttributeExpressions: []
+        qMaxNumberPoints: -1
+        qOtherTotalSpec:
+          qApplyEvenWhenPossiblyWrongResult: true
+          qForceBadValueKeeping: true
+          qOtherCounted: {}
+          qOtherLimit: {}
+          qOtherLimitMode: OTHER_GT_LIMIT
+          qOtherMode: OTHER_OFF
+          qOtherSortMode: OTHER_SORT_DESCENDING
+          qReferencedExpression: {}
+          qTotalMode: TOTAL_OFF
+        qSortBy:
+          qExpression: {}
+      qSortBy:
+        qExpression: {}
+        qSortByLoadOrder: 1
+        qSortByNumeric: -1
+      qTrendLines: []
+    qMode: S
+    qNoOfLeftDims: -1
+    qPseudoDimPos: -1
+    qReductionMode: N
+    qSuppressMissing: true
+    qTitle: {}
+  qInfo:
+    qId: vdMVkt
+    qType: kpi
+  qMetaDef: {}
+  script: ""
+  sheetLink: ""
+  showDetails: true
+  showDetailsExpression: false
+  showMeasureTitle: true
+  showSecondMeasureTitle: true
+  showTitles: false
+  subtitle: ""
+  textAlign: center
+  title: ""
+  tooltip:
+    auto: true
+    chart:
+      style:
+        size: medium
+    hideBasic: false
+  useLink: false
+  version: 0.12.2
+  visualization: kpi
+QOpsVersion: 3.0.2
+Row: 5
+Title: ""
+Type: kpi
+Width: 4
+...

@@ -1,0 +1,31 @@
+Id: aRdJqZe
+Name: 
+Properties:
+  qInfo:
+    qId: aRdJqZe
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    numFormatFromTemplate: true
+    qActiveExpression: 0
+    qDef: |-
+      1/(1/({<$(vAccount_Type),$(vAccount_Status),[Date Num]={">=$(#=Monthstart($(vTimeline_Interactions_MaxDate),-11))<=$(vTimeline_Interactions_MaxDate)"},Timeframe={"PY-6M"},$(vFunction),[_Target_Customer_MyTarget_Territory]={1},$(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis)>}(sum(Interaction_CE_Qty)
+      /$(=All_Targeted_HCPs))))
+    qExpressions: []
+    qGrouping: N
+    qLabel: Previous R6M HCP Engagement
+    qLabelExpression: "'Previous'"
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0.0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Previous R6M HCP Engagement
+QOpsVersion: 3.0.2
+...

@@ -1,0 +1,315 @@
+Children: []
+Column: 12
+Height: 6
+Id: FpUdhej
+Properties:
+  appid: _self
+  barGrouping:
+    grouping: stacked
+  color:
+    altLabel: YDzeJ
+    auto: false
+    autoMinMax: true
+    byDimDef:
+      activeDimensionIndex: 1
+      key: YDzeJ
+      label: YDzeJ
+      type: libraryItem
+    byMeasureDef:
+      key: |-
+        //$(vAllEvents(vTimeline_AllSources,vFocus_Function_SetAnalysis))
+        Num(Count({$<_Fact_AllChannels_Event={1},$(=$(vTestUser)),Date={"<=$(=Date(max(Date)))>=$(=Date(monthstart(addmonths(max(Date),-12))))"},$(vFocus_Function_SetAnalysis),$(=$3),$(=$4),Year=,Month,Quarter>} distinct Event_AllChannels_Cnt)
+        /1000, '#,##0 k')
+      label: ='All Interactions'
+      type: expression
+    dimensionScheme: "12"
+    expressionIsColor: true
+    expressionLabel: ""
+    formatting:
+      numFormatFromTemplate: true
+    measureMax: 10
+    measureMin: 0
+    measureScheme: sg
+    mode: byDimension
+    paletteColor:
+      color: '#653d84'
+      index: -1
+    persistent: true
+    reverseScheme: false
+    useBaseColors: off
+    useDimColVal: true
+    useMeasureGradient: true
+  components:
+  - key: bar
+    style:
+      strokeColor:
+        color: '#205891'
+        index: -1
+      strokeWidth: none
+      width: 0.74
+  dataPoint:
+    showLabels: true
+    showSegmentLabels: true
+    showTotalLabels: true
+  dimensionAxis:
+    axisDisplayMode: auto
+    continuousAuto: true
+    dock: near
+    label: auto
+    maxVisibleItems: 10
+    show: labels
+  disableNavMenu: false
+  footnote: ""
+  gridLine:
+    auto: false
+    spacing: 0
+  hash: 0.963791361262622
+  legend:
+    dock: auto
+    show: true
+    showTitle: true
+  measureAxis:
+    autoMinMax: false
+    dock: near
+    max:
+      qValueExpression:
+        qExpr: |-
+          =if(Num(Count({$<_Fact_AllChannels_Event={1},$(=$(vTestUser)),Date={"<=$(=Date(max(Date)))>=$(=Date(monthstart(addmonths(max(Date),-12))))"},$(vFocus_Function_SetAnalysis),$(vSectionAccess_Level_SetAnalysis),Year=,Month,Quarter>} distinct Event_AllChannels_Cnt)
+          /1000, '#,##0 k') = Num(Count({$<_Fact_AllChannels_Event={1},$(=$(vTestUser)),Date={"<=$(=Date(max(Date)))>=$(=Date(monthstart(addmonths(max(Date),-12))))"},$(vFocus_Function_SetAnalysis),$(vSectionAccess_Level_SetAnalysis),Year=,Month,Quarter>} distinct Event_AllChannels_Cnt)
+          /1000, '#,##0 k'),Num(Count({$<_Fact_AllChannels_Event={1},$(=$(vTestUser)),Date={"<=$(=Date(max(Date)))>=$(=Date(monthstart(addmonths(max(Date),-12))))"},$(vFocus_Function_SetAnalysis),$(vSectionAccess_Level_SetAnalysis),Year=,Month,Quarter>} distinct Event_AllChannels_Cnt)
+          /1000, '#,##0 k')* 0.17)
+    min: 0
+    minMax: max
+    show: none
+    spacing: 1
+  orientation: vertical
+  preferContinuousAxis: true
+  qHyperCubeDef:
+    qAlwaysFullyExpanded: true
+    qCalcCond: {}
+    qCalcCondition:
+      qCond: {}
+      qMsg: {}
+    qColumnOrder:
+    - 0
+    - 1
+    - 2
+    qDimensions:
+    - $$hashKey: object:6629
+      qAttributeDimensions: []
+      qAttributeExpressions: []
+      qCalcCond: {}
+      qCalcCondition:
+        qCond: {}
+        qMsg: {}
+      qDef:
+        autoSort: true
+        cId: TVTWUF
+        othersLabel: Others
+        qActiveField: 0
+        qFieldDefs:
+        - =[Month Year]
+        qFieldLabels:
+        - ""
+        qGrouping: N
+        qNumberPresentations: []
+        qSortCriterias:
+        - qExpression: {}
+          qSortByAscii: 1
+          qSortByLoadOrder: 1
+          qSortByNumeric: 1
+      qNullSuppression: true
+      qOtherLabel:
+        qv: Others
+      qOtherTotalSpec:
+        qApplyEvenWhenPossiblyWrongResult: true
+        qForceBadValueKeeping: true
+        qOtherCounted:
+          qv: "10"
+        qOtherLimit:
+          qv: "0"
+        qOtherLimitMode: OTHER_GE_LIMIT
+        qOtherMode: OTHER_OFF
+        qOtherSortMode: OTHER_SORT_DESCENDING
+        qReferencedExpression: {}
+        qTotalMode: TOTAL_OFF
+      qTotalLabel: {}
+    - $$hashKey: object:87124
+      qAttributeDimensions: []
+      qAttributeExpressions: []
+      qCalcCond: {}
+      qCalcCondition:
+        qCond: {}
+        qMsg: {}
+      qDef:
+        autoSort: true
+        cId: PdwhPS
+        othersLabel: Others
+        qActiveField: 0
+        qFieldDefs: []
+        qFieldLabels: []
+        qGrouping: N
+        qNumberPresentations: []
+        qSortCriterias:
+        - qExpression: {}
+          qSortByAscii: 1
+          qSortByLoadOrder: 1
+          qSortByNumeric: 1
+      qLibraryId: YDzeJ
+      qOtherLabel:
+        qv: Others
+      qOtherTotalSpec:
+        qApplyEvenWhenPossiblyWrongResult: true
+        qForceBadValueKeeping: true
+        qOtherCounted:
+          qv: "10"
+        qOtherLimit:
+          qv: "0"
+        qOtherLimitMode: OTHER_GE_LIMIT
+        qOtherMode: OTHER_OFF
+        qOtherSortMode: OTHER_SORT_DESCENDING
+        qReferencedExpression: {}
+        qTotalMode: TOTAL_OFF
+      qTotalLabel: {}
+    qDynamicScript: []
+    qExpansionState: []
+    qInitialDataFetch:
+    - qHeight: 500
+      qLeft: 0
+      qTop: 0
+      qWidth: 17
+    qInterColumnSortOrder:
+    - 0
+    - 2
+    - 1
+    qLayoutExclude:
+      qHyperCubeDef:
+        qCalcCond: {}
+        qCalcCondition:
+          qCond: {}
+          qMsg: {}
+        qColumnOrder: []
+        qDimensions: []
+        qDynamicScript: []
+        qExpansionState: []
+        qInitialDataFetch: []
+        qInterColumnSortOrder: []
+        qMaxStackedCells: 5000
+        qMeasures: []
+        qMode: S
+        qNoOfLeftDims: -1
+        qPseudoDimPos: -1
+        qReductionMode: N
+        qTitle: {}
+    qMaxStackedCells: 5000
+    qMeasures:
+    - qAttributeDimensions: []
+      qAttributeExpressions: []
+      qCalcCond: {}
+      qCalcCondition:
+        qCond: {}
+        qMsg: {}
+      qDef:
+        autoSort: true
+        cId: gZvYP
+        isCustomFormatted: false
+        numFormatFromTemplate: true
+        qAccumulate: 0
+        qActiveExpression: 0
+        qExpressions: []
+        qGrouping: N
+        qNumFormat:
+          qnDec: 10
+          qType: U
+          qUseThou: 0
+        qTags: []
+      qLibraryId: ffb2dd9a-7723-40c4-9b0f-7163050ff1b4
+      qMiniChartDef:
+        qAttributeExpressions: []
+        qMaxNumberPoints: -1
+        qOtherTotalSpec:
+          qApplyEvenWhenPossiblyWrongResult: true
+          qForceBadValueKeeping: true
+          qOtherCounted: {}
+          qOtherLimit: {}
+          qOtherLimitMode: OTHER_GT_LIMIT
+          qOtherMode: OTHER_OFF
+          qOtherSortMode: OTHER_SORT_DESCENDING
+          qReferencedExpression: {}
+          qTotalMode: TOTAL_OFF
+        qSortBy:
+          qExpression: {}
+      qSortBy:
+        qExpression: {}
+        qSortByLoadOrder: 1
+        qSortByNumeric: -1
+      qTrendLines: []
+    qMode: K
+    qNoOfLeftDims: -1
+    qPseudoDimPos: -1
+    qReductionMode: N
+    qSuppressMissing: true
+    qSuppressZero: true
+    qTitle: {}
+  qInfo:
+    qId: FpUdhej
+    qType: barchart
+  qMetaDef: {}
+  refLine:
+    dimRefLines: []
+    refLines: []
+  script: ""
+  scrollbar: none
+  scrollStartPos: 0
+  showDetails: false
+  showDetailsExpression: false
+  showDisclaimer: true
+  showMiniChartForContinuousAxis: true
+  showTitles: true
+  subtitle: ""
+  title:
+    qStringExpression:
+      qExpr: |-
+        ='$(=PURGECHAR('$(vLabel_chart_interactions_dynamics)' &' per '& 'Channels' &
+        if('$(vFocus_Dimension_Interactions)'='$(vSegmentation_HCP_Field)','Commercial Segmentation',
+        if('$(vFocus_Dimension_Interactions)'='$(=$(vDim_HCP_Tier))','Medical Tier', '$(vFocus_Dimension_Interactions_Label)')) 
+        & $(vTitle_header),
+        '[]'))'
+  tooltip:
+    auto: true
+    chart:
+      style:
+        size: medium
+    data:
+      qHyperCubeDef:
+        qCalcCond: {}
+        qCalcCondition:
+          qCond: {}
+          qMsg: {}
+        qColumnOrder: []
+        qDimensions: []
+        qDynamicScript: []
+        qExpansionState: []
+        qInitialDataFetch: []
+        qInterColumnSortOrder: []
+        qMaxStackedCells: 5000
+        qMeasures: []
+        qMode: S
+        qNoOfLeftDims: -1
+        qPseudoDimPos: -1
+        qReductionMode: N
+        qTitle: {}
+    hideBasic: false
+  version: 1.1.0
+  visualization: barchart
+QOpsVersion: 3.0.2
+Row: 6
+Title: |-
+  ='$(=PURGECHAR('$(vLabel_chart_interactions_dynamics)' &' per '& 'Channels' &
+  if('$(vFocus_Dimension_Interactions)'='$(vSegmentation_HCP_Field)','Commercial Segmentation',
+  if('$(vFocus_Dimension_Interactions)'='$(=$(vDim_HCP_Tier))','Medical Tier', '$(vFocus_Dimension_Interactions_Label)')) 
+  & $(vTitle_header),
+  '[]'))'
+Type: barchart
+Width: 12
+...

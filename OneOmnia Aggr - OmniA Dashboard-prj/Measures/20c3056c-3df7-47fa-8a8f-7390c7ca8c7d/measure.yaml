@@ -1,0 +1,29 @@
+Id: 20c3056c-3df7-47fa-8a8f-7390c7ca8c7d
+Name: 
+Properties:
+  qInfo:
+    qId: 20c3056c-3df7-47fa-8a8f-7390c7ca8c7d
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '{<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis), $(vFunction), $(vAdditionalConditionsSetAnalysis)>} $(vKPI_Webinar_AttendanceRate%)'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Webinar Attendance Rate%
+    qLabelExpression: "'$(vLabel_webinar_attendence)'"
+    qNumFormat:
+      qDec: .
+      qFmt: 0.0%
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - Webinar
+    title: Webinar Attendance Rate%
+QOpsVersion: 3.0.2
+...

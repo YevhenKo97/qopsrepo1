@@ -1,0 +1,34 @@
+Id: wLfQjs
+Name: 
+Properties:
+  qInfo:
+    qId: wLfQjs
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    numFormatFromTemplate: true
+    qActiveExpression: 0
+    qDef: |-
+      IF(MATCH('$(vFocus_Dimension_Timeframe)','Month Year','Quarter Year'), 
+      {<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis),$(vFunction),$(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis)>}
+      $(vKPI_MC_Email_OpenRate%) + Sum({1<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis),$(vFunction),$(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis)>} 0.00000000000001)
+      ,//FIXME: No set analysis?
+      $(vKPI_MC_Email_OpenRate%))
+    qExpressions: []
+    qGrouping: N
+    qLabel: =Emails Open Rate% (MC) - Email Trend Barchart
+    qLabelExpression: ='Open Rate%'
+    qNumFormat:
+      qDec: .
+      qFmt: 0%
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: =Emails Open Rate% (MC) - Email Trend Barchart
+QOpsVersion: 3.0.2
+...

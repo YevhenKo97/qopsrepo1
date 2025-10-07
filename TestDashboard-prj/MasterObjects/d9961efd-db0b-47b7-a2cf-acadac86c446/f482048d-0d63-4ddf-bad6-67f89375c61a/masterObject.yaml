@@ -1,0 +1,13 @@
+Children: []
+Id: f482048d-0d63-4ddf-bad6-67f89375c61a
+Name: 
+Properties:
+  childRefId: pfwnwprt
+  isDefaultPresetApplied: true
+  qExtendsId: b41497e7-09cf-4ea1-9568-f07c9f872f42
+  qInfo:
+    qId: f482048d-0d63-4ddf-bad6-67f89375c61a
+    qType: childObject
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+...

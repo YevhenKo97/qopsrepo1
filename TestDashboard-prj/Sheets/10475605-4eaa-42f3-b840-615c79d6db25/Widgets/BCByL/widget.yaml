@@ -1,0 +1,16 @@
+Children: []
+Column: 20
+Height: 3
+Id: BCByL
+Properties:
+  qExtendsId: badee3b3-30c9-4f09-9a6e-b94846f3fdfd
+  qInfo:
+    qId: BCByL
+    qType: VizlibKPI
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 5
+Title: CSM Service excellence K001
+Type: VizlibKPI
+Width: 4
+...

@@ -1,0 +1,30 @@
+Id: pJvGrT
+Name: 
+Properties:
+  qInfo:
+    qId: pJvGrT
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: |
+      {<$(vAccount_Type),$(vAccount_Status),$(vCurrentYTD),$(vFunction), $(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis)>}$(vKPI_RTE_Email_ClickThroughRate%)
+    qExpressions: []
+    qGrouping: N
+    qLabel: Emails CTR% (RTE)  YTD
+    qLabelExpression: ='$(vLabel_email_ctr)'
+    qNumFormat:
+      qDec: .
+      qFmt: 0.0%
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - RTE
+    title: Emails CTR% (RTE)  YTD
+QOpsVersion: 3.0.2
+...

@@ -1,0 +1,28 @@
+Id: 23cf0743-99e0-415a-985e-2a1d3683afdd
+Name: 
+Properties:
+  qInfo:
+    qId: 23cf0743-99e0-415a-985e-2a1d3683afdd
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    numFormatFromTemplate: true
+    qActiveExpression: 0
+    qDef: '{<$(vChannel_F2F)>}[All Interactions - Previous]'
+    qExpressions: []
+    qGrouping: N
+    qLabel: F2F Interactions - Previous
+    qLabelExpression: "'F2F Interactions Previous'"
+    qNumFormat:
+      qDec: .
+      qnDec: 2
+      qThou: ','
+      qType: U
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: F2F Interactions - Previous
+QOpsVersion: 3.0.2
+...

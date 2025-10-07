@@ -1,0 +1,29 @@
+Id: HzJzJ
+Name: 
+Properties:
+  qInfo:
+    qId: HzJzJ
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    numFormatFromTemplate: true
+    qActiveExpression: 0
+    qDef: '{<[Campaign ID]-={$null}>}[Emails First Opened (MC)]'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Campaign Opened
+    qLabelExpression: ='# HCPs opened emails'
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Campaign Opened
+QOpsVersion: 3.0.2
+...

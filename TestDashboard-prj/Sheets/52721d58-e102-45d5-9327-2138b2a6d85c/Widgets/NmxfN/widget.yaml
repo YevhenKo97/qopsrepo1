@@ -1,0 +1,16 @@
+Children: []
+Column: 0
+Height: 10
+Id: NmxfN
+Properties:
+  qExtendsId: 8a404e38-36f7-4381-a317-0952f4afad67
+  qInfo:
+    qId: NmxfN
+    qType: VizlibContainer
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 8
+Title: =IF('$(vWebinarChartTableSelector)' = 'Chart', PURGECHAR('$(vLabel_chart_webinar_attendence_trend)', '[]'), '$(vLabel_chart_webinar_webinar_details)') & $(vTitle_header)
+Type: VizlibContainer
+Width: 24
+...

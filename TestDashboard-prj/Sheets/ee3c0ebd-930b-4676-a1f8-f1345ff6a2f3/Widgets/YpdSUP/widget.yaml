@@ -1,0 +1,16 @@
+Children: []
+Column: 0
+Height: 3
+Id: YpdSUP
+Properties:
+  qExtendsId: 3017c8ee-a1a2-43ac-8454-bf478330a430
+  qInfo:
+    qId: YpdSUP
+    qType: VizlibKPI
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 4
+Title: ""
+Type: VizlibKPI
+Width: 6
+...

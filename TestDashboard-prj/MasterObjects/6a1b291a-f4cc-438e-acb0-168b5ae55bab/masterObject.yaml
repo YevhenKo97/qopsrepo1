@@ -1,0 +1,459 @@
+Children: []
+Id: 6a1b291a-f4cc-438e-acb0-168b5ae55bab
+Name: 
+Properties:
+  allowselections: true
+  appid: _self
+  as:
+    showASIcon: true
+  colCustomFontFamily: <Type in your Font Name>
+  colDrillBreadCrombs: false
+  colFontStyle: ""
+  collabelcolor: '#545352'
+  collabelfontstyle: ""
+  colLimit: "25"
+  colors:
+    nullValueColor: '#e9e9e9'
+    nullValueColorPicker:
+      color: ='#e9e9e9'
+      index: -1
+    reverse: false
+  colShowBadge: true
+  colTitle: ""
+  colTitleColor: '#808080'
+  colTitleFontFamily: '"QlikView Sans", sans-serif'
+  colTitleSize: 11
+  colTitleSizeSlider: 11
+  conditionalColor: []
+  conditionalColorPreview: ""
+  customColor:
+  - $$hashKey: object:37211
+    alias: Qlik
+    colors:
+    - value: rgb(255, 255, 229)
+    - value: rgb(253, 165, 53)
+    - value: rgb(103, 37, 6)
+    edit: false
+    name: YlOrBr
+    new: false
+    selected: false
+  - $$hashKey: object:37212
+    alias: Warm
+    colors:
+    - value: rgb(110, 64, 170)
+    - value: rgb(255, 86, 112)
+    - value: rgb(179, 235, 83)
+    edit: false
+    name: Warm
+    new: false
+    selected: false
+  - $$hashKey: object:37213
+    alias: RAG
+    colors:
+    - value: rgb(204, 0, 0)
+    - value: rgb(255, 194, 0)
+    - value: rgb(0, 204, 0)
+    edit: false
+    name: RdYlGn
+    new: false
+    selected: false
+  - $$hashKey: object:37214
+    alias: Viridis
+    colors:
+    - value: rgb(68, 1, 84)
+    - value: rgb(36, 134, 142)
+    - value: rgb(241, 229, 29)
+    edit: false
+    name: Viridis
+    new: false
+    selected: false
+  - $$hashKey: object:37215
+    alias: Inferno
+    colors:
+    - value: rgb(0, 0, 4)
+    - value: rgb(171, 47, 94)
+    - value: rgb(245, 249, 146)
+    edit: false
+    name: Inferno
+    new: false
+    selected: false
+  - $$hashKey: object:37216
+    alias: Magma
+    colors:
+    - value: rgb(0, 0, 4)
+    - value: rgb(171, 47, 94)
+    - value: rgb(252, 140, 99)
+    - value: rgb(252, 244, 182)
+    edit: false
+    name: Magma
+    new: false
+    selected: false
+  - $$hashKey: object:37217
+    alias: Cool
+    colors:
+    - value: rgb(110, 64, 170)
+    - value: rgb(35, 171, 216)
+    - value: rgb(166, 241, 89)
+    edit: false
+    name: Cool
+    new: false
+    selected: false
+  - $$hashKey: object:37218
+    alias: Blues
+    colors:
+    - value: rgb(247, 251, 255)
+    - value: rgb(123, 182, 217)
+    - value: rgb(8, 49, 108)
+    edit: false
+    name: Blues
+    new: false
+    selected: false
+  - $$hashKey: object:37219
+    alias: Greys
+    colors:
+    - value: rgb(255, 255, 255)
+    - value: rgb(161, 161, 161)
+    - value: rgb(1, 1, 1)
+    edit: false
+    name: Greys
+    new: false
+    selected: false
+  - $$hashKey: object:37220
+    alias: Greens
+    colors:
+    - value: rgb(247, 252, 245)
+    - value: rgb(129, 202, 130)
+    - value: rgb(0, 69, 27)
+    edit: false
+    name: Greens
+    new: false
+    selected: false
+  - $$hashKey: object:37221
+    alias: Reds
+    colors:
+    - value: rgb(255, 245, 240)
+    - value: rgb(251, 117, 86)
+    - value: rgb(104, 0, 13)
+    edit: false
+    name: Reds
+    new: false
+    selected: false
+  - $$hashKey: object:37510
+    colors:
+    - $$hashKey: object:37514
+      value: '#ffffff'
+    - $$hashKey: object:37515
+      value: '#503291'
+    edit: false
+    name: Merck
+    new: false
+    selected: true
+  customTooltip: ""
+  customTooltipIncludeLabels: true
+  dim1LabelSize: 11
+  dim1LabelSizeslider: 11
+  dim2LabelRotationType: auto
+  dim2LabelSize: 11
+  dim2LabelSizeslider: 11
+  dimcolcharlimit: "20"
+  dimensioncolPosition: top
+  dimensionRowPosition: left
+  dimrowcharlimit: "20"
+  disableNavMenu: false
+  enableCustomTooltip: false
+  expressionColor: =''
+  extensionMeta:
+    author: Vizlib ltd.
+    bundle:
+      description: Vizlib is an advanced extension library for Qlik Sense offering a better way to communicate data by leveraging vizualisations, tables and control components. ........................................................... www.vizlib.com
+      id: vizlib-bundle
+      name: Vizlib Library
+    dependencies:
+      qlik-sense: '>=2.0.x'
+    description: Graphical representation of data where the individual values contained in a matrix are represented as colors
+    email: support@vizlib.com
+    homepage: vizlib.com
+    icon: draggable
+    iconChar: puzzle
+    IconDefinition: {}
+    iconPath: M14.5,9 L13,9 L13,3.3 C13,3.1 12.9,3 12.7,3 L8,3 L8,1.5 C8,0.7 7.3,0 6.5,0 C5.7,0 5,0.7 5,1.5 L5,3 L0.3,3 C0.1,3 0,3.1 0,3.3 L0,9 L1.5,9 C2.3,9 3,9.7 3,10.5 C3,11.3 2.3,12 1.5,12 L0,12 L0,15.7 C0,15.9 0.1,16 0.3,16 L5,16 L5,14.5 C5,13.7 5.7,13 6.5,13 C7.3,13 8,13.7 8,14.5 L8,16 L12.7,16 C12.9,16 13,15.9 13,15.7 L13,12 L14.5,12 C15.3,12 16,11.3 16,10.5 C16,9.7 15.3,9 14.5,9 Z
+    isLibraryItem: true
+    isThirdParty: true
+    keywords: qlik-sense, visualization
+    license: 2017 © Vizlib Ltd. - All rights reserved.
+    name: " Vizlib Heatmap v1.13.7"
+    preview: VizlibHeatmap.png
+    previewIconURL: https://dev-conf-qliksense.merckgroup.com/extensions/VizlibHeatmap/VizlibHeatmap.png
+    repository: ""
+    src: /extensions/VizlibHeatmap/VizlibHeatmap.png
+    template: VizlibHeatmap
+    translationKey: ""
+    type: visualization
+    version: 1.13.7
+    visible: true
+  fixedScale: false
+  footnote: ""
+  fullSizeMode: false
+  gLegendValueTickFormatNegative: symbol
+  gradientColor: gradient
+  guidelinescolor: '#3C43B7'
+  guidelinesColorPicker:
+    color: '#3C43B7'
+    index: -1
+  guidelineshighlightcurrent: true
+  guidelinesThickness: 3
+  hideNotScaleValues: false
+  legendOrientation: vertical
+  legendPositionH: top
+  legendPositionHFixed: right
+  legendPositionV: right
+  legendPositionVFixed: top
+  legendSizeFill: true
+  legendSizeFixed: 350
+  legendSizeFixedslider: 350
+  legendvalueRange: auto
+  legendvaluetickformat: ',.2s'
+  masterVersion: 0.96
+  maxScale: 1
+  measuresCustomFontFamily: <Type in your Font Name>
+  measuresDrillBreadCrombs: false
+  measuresFontStyle: ""
+  measuresShowBadge: true
+  measuresTitleColor: '#808080'
+  measuresTitleColorPicker:
+    color: '#808080'
+    index: -1
+  measuresTitleFontFamily: '"QlikView Sans", sans-serif'
+  measuresTitleSize: 11
+  measuresTitleSizeSlider: 11
+  minScale: 0
+  multiselect: true
+  nullvaluecolor: '#FFFFFF'
+  props:
+    about: ""
+    alternateState: ""
+  qHyperCubeDef:
+    qCalcCond: {}
+    qCalcCondition:
+      qCond: {}
+      qMsg: {}
+    qColumnOrder: []
+    qDimensions:
+    - qAttributeDimensions: []
+      qAttributeExpressions: []
+      qCalcCond: {}
+      qCalcCondition:
+        qCond: {}
+        qMsg: {}
+      qDef:
+        autoSort: true
+        cId: hLjLTV
+        othersLabel: Others
+        qActiveField: 0
+        qFieldDefs:
+        - =WeekDay(Date)
+        qFieldLabels:
+        - Day of the week
+        qGrouping: N
+        qNumberPresentations: []
+        qSortCriterias:
+        - qExpression: {}
+          qSortByAscii: 1
+          qSortByLoadOrder: 1
+          qSortByNumeric: 1
+      qOtherLabel:
+        qv: Others
+      qOtherTotalSpec:
+        qApplyEvenWhenPossiblyWrongResult: true
+        qForceBadValueKeeping: true
+        qOtherCounted:
+          qv: "10"
+        qOtherLimit:
+          qv: "0"
+        qOtherLimitMode: OTHER_GE_LIMIT
+        qOtherMode: OTHER_OFF
+        qOtherSortMode: OTHER_SORT_DESCENDING
+        qReferencedExpression: {}
+        qTotalMode: TOTAL_OFF
+      qTotalLabel: {}
+    - qAttributeDimensions: []
+      qAttributeExpressions: []
+      qCalcCond: {}
+      qCalcCondition:
+        qCond: {}
+        qMsg: {}
+      qDef:
+        autoSort: true
+        cId: jVwGHt
+        othersLabel: Others
+        qActiveField: 0
+        qFieldDefs:
+        - =hour([Email Event Hour])
+        qFieldLabels:
+        - Hour of Day
+        qGrouping: N
+        qNumberPresentations: []
+        qSortCriterias:
+        - qExpression: {}
+          qSortByAscii: 1
+          qSortByLoadOrder: 1
+          qSortByNumeric: 1
+      qOtherLabel:
+        qv: Others
+      qOtherTotalSpec:
+        qApplyEvenWhenPossiblyWrongResult: true
+        qForceBadValueKeeping: true
+        qOtherCounted:
+          qv: "10"
+        qOtherLimit:
+          qv: "0"
+        qOtherLimitMode: OTHER_GE_LIMIT
+        qOtherMode: OTHER_OFF
+        qOtherSortMode: OTHER_SORT_DESCENDING
+        qReferencedExpression: {}
+        qTotalMode: TOTAL_OFF
+      qTotalLabel: {}
+    qDynamicScript: []
+    qExpansionState: []
+    qInitialDataFetch:
+    - qHeight: 2500
+      qLeft: 0
+      qTop: 0
+      qWidth: 4
+    qInterColumnSortOrder:
+    - 0
+    - 1
+    - 2
+    qLayoutExclude:
+      qHyperCubeDef:
+        qCalcCond: {}
+        qCalcCondition:
+          qCond: {}
+          qMsg: {}
+        qColumnOrder: []
+        qDimensions: []
+        qDynamicScript: []
+        qExpansionState: []
+        qInitialDataFetch: []
+        qInterColumnSortOrder: []
+        qMaxStackedCells: 5000
+        qMeasures: []
+        qMode: S
+        qNoOfLeftDims: -1
+        qPseudoDimPos: -1
+        qReductionMode: N
+        qTitle: {}
+    qMaxStackedCells: 5000
+    qMeasures:
+    - qAttributeDimensions: []
+      qAttributeExpressions: []
+      qCalcCond: {}
+      qCalcCondition:
+        qCond: {}
+        qMsg: {}
+      qDef:
+        autoSort: true
+        cId: rmCwPhy
+        numFormatFromTemplate: true
+        qAccumulate: 0
+        qActiveExpression: 0
+        qExpressions: []
+        qGrouping: N
+        qTags: []
+        quarantine:
+          isCustomFormatted: false
+          qNumFormat: {}
+      qLibraryId: BHBmU
+      qMiniChartDef:
+        qAttributeExpressions: []
+        qMaxNumberPoints: -1
+        qOtherTotalSpec:
+          qApplyEvenWhenPossiblyWrongResult: true
+          qForceBadValueKeeping: true
+          qOtherCounted: {}
+          qOtherLimit: {}
+          qOtherLimitMode: OTHER_GT_LIMIT
+          qOtherMode: OTHER_OFF
+          qOtherSortMode: OTHER_SORT_DESCENDING
+          qReferencedExpression: {}
+          qTotalMode: TOTAL_OFF
+        qSortBy:
+          qExpression: {}
+      qSortBy:
+        qExpression: {}
+        qSortByLoadOrder: 1
+        qSortByNumeric: -1
+      qTrendLines: []
+    qMode: S
+    qNoOfLeftDims: -1
+    qPseudoDimPos: -1
+    qReductionMode: N
+    qTitle: {}
+  qInfo:
+    qId: 6a1b291a-f4cc-438e-acb0-168b5ae55bab
+    qType: masterobject
+  qMetaDef:
+    description: ""
+    tags:
+    - Corp
+    title: Heatmap - Emails Time Heatmap
+  rowCustomFontFamily: <Type in your Font Name>
+  rowDrillBreadCrombs: false
+  rowFontStyle: ""
+  rowlabelcolor: '#545352'
+  rowlabelcolorPicker:
+    color: '#545352'
+    index: -1
+  rowlabelColorPicker:
+    color: '#ffffff'
+    index: 14
+  rowlabelfontstyle: ""
+  rowlimit: "10"
+  rowShowBadge: true
+  rowTitle: ""
+  rowTitleColor: '#808080'
+  rowTitleColorPicker:
+    color: '#808080'
+    index: -1
+  rowTitleFontFamily: '"QlikView Sans", sans-serif'
+  rowTitleSize: 11
+  rowTitleSizeSlider: 11
+  script: ""
+  search: ""
+  selectbylasso: true
+  showcolLabels: true
+  showColTitle: true
+  showDetails: true
+  showDetailsExpression: false
+  showfullscreen: true
+  showLegend: false
+  showLegendValues: true
+  showMeasuresTitle: true
+  showNumbers: true
+  showRowLabels: true
+  showRowsTitle: true
+  showsnapshot: true
+  showTitles: false
+  subtitle: ""
+  tileRadius: 0
+  title: ""
+  tooltipcolor: '#3C43B7'
+  tooltipColorMode: fixed
+  tooltipColorPicker:
+    color: '#3C43B7'
+    index: -1
+  turnOffOnLegendAnimation: false
+  useAnimations: true
+  useguidelines: true
+  useMeanScale: false
+  usescrollimit: false
+  usetooltips: true
+  valuesCustomFontSize: true
+  valuesFontSize: 10
+  valuesFontSizeSlider: 10
+  version: 1
+  visualization: VizlibHeatmap
+  xRefLines: []
+  yRefLines: []
+QOpsVersion: 3.0.2
+...

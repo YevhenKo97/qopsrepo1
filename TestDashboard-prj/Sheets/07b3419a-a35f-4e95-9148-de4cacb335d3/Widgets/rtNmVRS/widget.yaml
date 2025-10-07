@@ -1,0 +1,16 @@
+Children: []
+Column: 31
+Height: 3
+Id: rtNmVRS
+Properties:
+  qExtendsId: 354d66d1-1ea4-41c2-9eaf-468edcd79ec5
+  qInfo:
+    qId: rtNmVRS
+    qType: filterpane
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 0
+Title: MC Email
+Type: filterpane
+Width: 5
+...

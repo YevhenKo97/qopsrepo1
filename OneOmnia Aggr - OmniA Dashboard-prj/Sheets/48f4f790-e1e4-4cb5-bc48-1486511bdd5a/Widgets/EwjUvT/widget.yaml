@@ -1,0 +1,513 @@
+Children: []
+Column: 4
+Height: 8
+Id: EwjUvT
+Properties:
+  color:
+    auto: true
+    autoMinMax: true
+    dimensionScheme: "12"
+    expressionIsColor: true
+    expressionLabel: ""
+    formatting:
+      numFormatFromTemplate: true
+    measureMax: 10
+    measureMin: 0
+    measureScheme: sg
+    mode: primary
+    paletteColor:
+      index: 6
+    persistent: false
+    reverseScheme: false
+    useBaseColors: off
+    useDimColVal: true
+    useMeasureGradient: true
+  components: []
+  dataPoint:
+    show: false
+    showLabels: auto
+  dimensionAxis:
+    axisDisplayMode: auto
+    continuousAuto: true
+    dock: near
+    label: auto
+    maxVisibleItems: 10
+    show: labels
+  disableNavMenu: false
+  footnote: ""
+  gridLine:
+    auto: true
+    spacing: 2
+  legend:
+    dock: auto
+    show: true
+    showTitle: true
+  lineType: area
+  measureAxis:
+    autoMinMax: true
+    dock: near
+    logarithmic: false
+    max: 10
+    min: 0
+    minMax: min
+    show: labels
+    spacing: 1
+  nullMode: gap
+  orientation: horizontal
+  preferContinuousAxis: true
+  qHyperCubeDef:
+    qAlwaysFullyExpanded: true
+    qCalcCond: {}
+    qCalcCondition:
+      qCond: {}
+      qMsg: {}
+    qColumnOrder: []
+    qDimensions:
+    - qAttributeDimensions: []
+      qAttributeExpressions: []
+      qCalcCond: {}
+      qCalcCondition:
+        qCond: {}
+        qMsg: {}
+      qDef:
+        autoSort: true
+        cId: bPMyVwT
+        othersLabel: Others
+        qActiveField: 0
+        qFieldDefs:
+        - Date
+        qFieldLabels:
+        - ""
+        qGrouping: N
+        qNumberPresentations: []
+        qSortCriterias:
+        - qExpression: {}
+          qSortByAscii: 1
+          qSortByLoadOrder: 1
+          qSortByNumeric: 1
+      qOtherLabel:
+        qv: Others
+      qOtherTotalSpec:
+        qApplyEvenWhenPossiblyWrongResult: true
+        qForceBadValueKeeping: true
+        qOtherCounted:
+          qv: =max([Date Num])+1
+        qOtherLimit:
+          qv: =max([Date Num])+1
+        qOtherLimitMode: OTHER_LE_LIMIT
+        qOtherMode: OTHER_REL_LIMITED
+        qOtherSortMode: OTHER_SORT_DESCENDING
+        qReferencedExpression: {}
+        qSuppressOther: true
+        qTotalMode: TOTAL_OFF
+      qTotalLabel: {}
+    qDynamicScript: []
+    qExpansionState: []
+    qInitialDataFetch:
+    - qHeight: 500
+      qLeft: 0
+      qTop: 0
+      qWidth: 17
+    qInterColumnSortOrder:
+    - 1
+    - 2
+    - 0
+    - 3
+    - 4
+    - 5
+    qLayoutExclude:
+      qHyperCubeDef:
+        qCalcCond: {}
+        qCalcCondition:
+          qCond: {}
+          qMsg: {}
+        qColumnOrder: []
+        qDimensions: []
+        qDynamicScript: []
+        qExpansionState: []
+        qInitialDataFetch: []
+        qInterColumnSortOrder: []
+        qMaxStackedCells: 5000
+        qMeasures: []
+        qMode: S
+        qNoOfLeftDims: -1
+        qPseudoDimPos: -1
+        qReductionMode: N
+        qTitle: {}
+    qMaxStackedCells: 5000
+    qMeasures:
+    - qAttributeDimensions: []
+      qAttributeExpressions: []
+      qCalcCond: {}
+      qCalcCondition:
+        qCond: {}
+        qMsg: {}
+      qDef:
+        autoSort: true
+        base:
+          qDef: ""
+          qLabel: ""
+          qLabelExpression: ""
+          qLibraryId: b9fb043c-fe5b-4014-9160-5baf3f0c029c
+        cId: xphtw
+        coloring: {}
+        modifiers:
+        - accumulationDimension: 0
+          base:
+            qDef: ""
+            qLabel: ""
+            qLabelExpression: ""
+            qLibraryId: b9fb043c-fe5b-4014-9160-5baf3f0c029c
+          crossAllDimensions: false
+          disabled: false
+          fullAccumulation: true
+          outputExpression: RangeSum(Above(If(Count([$(=Replace(GetObjectField(0),']',']]'))]) > 0,  (　{<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis), $(vFunction), $(vAdditionalConditionsSetAnalysis)>} {<[Campaign ID]-={$null},[_DataSource_F_MC_Email]={1},[_EmailDelivered]={1}>}  aggr($(vAllHCP),[Campaign ID],[Email Name])　)  + Sum({1<[$(=Replace(GetObjectField(0),']',']]'))]={">=$(=Min([$(=Replace(GetObjectField(0),']',']]'))]))<=$(=Max([$(=Replace(GetObjectField(0),']',']]'))]))"}>}0), 0), 0, RowNo()))
+          showExcludedValues: true
+          steps: 6
+          type: accumulation
+        numFormatFromTemplate: true
+        qAccumulate: 0
+        qActiveExpression: 0
+        qDef: RangeSum(Above(If(Count([$(=Replace(GetObjectField(0),']',']]'))]) > 0,  (　{<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis), $(vFunction), $(vAdditionalConditionsSetAnalysis)>} {<[Campaign ID]-={$null},[_DataSource_F_MC_Email]={1},[_EmailDelivered]={1}>}  aggr($(vAllHCP),[Campaign ID],[Email Name])　)  + Sum({1<[$(=Replace(GetObjectField(0),']',']]'))]={">=$(=Min([$(=Replace(GetObjectField(0),']',']]'))]))<=$(=Max([$(=Replace(GetObjectField(0),']',']]'))]))"}>}0), 0), 0, RowNo()))
+        qExpressions: []
+        qGrouping: N
+        qLabel: Campaign Received- chart
+        qLabelExpression: ='Received'
+        qNumFormat:
+          qnDec: 10
+          qType: U
+          qUseThou: 0
+        qTags: []
+        quarantine:
+          isCustomFormatted: false
+          qNumFormat: {}
+      qMiniChartDef:
+        qAttributeExpressions: []
+        qMaxNumberPoints: -1
+        qOtherTotalSpec:
+          qApplyEvenWhenPossiblyWrongResult: true
+          qForceBadValueKeeping: true
+          qOtherCounted: {}
+          qOtherLimit: {}
+          qOtherLimitMode: OTHER_GT_LIMIT
+          qOtherMode: OTHER_OFF
+          qOtherSortMode: OTHER_SORT_DESCENDING
+          qReferencedExpression: {}
+          qTotalMode: TOTAL_OFF
+        qSortBy:
+          qExpression: {}
+      qSortBy:
+        qExpression: {}
+        qSortByLoadOrder: 1
+        qSortByNumeric: -1
+      qTrendLines: []
+    - qAttributeDimensions: []
+      qAttributeExpressions: []
+      qCalcCond: {}
+      qCalcCondition:
+        qCond: {}
+        qMsg: {}
+      qDef:
+        autoSort: true
+        base:
+          qDef: ""
+          qLabel: ""
+          qLabelExpression: ""
+          qLibraryId: a94e2762-6bde-4fcc-bbb3-cec3f421ba73
+        cId: LmdFmWa
+        coloring: {}
+        modifiers:
+        - accumulationDimension: 0
+          base:
+            qDef: ""
+            qLabel: ""
+            qLabelExpression: ""
+            qLibraryId: a94e2762-6bde-4fcc-bbb3-cec3f421ba73
+          crossAllDimensions: false
+          disabled: false
+          fullAccumulation: true
+          outputExpression: RangeSum(Above( (　{<[Campaign ID]-={$null}>}aggr([Emails First Opened (MC)],[Date Num],[Campaign ID])　) , 0, RowNo()))
+          showExcludedValues: false
+          steps: 6
+          type: accumulation
+        numFormatFromTemplate: true
+        qAccumulate: 0
+        qActiveExpression: 0
+        qDef: RangeSum(Above( (　{<[Campaign ID]-={$null}>}aggr([Emails First Opened (MC)],[Date Num],[Campaign ID])　) , 0, RowNo()))
+        qExpressions: []
+        qGrouping: N
+        qLabel: Campaign Opened - chart
+        qLabelExpression: ='Opened'
+        qNumFormat:
+          qnDec: 10
+          qType: U
+          qUseThou: 0
+        qTags: []
+        quarantine:
+          isCustomFormatted: false
+          qNumFormat: {}
+      qMiniChartDef:
+        qAttributeExpressions: []
+        qMaxNumberPoints: -1
+        qOtherTotalSpec:
+          qApplyEvenWhenPossiblyWrongResult: true
+          qForceBadValueKeeping: true
+          qOtherCounted: {}
+          qOtherLimit: {}
+          qOtherLimitMode: OTHER_GT_LIMIT
+          qOtherMode: OTHER_OFF
+          qOtherSortMode: OTHER_SORT_DESCENDING
+          qReferencedExpression: {}
+          qTotalMode: TOTAL_OFF
+        qSortBy:
+          qExpression: {}
+      qSortBy:
+        qExpression: {}
+        qSortByLoadOrder: 1
+        qSortByNumeric: -1
+      qTrendLines: []
+    - qAttributeDimensions: []
+      qAttributeExpressions: []
+      qCalcCond: {}
+      qCalcCondition:
+        qCond: {}
+        qMsg: {}
+      qDef:
+        autoSort: true
+        base:
+          qDef: ""
+          qLabel: ""
+          qLabelExpression: ""
+          qLibraryId: 9c079534-353f-4b40-ba92-3ee0c549099c
+        cId: WGaeCdj
+        coloring: {}
+        modifiers:
+        - accumulationDimension: 0
+          base:
+            qDef: ""
+            qLabel: ""
+            qLabelExpression: ""
+            qLibraryId: 9c079534-353f-4b40-ba92-3ee0c549099c
+          crossAllDimensions: false
+          disabled: false
+          fullAccumulation: true
+          outputExpression: RangeSum(Above( (　{<[Campaign ID]-={$null}>}aggr([Emails First Clicked (MC)],[Date Num],[Campaign ID])　) , 0, RowNo()))
+          showExcludedValues: false
+          steps: 6
+          type: accumulation
+        numFormatFromTemplate: true
+        qAccumulate: 0
+        qActiveExpression: 0
+        qDef: RangeSum(Above( (　{<[Campaign ID]-={$null}>}aggr([Emails First Clicked (MC)],[Date Num],[Campaign ID])　) , 0, RowNo()))
+        qExpressions: []
+        qGrouping: N
+        qLabel: Campaign Clicked - chart
+        qLabelExpression: ='Clicked'
+        qNumFormat:
+          qnDec: 10
+          qType: U
+          qUseThou: 0
+        qTags: []
+        quarantine:
+          isCustomFormatted: false
+          qNumFormat: {}
+      qMiniChartDef:
+        qAttributeExpressions: []
+        qMaxNumberPoints: -1
+        qOtherTotalSpec:
+          qApplyEvenWhenPossiblyWrongResult: true
+          qForceBadValueKeeping: true
+          qOtherCounted: {}
+          qOtherLimit: {}
+          qOtherLimitMode: OTHER_GT_LIMIT
+          qOtherMode: OTHER_OFF
+          qOtherSortMode: OTHER_SORT_DESCENDING
+          qReferencedExpression: {}
+          qTotalMode: TOTAL_OFF
+        qSortBy:
+          qExpression: {}
+      qSortBy:
+        qExpression: {}
+        qSortByLoadOrder: 1
+        qSortByNumeric: -1
+      qTrendLines: []
+    - qAttributeDimensions: []
+      qAttributeExpressions: []
+      qCalcCond: {}
+      qCalcCondition:
+        qCond: {}
+        qMsg: {}
+      qDef:
+        autoSort: true
+        base:
+          qDef: ""
+          qLabel: ""
+          qLabelExpression: ""
+          qLibraryId: 1d1dfaf8-ece0-4000-8069-6fc691b6b758
+        cId: TkEsbm
+        coloring: {}
+        modifiers:
+        - accumulationDimension: 0
+          base:
+            qDef: ""
+            qLabel: ""
+            qLabelExpression: ""
+            qLibraryId: 1d1dfaf8-ece0-4000-8069-6fc691b6b758
+          crossAllDimensions: false
+          disabled: false
+          fullAccumulation: true
+          outputExpression: RangeSum(Above( (　{<[Campaign ID]-={$null}>}aggr([Webinar Registered],[Date Num],[Campaign ID])　) , 0, RowNo()))
+          showExcludedValues: false
+          steps: 6
+          type: accumulation
+        numFormatFromTemplate: true
+        qAccumulate: 0
+        qActiveExpression: 0
+        qDef: RangeSum(Above( (　{<[Campaign ID]-={$null}>}aggr([Webinar Registered],[Date Num],[Campaign ID])　) , 0, RowNo()))
+        qExpressions: []
+        qGrouping: N
+        qLabel: Campaign Registered - chart
+        qLabelExpression: ='Registered'
+        qNumFormat:
+          qnDec: 10
+          qType: U
+          qUseThou: 0
+        qTags: []
+        quarantine:
+          isCustomFormatted: false
+          qNumFormat: {}
+      qMiniChartDef:
+        qAttributeExpressions: []
+        qMaxNumberPoints: -1
+        qOtherTotalSpec:
+          qApplyEvenWhenPossiblyWrongResult: true
+          qForceBadValueKeeping: true
+          qOtherCounted: {}
+          qOtherLimit: {}
+          qOtherLimitMode: OTHER_GT_LIMIT
+          qOtherMode: OTHER_OFF
+          qOtherSortMode: OTHER_SORT_DESCENDING
+          qReferencedExpression: {}
+          qTotalMode: TOTAL_OFF
+        qSortBy:
+          qExpression: {}
+      qSortBy:
+        qExpression: {}
+        qSortByLoadOrder: 1
+        qSortByNumeric: -1
+      qTrendLines: []
+    - qAttributeDimensions: []
+      qAttributeExpressions: []
+      qCalcCond: {}
+      qCalcCondition:
+        qCond: {}
+        qMsg: {}
+      qDef:
+        autoSort: true
+        base:
+          qDef: ""
+          qLabel: Campaign Attended
+          qLabelExpression: ='Attended'
+          qLibraryId: mJtZhwZ
+        cId: jVZpZjq
+        coloring: {}
+        modifiers:
+        - accumulationDimension: 0
+          base:
+            qDef: ""
+            qLabel: Campaign Attended
+            qLabelExpression: ='Attended'
+            qLibraryId: mJtZhwZ
+          crossAllDimensions: false
+          disabled: false
+          fullAccumulation: true
+          outputExpression: RangeSum(Above( (　{<[Campaign ID]-={$null}>}aggr([Webinar Attended],[Date Num],[Campaign ID])　) , 0, RowNo()))
+          showExcludedValues: false
+          steps: 6
+          type: accumulation
+        numFormatFromTemplate: true
+        qAccumulate: 0
+        qActiveExpression: 0
+        qDef: RangeSum(Above( (　{<[Campaign ID]-={$null}>}aggr([Webinar Attended],[Date Num],[Campaign ID])　) , 0, RowNo()))
+        qExpressions: []
+        qGrouping: N
+        qLabel: Campaign Attended - chart
+        qLabelExpression: ='Attended'
+        qNumFormat:
+          qnDec: 10
+          qType: U
+          qUseThou: 0
+        qTags: []
+        quarantine:
+          isCustomFormatted: false
+          qNumFormat:
+            qDec: ""
+            qFmt: ""
+            qnDec: 10
+            qThou: ""
+            qType: U
+            qUseThou: 0
+      qMiniChartDef:
+        qAttributeExpressions: []
+        qMaxNumberPoints: -1
+        qOtherTotalSpec:
+          qApplyEvenWhenPossiblyWrongResult: true
+          qForceBadValueKeeping: true
+          qOtherCounted: {}
+          qOtherLimit: {}
+          qOtherLimitMode: OTHER_GT_LIMIT
+          qOtherMode: OTHER_OFF
+          qOtherSortMode: OTHER_SORT_DESCENDING
+          qReferencedExpression: {}
+          qTotalMode: TOTAL_OFF
+        qSortBy:
+          qExpression: {}
+      qSortBy:
+        qExpression: {}
+        qSortByLoadOrder: 1
+        qSortByNumeric: -1
+      qTrendLines: []
+    qMode: S
+    qNoOfLeftDims: -1
+    qPseudoDimPos: -1
+    qReductionMode: N
+    qSuppressMissing: true
+    qSuppressZero: true
+    qTitle: {}
+  qInfo:
+    qId: EwjUvT
+    qType: linechart
+  qLayoutExclude:
+    quarantine: {}
+  qMetaDef: {}
+  refLine:
+    dimRefLines: []
+    refLines: []
+  script: ""
+  scrollbar: none
+  scrollStartPos: 0
+  separateStacking: false
+  showDetails: false
+  showDetailsExpression: false
+  showDisclaimer: true
+  showMiniChartForContinuousAxis: true
+  showTitles: true
+  stackedArea: true
+  subtitle: ""
+  title: ""
+  tooltip:
+    auto: true
+    chart:
+      style:
+        size: medium
+    description: ""
+    hideBasic: false
+    title: ""
+  version: 1.21.7
+  visualization: linechart
+QOpsVersion: 3.0.2
+Row: 3
+Title: ""
+Type: linechart
+Width: 11
+...

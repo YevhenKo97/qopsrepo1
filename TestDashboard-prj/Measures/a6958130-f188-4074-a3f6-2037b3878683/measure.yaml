@@ -1,0 +1,29 @@
+Id: a6958130-f188-4074-a3f6-2037b3878683
+Name: 
+Properties:
+  qInfo:
+    qId: a6958130-f188-4074-a3f6-2037b3878683
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '{<$(vAccount_Type),$(vAccount_Status),$(vRolling 6 month),$(vFunction),$(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis)>}($(vKPI_MC_Email_UniqueOpened))'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Emails Unique Opened (MC) RQ6
+    qLabelExpression: ='$(vLabel_email_unique_opened)'
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - Marketing Cloud
+    title: Emails Unique Opened (MC) RQ6
+QOpsVersion: 3.0.2
+...

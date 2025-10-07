@@ -1,0 +1,16 @@
+Children: []
+Column: 0
+Height: 9
+Id: EwjUvT
+Properties:
+  qExtendsId: c6919a1d-9c81-4537-8d62-0293d33f1044
+  qInfo:
+    qId: EwjUvT
+    qType: linechart
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 9
+Title: ='$(vLabel_Chart_Campaigns_Structure)' & $(vTitle_header)
+Type: linechart
+Width: 23
+...

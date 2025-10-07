@@ -1,0 +1,24 @@
+Id: dPpANgV
+Name: 
+Properties:
+  qInfo:
+    qId: dPpANgV
+    qType: measure
+  qMeasure:
+    coloring: {}
+    qActiveExpression: 0
+    qDef: '{<$(vChannel_Remote)>}[All Interactions]'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Remote Interactions
+    qLabelExpression: "'Remote Interactions'"
+    qNumFormat:
+      qnDec: 10
+      qType: U
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Remote Interactions
+QOpsVersion: 3.0.2
+...

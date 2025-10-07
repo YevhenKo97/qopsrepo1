@@ -1,0 +1,12 @@
+Children: []
+Id: f2ff52c2-3995-460c-bb00-0292c03d951a
+Name: 
+Properties:
+  childRefId: puGatjTG
+  qExtendsId: 8f201146-07f2-41ec-9d5f-a62c9252e07c
+  qInfo:
+    qId: f2ff52c2-3995-460c-bb00-0292c03d951a
+    qType: childObject
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+...

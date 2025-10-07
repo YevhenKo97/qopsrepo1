@@ -1,0 +1,16 @@
+Children: []
+Column: 0
+Height: 0
+Id: ab81f88c-e315-4742-a89c-186ed76c5b69
+Properties:
+  qExtendsId: a133abe1-9b76-41a7-872d-cad8fea8dce6
+  qInfo:
+    qId: ab81f88c-e315-4742-a89c-186ed76c5b69
+    qType: childObject
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 0
+Title: ='$(vLabel_chart_hcp_engegement_heatmap)'& $(vTitle_header)
+Type: childObject
+Width: 0
+...

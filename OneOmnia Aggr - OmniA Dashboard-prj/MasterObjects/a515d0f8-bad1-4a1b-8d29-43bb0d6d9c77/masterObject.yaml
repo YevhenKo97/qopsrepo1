@@ -1,0 +1,27 @@
+Children:
+- f86e6548-e214-4c81-ab53-aec3e9b8563d
+Id: a515d0f8-bad1-4a1b-8d29-43bb0d6d9c77
+Name: 
+Properties:
+  footnote: ""
+  labelExpression:
+    qStringExpression:
+      qExpr: Function
+  masterVersion: 0.96
+  qChildListDef:
+    qData:
+      info: /qInfo
+  qInfo:
+    qId: a515d0f8-bad1-4a1b-8d29-43bb0d6d9c77
+    qType: masterobject
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Function
+  showDetails: false
+  showTitles: false
+  subtitle: ""
+  title: ""
+  visualization: filterpane
+QOpsVersion: 3.0.2
+...

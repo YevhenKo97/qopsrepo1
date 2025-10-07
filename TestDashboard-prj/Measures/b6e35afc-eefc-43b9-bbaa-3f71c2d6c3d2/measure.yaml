@@ -1,0 +1,29 @@
+Id: b6e35afc-eefc-43b9-bbaa-3f71c2d6c3d2
+Name: 
+Properties:
+  qInfo:
+    qId: b6e35afc-eefc-43b9-bbaa-3f71c2d6c3d2
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '{<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis_Previous),$(vFunction),$(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis),$(=$(vCalendarExclusionSetAnalysis))>}($(vKPI_MC_Email_UnsubscribeRate%))'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Emails Unsubscribed Rate% Previous (MC)
+    qLabelExpression: ='Unsubscribed Rate% Previous'
+    qNumFormat:
+      qDec: ','
+      qFmt: 0.00%
+      qnDec: 2
+      qThou: .
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - Marketing Cloud
+    title: Emails Unsubscribed Rate% Previous (MC)
+QOpsVersion: 3.0.2
+...

@@ -1,0 +1,25 @@
+Id: 2b8aa3e0-838f-41f0-89b5-b5485dadd298
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.6976555883373086"
+      colorMapRef: 2b8aa3e0-838f-41f0-89b5-b5485dadd298
+    qFieldDefs:
+    - =aggr(only({1<[_DataSource_F_Web]={1}>} [Subregion 2]), [Subregion 2])
+    qFieldLabels:
+    - Subregion 2 - Web
+    qGrouping: N
+    qLabelExpression: ='Subregion 2'
+    title: Subregion 2 - Web
+  qInfo:
+    qId: 2b8aa3e0-838f-41f0-89b5-b5485dadd298
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags:
+    - Asset Country
+    - Web
+    title: Subregion 2 - Web
+QOpsVersion: 3.0.2
+...

@@ -1,0 +1,25 @@
+Id: DWtfpG
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.423219357357822"
+      hasValueColors: false
+    qFieldDefs:
+    - =IF([_DataSource_F_RTE_Email] = 1, 'RTE', 'MC')
+    qFieldLabels:
+    - ""
+    qGrouping: N
+    qLabelExpression: ='Email Type'
+    title: Email Type
+  qInfo:
+    qId: DWtfpG
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags:
+    - Corp
+    - RTE
+    title: Email Type
+QOpsVersion: 3.0.2
+...

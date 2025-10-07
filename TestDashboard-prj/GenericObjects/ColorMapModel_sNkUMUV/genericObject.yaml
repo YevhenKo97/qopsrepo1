@@ -1,0 +1,29 @@
+Children: []
+Id: ColorMapModel_sNkUMUV
+Name: 
+Properties:
+  colorMap:
+    autoFill: false
+    colors:
+    - baseColor:
+        color: '#503291'
+        index: 1
+      value: F2F
+    - baseColor:
+        color: '#ffc832'
+        index: 5
+      value: Remote
+    nul: 
+    oth: 
+    pal: 
+    single:
+      color: '#4477aa'
+      index: -1
+    usePal: true
+  qInfo:
+    qId: ColorMapModel_sNkUMUV
+    qType: ColorMap
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+StateNames: 
+...

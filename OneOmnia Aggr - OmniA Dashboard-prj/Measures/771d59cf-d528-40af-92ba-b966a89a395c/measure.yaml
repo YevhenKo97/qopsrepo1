@@ -1,0 +1,28 @@
+Id: 771d59cf-d528-40af-92ba-b966a89a395c
+Name: 
+Properties:
+  qInfo:
+    qId: 771d59cf-d528-40af-92ba-b966a89a395c
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: " {<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis_Previous), $(vFunction), $(vAdditionalConditionsSetAnalysis)>} $(vKPI_Journey_Email_Unique_Clicked_Sum)"
+    qExpressions: []
+    qGrouping: N
+    qLabel: 'Journey Emails Unique Clicked # - Previous'
+    qLabelExpression: "'Journey Emails Unique Clicked # - Previous'"
+    qNumFormat:
+      qDec: ','
+      qFmt: '#.##0'
+      qnDec: 2
+      qThou: .
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: 'Journey Emails Unique Clicked # - Previous'
+QOpsVersion: 3.0.2
+...

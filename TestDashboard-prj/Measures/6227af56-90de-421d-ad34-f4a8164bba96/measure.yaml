@@ -1,0 +1,29 @@
+Id: 6227af56-90de-421d-ad34-f4a8164bba96
+Name: 
+Properties:
+  qInfo:
+    qId: 6227af56-90de-421d-ad34-f4a8164bba96
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    numFormatFromTemplate: true
+    qActiveExpression: 0
+    qDef: "{<[Exchange Type]={'Indirect'}>}[All Interactions RQ]"
+    qExpressions: []
+    qGrouping: N
+    qLabel: Indirect Interactions RQ
+    qLabelExpression: "'Indirect Interactions'"
+    qNumFormat:
+      qDec: .
+      qnDec: 2
+      qThou: ','
+      qType: U
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - M&D
+    title: Indirect Interactions RQ
+QOpsVersion: 3.0.2
+...

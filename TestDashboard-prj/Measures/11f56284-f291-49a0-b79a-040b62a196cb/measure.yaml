@@ -1,0 +1,29 @@
+Id: 11f56284-f291-49a0-b79a-040b62a196cb
+Name: 
+Properties:
+  qInfo:
+    qId: 11f56284-f291-49a0-b79a-040b62a196cb
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: ({<[_Web_Bounce]={1}>}[# Web Visits Previous]) / [# Web Visits Previous]
+    qExpressions: []
+    qGrouping: N
+    qLabel: Web Bounce Rate% Previous
+    qNumFormat:
+      qDec: .
+      qFmt: 0.0%
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - Current
+    - Web
+    title: Web Bounce Rate% Previous
+QOpsVersion: 3.0.2
+...

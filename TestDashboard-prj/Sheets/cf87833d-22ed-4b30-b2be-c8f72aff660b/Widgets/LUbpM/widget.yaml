@@ -1,0 +1,16 @@
+Children: []
+Column: 7
+Height: 3
+Id: LUbpM
+Properties:
+  qExtendsId: a10f1036-ed07-4a73-9acf-8a1333309a77
+  qInfo:
+    qId: LUbpM
+    qType: VizlibKPI
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 4
+Title: ""
+Type: VizlibKPI
+Width: 7
+...

@@ -1,0 +1,978 @@
+///$tab SETUP
+Set vBaseConnection = 'lib://HA_OneOmniA/';
+Set vBaseConnection_Conf = 'lib://HA_OneOmniA_CONFI/';
+
+SET vAppName = 'Standard'; // Used for remove fields
+
+Let vPath_Scripts = vBaseConnection & '03_Common\Includes\';
+
+Trace $(vPath_Scripts);
+
+$(must_include=[$(vPath_Scripts)TRA_Folder_Structure_Conf.txt]);
+$(must_include=[$(vPath_Scripts)TRA_Folder_Structure_NonConf.txt]);
+$(must_include=[$(vPath_Scripts)MSMART_SP_Variables.txt]);
+ 
+//LET vLoadFolder = vPath_Transform & '2_OneOmnia_OmniA\';
+
+SET vLoadFolder = lib://OmniA_Confi/02_Datastore/03_DataModel/Global/OneOmniA/;
+SET vFolder_Input_SharePoint		 = 'lib://HA_OneOmniA_CONFI/01_Datastore\01_Extract\SharePoint';
+
+
+
+
+///$tab Version History
+/********************************************************************************************************************
+
+v001 - ABU - Initial Version
+
+********************************************************************************************************************/
+
+
+///$tab Main
+SET ThousandSep=',';
+SET DecimalSep='.';
+SET MoneyThousandSep=',';
+SET MoneyDecimalSep='.';
+SET MoneyFormat='$#.##0,00;-$#.##0,00';
+SET TimeFormat='hh:mm:ss TT';
+SET DateFormat='DD/MM/YYYY';
+SET TimestampFormat='DD/MM/YYYY hh:mm:ss[.fff] TT';
+SET FirstWeekDay=0;
+SET BrokenWeeks=1;
+SET ReferenceDay=0;
+SET FirstMonthOfYear=1;
+SET CollationLocale='en-US';
+SET CreateSearchIndexOnReload=1;
+SET MonthNames='Jan;Feb;Mar;Apr;May;Jun;Jul;Aug;Sep;Oct;Nov;Dec';
+SET LongMonthNames='January;February;March;April;May;June;July;August;September;October;November;December';
+SET DayNames='Mon;Tue;Wed;Thu;Fri;Sat;Sun';
+SET LongDayNames='Monday;Tuesday;Wednesday;Thursday;Friday;Saturday;Sunday';
+SET NumericalAbbreviation='3:k;6:M;9:G;12:T;15:P;18:E;21:Z;24:Y;-3:m;-6:μ;-9:n;-12:p;-15:f;-18:a;-21:z;-24:y';
+
+///$tab Procedures
+SUB LoadVerifyQVD(pLVQ_Table,pLVQ_QVD,pLVQ_FieldList,pLVQ_PrecedingLoad,pLVQ_WhereClause,pLVQ_Distinct)
+
+	//Store system ErrorMode
+    LET vLVQ_ErrorMode = ErrorMode;
+    SET ErrorMode = 0;
+    LET vLVQ_Check = Null();
+    LET vLVQ_Distinct = if(alt(pLVQ_Distinct,0),'Distinct','');
+    
+    //Adding controling loop to properly clean all temporary variables and tables on exit
+    For vLVQ_Control = 1 to 1
+    
+        let vLVQ_NoOfFields = QvdNoOfFields(pLVQ_QVD);
+
+        if alt(vLVQ_NoOfFields,0) = 0 then
+        	
+            Trace LoadVerifyQVD->Error: QVD contains no fields or no QVD exist within the provided path;
+            LET ErrorMode = vLVQ_ErrorMode;
+            SET TriggerError;
+            Exit For;
+        
+        EndIf;
+		
+    	if pLVQ_FieldList like '$*' then
+        	
+            tLVQ_ttags:
+            LOAD
+                String%Table,
+                %Key_QvdFieldHeader_59D66ED49CFF179D
+            FROM [$(pLVQ_QVD)]
+            (XmlSimple, table is [QvdTableHeader/Fields/QvdFieldHeader/Tags/String]);
+
+            tLVQ_tfields:
+            LOAD
+                "FieldName",
+                BitOffset,
+                BitWidth,
+                Bias,
+                NoOfSymbols,
+                Offset,
+                "Length",
+                "NumberFormat/Type",
+                "NumberFormat/nDec",
+                "NumberFormat/UseThou",
+                "NumberFormat/Fmt",
+                "NumberFormat/Dec",
+                "NumberFormat/Thou",
+                %Key_QvdTableHeader_B94FCCAC68ED3E20,
+                %Key_QvdFieldHeader_59D66ED49CFF179D
+            FROM [$(pLVQ_QVD)]
+            (XmlSimple, table is [QvdTableHeader/Fields/QvdFieldHeader]);
+            
+            Inner Join (tLVQ_tfields)
+            Load Distinct
+            	%Key_QvdFieldHeader_59D66ED49CFF179D
+            Resident tLVQ_ttags
+            where [String%Table]='$(pLVQ_FieldList)';
+            
+            tLVQ_tt:
+            NoConcatenate
+            Load distinct [FieldName] as tLVQ_ttField, 1 as tLVQ_tt 
+            resident tLVQ_tfields;
+
+            LET vLVQ_Check = NoOfRows('tLVQ_tt');
+
+            if alt(vLVQ_Check,0) = 0 then
+
+                Trace LoadVerifyQVD->Error: If FieldList starts with '$' - it should contain valid field tag;
+                LET ErrorMode = vLVQ_ErrorMode;
+                SET TriggerError;
+                Exit For;
+
+            EndIf;
+            
+            drop table [tLVQ_ttags];
+            drop table [tLVQ_tfields];
+        
+        else
+        
+            Drop Table tLVQ_tt;
+
+            tLVQ_tt:
+            NoConcatenate
+            Load distinct *, 1 as tLVQ_tt Inline
+            [
+            tLVQ_ttField
+            $(pLVQ_FieldList)
+            ];
+
+            LET vLVQ_Check = NoOfRows('tLVQ_tt');
+
+            if alt(vLVQ_Check,0) = 0 then
+
+                Trace LoadVerifyQVD->Error: FieldList should be added in a style for the furhter INLINE load and is mandatory;
+                LET ErrorMode = vLVQ_ErrorMode;
+                SET TriggerError;
+                Exit For;
+
+            EndIf;
+
+        EndIf;
+
+		Drop Table tLVQ_tt2;
+        tLVQ_tt2:
+        NoConcatenate
+        Load
+            null() as tLVQ_ttField
+            ,1 as tLVQ_tt2
+        AutoGenerate(0);
+
+        Concatenate(tLVQ_tt2)
+        Load
+        QvdFieldName('$(pLVQ_QVD)',RowNo()) as tLVQ_ttField
+        ,1 as tLVQ_tt2
+        AutoGenerate($(vLVQ_NoOfFields));
+
+        outer join(tLVQ_tt)
+        Load * Resident tLVQ_tt2;
+
+        drop Table tLVQ_tt2;
+        
+        Drop Table tLVQ_tt2;
+        tLVQ_tt2:
+        NoConcatenate
+        Load
+        null() as tLVQ_ttField
+        ,1 as tLVQ_tt3
+        AutoGenerate(0);
+
+        if not isnull(TableNumber(pLVQ_Table)) then
+        	
+            let vLVQ_NoOfFields = NoOfFields(pLVQ_Table);
+            
+            Concatenate(tLVQ_tt2)
+            Load
+            FieldName(RowNo(),'pLVQ_Table') as tLVQ_ttField
+            ,1 as tLVQ_tt3
+            AutoGenerate($(vLVQ_NoOfFields));
+            
+        endif;
+
+        outer join(tLVQ_tt)
+        Load * Resident tLVQ_tt2;
+
+        drop Table tLVQ_tt2;
+
+        LET vLVQ_PrecedingLoad = '';
+        IF not coalesce(pLVQ_PrecedingLoad,'')='' then
+        
+        	LET vLVQ_PrecedingLoad = 'LOAD'&chr(10)&pLVQ_PrecedingLoad&chr(10)&';';
+        
+        EndIf;
+        
+        LET vLVQ_Check = if(vLVQ_PrecedingLoad = '',1,0);
+        
+        tLVQ_tt2:
+        NoConcatenate
+        Load
+            concat(replace(if(isnull(tLVQ_tt2),if($(vLVQ_Check)=1,null(),'null() as [{FLD}]'),'[{FLD}]'),'{FLD}',tLVQ_ttField),chr(10)&'	,') as tLVQ_ttFields
+            ,concat(replace(if($(vLVQ_Check)=0,null(),'null() as [{FLD}]'),'{FLD}',tLVQ_ttField),chr(10)&'	,') as tLVQ_ttNullFields
+        Resident tLVQ_tt
+        where tLVQ_tt=1;
+
+        let vLVQ_FieldList = Peek('tLVQ_ttFields',-1,'tLVQ_tt2');
+        let vLVQ_NullFieldList = Peek('tLVQ_ttNullFields',-1,'tLVQ_tt2');
+        
+        LET vLVQ_Table = replace(if(isnull(TableNumber(pLVQ_Table)),'[{TBL}]: NoConcatenate','Concatenate([{TBL}])'),'{TBL}',pLVQ_Table);
+
+        LET vLVQ_WhereClause = '';
+        IF not coalesce(pLVQ_WhereClause,'')='' then
+        
+        	LET vLVQ_WhereClause = 'WHERE'&chr(10)&pLVQ_WhereClause;
+        
+        EndIf;
+        
+        if vLVQ_Check = 1 then
+        	
+        endif
+        
+        $(vLVQ_Table)
+        $(vLVQ_PrecedingLoad)
+        LOAD $(vLVQ_Distinct)
+        	$(vLVQ_FieldList)
+        FROM [$(pLVQ_QVD)] (qvd)
+        $(vLVQ_WhereClause)
+        ;
+
+	Next vLVQ_Control;
+
+	Drop Table tLVQ_tt;
+	Drop Table tLVQ_tt2;
+
+    LET ErrorMode = vLVQ_ErrorMode;
+    LET vLVQ_Control = Null();
+    LET vLVQ_Check = Null();
+    LET vLVQ_NoOfFields = Null();
+    LET vLVQ_i = Null();
+    LET vLVQ_ttField = Null();
+    LET vLVQ_FieldList = Null();
+    LET vLVQ_NullFieldList = Null();
+    LET vLVQ_PrecedingLoad = Null();
+    LET vLVQ_Table = Null();
+    LET vLVQ_WhereClause = Null();
+    LET vLVQ_Distinct = Null();
+    
+End Sub;
+///$tab Includes
+Section_Access:
+load * inline [
+USER_FUNCTION
+ALL
+];
+
+HCP:
+Load * Inline [
+Medical Tier, HCP Segmentation, HCP Segmentation (Medical), HCP Segmentation (Commercial), Medical Tier (Medical), Medical Tier (Commercial)
+1, 1, 1, 1, 1, 1
+];
+///$tab Formulas
+Metric:
+Load
+	0 as Formula_VariableName
+AutoGenerate(0);    
+
+
+Concatenate(Metric)
+LOAD
+    Formula_VariableName,
+    Formula,
+    'KPI Label'
+    
+FROM [$(vBaseConnection_Conf)01_Datastore/01_Extract/SharePoint/Configuration/Local_Formulas - OneOmniA__TAB_Formulas.qvd]
+(qvd) where Omnia=1
+and not IsNull(Formula_VariableName) 
+and Formula_VariableName <> ''
+and not Exists(Formula_VariableName)
+;
+
+
+
+// Iterate each row in the table and create a variable for it
+LET vNumberOfRows = NoOfRows('Metric');
+
+FOR vI = 0 to (vNumberOfRows - 1)
+	
+    Let vVariable_Name = Peek('Formula_VariableName',vI,'Metric');
+	Let [$(vVariable_Name)] = Peek('Formula',vI,'Metric');
+	Let [$(vVariable_Name)_Label] = Peek('KPI Label',vI,'Metric');
+    
+NEXT
+
+Drop Table Metric;
+
+
+// Load Metrics into table
+Metric:
+Load
+	0 as Formula_VariableName
+AutoGenerate(0);    
+
+Concatenate(Metric)
+LOAD
+    Formula_VariableName,
+    Formula,
+    Omnia
+FROM [$(vBaseConnection_Conf)01_Datastore/01_Extract/SharePoint/Configuration/Local_Formulas - OneOmniA__TAB_Auxiliary_Variables.qvd]
+(qvd) where Omnia=1 
+and not IsNull(Formula_VariableName) 
+and Formula_VariableName <> ''
+and not Exists(Formula_VariableName)
+;
+
+
+// Iterate each row in the table and create a variable for it
+LET vNumberOfRows = NoOfRows('Metric');
+
+FOR vI = 0 to (vNumberOfRows - 1)
+	
+    Let vVariable_Name = Peek('Formula_VariableName',vI,'Metric');
+	Let [$(vVariable_Name)] = Peek('Formula',vI,'Metric');
+    
+NEXT
+
+Drop Table Metric;
+///$tab SFKPI
+$(must_include=[$(vPath_Scripts)MSMART_OneOmniA_VIZ_SFKPI_Script.txt]);
+
+///$tab Equivalence Map
+Qualify *;
+
+CEM:
+Load *
+from '$(vFolder_Input_SharePoint)\Mapping\Global_Mapping__TAB_Channel_Mapping.qvd' (qvd);
+
+unqualify *;
+
+
+
+
+///$tab Load
+Facts:
+Load null() as [%Calendar_Key]
+AutoGenerate(0);
+
+concatenate(Facts)
+Load *
+from [$(vLoadFolder)F_*_enriched.qvd] (qvd);
+
+concatenate(Facts)
+Load *
+from [$(vLoadFolder)F_Web_enriched_2.qvd] (qvd);
+
+Dates:
+NoConcatenate
+Load Distinct
+	[%Calendar_Key]
+Resident Facts;
+
+MinMaxDate:
+LOAD
+  MIN([%Calendar_Key]) AS MinDate,
+  MAX([%Calendar_Key]) AS MaxDate
+Resident Dates;
+
+drop Table Dates;
+
+LET vTimeline_Interactions_MinDate_Script = Peek('MinDate',0,'MinMaxDate');
+LET vTimeline_Interactions_MaxDate_Script = Peek('MaxDate',0,'MinMaxDate');
+
+DROP TABLE MinMaxDate;
+
+SET vTable = D_Calendar;
+SET vQVD = '$(vLoadFolder)D_Calendar.qvd';
+SET vFieldList = %Calendar_Key
+    _Consent_Timestamp
+    Date Num
+    Date
+    Week Year
+    Year
+    Month
+    Month Year Num
+    Month Year
+    Quarter
+    Quarter Year
+    Timeframe;
+LET vPrecedingLoad = Null();
+LET vWhereClause = 'Exists(%Calendar_Key)';
+call LoadVerifyQVD(vTable,vQVD,vFieldList,vPrecedingLoad,vWhereClause,-1);
+
+inner join (D_Calendar)
+load
+    'MTH' as Timeframe
+autogenerate(1);
+
+SET vTable = D_Calendar_tmp1;
+SET vQVD = '$(vLoadFolder)D_Calendar.qvd';
+SET vFieldList = %Calendar_Key;
+LET vPrecedingLoad = Null();
+SET vWhereClause = Timeframe = 'MTH'
+    and "Year" >= 2018
+    and "Year" <= Year(Today())
+    and IsNum(%Calendar_Key);
+call LoadVerifyQVD(vTable,vQVD,vFieldList,vPrecedingLoad,vWhereClause,-1);
+
+D_Calendar_tmp2:
+NoConcatenate
+Load
+	null() as [%Calendar_Key]
+AutoGenerate(0);
+
+For i = 0 to 5
+
+	Concatenate(D_Calendar_tmp2)
+	Load Distinct
+		%Calendar_Key,
+        Date(AddMonths(%Calendar_Key, $(i))) as Date,
+        Num(monthstart(AddMonths(%Calendar_Key, $(i)))) as "Date Num",
+        'MT-6M' as Timeframe
+    Resident
+    	D_Calendar_tmp1
+    Where
+    	Num(MonthStart(AddMonths(%Calendar_Key, $(i)))) <= Num(Today())
+        and Num(MonthStart(AddMonths(%Calendar_Key, $(i)))) >= Num(Date#('01.01.2019','DD.MM.YYYY'))
+        and Num(MonthStart(AddMonths(%Calendar_Key, $(i)))) <= Num(AddMonths(MonthEnd(%Calendar_Key),5))
+    ;
+
+Next i;
+
+For i = 12 to 17
+
+	Concatenate(D_Calendar_tmp2)
+	Load Distinct
+		%Calendar_Key,
+        Date(AddMonths(%Calendar_Key, $(i))) as Date,
+        Num(monthstart(AddMonths(%Calendar_Key, $(i)))) as "Date Num",
+        'PY-6M' as Timeframe
+    Resident
+    	D_Calendar_tmp1
+    Where
+    	Num(MonthStart(AddMonths(%Calendar_Key, $(i)))) <= Num(Today())
+        and Num(MonthStart(AddMonths(%Calendar_Key, $(i)))) >= Num(Date#('01.01.2019','DD.MM.YYYY'))
+        and Num(MonthStart(AddMonths(%Calendar_Key, $(i)))) <= Num(AddMonths(MonthEnd(%Calendar_Key),17))
+    ;
+
+Next i;
+
+Concatenate(D_Calendar)
+Load
+	*,
+    Dual(Quarter & '-' & Year, Date(QuarterStart([Month Year]), 'MMM-YY')) as [Quarter Year]
+;
+Load
+	*,
+    Year("Date Num") as "Year",
+    Month("Date Num") as "Month",
+    Num(MonthStart("Date Num")) as "Month Year Num",
+    Date(Monthstart("Date Num"), 'MM/YY') as [Month Year],
+    Dual('Q' & Ceil(Month([Date Num])/3), Ceil(Month([Date Num])/3)) as Quarter,
+    Null() as "Week Year"    
+Resident
+	D_Calendar_tmp2
+;
+
+Drop Table D_Calendar_tmp2;
+
+D_Calendar_tmp2:
+Load Distinct
+    %Calendar_Key,
+    Date(AddYears(%Calendar_Key, 1)) as Date,
+    Num(AddYears(%Calendar_Key, 1)) as "Date Num",
+    'PY-YTD' as Timeframe
+Resident
+    D_Calendar_tmp1
+Where
+    Num(YearStart(AddYears(%Calendar_Key, 1))) <= Num(Today())
+    and Num(YearStart(AddYears(%Calendar_Key, 1))) >= Num(Date#('01.01.2019','DD.MM.YYYY'))
+    and Num(YearStart(AddYears(%Calendar_Key, 1))) <= Num(AddYears(YearEnd(%Calendar_Key),1))
+;
+
+Concatenate(D_Calendar)
+Load
+	*,
+    Dual(Quarter & '-' & Year, Date(QuarterStart([Month Year]), 'MMM-YY')) as [Quarter Year]
+;
+Load
+	*,
+    Year("Date Num") as "Year",
+    Month("Date Num") as "Month",
+    Num(MonthStart("Date Num")) as "Month Year Num",
+    Date(Monthstart("Date Num"), 'MM/YY') as [Month Year],
+    Dual('Q' & Ceil(Month([Date Num])/3), Ceil(Month([Date Num])/3)) as Quarter,
+    Null() as "Week Year"    
+Resident
+	D_Calendar_tmp2
+;
+
+Drop Table D_Calendar_tmp1;
+Drop Table D_Calendar_tmp2;
+
+SET vTable = D_Campaign;
+SET vQVD = '$(vLoadFolder)D_Campaign_enriched.qvd';
+SET vFieldList = $%Campaign_Key_OmniA;
+LET vPrecedingLoad = Null();
+LET vWhereClause = 'Exists(%Campaign_Key_OmniA)';
+call LoadVerifyQVD(vTable,vQVD,vFieldList,vPrecedingLoad,vWhereClause,-1);
+
+SET vTable = D_Channel;
+SET vQVD = '$(vLoadFolder)D_Channel_enriched.qvd';
+SET vFieldList = $%Channel_Key_OmniA;
+LET vPrecedingLoad = Null();
+LET vWhereClause = 'Exists(%Channel_Key_OmniA)';
+call LoadVerifyQVD(vTable,vQVD,vFieldList,vPrecedingLoad,vWhereClause,-1);
+
+SET vTable = D_Country;
+SET vQVD = '$(vLoadFolder)D_Country_enriched.qvd';
+SET vFieldList = $%Country_Key_OmniA;
+LET vPrecedingLoad = Null();
+LET vWhereClause = 'Exists(%Country_Key_OmniA)';
+call LoadVerifyQVD(vTable,vQVD,vFieldList,vPrecedingLoad,vWhereClause,-1);
+
+SET vTable = D_Account;
+SET vQVD = '$(vLoadFolder)D_Account_enriched.qvd';
+SET vFieldList = $%Account_Key_OmniA;
+SET vPrecedingLoad = [%Account_Key_OmniA],
+	[_HCP Validated],
+    [Account Test User],
+    [Segmented],
+    [my_target],
+    [Targeted],
+    [Specialty Merck],
+    [HIPE Verified],
+    [HCP Therapeutic Area],
+    [Medical Tier],
+    [KTL Type],
+    [Digital Segmentation],
+    [Behavioral Segmentation],
+    [Specialty 1],
+    [Email Consent],
+    [Account Status],
+    IF([Account Status] = 'Valid', 1, 0) AS [IsValidAccount],
+    IF([my_target] = 1, 1, 0) AS [my_target_flg],
+    IF([HIPE Verified] = 'Yes', 1, 0) AS [HIPE_verified_flg];
+LET vWhereClause = 'Exists(%Account_Key_OmniA)';
+call LoadVerifyQVD(vTable,vQVD,vFieldList,vPrecedingLoad,vWhereClause,-1);
+
+SET vTable = D_Territory;
+SET vQVD = '$(vLoadFolder)D_Territory_enriched.qvd';
+SET vFieldList = $%Territory_Key_OmniA;
+LET vPrecedingLoad = Null();
+LET vWhereClause = 'Exists(%Territory_Key_OmniA)';
+call LoadVerifyQVD(vTable,vQVD,vFieldList,vPrecedingLoad,vWhereClause,-1);
+
+SET vTable = D_Tagging;
+SET vQVD = '$(vLoadFolder)D_Tagging_enriched.qvd';
+SET vFieldList = $%Tagging_Key_OmniA;
+LET vPrecedingLoad = Null();
+LET vWhereClause = 'Exists(%Tagging_Key_OmniA)';
+call LoadVerifyQVD(vTable,vQVD,vFieldList,vPrecedingLoad,vWhereClause,-1);
+
+SET vTable = D_Function;
+SET vQVD = '$(vLoadFolder)D_Function.qvd';
+SET vFieldList = %Function_Key
+    Function;
+LET vPrecedingLoad = Null();
+LET vWhereClause = 'Exists(%Function_Key)';
+call LoadVerifyQVD(vTable,vQVD,vFieldList,vPrecedingLoad,vWhereClause,-1);
+
+SET vTable = D_Business_Product;
+SET vQVD = '$(vLoadFolder)D_Business_Product_enriched.qvd';
+SET vFieldList = $%Product_BU_Key_OmniA;
+LET vPrecedingLoad = Null();
+LET vWhereClause = 'Exists(%Product_BU_Key_OmniA)';
+call LoadVerifyQVD(vTable,vQVD,vFieldList,vPrecedingLoad,vWhereClause,-1);
+
+SET vTable = D_Web;
+SET vQVD = '$(vLoadFolder)D_Web_enriched.qvd';
+SET vFieldList = $%Web_Key_OmniA_Only;
+LET vPrecedingLoad = Null();
+LET vWhereClause = 'Exists(%Web_Key_OmniA_Only)';
+call LoadVerifyQVD(vTable,vQVD,vFieldList,vPrecedingLoad,vWhereClause,-1);
+
+SET vTable = D_Web_Domain;
+SET vQVD = '$(vLoadFolder)D_Web_enriched.qvd';
+SET vFieldList = $%Web_Key_OmniA_Domain;
+LET vPrecedingLoad = Null();
+LET vWhereClause = 'Exists(%Web_Key_OmniA_Domain)';
+call LoadVerifyQVD(vTable,vQVD,vFieldList,vPrecedingLoad,vWhereClause,-1);
+
+SET vTable = D_Web_Visitor;
+SET vQVD = '$(vLoadFolder)D_Web_enriched.qvd';
+SET vFieldList = $%Web_Key_OmniA_Visitor;
+LET vPrecedingLoad = Null();
+LET vWhereClause = 'Exists(%Web_Key_OmniA_Visitor)';
+call LoadVerifyQVD(vTable,vQVD,vFieldList,vPrecedingLoad,vWhereClause,-1);
+
+Rename Field %Segmentation_HCP_Key to %Segmentation_HCP_Flat_Key;
+
+//Drop field [orig_compression];
+
+SET vTable = D_Segmentation_HCP_Flat;
+SET vQVD = '$(vPath_QlikMart_Integration)D_Segmentation_HCP_Flat.qvd';
+SET vFieldList =%Segmentation_HCP_Flat_Key
+    Segmentation HCP Account Region
+    Segmentation HCP Fertility Region
+    Segmentation HCP Cardio Metabolic & Endocrinology Region
+    Segmentation HCP Neurology & Immunology Region
+    Segmentation HCP Oncology Region
+    Segmentation HCP Bavencio MCC Region
+    Segmentation HCP Endocrinology Region
+    Segmentation HCP Neurology Region
+    Segmentation HCP Thyroid Region
+    Segmentation HCP General Medicine Region
+    Segmentation HCP Diabetes Region
+    Segmentation HCP Cardiology Region
+    Segmentation HCP Gonal_F Region
+    Segmentation HCP Tepmetko Region
+    Segmentation HCP Glucophage Region
+    Segmentation HCP Concor AM Region
+    Segmentation HCP Ovidrel Region
+    Segmentation HCP Concor Region
+    Segmentation HCP Rebif Region
+    Segmentation HCP Mavenclad Region
+    Segmentation HCP Erbitux Region
+    Segmentation HCP Euthyrox Region
+    Segmentation HCP Saizen Region
+    Segmentation HCP Bavencio Region
+    Segmentation HCP Cetrotide Region
+    Segmentation HCP Glucovance Region
+    Segmentation HCP Pergoveris Region
+    Segmentation HCP Erbitux mCRC Region
+    Segmentation HCP Bavencio RCC Region
+    Segmentation HCP Erbitux SCCHN Region
+    Segmentation HCP Bavencio UC Region;
+LET vPrecedingLoad = Null();
+LET vWhereClause = 'Exists(%Segmentation_HCP_Flat_Key)';
+call LoadVerifyQVD(vTable,vQVD,vFieldList,vPrecedingLoad,vWhereClause,-1);
+
+Rename Field %Segmentation_HCP_Flat_Key to %Segmentation_HCP_Key;
+
+//temp solution for testing channels
+left join (D_Channel)
+LOAD
+    Channel_Source as Channel,
+    Channel_Target
+FROM [lib://HA_OneOmniA_CONFI/01_Datastore/01_Extract/SharePoint/Mapping/Global_Mapping__TAB_Channel_Mapping.qvd]
+(qvd);
+
+drop field Channel;
+rename field Channel_Target to Channel;
+//end 
+
+
+//testing additional solution to link emails with webinars
+t:
+LOAD Distinct
+    %Campaign_Key_OmniA,
+    %Webinar_Key_OmniA
+Resident Facts;
+
+inner join(t)
+Load Distinct
+	%Campaign_Key_OmniA
+Resident t
+where not %Campaign_Key_OmniA like '#NA';
+
+M_webinar_camp:
+mapping
+load
+%Campaign_Key_OmniA,
+%Webinar_Key_OmniA
+resident t where len(%Webinar_Key_OmniA)>0 and len(%Campaign_Key_OmniA)>0;
+
+Drop Table t;
+
+t:
+LOAD Distinct
+    %Campaign_Key_OmniA,
+    %Email_Key_OmniA
+Resident Facts;
+
+inner join(t)
+Load Distinct
+	%Campaign_Key_OmniA
+Resident t
+where not %Campaign_Key_OmniA like '#NA';
+
+M_email_camp:
+mapping
+load 
+%Campaign_Key_OmniA,
+%Email_Key_OmniA
+Resident t where len(%Email_Key_OmniA)>0 and len(%Campaign_Key_OmniA)>0;
+
+Drop Table t;
+rename table Facts to t_Facts;
+
+rename field %Webinar_Key_OmniA to %Webinar_Key_OmniA_t;
+rename field %Email_Key_OmniA to %Email_Key_OmniA_t;
+Facts:
+load *,
+if(IsNull(%Webinar_Key_OmniA_t),applymap('M_webinar_camp',%Campaign_Key_OmniA,null()),%Webinar_Key_OmniA_t) as %Webinar_Key_OmniA,
+if(IsNull(%Email_Key_OmniA_t),applymap('M_email_camp',%Campaign_Key_OmniA,null()),%Email_Key_OmniA_t) as %Email_Key_OmniA
+resident t_Facts;
+
+drop field %Webinar_Key_OmniA_t;
+drop field %Email_Key_OmniA_t;
+drop table t_Facts;
+//end
+
+SET vTable = D_Email;
+SET vQVD = '$(vLoadFolder)D_Email_enriched.qvd';
+SET vFieldList = $%Email_Key_OmniA;
+SET vPrecedingLoad = 
+	%Email_Key_OmniA,
+	[Email BU MC],
+    [Email Campaign],
+    [Email Name],
+    [Email Name MC],
+    [Email Name RTE],
+    [Email Subject],
+    [Email Subject MC],
+    [Email Subject RTE],
+    IF(LEN([JourneyName_DEmail]) > 1, [JourneyName_DEmail], [Email Name]) AS JourneyName,
+    [Email Name]&[Email Subject] AS JourneyTemplate;
+LET vWhereClause = 'Exists(%Email_Key_OmniA)';
+call LoadVerifyQVD(vTable,vQVD,vFieldList,vPrecedingLoad,vWhereClause,-1);
+
+SET vTable = D_Webinar;
+SET vQVD = '$(vLoadFolder)D_Webinar_enriched.qvd';
+SET vFieldList = $%Webinar_Key_OmniA;
+LET vPrecedingLoad = Null();
+LET vWhereClause = 'Exists(%Webinar_Key_OmniA)';
+call LoadVerifyQVD(vTable,vQVD,vFieldList,vPrecedingLoad,vWhereClause,-1);
+
+left join (Facts)
+    Load  distinct
+        %Email_Key_OmniA
+        ,if(not isnull(JourneyName),1,0) as _JourneyName_flg
+    resident D_Email
+    WHERE LEN(JourneyName) > 1;
+ 
+ left join (D_Email)
+ load distinct 
+ JourneyName,
+ IF(Count(distinct JourneyTemplate)=1, 'Single', 'Multi') AS [Journey Type]
+ resident D_Email
+ Where Len(JourneyName)>1
+ Group by JourneyName
+ ;
+ 
+ LEFT JOIN(D_Account)
+LOAD DISTINCT
+%Account_Key_OmniA,
+IF(my_target = 1, 1, 0) AS my_target_flg
+RESIDENT D_Account;
+
+//Temps solution for Channel weights
+channel_weights:
+load Channel, text(Channel_Weight_Inline) as Channel_Weight_Inline inline [
+Channel, Channel_Weight_Inline
+F2F Visit, '1'
+RTE, '0.2, 0.4'
+MC Email, '0.2, 0.4'
+Phone Call, '0.5'
+Manual (E)mail, '0'
+Remote Meeting, '1'
+Messaging, '0'
+Webinar, '0.7'
+];
+ 
+///$tab Autonumber
+Rename Field %Function_Key to Function_Key;
+Autonumber '%*';
+Autonumber 'Account_Cnt';
+Autonumber 'Visitor_Unique_Returning_PerPage_Cnt';
+Autonumber 'Visitor_Unique_Returning_Cnt';
+Rename Field Function_Key to %Function_Key;
+///$tab Remove not required variables
+Let i = Null();
+Let vI = Null();
+Let vAppName = Null();
+Let vBaseConnection = Null();
+Let vBaseConnection_Conf = Null();
+Let vField = Null();
+Let vFieldList = Null();
+Let vFieldListAutoNumber = Null();
+Let vFieldListNotAutoNumber = Null();
+Let vFormulaBook = Null();
+Let vLoadFolder = Null();
+Let vNoFields = Null();
+Let vNoTables = Null();
+Let vNumberOfRows = Null();
+
+Let vPath_Configuration_NC = Null();
+Let vPath_DataStore = Null();
+Let vPath_DataStore_NC = Null();
+Let vPath_Extract = Null();
+Let vPath_Extract_ODV_XXX = Null();
+Let vPath_LocalData_NC = Null();
+Let vPath_Mapping_NC = Null();
+Let vPath_QlikMart = Null();
+Let vPath_QlikMart_iConnect = Null();
+Let vPath_QlikMart_iConnect_Extract = Null();
+Let vPath_QlikMart_Integration = Null();
+Let vPath_QlikMart_Masterdata = Null();
+Let vPath_QlikMart_MC4F = Null();
+Let vPath_Scripts = Null();
+Let vPath_Transform = Null();
+Let vPath_Transform_CountryCore = Null();
+Let vPath_Transform_CountrySpecific = Null();
+Let vPath_Transform_DataModel = Null();
+Let vQwcConnectionName = Null();
+Let vSP_Env = Null();
+Let vSP_Site = Null();
+Let vSP_Token = Null();
+Let vTable = Null();
+Let vTableNo = Null();
+Let vVariable_Name = Null();
+Let vDimensionTable = Null();
+
+LET vMC_Email_Opened = replace(vMC_Email_Opened,'Email_Opened_Qty','Email_UniqueOpened_Qty');
+
+///$tab Remove not required fields
+SET ErrorMode = 0;
+    DROP Field Visitor_Unique_Returning_PerPage_Cnt;
+    DROP Field Page_TimeSpend_Seconds_Qty;
+    DROP Field [Stream time];
+    DROP Field Visitor_Unique_Nonreturning_PerPage_Qty;
+    DROP Field Calendar_Facts;
+    DROP Field Email_UniqueOpenedWithOutClicked_Qty;
+SET ErrorMode = 1;
+///$tab Section Access
+SA_Function:
+NoConcatenate Load Distinct
+	%Function_Key
+Resident Facts;
+
+left join (SA_Function)
+Load Distinct
+	%Function_Key
+    ,subfield(if(%Function_Key like 'Mix','COMMERCIAL|MEDICAL',upper(%Function_Key)),'|') as SECTION_ACCESS_FUNCTION
+Resident SA_Function;
+
+Section_Access_Prepare_tmp1:
+LOAD Distinct
+    Upper("ACCESS") as "ACCESS",
+    Upper("USERID") as "USERID",
+    Upper(COUNTRY_GROUP) as COUNTRY_GROUP,
+    Upper(BU_GROUP) as BU_GROUP,
+    Upper("FUNCTION") as "USER_FUNCTION",
+	Upper(OMIT_GROUP) as OMIT_GROUP,
+    Upper(FUNCTION_GROUP) as FUNCTION_GROUP,
+    Upper(SHEET_GROUP) as SHEET_GROUP,
+    Upper("ROLE") as "USER_ROLE",
+    UPPER("TERRITORY") as "TERRITORY_GROUP",
+	If(Upper("ROLE") = 'LOCAL TEAM', UPPER("FUNCTION"), '*') as SECTION_ACCESS_FUNCTION_TMP1
+FROM 
+	[lib://HA_OneOmniA_CONFI/01_Datastore/01_Extract/SharePoint/Access/OneOmniA_Section_Access__TAB_ACCESS.qvd] (qvd)
+;
+
+Left Join(Section_Access_Prepare_tmp1)
+Load * Inline [
+	SECTION_ACCESS_FUNCTION_TMP1, SECTION_ACCESS_FUNCTION_TMP2
+    *,COMMERCIAL
+    *,MEDICAL
+];
+
+Section_Access_Prepare:
+Load
+	ACCESS,
+    USERID,
+    COUNTRY_GROUP,
+    BU_GROUP,
+    "USER_FUNCTION",
+    "USER_ROLE",
+    OMIT_GROUP,
+    FUNCTION_GROUP,
+    SHEET_GROUP,
+    Upper(USER_FUNCTION) & '|' &  Upper(BU_GROUP) as SECTION_ACCESS_BU_LINK,
+    "USER_ROLE" & '|' &  "USER_FUNCTION" & '|' &  COUNTRY_GROUP & '|' & BU_GROUP & '|' & "TERRITORY_GROUP" as SECTION_ACCESS_TERRITORY_LINK,
+    If(SECTION_ACCESS_FUNCTION_TMP1 <> '*', SECTION_ACCESS_FUNCTION_TMP1, SECTION_ACCESS_FUNCTION_TMP2) as SECTION_ACCESS_FUNCTION
+Resident
+	Section_Access_Prepare_tmp1
+;
+
+Drop Table Section_Access_Prepare_tmp1;
+
+Left Join(Section_Access_Prepare)
+LOAD Distinct
+    Upper(COUNTRY_GROUP) as COUNTRY_GROUP,
+    UPPER(SECTION_ACCESS_COUNTRY) as SECTION_ACCESS_COUNTRY
+FROM 
+	[lib://HA_OneOmniA_CONFI/01_Datastore/2_Transform/2_OneOmnia_Aggr/Temp/Section_Access_Country.qvd] (qvd)
+;
+
+Left Join(Section_Access_Prepare)
+LOAD Distinct
+    SECTION_ACCESS_BU_LINK,
+    SECTION_ACCESS_BU
+FROM 
+	[lib://HA_OneOmniA_CONFI/01_Datastore/2_Transform/2_OneOmnia_Aggr/Temp/Section_Access_BU.qvd] (qvd)
+;
+
+Left Join(Section_Access_Prepare)
+LOAD Distinct
+    OMIT_GROUP,
+    OMIT
+FROM 
+	[lib://HA_OneOmniA_CONFI/01_Datastore/01_Extract/SharePoint/Access/OneOmniA_Section_Access__TAB_OMIT.qvd] (qvd)
+;
+
+Section_Access_Prepare_Terr:
+Load Distinct
+	"ACCESS",
+    "USERID",
+    SECTION_ACCESS_TERRITORY_LINK
+Resident
+	Section_Access_Prepare
+;
+
+Left Join(Section_Access_Prepare_Terr)
+LOAD Distinct
+    Upper(SECTION_ACCESS_TERRITORY_LINK) as SECTION_ACCESS_TERRITORY_LINK,
+    UPPER(SECTION_ACCESS_TERRITORY) as SECTION_ACCESS_TERRITORY
+FROM 
+	[lib://HA_OneOmniA_CONFI/01_Datastore/2_Transform/2_OneOmnia_Aggr/Temp/Section_Access_Territory.qvd] (qvd)
+;
+
+/********************************************************************************************************************
+	Use Section Access
+********************************************************************************************************************/
+Star is '*';
+
+Section Access;
+
+Section_Access:
+Load Distinct
+	"ACCESS",
+    "USERID",
+    OMIT,
+	SECTION_ACCESS_COUNTRY,
+    SECTION_ACCESS_FUNCTION,
+    SECTION_ACCESS_BU,
+    FUNCTION_GROUP,
+    SHEET_GROUP,
+    "USER_ROLE",
+    "USER_FUNCTION"
+Resident
+	Section_Access_Prepare
+;
+
+Section_Access_Prepare2:
+Load Distinct
+	"ACCESS",
+    "USERID",
+    SECTION_ACCESS_TERRITORY
+Resident
+	Section_Access_Prepare_Terr
+;
+
+Section Application;
+
+Drop Table Section_Access_Prepare;
+Drop Table Section_Access_Prepare_Terr;
+///$tab >> Exit >>
+ Exit Script;
+ 

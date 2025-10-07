@@ -1,0 +1,12 @@
+Children: []
+Id: 63ea8fb9-bed7-4271-a71c-b240dc4e1bb2
+Name: 
+Properties:
+  childRefId: pAHUrPVC
+  qExtendsId: 6a1b291a-f4cc-438e-acb0-168b5ae55bab
+  qInfo:
+    qId: 63ea8fb9-bed7-4271-a71c-b240dc4e1bb2
+    qType: childObject
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+...

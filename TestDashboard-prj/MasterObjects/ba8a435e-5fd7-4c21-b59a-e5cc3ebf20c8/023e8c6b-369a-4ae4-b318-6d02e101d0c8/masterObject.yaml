@@ -1,0 +1,12 @@
+Children: []
+Id: 023e8c6b-369a-4ae4-b318-6d02e101d0c8
+Name: 
+Properties:
+  childRefId: mnpnsNm
+  qExtendsId: 002557f9-c8f2-40fa-90b9-eb7772b208d8
+  qInfo:
+    qId: 023e8c6b-369a-4ae4-b318-6d02e101d0c8
+    qType: childObject
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+...

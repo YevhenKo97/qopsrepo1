@@ -1,0 +1,52 @@
+Children: []
+Column: 0
+Height: 0
+Id: db25275e-ccce-4f8f-9c80-8e7dedd8c444
+Properties:
+  disableNavMenu: false
+  footnote: ""
+  qInfo:
+    qId: db25275e-ccce-4f8f-9c80-8e7dedd8c444
+    qType: listbox
+  qListObjectDef:
+    disableNavMenu: false
+    footnote: ""
+    qDef:
+      autoSort: true
+      cId: jqbLmX
+      qActiveField: 0
+      qFieldDefs:
+      - Global Brand
+      qFieldLabels:
+      - Global Brand
+      qGrouping: N
+      qNumberPresentations: []
+      qSortCriterias:
+      - qExpression: {}
+        qSortByAscii: 1
+        qSortByLoadOrder: 1
+        qSortByNumeric: 1
+        qSortByState: 1
+    qExpressions: []
+    qFrequencyMode: N
+    qInitialDataFetch: []
+    qOtherTotalSpec: {}
+    qShowAlternatives: true
+    showDetails: false
+    showDetailsExpression: false
+    showTitles: true
+    subtitle: ""
+    title: ""
+  qMetaDef: {}
+  showDetails: false
+  showDetailsExpression: false
+  showTitles: true
+  subtitle: ""
+  title: Global Brand
+  visualization: listbox
+QOpsVersion: 3.0.2
+Row: 0
+Title: Global Brand
+Type: listbox
+Width: 0
+...

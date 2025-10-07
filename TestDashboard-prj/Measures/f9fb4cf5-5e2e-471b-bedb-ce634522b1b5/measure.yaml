@@ -1,0 +1,29 @@
+Id: f9fb4cf5-5e2e-471b-bedb-ce634522b1b5
+Name: 
+Properties:
+  qInfo:
+    qId: f9fb4cf5-5e2e-471b-bedb-ce634522b1b5
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    numFormatFromTemplate: true
+    qActiveExpression: 0
+    qDef: "{<[Exchange Type]={'Direct'}>}[All Interactions LY RQ]"
+    qExpressions: []
+    qGrouping: N
+    qLabel: Direct Interactions LY RQ
+    qLabelExpression: "'Direct Interactions'"
+    qNumFormat:
+      qDec: .
+      qnDec: 2
+      qThou: ','
+      qType: U
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - M&D
+    title: Direct Interactions LY RQ
+QOpsVersion: 3.0.2
+...

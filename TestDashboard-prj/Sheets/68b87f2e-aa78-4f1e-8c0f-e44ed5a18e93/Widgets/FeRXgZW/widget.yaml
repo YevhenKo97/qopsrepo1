@@ -1,0 +1,16 @@
+Children: []
+Column: 0
+Height: 3
+Id: FeRXgZW
+Properties:
+  qExtendsId: d2d64920-8bdc-42ac-b353-7d5db142b5c7
+  qInfo:
+    qId: FeRXgZW
+    qType: VizlibKPI
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 4
+Title: ""
+Type: VizlibKPI
+Width: 9
+...

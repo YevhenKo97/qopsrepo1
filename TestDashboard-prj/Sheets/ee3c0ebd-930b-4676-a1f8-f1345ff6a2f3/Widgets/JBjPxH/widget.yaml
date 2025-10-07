@@ -1,0 +1,16 @@
+Children: []
+Column: 30
+Height: 3
+Id: JBjPxH
+Properties:
+  qExtendsId: f21f7371-8a6a-4113-8fd4-2d8b3ca7f7fd
+  qInfo:
+    qId: JBjPxH
+    qType: VizlibKPI
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 18
+Title: ""
+Type: VizlibKPI
+Width: 6
+...

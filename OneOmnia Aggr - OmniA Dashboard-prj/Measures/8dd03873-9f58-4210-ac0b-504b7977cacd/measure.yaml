@@ -1,0 +1,29 @@
+Id: 8dd03873-9f58-4210-ac0b-504b7977cacd
+Name: 
+Properties:
+  qInfo:
+    qId: 8dd03873-9f58-4210-ac0b-504b7977cacd
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: |
+      {<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis),$(vFunction), $(vAdditionalConditionsSetAnalysis)>}$(vKPI_Calls_CLM_Calls_sum)
+    qExpressions: []
+    qGrouping: N
+    qLabel: CLM Calls
+    qLabelExpression: ='CLM Calls'
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: Number of calls flagged as CLM
+    tags: []
+    title: CLM Calls
+QOpsVersion: 3.0.2
+...

@@ -1,0 +1,438 @@
+Children: []
+Id: 1ed18c6e-83a7-4cce-b7ea-d71b18142d48
+Name: 
+Properties:
+  animations:
+    allowOverflow: false
+    onClick: Push
+    onHover: None
+  appid: _self
+  as:
+    showASIcon: false
+  border:
+    color:
+      color: '#ECECF4'
+      index: -1
+    colorExpr: '#ECECF4'
+    enabled: true
+    radius: 5
+    style: solid
+    width: 1
+  buttons:
+  - actions:
+    - allowPartialReload: false
+      bookmark:
+        desc: ""
+        id: ""
+        title: ""
+      cId: DCPdgSH
+      export:
+        aspectRatio: 2
+        dimensions: ""
+        documentSize: a3
+        exportItem: ""
+        exportVizlibItem: ""
+        fileName: ""
+        format: OOXML
+        formatImg: jpg
+        height: "500"
+        measures: ""
+        orientation: landscape
+        state: P
+        width: "700"
+      field:
+        name: ""
+        value: ""
+      forcePartialReload: false
+      name: Set Variable
+      openQlikApp:
+        app: ""
+        selections: false
+        sheetId: ""
+      prompt:
+        description: No description
+        title: ""
+        type: Info
+      request:
+        customVariable: ""
+        definition: ""
+        showRequestWizard: false
+        useCustomVariable: false
+      sheet:
+        id: ""
+        type: true
+      sleep:
+        value: "500"
+      story:
+        id: ""
+      url:
+        samewindow: false
+        url: http://
+      variable:
+        name:
+          qStringExpression:
+            qExpr: "'vRTEChartTableSelector'"
+        value:
+          qStringExpression:
+            qExpr: "1"
+    background:
+      activeColor:
+        color:
+          qStringExpression:
+            qExpr: =IF($(vRTEChartTableSelector) = 1, '#503291', '#F8F8FC')
+        index: -1
+      activeColorExpr:
+        qStringExpression:
+          qExpr: =IF($(vRTEChartTableSelector) = 1, '#503291', '#F8F8FC')
+      inactiveColor:
+        color: '#503291'
+        index: 1
+      show: false
+    cId: jmuuuF
+    font:
+      activeColor:
+        color: '#FFFFFF'
+      activeColorExpr: '#FFFFFF'
+      autoSettings: true
+      inactiveColor:
+        color: '#9d9d9d'
+      inactiveColorExpr: '#9d9d9d'
+    icon:
+      buttonIcon: fa-bar-chart
+      colorExpr:
+        qStringExpression:
+          qExpr: =IF($(vRTEChartTableSelector) = 1, '#F8F8FC', '#503291')
+      colorPicker:
+        color:
+          qStringExpression:
+            qExpr: =IF($(vRTEChartTableSelector) = 1, '#F8F8FC', '#503291')
+        index: -1
+      position: Center
+      showButtonIcon: true
+      size: 15
+      sizeExpr: "15"
+    label: Barchart
+    name: Barchart
+    tooltip: Switch table to barchart
+  - actions:
+    - allowPartialReload: false
+      bookmark:
+        desc: ""
+        id: ""
+        title: ""
+      cId: DCPdgSH
+      export:
+        aspectRatio: 2
+        dimensions: ""
+        documentSize: a3
+        exportItem: ""
+        exportVizlibItem: ""
+        fileName: ""
+        format: OOXML
+        formatImg: jpg
+        height: "500"
+        measures: ""
+        orientation: landscape
+        state: P
+        width: "700"
+      field:
+        name: ""
+        value: ""
+      forcePartialReload: false
+      name: Set Variable
+      openQlikApp:
+        app: ""
+        selections: false
+        sheetId: ""
+      prompt:
+        description: No description
+        title: ""
+        type: Info
+      request:
+        customVariable: ""
+        definition: ""
+        showRequestWizard: false
+        useCustomVariable: false
+      sheet:
+        id: ""
+        type: true
+      sleep:
+        value: "500"
+      story:
+        id: ""
+      url:
+        samewindow: false
+        url: http://
+      variable:
+        name:
+          qStringExpression:
+            qExpr: "'vRTEChartTableSelector'"
+        value:
+          qStringExpression:
+            qExpr: "2"
+    background:
+      activeColor:
+        color:
+          qStringExpression:
+            qExpr: =IF($(vRTEChartTableSelector) = 2,  '#503291', '#F8F8FC')
+        index: -1
+      activeColorExpr:
+        qStringExpression:
+          qExpr: =IF($(vRTEChartTableSelector) = 2,  '#503291', '#F8F8FC')
+      inactiveColor:
+        color: '#503291'
+        index: 1
+      show: false
+    cId: jmuuuF-copy1
+    font:
+      activeColor:
+        color: '#FFFFFF'
+      activeColorExpr: '#FFFFFF'
+      autoSettings: true
+      inactiveColor:
+        color: '#9d9d9d'
+      inactiveColorExpr: '#9d9d9d'
+    icon:
+      buttonIcon: fa-list-alt
+      colorExpr:
+        qStringExpression:
+          qExpr: =IF($(vRTEChartTableSelector) = 2, '#F8F8FC', '#503291')
+      colorPicker:
+        color:
+          qStringExpression:
+            qExpr: =IF($(vRTEChartTableSelector) = 2, '#F8F8FC', '#503291')
+        index: -1
+      position: Center
+      showButtonIcon: true
+      size: 15
+      sizeExpr: "15"
+    label: ""
+    name: Table
+    tooltip: Switch barchart to table
+  - actions:
+    - allowPartialReload: false
+      bookmark:
+        desc: ""
+        id: ""
+        title: ""
+      cId: pUdbLLr
+      export:
+        aspectRatio: 2
+        dimensions: ""
+        documentSize: a3
+        exportItem: 669cdd2b-0b1b-445e-931a-3e18d80cfa5d
+        exportVizlibItem: ""
+        fileName: Pivot - RTE Details
+        format: OOXML
+        formatImg: jpg
+        height: "500"
+        measures: ""
+        orientation: landscape
+        state: P
+        width: "700"
+      field:
+        name: ""
+        value: ""
+      forcePartialReload: false
+      name: Export Object Data
+      openQlikApp:
+        app: ""
+        selections: false
+        sheetId: ""
+      prompt:
+        description: No description
+        title: ""
+        type: Info
+      request:
+        customVariable: ""
+        definition: ""
+        showRequestWizard: false
+        useCustomVariable: false
+      sheet:
+        id: ""
+        type: true
+      sleep:
+        value: "500"
+      story:
+        id: ""
+      url:
+        samewindow: false
+        url: http://
+      variable:
+        name: ""
+        value: ""
+    background:
+      activeColor:
+        color: '#F8F8FC'
+        index: -1
+      activeColorExpr: '#F8F8FC'
+      inactiveColor:
+        color: '#ffffff'
+        index: 14
+      inactiveColorExpr: '#ffffff'
+      show: false
+    cId: jmuuuF-copy1-copy2
+    font:
+      activeColor:
+        color: '#FFFFFF'
+      activeColorExpr: '#FFFFFF'
+      autoSettings: true
+      inactiveColor:
+        color: '#9d9d9d'
+      inactiveColorExpr: '#9d9d9d'
+    icon:
+      buttonIcon: fa-download
+      colorExpr: '#503291'
+      colorPicker:
+        color: '#503291'
+        index: 1
+      position: Center
+      showButtonIcon: true
+      size: 15
+      sizeExpr: "15"
+    label: ""
+    name: Download Table
+    tooltip: Download data as Excel file
+  color:
+    customHoverColor:
+      color: '#aaabbb'
+    customHoverColorExpr: ""
+    hoverColor: Darker
+    mode: Single
+    multicolor: vizlib
+    single:
+      color: '#5779EB'
+    singleExpr: ""
+    style: Solid
+    transparentBackground: true
+  disableExport: false
+  disableNavMenu: true
+  extensionMeta:
+    author: Vizlib ltd.
+    bundle:
+      description: Vizlib is an advanced extension library for Qlik Sense offering a better way to communicate data by leveraging vizualisations, tables and control components. ........................................................... www.vizlib.com
+      id: vizlib-bundle
+      name: Vizlib Library
+    dependencies:
+      qlik-sense: '>=3.0.x'
+    description: Vizlib Button is designed to help you create a more intuitive user experience. Combined with Vizlib Actions, Vizlib Button is an essential component of a guided analytics experience, helping users to create nifty shortcuts, better navigate your app and discover insights
+    email: support@vizlib.com
+    homepage: Vizlib.com
+    icon: lui-icon lui-icon--align-object-center
+    iconChar: puzzle
+    IconDefinition: {}
+    iconPath: M14.5,9 L13,9 L13,3.3 C13,3.1 12.9,3 12.7,3 L8,3 L8,1.5 C8,0.7 7.3,0 6.5,0 C5.7,0 5,0.7 5,1.5 L5,3 L0.3,3 C0.1,3 0,3.1 0,3.3 L0,9 L1.5,9 C2.3,9 3,9.7 3,10.5 C3,11.3 2.3,12 1.5,12 L0,12 L0,15.7 C0,15.9 0.1,16 0.3,16 L5,16 L5,14.5 C5,13.7 5.7,13 6.5,13 C7.3,13 8,13.7 8,14.5 L8,16 L12.7,16 C12.9,16 13,15.9 13,15.7 L13,12 L14.5,12 C15.3,12 16,11.3 16,10.5 C16,9.7 15.3,9 14.5,9 Z
+    isLibraryItem: true
+    isThirdParty: true
+    keywords: qlik-sense, visualization
+    license: 2018 © Vizlib Ltd. - All rights reserved.
+    name: Vizlib Button v1.7.1
+    preview: VizlibButton.png
+    previewIconURL: https://dev-conf-qliksense.merckgroup.com/extensions/VizlibButton/VizlibButton.png
+    repository: ""
+    tc: http://www.vizlib.com/termsandconditions/
+    template: VizlibButton
+    translationKey: ""
+    type: visualization
+    version: 1.7.1
+    visible: true
+  font:
+    alignment: center
+    color:
+      value: '#FFFFFF'
+    customFontFamily: '"QlikView Sans", sans-serif'
+    fontFamily: '"QlikView Sans", sans-serif'
+    fontStyle: bold
+    size:
+      slider: 17
+      value: "17"
+  footnote: ""
+  isDefaultPresetApplied: true
+  isDefaultTemplateApplied: true
+  masterVersion: 0.96
+  padding:
+    mode: false
+    size:
+      slider: 0
+      value: "0"
+  position:
+    horizontalAlignment: Right
+    orientation: Horizontal
+  presets: false
+  props:
+    about: ""
+    alternateState: ""
+  qHyperCubeDef:
+    actions: []
+    qCalcCond: {}
+    qCalcCondition:
+      qCond: {}
+      qMsg: {}
+    qColumnOrder: []
+    qDimensions: []
+    qDynamicScript: []
+    qExpansionState: []
+    qInitialDataFetch:
+    - qHeight: 0
+      qLeft: 0
+      qTop: 0
+      qWidth: 0
+    qInterColumnSortOrder: []
+    qLayoutExclude:
+      qHyperCubeDef:
+        qCalcCond: {}
+        qCalcCondition:
+          qCond: {}
+          qMsg: {}
+        qColumnOrder: []
+        qDimensions: []
+        qDynamicScript: []
+        qExpansionState: []
+        qInitialDataFetch: []
+        qInterColumnSortOrder: []
+        qMaxStackedCells: 5000
+        qMeasures: []
+        qMode: S
+        qNoOfLeftDims: -1
+        qPseudoDimPos: -1
+        qReductionMode: N
+        qTitle: {}
+    qMaxStackedCells: 5000
+    qMeasures: []
+    qMode: S
+    qNoOfLeftDims: -1
+    qPseudoDimPos: -1
+    qReductionMode: N
+    qTitle: {}
+  qInfo:
+    qId: 1ed18c6e-83a7-4cce-b7ea-d71b18142d48
+    qType: masterobject
+  qMetaDef:
+    description: ""
+    tags:
+    - RTE
+    title: Viz Lib Button RTE Chart Table Selector
+  savePreset: false
+  search: ""
+  shadow:
+    enabled: false
+    type: Border Shadow
+  showDetails: true
+  showDetailsExpression: false
+  showTitles: false
+  showTooltip: true
+  size:
+    height:
+      slider: 70
+      value: "70"
+    internalPadding: 0
+    mode: true
+    width:
+      slider: 200
+      value: "200"
+  subtitle: ""
+  title: ""
+  version: 1.7.1
+  visualization: VizlibButton
+QOpsVersion: 3.0.2
+...

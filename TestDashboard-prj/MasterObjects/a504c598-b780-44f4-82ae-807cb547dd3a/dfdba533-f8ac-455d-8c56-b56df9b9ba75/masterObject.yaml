@@ -1,0 +1,13 @@
+Children: []
+Id: dfdba533-f8ac-455d-8c56-b56df9b9ba75
+Name: 
+Properties:
+  childRefId: mpJAWum
+  isDefaultPresetApplied: true
+  qExtendsId: 15c71216-bba0-493a-b439-ee8fe9094afc
+  qInfo:
+    qId: dfdba533-f8ac-455d-8c56-b56df9b9ba75
+    qType: childObject
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+...

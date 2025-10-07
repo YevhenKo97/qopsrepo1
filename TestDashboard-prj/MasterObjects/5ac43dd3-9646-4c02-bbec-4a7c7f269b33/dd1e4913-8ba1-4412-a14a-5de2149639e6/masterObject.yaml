@@ -1,0 +1,47 @@
+Children: []
+Id: dd1e4913-8ba1-4412-a14a-5de2149639e6
+Name: 
+Properties:
+  disableNavMenu: false
+  footnote: ""
+  qInfo:
+    qId: dd1e4913-8ba1-4412-a14a-5de2149639e6
+    qType: listbox
+  qListObjectDef:
+    disableNavMenu: false
+    footnote: ""
+    qDef:
+      autoSort: true
+      cId: WXDu
+      qActiveField: 0
+      qFieldDefs:
+      - Medical Tier
+      qFieldLabels:
+      - Medical Tier
+      qGrouping: N
+      qNumberPresentations: []
+      qSortCriterias:
+      - qExpression: {}
+        qSortByAscii: 1
+        qSortByLoadOrder: 1
+        qSortByNumeric: 1
+        qSortByState: 1
+    qExpressions: []
+    qFrequencyMode: N
+    qInitialDataFetch: []
+    qOtherTotalSpec: {}
+    qShowAlternatives: true
+    showDetails: false
+    showDetailsExpression: false
+    showTitles: true
+    subtitle: ""
+    title: ""
+  qMetaDef: {}
+  showDetails: false
+  showDetailsExpression: false
+  showTitles: true
+  subtitle: ""
+  title: Medical Tier
+  visualization: listbox
+QOpsVersion: 3.0.2
+...

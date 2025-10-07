@@ -1,0 +1,24 @@
+Id: hvSVXK
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.2158646313131074"
+      colorMapRef: hvSVXK
+      hasValueColors: false
+    qFieldDefs:
+    - Region
+    qFieldLabels:
+    - Region
+    qGrouping: N
+    qLabelExpression: ='Region'
+    title: Region
+  qInfo:
+    qId: hvSVXK
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Region
+QOpsVersion: 3.0.2
+...

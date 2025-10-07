@@ -1,0 +1,23 @@
+Id: CpvWfLd
+Name: 
+Properties:
+  qInfo:
+    qId: CpvWfLd
+    qType: measure
+  qMeasure:
+    coloring: {}
+    qActiveExpression: 0
+    qDef: '{<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis), $(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis), $(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis), %Function_Key=>}$(vKPI_All_Interactions)'
+    qExpressions: []
+    qGrouping: N
+    qLabel: All Interactions - Ignore Function
+    qNumFormat:
+      qnDec: 10
+      qType: U
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: All Interactions - Ignore Function
+QOpsVersion: 3.0.2
+...

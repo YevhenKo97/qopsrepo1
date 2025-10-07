@@ -1,0 +1,28 @@
+Id: CFSpR
+Name: 
+Properties:
+  qInfo:
+    qId: CFSpR
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: $(vcampaignwebvisits)
+    qExpressions: []
+    qGrouping: N
+    qLabel: Campaign Web Visits
+    qLabelExpression: ='Campaign Web Visits'
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Campaign Web Visits
+QOpsVersion: 3.0.2
+...

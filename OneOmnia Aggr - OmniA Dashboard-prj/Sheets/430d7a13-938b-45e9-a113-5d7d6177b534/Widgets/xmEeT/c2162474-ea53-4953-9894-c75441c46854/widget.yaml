@@ -1,0 +1,52 @@
+Children: []
+Column: 0
+Height: 0
+Id: c2162474-ea53-4953-9894-c75441c46854
+Properties:
+  disableNavMenu: false
+  footnote: ""
+  qInfo:
+    qId: c2162474-ea53-4953-9894-c75441c46854
+    qType: listbox
+  qListObjectDef:
+    disableNavMenu: false
+    footnote: ""
+    qDef:
+      autoSort: true
+      cId: vvUaJm
+      qActiveField: 0
+      qFieldDefs:
+      - Webinar Name
+      qFieldLabels:
+      - ""
+      qGrouping: N
+      qNumberPresentations: []
+      qSortCriterias:
+      - qExpression: {}
+        qSortByAscii: 1
+        qSortByLoadOrder: 1
+        qSortByNumeric: 1
+        qSortByState: 1
+    qExpressions: []
+    qFrequencyMode: N
+    qInitialDataFetch: []
+    qOtherTotalSpec: {}
+    qShowAlternatives: true
+    showDetails: false
+    showDetailsExpression: false
+    showTitles: true
+    subtitle: ""
+    title: ""
+  qMetaDef: {}
+  showDetails: false
+  showDetailsExpression: false
+  showTitles: true
+  subtitle: ""
+  title: Name
+  visualization: listbox
+QOpsVersion: 3.0.2
+Row: 0
+Title: Name
+Type: listbox
+Width: 0
+...

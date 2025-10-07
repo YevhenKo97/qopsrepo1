@@ -1,0 +1,16 @@
+Children: []
+Column: 0
+Height: 11
+Id: wjtVdQe
+Properties:
+  qExtendsId: 32d93191-fe4a-4238-bebb-20468c1b7d13
+  qInfo:
+    qId: wjtVdQe
+    qType: sn-layout-container
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 8
+Title: ='$(vLabel_Interactions_HeatmapTitle)'& $(vTitle_header)
+Type: sn-layout-container
+Width: 36
+...

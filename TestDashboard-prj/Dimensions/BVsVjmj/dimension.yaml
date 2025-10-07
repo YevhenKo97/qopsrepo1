@@ -1,0 +1,23 @@
+Id: BVsVjmj
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.11898045429942838"
+      hasValueColors: false
+    qFieldDefs:
+    - Exchange Type
+    qFieldLabels:
+    - Exchange Type
+    qGrouping: N
+    qLabelExpression: ='Exchange Type'
+    title: Exchange Type
+  qInfo:
+    qId: BVsVjmj
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Exchange Type
+QOpsVersion: 3.0.2
+...

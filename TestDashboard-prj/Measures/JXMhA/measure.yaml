@@ -1,0 +1,29 @@
+Id: JXMhA
+Name: 
+Properties:
+  qInfo:
+    qId: JXMhA
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '{<$(vAccount_Type),$(vAccount_Status),$(vCurrentYTD),$(vFunction), $(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis)>}$(vKPI_RTE_Email_OpenRate%)'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Emails Open Rate% (RTE) YTD
+    qLabelExpression: ='$(vLabel_email_open_rate)'
+    qNumFormat:
+      qDec: .
+      qFmt: 0%
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - RTE
+    title: Emails Open Rate% (RTE) YTD
+QOpsVersion: 3.0.2
+...

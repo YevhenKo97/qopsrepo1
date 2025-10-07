@@ -1,0 +1,25 @@
+Id: fde6898c-cdd5-4662-89c7-a71132838110
+Name: 
+Properties:
+  qInfo:
+    qId: fde6898c-cdd5-4662-89c7-a71132838110
+    qType: measure
+  qMeasure:
+    coloring: {}
+    qActiveExpression: 0
+    qDef: '{<$(vTimeline_Interactions_SetAnalysis_Previous),$(vFunction),$(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis),HIPE_verified_flg={"$(vHIPEselector)"}>}($(vKPI_Average_Visit_Duration))'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Average Visit Duration Previous
+    qNumFormat:
+      qnDec: 10
+      qType: U
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - Current
+    - Web
+    title: Average Visit Duration Previous
+QOpsVersion: 3.0.2
+...

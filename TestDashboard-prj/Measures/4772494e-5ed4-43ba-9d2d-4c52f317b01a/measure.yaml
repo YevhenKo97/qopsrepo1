@@ -1,0 +1,28 @@
+Id: 4772494e-5ed4-43ba-9d2d-4c52f317b01a
+Name: 
+Properties:
+  qInfo:
+    qId: 4772494e-5ed4-43ba-9d2d-4c52f317b01a
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: "{<Channel={'$(=Aggr(If(Rank([All Interactions RQ]) = 4,Channel),Channel))'}>}Text(Num([All Interactions RQ],'#,##0'))"
+    qExpressions: []
+    qGrouping: N
+    qLabel: MDB4
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - M&D
+    title: MDB4
+QOpsVersion: 3.0.2
+...

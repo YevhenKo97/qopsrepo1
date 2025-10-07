@@ -1,0 +1,22 @@
+Id: rKGmdz
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.3038428012649572"
+    qFieldDefs:
+    - ='$(=$(vFocus_Dimension_Web))'
+    qFieldLabels:
+    - Focus_Dimension_Web
+    qGrouping: N
+    title: Focus_Dimension_Web
+  qInfo:
+    qId: rKGmdz
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags:
+    - Web
+    title: Focus_Dimension_Web
+QOpsVersion: 3.0.2
+...

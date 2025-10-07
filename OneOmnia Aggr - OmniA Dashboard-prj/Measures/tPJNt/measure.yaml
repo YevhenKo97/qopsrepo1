@@ -1,0 +1,27 @@
+Id: tPJNt
+Name: 
+Properties:
+  qInfo:
+    qId: tPJNt
+    qType: measure
+  qMeasure:
+    coloring: {}
+    qActiveExpression: 0
+    qDef: |-
+      Rank(Total 
+      	-[Performance Index]
+      )
+    qExpressions: []
+    qGrouping: N
+    qLabel: Total Rank
+    qLabelExpression: ='Total Rank'
+    qNumFormat:
+      qnDec: 10
+      qType: U
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Total Rank
+QOpsVersion: 3.0.2
+...

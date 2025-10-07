@@ -1,0 +1,24 @@
+Id: 258c207c-534d-4d5e-99b5-4cf58270199a
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.30453504614868576"
+      colorMapRef: 258c207c-534d-4d5e-99b5-4cf58270199a
+      hasValueColors: false
+    qFieldDefs:
+    - Region
+    qFieldLabels:
+    - Region
+    qGrouping: N
+    qLabelExpression: ='Region'
+    title: Region
+  qInfo:
+    qId: 258c207c-534d-4d5e-99b5-4cf58270199a
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Region
+QOpsVersion: 3.0.2
+...

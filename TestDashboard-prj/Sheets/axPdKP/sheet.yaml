@@ -1,0 +1,33 @@
+QOpsVersion: 3.0.2
+Sheet:
+  Approved: true
+  Description: ""
+  Id: axPdKP
+  Owner:
+    userDirectory: DVSTS
+    userId: demo
+  Published: true
+  Title: My new sheet
+SheetProperties:
+  Id: axPdKP
+  Properties:
+    columns: 24
+    creationDate: 2025-02-20T12:46:53.7210000Z
+    customRowBase: 12
+    gridResolution: small
+    layoutOptions:
+      mobileLayout: LIST
+    qChildListDef:
+      qData:
+        title: /title
+    qInfo:
+      qId: axPdKP
+      qType: sheet
+    qMetaDef:
+      description: ""
+      title: My new sheet
+    rank: 1
+    rows: 12
+    thumbnail:
+      qStaticContentUrlDef: {}
+...

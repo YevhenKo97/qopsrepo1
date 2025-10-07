@@ -1,0 +1,52 @@
+Children: []
+Column: 0
+Height: 0
+Id: 1c7ca1ee-2f5f-41bc-a33b-1ffc26fbe8bc
+Properties:
+  disableNavMenu: false
+  footnote: ""
+  qInfo:
+    qId: 1c7ca1ee-2f5f-41bc-a33b-1ffc26fbe8bc
+    qType: listbox
+  qListObjectDef:
+    disableNavMenu: false
+    footnote: ""
+    qDef:
+      autoSort: true
+      cId: SqduJ
+      qActiveField: 0
+      qFieldDefs:
+      - Business Line
+      qFieldLabels:
+      - Business Line
+      qGrouping: N
+      qNumberPresentations: []
+      qSortCriterias:
+      - qExpression: {}
+        qSortByAscii: 1
+        qSortByLoadOrder: 1
+        qSortByNumeric: 1
+        qSortByState: 1
+    qExpressions: []
+    qFrequencyMode: N
+    qInitialDataFetch: []
+    qOtherTotalSpec: {}
+    qShowAlternatives: true
+    showDetails: false
+    showDetailsExpression: false
+    showTitles: true
+    subtitle: ""
+    title: ""
+  qMetaDef: {}
+  showDetails: false
+  showDetailsExpression: false
+  showTitles: true
+  subtitle: ""
+  title: Business Line
+  visualization: listbox
+QOpsVersion: 3.0.2
+Row: 0
+Title: Business Line
+Type: listbox
+Width: 0
+...

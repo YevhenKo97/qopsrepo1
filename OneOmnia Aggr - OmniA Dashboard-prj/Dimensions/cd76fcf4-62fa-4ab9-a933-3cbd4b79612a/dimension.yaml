@@ -1,0 +1,23 @@
+Id: cd76fcf4-62fa-4ab9-a933-3cbd4b79612a
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.812510643271279"
+      colorMapRef: qheSY
+    qFieldDefs:
+    - Month Year
+    qFieldLabels:
+    - Month Year
+    qGrouping: N
+    title: Month Year
+  qInfo:
+    qId: cd76fcf4-62fa-4ab9-a933-3cbd4b79612a
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags:
+    - Calendar
+    title: Month Year
+QOpsVersion: 3.0.2
+...

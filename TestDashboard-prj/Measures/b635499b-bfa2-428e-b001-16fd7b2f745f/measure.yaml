@@ -1,0 +1,31 @@
+Id: b635499b-bfa2-428e-b001-16fd7b2f745f
+Name: 
+Properties:
+  qInfo:
+    qId: b635499b-bfa2-428e-b001-16fd7b2f745f
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    numFormatFromTemplate: true
+    qActiveExpression: 0
+    qDef: |-
+      All_Targeted_HCPs
+      //{<[_DataSource_F_Universe]={1},$(vTerritoryFunction), _Target_Customer_MyTarget_Territory = {1}, $(vAccount_Type),$(vAccount_Status),$(vFunction),Channel=,[Global Brand]=, $(=$(vCalendarExclusionSetAnalysis))>} count(distinct total Account_Cnt)
+    qExpressions: []
+    qGrouping: N
+    qLabel: hcps_target
+    qLabelExpression: ='All Targeted HCPs'
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: hcps_target
+QOpsVersion: 3.0.2
+...

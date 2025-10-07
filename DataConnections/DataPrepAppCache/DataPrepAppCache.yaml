@@ -1,0 +1,13 @@
+architecture: "0"
+connectionstring: '\\rds2\Sense\Apps\DataPrepAppCache\<APP_ID>'
+logOn: 0
+name: DataPrepAppCache
+owner:
+  userDirectory: DVSTS
+  userId: test
+Properties: []
+QOpsVersion: 3.0.2
+schemaPath: DataConnection
+type: folder
+username: ""
+...

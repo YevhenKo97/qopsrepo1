@@ -1,0 +1,12 @@
+Children: []
+Id: f24c03da-39d8-4c57-913d-63344607fa7f
+Name: 
+Properties:
+  childRefId: pawhGNLT
+  qExtendsId: cb6f15b8-1b69-4785-a8d7-56586e2e1e5f
+  qInfo:
+    qId: f24c03da-39d8-4c57-913d-63344607fa7f
+    qType: childObject
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+...

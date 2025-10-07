@@ -1,0 +1,13 @@
+Children: []
+Id: 4aa5ef40-f38f-48b7-ad4b-d585fb54bb69
+Name: 
+Properties:
+  childRefId: pSUtpnTm
+  isDefaultPresetApplied: true
+  qExtendsId: e0397a2c-5d31-43cf-acf2-fcaad0020bd1
+  qInfo:
+    qId: 4aa5ef40-f38f-48b7-ad4b-d585fb54bb69
+    qType: childObject
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+...

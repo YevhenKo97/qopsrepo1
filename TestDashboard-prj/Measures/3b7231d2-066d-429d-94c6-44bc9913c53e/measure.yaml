@@ -1,0 +1,30 @@
+Id: 3b7231d2-066d-429d-94c6-44bc9913c53e
+Name: 
+Properties:
+  qInfo:
+    qId: 3b7231d2-066d-429d-94c6-44bc9913c53e
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: ({<[_Web_Bounce]={1}>}[# Web Visits])/[# Web Visits]
+    qExpressions: []
+    qGrouping: N
+    qLabel: Web Bounce Rate%
+    qLabelExpression: "'$(vLabel_Web_Bounce_Rate)'"
+    qNumFormat:
+      qDec: .
+      qFmt: 0.0%
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - Current
+    - Web
+    title: Web Bounce Rate%
+QOpsVersion: 3.0.2
+...

@@ -1,0 +1,129 @@
+Children: []
+Id: 9baf9f49-206a-44b3-99b7-283562aedf4f
+Name: 
+Properties:
+  background:
+    isUsed: false
+    position: topLeft
+    size: auto
+    url: {}
+  components: 
+  disableNavMenu: false
+  footnote: ""
+  images: []
+  markdown: |2-
+
+    =[](nHpRMb)
+  masterVersion: 0.96
+  qHyperCubeDef:
+    qCalcCond: {}
+    qCalcCondition:
+      qCond: {}
+      qMsg: {}
+    qColumnOrder: []
+    qDimensions: []
+    qDynamicScript: []
+    qExpansionState: []
+    qInitialDataFetch:
+    - qHeight: 1
+      qLeft: 0
+      qTop: 0
+      qWidth: 1
+    qInterColumnSortOrder:
+    - 0
+    qLayoutExclude:
+      qHyperCubeDef:
+        qCalcCond: {}
+        qCalcCondition:
+          qCond: {}
+          qMsg: {}
+        qColumnOrder: []
+        qDimensions: []
+        qDynamicScript: []
+        qExpansionState: []
+        qInitialDataFetch: []
+        qInterColumnSortOrder: []
+        qMaxStackedCells: 5000
+        qMeasures: []
+        qMode: S
+        qNoOfLeftDims: -1
+        qPseudoDimPos: -1
+        qReductionMode: N
+        qTitle: {}
+    qMaxStackedCells: 5000
+    qMeasures:
+    - qAttributeDimensions: []
+      qAttributeExpressions: []
+      qCalcCond: {}
+      qCalcCondition:
+        qCond: {}
+        qMsg: {}
+      qDef:
+        autoSort: true
+        cId: nHpRMb
+        numFormatFromTemplate: true
+        qAccumulate: 0
+        qActiveExpression: 0
+        qDef: |
+          '$(vLabel_webinars): $(=$(vNumKM($(#=[Webinars]),0))) ($(=coalesce(NUM(([Webinars] / [Webinars  Vs Previous])-1, '+0.0%;-0.0%;_'),' ')));'
+          &
+          ' $(vLabel_webinar_registration): $(=$(vNumKM($(#=[Webinar Registered]),0.0))) ($(=coalesce(NUM(([Webinar Registered] / [Webinar Registered Previous])-1, '+0.0%;-0.0%;_'),' ')));'
+          &
+          ' $(vLabel_webinar_attended): $(=$(vNumKM($(#=[Webinar Attended]),0.00))) ($(=coalesce(NUM(([Webinar Attended] / [Webinar Attended Previous])-1, '+0.0%;-0.0%;_'),' ')));'
+          &
+          ' $(vLabel_webinar_attendence): $(=Num($(=[Webinar Attendance Rate%]),'0.0%')) ($(=coalesce(NUM(([Webinar Attendance Rate%] - [Webinar Attendance Rate% Previous])*100, '+0.0pp;-0.0pp;_'),' ')));'
+          &
+          ' $(vLabel_webinar_full_attendence): $(=Num($(=[Webinar Fulltime Attended%]),'0.0%')) ($(=coalesce(NUM(([Webinar Fulltime Attended%] - [Webinar Fulltime Attended% Previous])*100, '+0.0pp;-0.0pp;_'),' ')));'
+          &
+          ' $(vLabel_HCP_Validated): $(=Num($(=[HCP Validated %]),'0.0%')) ($(=coalesce(NUM(([HCP Validated %] - [HCP Validated % Previous])*100, '+0.0pp;-0.0pp;_'),' ')));'
+        qExpressions: []
+        qGrouping: N
+        qNumFormat:
+          qnDec: 10
+          qType: U
+          qUseThou: 0
+        qTags: []
+      qMiniChartDef:
+        qAttributeExpressions: []
+        qMaxNumberPoints: -1
+        qOtherTotalSpec:
+          qApplyEvenWhenPossiblyWrongResult: true
+          qForceBadValueKeeping: true
+          qOtherCounted: {}
+          qOtherLimit: {}
+          qOtherLimitMode: OTHER_GT_LIMIT
+          qOtherMode: OTHER_OFF
+          qOtherSortMode: OTHER_SORT_DESCENDING
+          qReferencedExpression: {}
+          qTotalMode: TOTAL_OFF
+        qSortBy:
+          qExpression: {}
+      qSortBy:
+        qExpression: {}
+        qSortByLoadOrder: 1
+        qSortByNumeric: -1
+      qTrendLines: []
+    qMode: S
+    qNoOfLeftDims: -1
+    qPseudoDimPos: -1
+    qReductionMode: N
+    qSuppressMeasureTotals: true
+    qTitle: {}
+  qInfo:
+    qId: 9baf9f49-206a-44b3-99b7-283562aedf4f
+    qType: masterobject
+  qMetaDef:
+    description: ""
+    tags:
+    - Webinars
+    title: Text - Analytical connection string Webinars
+  responsive: all
+  script: ""
+  showDetails: true
+  showDetailsExpression: false
+  showTitles: false
+  subtitle: ""
+  title: ""
+  visualization: text-image
+QOpsVersion: 3.0.2
+...

@@ -1,0 +1,28 @@
+Id: 2e7f9891-777a-4821-bd95-55038f0580ce
+Name: 
+Properties:
+  qInfo:
+    qId: 2e7f9891-777a-4821-bd95-55038f0580ce
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: "{<Channel={'$(=Aggr(If(Rank([All Interactions RQ]) = 3,Channel),Channel))'}>}Text(Num([All Interactions RQ],'#,##0'))"
+    qExpressions: []
+    qGrouping: N
+    qLabel: MDB3
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - M&D
+    title: MDB3
+QOpsVersion: 3.0.2
+...

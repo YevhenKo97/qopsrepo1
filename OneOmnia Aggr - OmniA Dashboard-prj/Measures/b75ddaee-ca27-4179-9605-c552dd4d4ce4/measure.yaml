@@ -1,0 +1,34 @@
+Id: b75ddaee-ca27-4179-9605-c552dd4d4ce4
+Name: 
+Properties:
+  qInfo:
+    qId: b75ddaee-ca27-4179-9605-c552dd4d4ce4
+    qType: measure
+  qMeasure:
+    coloring:
+      baseColor:
+        color: '#281948'
+        index: 38
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '{<$(vAccount_Type),$(vAccount_Status),$(vFunction), $(vAdditionalConditionsSetAnalysis),$(vTimeline_Interactions_SetAnalysis),$(vChannel_Type),$(vAccount_TargetType_FFE_SetAnalysis)>} Sum(Aggr(If($(vKPI_Interactions_Relevant_Sum) >= 4, 1, 0), Account_Cnt))'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Frequency Band - >=4 Visits
+    qLabelExpression: ='>=4'
+    qNumFormat:
+      qDec: ','
+      qFmt: '#.##0'
+      qnDec: 2
+      qThou: .
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - Accounts
+    - Commercial
+    - Library
+    title: Frequency Band - >=4 Visits
+QOpsVersion: 3.0.2
+...

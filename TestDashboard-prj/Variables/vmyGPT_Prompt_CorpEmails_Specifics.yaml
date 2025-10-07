@@ -1,0 +1,16 @@
+Definition: Corporate Email analytics.
+Description: 
+IncludeInBookmark: false
+IsScript: false
+Name: vmyGPT_Prompt_CorpEmails_Specifics
+NumberPresentation:
+  qDec: 
+  qFmt: 
+  qnDec: 10
+  qThou: 
+  qType: U
+  qUseThou: 0
+QOpsVersion: 3.0.2
+Tags: []
+Type: variable
+...

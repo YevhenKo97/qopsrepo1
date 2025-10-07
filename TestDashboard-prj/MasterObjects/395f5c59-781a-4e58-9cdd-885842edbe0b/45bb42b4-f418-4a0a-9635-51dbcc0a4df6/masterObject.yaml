@@ -1,0 +1,39 @@
+Children: []
+Id: 45bb42b4-f418-4a0a-9635-51dbcc0a4df6
+Name: 
+Properties:
+  footnote: ""
+  qInfo:
+    qId: 45bb42b4-f418-4a0a-9635-51dbcc0a4df6
+    qType: listbox
+  qListObjectDef:
+    qDef:
+      autoSort: true
+      cId: dgMqVqc
+      qActiveField: 0
+      qFieldDefs: []
+      qFieldLabels: []
+      qGrouping: N
+      qNumberPresentations: []
+      qSortCriterias:
+      - qExpression: {}
+        qSortByAscii: 1
+        qSortByLoadOrder: 1
+        qSortByNumeric: 1
+        qSortByState: 1
+    qExpressions: []
+    qFrequencyMode: N
+    qInitialDataFetch: []
+    qLibraryId: 67ac481b-04d9-444f-98d1-fe50f797675a
+    qOtherTotalSpec: {}
+    qShowAlternatives: true
+  qMetaDef: {}
+  showDetails: false
+  showTitles: true
+  subtitle: ""
+  title:
+    qStringExpression:
+      qExpr: ='Subregion 4'
+  visualization: listbox
+QOpsVersion: 3.0.2
+...

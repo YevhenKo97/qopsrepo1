@@ -1,0 +1,313 @@
+Children: []
+Column: 0
+Height: 5
+Id: MzBaL
+Properties:
+  disableNavMenu: false
+  footnote: ""
+  qHyperCubeDef:
+    columnOrder:
+    - 0
+    - 2
+    - 1
+    columnWidths: []
+    qCalcCond: {}
+    qCalcCondition:
+      qCond: {}
+      qMsg: {}
+    qColumnOrder:
+    - 0
+    - 2
+    - 1
+    qDimensions:
+    - othersLabel: Others
+      qAttributeDimensions: []
+      qAttributeExpressions:
+      - qAttribute: true
+      - qAttribute: true
+      qCalcCond: {}
+      qCalcCondition:
+        qCond: {}
+        qMsg: {}
+      qDef:
+        autoSort: true
+        cId: pbKryF
+        othersLabel: Others
+        qActiveField: 0
+        qFieldDefs: []
+        qFieldLabels: []
+        qGrouping: N
+        qNumberPresentations: []
+        qSortCriterias:
+        - qExpression: {}
+          qSortByAscii: 1
+          qSortByLoadOrder: 1
+          qSortByNumeric: 1
+        textAlign:
+          align: left
+          auto: true
+      qLibraryId: DMHJgF
+      qOtherLabel:
+        qv: Others
+      qOtherTotalSpec:
+        qApplyEvenWhenPossiblyWrongResult: true
+        qForceBadValueKeeping: true
+        qOtherCounted:
+          qv: "10"
+        qOtherLimit:
+          qv: "0"
+        qOtherLimitMode: OTHER_GE_LIMIT
+        qOtherMode: OTHER_OFF
+        qOtherSortMode: OTHER_SORT_DESCENDING
+        qReferencedExpression: {}
+        qTotalMode: TOTAL_OFF
+      qTotalLabel: {}
+      title: Segmentation based on Select
+    - othersLabel: Others
+      qAttributeDimensions: []
+      qAttributeExpressions:
+      - qAttribute: true
+      - qAttribute: true
+      qCalcCond: {}
+      qCalcCondition:
+        qCond: {}
+        qMsg: {}
+      qDef:
+        autoSort: true
+        cId: TepZCk
+        othersLabel: Others
+        qActiveField: 0
+        qFieldDefs:
+        - Opt-In Corporate Emails
+        qFieldLabels:
+        - ""
+        qGrouping: N
+        qNumberPresentations: []
+        qSortCriterias:
+        - qExpression: {}
+          qSortByAscii: 1
+          qSortByLoadOrder: 1
+          qSortByNumeric: 1
+        textAlign:
+          align: left
+          auto: true
+      qOtherLabel:
+        qv: Others
+      qOtherTotalSpec:
+        qApplyEvenWhenPossiblyWrongResult: true
+        qForceBadValueKeeping: true
+        qOtherCounted:
+          qv: "10"
+        qOtherLimit:
+          qv: "0"
+        qOtherLimitMode: OTHER_GE_LIMIT
+        qOtherMode: OTHER_OFF
+        qOtherSortMode: OTHER_SORT_DESCENDING
+        qReferencedExpression: {}
+        qTotalMode: TOTAL_EXPR
+      qTotalLabel: {}
+    qDynamicScript: []
+    qExpansionState: []
+    qIndentMode: true
+    qInitialDataFetch:
+    - qHeight: 50
+      qLeft: 0
+      qTop: 0
+      qWidth: 50
+    qInterColumnSortOrder:
+    - 0
+    - 1
+    qLayoutExclude:
+      qHyperCubeDef:
+        qCalcCond: {}
+        qCalcCondition:
+          qCond: {}
+          qMsg: {}
+        qColumnOrder: []
+        qDimensions: []
+        qDynamicScript: []
+        qExpansionState: []
+        qInitialDataFetch: []
+        qInterColumnSortOrder: []
+        qMaxStackedCells: 5000
+        qMeasures: []
+        qMode: S
+        qNoOfLeftDims: -1
+        qPseudoDimPos: -1
+        qReductionMode: N
+        qTitle: {}
+    qMaxStackedCells: 5000
+    qMeasures:
+    - qAttributeDimensions: []
+      qAttributeExpressions:
+      - qAttribute: true
+      - qAttribute: true
+      qCalcCond: {}
+      qCalcCondition:
+        qCond: {}
+        qMsg: {}
+      qDef:
+        autoSort: true
+        cId: RcQB
+        isCustomFormatted: false
+        measureAxis:
+          max: 100
+          min: 0
+        numFormatFromTemplate: true
+        qAccumulate: 0
+        qActiveExpression: 0
+        qDef: '{<$(vTimeline_Interactions_SetAnalysis)>} Count({<_DataSource_F_Target={1},_IndividualCustomer={1},_TargetCustomer={1}>} Distinct Account_Cnt)'
+        qExpressions: []
+        qGrouping: N
+        qLabel: MCCP Target Customers
+        qNumFormat:
+          qDec: ','
+          qFmt: '#.##0'
+          qnDec: 2
+          qThou: .
+          qType: F
+          qUseThou: 0
+        qTags: []
+        textAlign:
+          align: left
+          auto: true
+      qMiniChartDef:
+        qAttributeExpressions: []
+        qMaxNumberPoints: -1
+        qOtherTotalSpec:
+          qApplyEvenWhenPossiblyWrongResult: true
+          qForceBadValueKeeping: true
+          qOtherCounted: {}
+          qOtherLimit: {}
+          qOtherLimitMode: OTHER_GT_LIMIT
+          qOtherMode: OTHER_OFF
+          qOtherSortMode: OTHER_SORT_DESCENDING
+          qReferencedExpression: {}
+          qTotalMode: TOTAL_OFF
+        qSortBy:
+          qExpression: {}
+      qSortBy:
+        qExpression: {}
+        qSortByLoadOrder: 1
+        qSortByNumeric: -1
+      qTrendLines: []
+    qMode: P
+    qNoOfLeftDims: 1
+    qPseudoDimPos: -1
+    qReductionMode: N
+    qShowTotalsAbove: true
+    qSuppressMissing: true
+    qTitle: {}
+  qInfo:
+    qId: MzBaL
+    qType: pivot-table
+  qLayoutExclude:
+    disabled:
+      multiline:
+        wrapTextInCells: true
+        wrapTextInHeaders: true
+      qExtendsId: ""
+      script: ""
+      scrolling:
+        horizontal: true
+        keepFirstColumnInView: false
+        keepFirstColumnInViewTouch: false
+      totals:
+        label: Totals
+        position: noTotals
+        show: true
+    quarantine:
+      conditionalColoring:
+        measures:
+          RcQB:
+            paletteSingleColor:
+              index: 6
+            segments:
+              limits: []
+              paletteColors:
+              - index: 6
+            singleColor: 3
+            useConditionalColoring: false
+      conditionalShowHide:
+        dimensions: {}
+        measures: {}
+      interColSortOrder:
+      - 0
+      - 2
+      - 1
+      miniChartDef:
+        measures:
+          RcQB:
+            qAttributeExpressions: []
+            qDef: ""
+            qLibraryId: ""
+            qMaxNumberPoints: -1
+            qNullSuppression: false
+            qOtherTotalSpec:
+              qApplyEvenWhenPossiblyWrongResult: true
+              qForceBadValueKeeping: true
+              qGlobalOtherGrouping: false
+              qOtherCollapseInnerDimensions: false
+              qOtherCounted:
+                qv: ""
+              qOtherLimit:
+                qv: ""
+              qOtherLimitMode: OTHER_GT_LIMIT
+              qOtherMode: OTHER_OFF
+              qOtherSortMode: OTHER_SORT_DESCENDING
+              qReferencedExpression:
+                qv: ""
+              qSuppressOther: false
+              qTotalMode: TOTAL_OFF
+            qSortBy:
+              qExpression:
+                qv: ""
+              qSortByAscii: 0
+              qSortByExpression: 0
+              qSortByFrequency: 0
+              qSortByGreyness: 0
+              qSortByLoadOrder: 0
+              qSortByNumeric: 0
+              qSortByState: 0
+      straightTableColumnWidths:
+        qHyperCubeDef.columnWidths:
+        - -1
+        - -1
+        - -1
+      tableRepresentation:
+        dimensions:
+          pbKryF:
+            imageLabel: ""
+            imagePosition: topCenter
+            imageSetting: label
+            imageSize: fitHeight
+            imageUrl: ""
+            linkUrl: ""
+            type: text
+            urlLabel: ""
+            urlPosition: dimension
+          TepZCk:
+            imageLabel: ""
+            imagePosition: topCenter
+            imageSetting: label
+            imageSize: fitHeight
+            imageUrl: ""
+            linkUrl: ""
+            type: text
+            urlLabel: ""
+            urlPosition: dimension
+  qMetaDef: {}
+  search:
+    sorting: auto
+  showDetails: false
+  showDetailsExpression: false
+  showTitles: true
+  subtitle: ""
+  title: MCCP Target Customer with Opt-Ins for MC
+  visualization: pivot-table
+QOpsVersion: 3.0.2
+Row: 15
+Title: MCCP Target Customer with Opt-Ins for MC
+Type: pivot-table
+Width: 9
+...

@@ -1,0 +1,24 @@
+Children:
+- 6f755b22-aa0f-4251-bd4b-1c423a83fb73
+- f150c200-ddb9-4905-b499-0b754541daff
+- 6f342b35-4efe-40e9-8c91-e8692e5887c0
+- 1a1c7365-fb4b-4488-b229-0e0e3fc3bc48
+- 5f310167-0c27-46bb-aebe-b5f814b88906
+- f2aff824-f7d9-4d06-ac8d-6dc3789da61f
+- 359b593a-fc59-4de9-8ee6-d5ff69b234f3
+- 515cbedf-ce65-42ab-ac90-f1e95e6c8982
+Column: 0
+Height: 3
+Id: unLBj
+Properties:
+  qExtendsId: 10908455-e752-40c0-a9a9-804abeb206c5
+  qInfo:
+    qId: unLBj
+    qType: sn-layout-container
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 0
+Title: ""
+Type: sn-layout-container
+Width: 36
+...

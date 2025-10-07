@@ -1,0 +1,23 @@
+Id: fdcb622f-cdf3-4b6d-97a3-76b6e836234d
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.2904764486822162"
+      colorMapRef: LgQXBCc
+      hasValueColors: false
+    qFieldDefs:
+    - Cycle Start Date
+    qFieldLabels:
+    - Cycle Start Date
+    qGrouping: N
+    title: Cycle Start Date
+  qInfo:
+    qId: fdcb622f-cdf3-4b6d-97a3-76b6e836234d
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Cycle Start Date
+QOpsVersion: 3.0.2
+...

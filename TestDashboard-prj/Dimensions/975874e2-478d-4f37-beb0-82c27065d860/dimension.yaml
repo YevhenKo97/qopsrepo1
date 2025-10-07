@@ -1,0 +1,24 @@
+Id: 975874e2-478d-4f37-beb0-82c27065d860
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.16185711406790615"
+      colorMapRef: 975874e2-478d-4f37-beb0-82c27065d860
+      hasValueColors: false
+    qFieldDefs:
+    - =aggr(only({1<$(vSectionAccess_Level_SetAnalysis)>} [Country]),[Country])
+    qFieldLabels:
+    - ='Country'
+    qGrouping: N
+    qLabelExpression: ='Country'
+    title: Country
+  qInfo:
+    qId: 975874e2-478d-4f37-beb0-82c27065d860
+    qType: dimension
+  qMetaDef:
+    description: To be used as a filter in filterpanes
+    tags: []
+    title: Country
+QOpsVersion: 3.0.2
+...

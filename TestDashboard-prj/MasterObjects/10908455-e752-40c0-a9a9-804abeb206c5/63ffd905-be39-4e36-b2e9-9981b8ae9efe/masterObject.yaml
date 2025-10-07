@@ -1,0 +1,12 @@
+Children: []
+Id: 63ffd905-be39-4e36-b2e9-9981b8ae9efe
+Name: 
+Properties:
+  childRefId: pWpbtvwp
+  qExtendsId: 1a2ddcb5-d627-4692-953a-ecc1096a04bb
+  qInfo:
+    qId: 63ffd905-be39-4e36-b2e9-9981b8ae9efe
+    qType: childObject
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+...

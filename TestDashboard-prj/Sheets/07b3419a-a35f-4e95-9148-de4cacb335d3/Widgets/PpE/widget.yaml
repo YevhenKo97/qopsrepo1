@@ -1,0 +1,16 @@
+Children: []
+Column: 18
+Height: 10
+Id: PpE
+Properties:
+  qExtendsId: 627bbfe2-f2f4-4ac4-9a6e-87069e582744
+  qInfo:
+    qId: PpE
+    qType: VizlibTable
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 22
+Title: ='Recent emails sent $(=$(vTitle_header))'
+Type: VizlibTable
+Width: 18
+...

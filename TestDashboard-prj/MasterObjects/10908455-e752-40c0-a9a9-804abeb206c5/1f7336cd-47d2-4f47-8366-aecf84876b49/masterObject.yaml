@@ -1,0 +1,12 @@
+Children: []
+Id: 1f7336cd-47d2-4f47-8366-aecf84876b49
+Name: 
+Properties:
+  childRefId: pnbRcfHw
+  qExtendsId: 205a426f-51ea-4c4a-b3f1-5e8bc24a241c
+  qInfo:
+    qId: 1f7336cd-47d2-4f47-8366-aecf84876b49
+    qType: childObject
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+...

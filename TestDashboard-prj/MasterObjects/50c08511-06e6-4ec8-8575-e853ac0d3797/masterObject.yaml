@@ -1,0 +1,107 @@
+Children:
+- 218e2cf9-ae4d-48ed-ba80-deed656fb411
+- 232e2b6e-9a8a-4dc2-8bb6-f9e8c423beef
+- bba33c79-e292-4e8c-8a2d-41271881fa08
+- f8c7b99c-f4ab-487d-929a-4e2c54bffae0
+Id: 50c08511-06e6-4ec8-8575-e853ac0d3797
+Name: 
+Properties:
+  components: []
+  constrainToContainer: true
+  disableNavMenu: false
+  extensionMeta:
+    author: QlikTech International AB
+    bundle:
+      description: |-
+        This is a set of supported objects that will facilitate dashboard creation in Qlik Sense. These can be used in addition to the objects found under "Charts".
+
+        For limitations and support conditions, see the documentation.
+      id: qlik-dashboard-bundle
+      name: Qlik Dashboard bundle
+    description: The layout container object has a canvas that can hold multiple objects. In this container you can freely move objects around, as well as position the objects on top of each other or overlapping.
+    icon: layout-container
+    iconChar: puzzle
+    IconDefinition: {}
+    iconPath: M14.5,9 L13,9 L13,3.3 C13,3.1 12.9,3 12.7,3 L8,3 L8,1.5 C8,0.7 7.3,0 6.5,0 C5.7,0 5,0.7 5,1.5 L5,3 L0.3,3 C0.1,3 0,3.1 0,3.3 L0,9 L1.5,9 C2.3,9 3,9.7 3,10.5 C3,11.3 2.3,12 1.5,12 L0,12 L0,15.7 C0,15.9 0.1,16 0.3,16 L5,16 L5,14.5 C5,13.7 5.7,13 6.5,13 C7.3,13 8,13.7 8,14.5 L8,16 L12.7,16 C12.9,16 13,15.9 13,15.7 L13,12 L14.5,12 C15.3,12 16,11.3 16,10.5 C16,9.7 15.3,9 14.5,9 Z
+    installer: QlikExtensionBundler
+    isLibraryItem: true
+    isThirdParty: true
+    name: Layout container
+    supernova: true
+    template: sn-layout-container
+    translationKey: ""
+    type: visualization
+    version: 3.1.4
+    visible: true
+  footnote: ""
+  gridColumnCount: 36
+  gridRowCount: 24
+  masterVersion: 0.96
+  objects:
+  - bounds:
+      height: 12.5
+      width: 19.44444
+      x: 80.55556
+      y: 0
+    childRefId: LpygvXm
+    condition:
+      qValueExpression: {}
+    label: Viz Lib Button - Focus Dimension Timeframe
+  - bounds:
+      height: 12.5
+      width: 16.66667
+      x: 83.33333
+      y: 87.5
+    childRefId: uJtkrAU
+    condition:
+      qValueExpression: {}
+    label: Viz Lib Button RTE Chart Table Selector
+  - bounds:
+      height: 87.5
+      width: 100
+      x: 0
+      y: 12.5
+    childRefId: ZWJSJKd
+    condition:
+      qValueExpression:
+        qExpr: =$(vRTEChartTableSelector) = 2
+    label: Pivot - RTE Details
+  - bounds:
+      height: 79.16667
+      width: 100
+      x: 0
+      y: 12.5
+    childRefId: pNJZxVSt
+    condition:
+      qValueExpression:
+        qExpr: =$(vRTEChartTableSelector) = 1
+    label: Barchart_RTE_Trend_NoTitle
+  qChildListDef:
+    qData:
+      childRefId: /childRefId
+      qExtendsId: /qExtendsId
+      title: /title
+      visualization: /visualization
+  qInfo:
+    qId: 50c08511-06e6-4ec8-8575-e853ac0d3797
+    qType: masterobject
+  qMetaDef:
+    description: ""
+    tags:
+    - RTE
+    title: Layout Container - RTE Details
+  showDetails: false
+  showDetailsExpression: false
+  showGridLines: true
+  showTitles: false
+  snapToGrid: true
+  subtitle:
+    qStringExpression:
+      qExpr: "'$(vSource_RTE)'"
+  title:
+    qStringExpression:
+      qExpr: =IF('$(vRTEChartTableSelector)' = 'Chart', '$(vLabel_chart_rte_email_trend)', '$(vLabel_chart_rte_email_details)') & $(vTitle_header)
+  version: 3.1.4
+  visualization: sn-layout-container
+QOpsVersion: 3.0.2
+...

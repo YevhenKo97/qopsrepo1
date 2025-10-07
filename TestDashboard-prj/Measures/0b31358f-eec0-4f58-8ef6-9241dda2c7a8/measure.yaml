@@ -1,0 +1,31 @@
+Id: 0b31358f-eec0-4f58-8ef6-9241dda2c7a8
+Name: 
+Properties:
+  qInfo:
+    qId: 0b31358f-eec0-4f58-8ef6-9241dda2c7a8
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    numFormatFromTemplate: true
+    qActiveExpression: 0
+    qDef: |-
+      //Use variable-expression vNumKM to set value of the KPI or measure to be 10/10.0k/10.0M by setting first parameter to your measure and second to amount of decimals to trail k/M values.
+      //If you have a KPI - use $(#=YOUR_KPI) as first parameter, if you build a measure - use pure measure name. Don't put any additional commas.
+      $(vNumKM($(#=[F2F Interactions - Previous]),0.00))
+    qExpressions: []
+    qGrouping: N
+    qLabel: F2F Interactions KPI - Previous
+    qLabelExpression: "'F2F Interactions Previous'"
+    qNumFormat:
+      qDec: .
+      qnDec: 2
+      qThou: ','
+      qType: U
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: F2F Interactions KPI - Previous
+QOpsVersion: 3.0.2
+...

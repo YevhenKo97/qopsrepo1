@@ -1,0 +1,29 @@
+Id: xPwj
+Name: 
+Properties:
+  qInfo:
+    qId: xPwj
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '{<$(vAccount_Type),$(vAccount_Status),$(vCurrentYTD),$(vFunction), $(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis)>}$(vKPI_MC_Email_ClickThroughRate%)'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Emails CTR% (MC) YTD
+    qLabelExpression: ='$(vLabel_email_ctr)'
+    qNumFormat:
+      qDec: .
+      qFmt: 0.0%
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - Marketing Cloud
+    title: Emails CTR% (MC) YTD
+QOpsVersion: 3.0.2
+...

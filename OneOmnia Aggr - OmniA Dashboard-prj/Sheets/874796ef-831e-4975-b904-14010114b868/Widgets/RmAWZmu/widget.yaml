@@ -1,0 +1,27 @@
+Children:
+- c9fb8fa2-b696-4e3c-b3c8-b217127f02c2
+Column: 0
+Height: 1
+Id: RmAWZmu
+Properties:
+  disableNavMenu: false
+  footnote: ""
+  qChildListDef:
+    qData:
+      info: /qInfo
+  qInfo:
+    qId: RmAWZmu
+    qType: filterpane
+  qMetaDef: {}
+  showDetails: false
+  showDetailsExpression: false
+  showTitles: false
+  subtitle: ""
+  title: ""
+  visualization: filterpane
+QOpsVersion: 3.0.2
+Row: 11
+Title: ""
+Type: filterpane
+Width: 4
+...

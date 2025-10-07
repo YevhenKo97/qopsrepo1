@@ -1,0 +1,948 @@
+Children: []
+Id: e4827eb5-99b2-4242-90d5-859ea5aef54d
+Name: 
+Properties:
+  allowselections: false
+  as:
+    showASIcon: false
+  colresizing: false
+  columnReorderingEnabled: false
+  disableNavMenu: true
+  dragselect: false
+  exportAsText: false
+  exportFilename: VizlibTable
+  exportSelectionsTitles: false
+  extensionMeta:
+    author: Vizlib ltd.
+    bundle:
+      description: Vizlib is an advanced extension library for Qlik Sense offering a better way to communicate data by leveraging vizualisations, tables and control components. ........................................................... www.vizlib.com
+      id: vizlib-bundle
+      name: Vizlib Library
+    dependencies:
+      qlik-sense: '>=3.0.x'
+    description: Classic Table which includes majority of QlikView functionality with extended formatting options.
+    email: support@vizlib.com
+    homepage: Vizlib.com
+    icon: table
+    iconChar: puzzle
+    IconDefinition: {}
+    iconPath: M14.5,9 L13,9 L13,3.3 C13,3.1 12.9,3 12.7,3 L8,3 L8,1.5 C8,0.7 7.3,0 6.5,0 C5.7,0 5,0.7 5,1.5 L5,3 L0.3,3 C0.1,3 0,3.1 0,3.3 L0,9 L1.5,9 C2.3,9 3,9.7 3,10.5 C3,11.3 2.3,12 1.5,12 L0,12 L0,15.7 C0,15.9 0.1,16 0.3,16 L5,16 L5,14.5 C5,13.7 5.7,13 6.5,13 C7.3,13 8,13.7 8,14.5 L8,16 L12.7,16 C12.9,16 13,15.9 13,15.7 L13,12 L14.5,12 C15.3,12 16,11.3 16,10.5 C16,9.7 15.3,9 14.5,9 Z
+    isLibraryItem: true
+    isThirdParty: true
+    keywords: qlik-sense, visualization
+    license: 2017 © Vizlib Ltd. - All rights reserved.
+    name: " Vizlib Table v3.25.2"
+    preview: VizlibTable.png
+    previewIconURL: https://dev-conf-qliksense.merckgroup.com/extensions/VizlibTable/VizlibTable.png
+    repository: ""
+    tc: http://www.vizlib.com/termsandconditions/
+    template: VizlibTable
+    translationKey: ""
+    type: visualization
+    version: 3.25.2
+    visible: true
+  footnote: ""
+  highlightcolumns: true
+  highlightrows: false
+  interactivesorting: false
+  isDefaultTemplateApplied: true
+  isMeasureSelectionAllowed: true
+  isVizlibContextMenuEnabled: false
+  masterColorFont: ""
+  masterColorFontColorPicker:
+    color: none
+    index: -1
+  masterColorMinichart: ""
+  masterColorMinichartColorPicker:
+    color: none
+    index: -1
+  masterColorProgressBar: ""
+  masterColorProgressBarColorPicker:
+    color: none
+    index: -1
+  masterVersion: 0.96
+  multiselect: true
+  pinningEnabled: false
+  presentation:
+    showTooltipDesigner: false
+    showToolTips: true
+    tooltipDelay: 300
+    tooltipDesignerHeight: "190"
+    tooltipDesignerHeightSlider: 190
+    tooltipDesignerMasterItem: ""
+    tooltipDesignerWidth: "290"
+    tooltipDesignerWidthSlider: 290
+    tooltipType: standard
+  props:
+    about: ""
+    alternateState: ""
+    autoChartSize: baseline
+    borderSettings:
+      borderbottom: false
+      borderColor: '#f2f2f2'
+      borderColorPicker:
+        color: '#f2f2f2'
+        index: -1
+      borderleft: false
+      borderright: false
+      borderSize: 1
+      borderSizeSlider: 1
+      borderStyle: solid
+      bordertop: false
+      showBorder: false
+    exportOmitPrivileges: false
+    exportToExcelType: formattedTable
+    header:
+      borderbottom: false
+      borderColor: '#f2f2f2'
+      borderColorPicker:
+        color: '#f2f2f2'
+        index: -1
+      borderImportant: false
+      borderleft: false
+      bordermiddle: false
+      borderright: false
+      borderSize: 1
+      borderSizeSlider: 1
+      borderStyle: solid
+      bordertop: false
+      customFontColor: false
+      customfontfamily: <Type in your Font Name>
+      dropshadow: false
+      fontColor: '#808080'
+      fontColorPicker:
+        color: '#808080'
+        index: -1
+      fontfamily: '"QlikView Sans", sans-serif'
+      fontsize: 13
+      fontsizeslider: 13
+      fontStyle: ""
+      headerBackgroundColor: ""
+      headerBackgroundColorPicker:
+        color: none
+        index: -1
+      showBorder: true
+      textalignment: left
+    icons:
+      showExport: false
+      showmaximize: false
+      showsnapshot: false
+    mergeCells: false
+    minColumnWidth: 50
+    minRowHeight: 30
+    nullCellBackgroundColor: '#ffffff'
+    nullCellBackgroundColorPicker:
+      color: '#ffffff'
+      index: 14
+    nullCellFontColor: '#ffffff'
+    nullCellFontColorPicker:
+      color: '#ffffff'
+      index: -1
+    nullsymbol: '-'
+    pagination:
+      moreDataButtonPosition: center
+      moreDataButtonText: Show more data...
+      pagesize: 100
+    rows:
+      borderColor: '#f2f2f2'
+      borderColorPicker:
+        color: '#f2f2f2'
+        index: -1
+      borderSize: 1
+      borderSizeSlider: 1
+      borderStyle: solid
+      customfontfamily: <Type in your Font Name>
+      dropshadow: false
+      fontfamily: '"QlikView Sans", sans-serif'
+      fontsize: 13
+      fontstyle: ""
+      height: 30
+      rowsBackgroundColor: ""
+      rowsBackgroundColorPicker:
+        color: none
+        index: -1
+      rowsStripBackground1Color: ""
+      rowsStripBackground2Color: '#D3D6D6'
+      showBorder: false
+      useAutoHeight: false
+      useStripes: false
+      wrapText: false
+    showHeader: false
+    sizetodata: false
+    splitAvailableSize: true
+    totals:
+      borderbottom: true
+      borderColor: '#a6a6a6'
+      borderColorPicker:
+        color: '#a6a6a6'
+        index: -1
+      borderImportant: false
+      borderleft: false
+      bordermiddle: false
+      borderright: false
+      borderSelector: true
+      borderSize: 1
+      borderSizeSlider: 1
+      borderStyle: solid
+      bordertop: false
+      dynamicPosition: false
+      fontsize: 13
+      fontsizeslider: 13
+      height: 30
+      position: top
+      showBorder: true
+      showIndicatorInTotals: false
+      showTotals: false
+      totalsBackgroundColor: ""
+      totalsBackgroundColorPicker:
+        color: none
+        index: -1
+      totalsFontColor: '#808080'
+      totalsFontColorPicker:
+        color: '#595959'
+        index: -1
+      totalsLabel: Totals
+      useAutoHeight: false
+  qHyperCubeDef:
+    columnWidths:
+    - -1
+    - -1
+    - -1
+    - -1
+    - -1
+    qCalcCond: {}
+    qCalcCondition:
+      qCond: {}
+      qMsg: {}
+    qColumnOrder:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    qDimensions:
+    - qAttributeDimensions: []
+      qAttributeExpressions:
+      - id: cellForegroundColor
+        qAttribute: true
+      - id: cellBackgroundColor
+        qAttribute: true
+        qExpression: |+
+          ='#FABAC4'
+
+
+
+
+      - id: vCustomStyle
+        qAttribute: true
+      - id: vNullBackgroundColor
+        qAttribute: true
+      - id: vNullForegroundColor
+        qAttribute: true
+      - id: vTooltipContent
+        qAttribute: true
+      - id: vTooltipColor
+        qAttribute: true
+      - id: $cellBackgroundColor
+        qAttribute: true
+        qExpression: |+
+          ='#FABAC4'
+
+
+
+
+      qCalcCond: {}
+      qCalcCondition:
+        qCond:
+          qv: not($(=[HCP Engagement - %])<0 and '$(vHCP_Engagement_Heatmap_Measure_Selector)' = 'Engagement growth')
+        qMsg: {}
+      qDef:
+        actions: []
+        adjustColumnWidth: true
+        autoLabel: true
+        autoSort: false
+        backgroundColorPicker:
+          color: '#fabac4'
+          index: -1
+        borderColor: '#f2f2f2'
+        borderColorPicker:
+          color: '#f2f2f2'
+          index: -1
+        borderThickness: 1
+        cellTooltipColorPicker:
+          color: '#595959'
+          index: -1
+        cellTooltipMode: true
+        cId: PpVTbBR
+        columnPinning: pinLeft
+        columnPinningPosition: pinLeft
+        columnWidth:
+          qValueExpression:
+            qExpr: "75"
+        columnWidthSlider: 200
+        dimNullValueBgColorPicker:
+          color: none
+          index: -1
+        dimNullValueColorPicker:
+          color: none
+          index: -1
+        dimNullValueColorsAuto: true
+        dimsearchenabled: true
+        disableMerge: false
+        dropshadow: false
+        enableSelection: true
+        fontStyle: ""
+        icon: fa-table
+        iconColor: '#000000'
+        iconColorPicker:
+          color: '#000000'
+          index: -1
+        iconPosition: 0
+        labelDrillDownArray: []
+        labelExpression: ""
+        othersLabel: Others
+        pincolumn: true
+        qActiveField: 0
+        qFieldDefs:
+        - =Valuelist(IF('$(vHCP_Engagement_Heatmap_Measure_Selector)' = 'Engagement score', '0', '<0%'))
+        qFieldLabels:
+        - ""
+        qGrouping: N
+        qLabelExpression: =''
+        qNumberPresentations: []
+        qShowHide: ""
+        qSortCriterias:
+        - qExpression: {}
+          qSortByAscii: 1
+          qSortByLoadOrder: 1
+        showBorder: false
+        showDimension: false
+        showIcons: false
+        textAlignment: center
+        textColorPicker:
+          color: '#595959'
+          index: -1
+        textVerticalAlignment: center
+        titleBGColor: ""
+        titleColor: ""
+        titleColorType: standard
+        titleTextAlignment: left
+        titleTextAlignmentMode: false
+        titleTooltipMode: true
+        tooltipColor: '#595959'
+        tooltipColorPicker:
+          color: '#595959'
+          index: -1
+        tooltipCustomValue: ""
+        useCellCustomCSS: false
+        useCellTooltip: false
+        useTitleTooltip: false
+      qNullSuppression: true
+      qOtherLabel:
+        qv: Others
+      qOtherTotalSpec:
+        qApplyEvenWhenPossiblyWrongResult: true
+        qForceBadValueKeeping: true
+        qOtherCounted:
+          qv: "10"
+        qOtherLimit:
+          qv: "0"
+        qOtherLimitMode: OTHER_GE_LIMIT
+        qOtherMode: OTHER_OFF
+        qOtherSortMode: OTHER_SORT_DESCENDING
+        qReferencedExpression: {}
+        qTotalMode: TOTAL_OFF
+      qTotalLabel: {}
+    - qAttributeDimensions: []
+      qAttributeExpressions:
+      - id: cellForegroundColor
+        qAttribute: true
+      - id: cellBackgroundColor
+        qAttribute: true
+        qExpression: ='#FFEFB4'
+      - id: vCustomStyle
+        qAttribute: true
+      - id: vNullBackgroundColor
+        qAttribute: true
+      - id: vNullForegroundColor
+        qAttribute: true
+      - id: vTooltipContent
+        qAttribute: true
+      - id: vTooltipColor
+        qAttribute: true
+      - id: $cellBackgroundColor
+        qAttribute: true
+        qExpression: ='#FFEFB4'
+      qCalcCond: {}
+      qCalcCondition:
+        qCond:
+          qv: not($(=[HCP Engagement - %])<0 and '$(vHCP_Engagement_Heatmap_Measure_Selector)' = 'Engagement growth')
+        qMsg: {}
+      qDef:
+        actions: []
+        adjustColumnWidth: true
+        autoLabel: true
+        autoSort: false
+        backgroundColorPicker:
+          color: '#FFEFB4'
+          index: -1
+        borderColor: '#f2f2f2'
+        borderColorPicker:
+          color: '#f2f2f2'
+          index: -1
+        borderThickness: 1
+        cellTooltipColorPicker:
+          color: '#595959'
+          index: -1
+        cellTooltipMode: true
+        cId: pDtqSkv
+        columnPinning: pinLeft
+        columnPinningPosition: pinLeft
+        columnWidth:
+          qValueExpression:
+            qExpr: "75"
+        columnWidthSlider: 200
+        dimNullValueBgColorPicker:
+          color: none
+          index: -1
+        dimNullValueColorPicker:
+          color: none
+          index: -1
+        dimNullValueColorsAuto: true
+        dimsearchenabled: true
+        disableMerge: false
+        dropshadow: false
+        enableSelection: true
+        fontStyle: ""
+        icon: fa-table
+        iconColor: '#000000'
+        iconColorPicker:
+          color: '#000000'
+          index: -1
+        iconPosition: 0
+        labelDrillDownArray: []
+        labelExpression: ""
+        othersLabel: Others
+        pincolumn: true
+        qActiveField: 0
+        qFieldDefs:
+        - =Valuelist(IF('$(vHCP_Engagement_Heatmap_Measure_Selector)' = 'Engagement score', '0 - $(=NUM([hcp_eng_R6M],'0.0'))', '0 - $(=NUM([HCP Engagement - %],'0%'))'))
+        qFieldLabels:
+        - ""
+        qGrouping: N
+        qLabelExpression: =''
+        qNumberPresentations: []
+        qShowHide: ""
+        qSortCriterias:
+        - qExpression: {}
+          qSortByAscii: 1
+          qSortByLoadOrder: 1
+        showBorder: false
+        showDimension: false
+        showIcons: false
+        textAlignment: center
+        textColorPicker:
+          color: '#595959'
+          index: -1
+        textVerticalAlignment: center
+        titleBGColor: ""
+        titleColor: ""
+        titleColorType: standard
+        titleTextAlignment: left
+        titleTextAlignmentMode: false
+        titleTooltipMode: true
+        tooltipColor: '#595959'
+        tooltipColorPicker:
+          color: '#595959'
+          index: -1
+        tooltipCustomValue: ""
+        useCellCustomCSS: false
+        useCellTooltip: false
+        useTitleTooltip: false
+      qNullSuppression: true
+      qOtherLabel:
+        qv: Others
+      qOtherTotalSpec:
+        qApplyEvenWhenPossiblyWrongResult: true
+        qForceBadValueKeeping: true
+        qOtherCounted:
+          qv: "10"
+        qOtherLimit:
+          qv: "0"
+        qOtherLimitMode: OTHER_GE_LIMIT
+        qOtherMode: OTHER_OFF
+        qOtherSortMode: OTHER_SORT_DESCENDING
+        qReferencedExpression: {}
+        qTotalMode: TOTAL_OFF
+      qTotalLabel: {}
+    - qAttributeDimensions: []
+      qAttributeExpressions:
+      - id: cellForegroundColor
+        qAttribute: true
+      - id: cellBackgroundColor
+        qAttribute: true
+        qExpression: ='#E4F0C6'
+      - id: vCustomStyle
+        qAttribute: true
+      - id: vNullBackgroundColor
+        qAttribute: true
+      - id: vNullForegroundColor
+        qAttribute: true
+      - id: vTooltipContent
+        qAttribute: true
+      - id: vTooltipColor
+        qAttribute: true
+      - id: $cellBackgroundColor
+        qAttribute: true
+        qExpression: ='#E4F0C6'
+      qCalcCond: {}
+      qCalcCondition:
+        qCond:
+          qv: not($(=[HCP Engagement - %])<0 and '$(vHCP_Engagement_Heatmap_Measure_Selector)' = 'Engagement growth')
+        qMsg: {}
+      qDef:
+        actions: []
+        adjustColumnWidth: true
+        autoLabel: true
+        autoSort: false
+        backgroundColorPicker:
+          color: '#E4F0C6'
+          index: -1
+        borderColor: '#f2f2f2'
+        borderColorPicker:
+          color: '#f2f2f2'
+          index: -1
+        borderThickness: 1
+        cellTooltipColorPicker:
+          color: '#595959'
+          index: -1
+        cellTooltipMode: true
+        cId: JQPjNr
+        columnPinning: pinLeft
+        columnPinningPosition: pinLeft
+        columnWidth:
+          qValueExpression:
+            qExpr: "75"
+        columnWidthSlider: 200
+        dimNullValueBgColorPicker:
+          color: none
+          index: -1
+        dimNullValueColorPicker:
+          color: none
+          index: -1
+        dimNullValueColorsAuto: true
+        dimsearchenabled: true
+        disableMerge: false
+        dropshadow: false
+        enableSelection: true
+        fontStyle: ""
+        icon: fa-table
+        iconColor: '#000000'
+        iconColorPicker:
+          color: '#000000'
+          index: -1
+        iconPosition: 0
+        labelDrillDownArray: []
+        labelExpression: ""
+        othersLabel: Others
+        pincolumn: true
+        qActiveField: 0
+        qFieldDefs:
+        - =Valuelist(IF('$(vHCP_Engagement_Heatmap_Measure_Selector)' = 'Engagement score', '>$(=NUM([hcp_eng_R6M],'0.0'))', '>$(=NUM([HCP Engagement - %],'0%'))'))
+        qFieldLabels:
+        - ""
+        qGrouping: N
+        qLabelExpression: =''
+        qNumberPresentations: []
+        qShowHide: ""
+        qSortCriterias:
+        - qExpression: {}
+          qSortByAscii: 1
+          qSortByLoadOrder: 1
+        showBorder: false
+        showDimension: false
+        showIcons: false
+        textAlignment: center
+        textColorPicker:
+          color: '#595959'
+          index: -1
+        textVerticalAlignment: center
+        titleBGColor: ""
+        titleColor: ""
+        titleColorType: standard
+        titleTextAlignment: left
+        titleTextAlignmentMode: false
+        titleTooltipMode: true
+        tooltipColor: '#595959'
+        tooltipColorPicker:
+          color: '#595959'
+          index: -1
+        tooltipCustomValue: ""
+        useCellCustomCSS: false
+        useCellTooltip: false
+        useTitleTooltip: false
+      qNullSuppression: true
+      qOtherLabel:
+        qv: Others
+      qOtherTotalSpec:
+        qApplyEvenWhenPossiblyWrongResult: true
+        qForceBadValueKeeping: true
+        qOtherCounted:
+          qv: "10"
+        qOtherLimit:
+          qv: "0"
+        qOtherLimitMode: OTHER_GE_LIMIT
+        qOtherMode: OTHER_OFF
+        qOtherSortMode: OTHER_SORT_DESCENDING
+        qReferencedExpression: {}
+        qTotalMode: TOTAL_OFF
+      qTotalLabel: {}
+    - qAttributeDimensions: []
+      qAttributeExpressions:
+      - id: cellForegroundColor
+        qAttribute: true
+      - id: cellBackgroundColor
+        qAttribute: true
+        qExpression: ='#FABAC4'
+      - id: vCustomStyle
+        qAttribute: true
+      - id: vNullBackgroundColor
+        qAttribute: true
+      - id: vNullForegroundColor
+        qAttribute: true
+      - id: vTooltipContent
+        qAttribute: true
+      - id: vTooltipColor
+        qAttribute: true
+      - id: $cellBackgroundColor
+        qAttribute: true
+        qExpression: ='#FABAC4'
+      qCalcCond: {}
+      qCalcCondition:
+        qCond:
+          qv: $(=[HCP Engagement - %])<0 and '$(vHCP_Engagement_Heatmap_Measure_Selector)' = 'Engagement growth'
+        qMsg: {}
+      qDef:
+        actions: []
+        adjustColumnWidth: true
+        autoLabel: true
+        autoSort: false
+        backgroundColorPicker:
+          color: '#FABAC4'
+          index: -1
+        borderColor: '#f2f2f2'
+        borderColorPicker:
+          color: '#f2f2f2'
+          index: -1
+        borderThickness: 1
+        cellTooltipColorPicker:
+          color: '#595959'
+          index: -1
+        cellTooltipMode: true
+        cId: PFmEYgr
+        columnPinning: pinLeft
+        columnPinningPosition: pinLeft
+        columnWidth:
+          qValueExpression:
+            qExpr: "75"
+        columnWidthSlider: 200
+        dimNullValueBgColorPicker:
+          color: none
+          index: -1
+        dimNullValueColorPicker:
+          color: none
+          index: -1
+        dimNullValueColorsAuto: true
+        dimsearchenabled: true
+        disableMerge: false
+        dropshadow: false
+        enableSelection: true
+        fontStyle: ""
+        icon: fa-table
+        iconColor: '#000000'
+        iconColorPicker:
+          color: '#000000'
+          index: -1
+        iconPosition: 0
+        labelDrillDownArray: []
+        labelExpression: ""
+        othersLabel: Others
+        pincolumn: true
+        qActiveField: 0
+        qFieldDefs:
+        - =Valuelist(IF('$(vHCP_Engagement_Heatmap_Measure_Selector)' = 'Engagement score', '<0', '<0%'))
+        qFieldLabels:
+        - ""
+        qGrouping: N
+        qLabelExpression: =''
+        qNumberPresentations: []
+        qShowHide: ""
+        qSortCriterias:
+        - qExpression: {}
+          qSortByAscii: 1
+          qSortByLoadOrder: 1
+        showBorder: false
+        showDimension: false
+        showIcons: false
+        textAlignment: center
+        textColorPicker:
+          color: '#595959'
+          index: -1
+        textVerticalAlignment: center
+        titleBGColor: ""
+        titleColor: ""
+        titleColorType: standard
+        titleTextAlignment: left
+        titleTextAlignmentMode: false
+        titleTooltipMode: true
+        tooltipColor: '#595959'
+        tooltipColorPicker:
+          color: '#595959'
+          index: -1
+        tooltipCustomValue: ""
+        useCellCustomCSS: false
+        useCellTooltip: false
+        useTitleTooltip: false
+      qNullSuppression: true
+      qOtherLabel:
+        qv: Others
+      qOtherTotalSpec:
+        qApplyEvenWhenPossiblyWrongResult: true
+        qForceBadValueKeeping: true
+        qOtherCounted:
+          qv: "10"
+        qOtherLimit:
+          qv: "0"
+        qOtherLimitMode: OTHER_GE_LIMIT
+        qOtherMode: OTHER_OFF
+        qOtherSortMode: OTHER_SORT_DESCENDING
+        qReferencedExpression: {}
+        qTotalMode: TOTAL_OFF
+      qTotalLabel: {}
+    - qAttributeDimensions: []
+      qAttributeExpressions:
+      - id: cellForegroundColor
+        qAttribute: true
+      - id: cellBackgroundColor
+        qAttribute: true
+        qExpression: |+
+          ='#E4F0C6'
+          /*=IF(Match(
+          Valuelist(
+          IF('$(vHCP_Engagement_Heatmap_Measure_Selector)' = 'Engagement score', 'Above', 'Above'),
+          IF('$(vHCP_Engagement_Heatmap_Measure_Selector)' = 'Engagement score', 'Below', 'Below'),
+          IF('$(vHCP_Engagement_Heatmap_Measure_Selector)' = 'Engagement score', 'Zero Score', 'Decline')),
+          'Above'),'#E4F0C6',
+          IF(Match(
+          Valuelist(
+          IF('$(vHCP_Engagement_Heatmap_Measure_Selector)' = 'Engagement score', 'Above', 'Above'),
+          IF('$(vHCP_Engagement_Heatmap_Measure_Selector)' = 'Engagement score', 'Below', 'Below'),
+          IF('$(vHCP_Engagement_Heatmap_Measure_Selector)' = 'Engagement score', 'Zero Score', 'Decline')),
+          'Below'),'#FFEFB4', '#FABAC4'))
+
+
+          */
+
+      - id: vCustomStyle
+        qAttribute: true
+      - id: vNullBackgroundColor
+        qAttribute: true
+      - id: vNullForegroundColor
+        qAttribute: true
+      - id: vTooltipContent
+        qAttribute: true
+      - id: vTooltipColor
+        qAttribute: true
+      - id: $cellBackgroundColor
+        qAttribute: true
+        qExpression: |+
+          ='#E4F0C6'
+          /*=IF(Match(
+          Valuelist(
+          IF('$(vHCP_Engagement_Heatmap_Measure_Selector)' = 'Engagement score', 'Above', 'Above'),
+          IF('$(vHCP_Engagement_Heatmap_Measure_Selector)' = 'Engagement score', 'Below', 'Below'),
+          IF('$(vHCP_Engagement_Heatmap_Measure_Selector)' = 'Engagement score', 'Zero Score', 'Decline')),
+          'Above'),'#E4F0C6',
+          IF(Match(
+          Valuelist(
+          IF('$(vHCP_Engagement_Heatmap_Measure_Selector)' = 'Engagement score', 'Above', 'Above'),
+          IF('$(vHCP_Engagement_Heatmap_Measure_Selector)' = 'Engagement score', 'Below', 'Below'),
+          IF('$(vHCP_Engagement_Heatmap_Measure_Selector)' = 'Engagement score', 'Zero Score', 'Decline')),
+          'Below'),'#FFEFB4', '#FABAC4'))
+
+
+          */
+
+      qCalcCond: {}
+      qCalcCondition:
+        qCond:
+          qv: $(=[HCP Engagement - %])<0 and '$(vHCP_Engagement_Heatmap_Measure_Selector)' = 'Engagement growth'
+        qMsg: {}
+      qDef:
+        actions: []
+        adjustColumnWidth: true
+        autoLabel: true
+        autoSort: false
+        backgroundColorPicker:
+          color: '#e4f0c6'
+          index: -1
+        borderColor: '#f2f2f2'
+        borderColorPicker:
+          color: '#f2f2f2'
+          index: -1
+        borderThickness: 1
+        cellTooltipColorPicker:
+          color: '#595959'
+          index: -1
+        cellTooltipMode: true
+        cId: JHVLU
+        columnPinning: pinLeft
+        columnPinningPosition: pinLeft
+        columnWidth:
+          qValueExpression:
+            qExpr: "75"
+        columnWidthSlider: 200
+        dimNullValueBgColorPicker:
+          color: none
+          index: -1
+        dimNullValueColorPicker:
+          color: none
+          index: -1
+        dimNullValueColorsAuto: true
+        dimsearchenabled: true
+        disableMerge: false
+        dropshadow: false
+        enableSelection: true
+        fontStyle: ""
+        icon: fa-table
+        iconColor: '#000000'
+        iconColorPicker:
+          color: '#000000'
+          index: -1
+        iconPosition: 0
+        labelDrillDownArray: []
+        labelExpression: ""
+        othersLabel: Others
+        pincolumn: true
+        qActiveField: 0
+        qFieldDefs:
+        - =Valuelist(IF('$(vHCP_Engagement_Heatmap_Measure_Selector)' = 'Engagement score', '>0', '>0%'))
+        qFieldLabels:
+        - ""
+        qGrouping: N
+        qLabelExpression: =''
+        qNumberPresentations: []
+        qShowHide: ""
+        qSortCriterias:
+        - qExpression: {}
+          qSortByAscii: 1
+          qSortByLoadOrder: 1
+        showBorder: false
+        showDimension: false
+        showIcons: false
+        textAlignment: center
+        textColorPicker:
+          color: '#595959'
+          index: -1
+        textVerticalAlignment: center
+        titleBGColor: ""
+        titleColor: ""
+        titleColorType: standard
+        titleTextAlignment: left
+        titleTextAlignmentMode: false
+        titleTooltipMode: true
+        tooltipColor: '#595959'
+        tooltipColorPicker:
+          color: '#595959'
+          index: -1
+        tooltipCustomValue: ""
+        useCellCustomCSS: false
+        useCellTooltip: false
+        useTitleTooltip: false
+      qNullSuppression: true
+      qOtherLabel:
+        qv: Others
+      qOtherTotalSpec:
+        qApplyEvenWhenPossiblyWrongResult: true
+        qForceBadValueKeeping: true
+        qOtherCounted:
+          qv: "10"
+        qOtherLimit:
+          qv: "0"
+        qOtherLimitMode: OTHER_GE_LIMIT
+        qOtherMode: OTHER_OFF
+        qOtherSortMode: OTHER_SORT_DESCENDING
+        qReferencedExpression: {}
+        qTotalMode: TOTAL_OFF
+      qTotalLabel: {}
+    qDynamicScript: []
+    qExpansionState: []
+    qInitialDataFetch:
+    - qHeight: 0
+      qLeft: 0
+      qTop: 0
+      qWidth: 0
+    qInterColumnSortOrder:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    qLayoutExclude:
+      qHyperCubeDef:
+        qCalcCond: {}
+        qCalcCondition:
+          qCond: {}
+          qMsg: {}
+        qColumnOrder: []
+        qDimensions: []
+        qDynamicScript: []
+        qExpansionState: []
+        qInitialDataFetch: []
+        qInterColumnSortOrder: []
+        qMaxStackedCells: 5000
+        qMeasures: []
+        qMode: S
+        qNoOfLeftDims: -1
+        qPseudoDimPos: -1
+        qReductionMode: N
+        qTitle: {}
+    qMaxStackedCells: 5000
+    qMeasures: []
+    qMode: S
+    qNoOfLeftDims: -1
+    qPseudoDimPos: -1
+    qReductionMode: N
+    qSuppressZero: true
+    qTitle: {}
+  qInfo:
+    qId: e4827eb5-99b2-4242-90d5-859ea5aef54d
+    qType: masterobject
+  qMetaDef:
+    description: ""
+    tags:
+    - HCP Engagement
+    title: Viz Lib Table - Heatmap legend
+  rowhighlight_bgcolor: '#696969'
+  rowhighlight_bgcolorpicker:
+    color: '#696969'
+    index: -1
+  rowhighlight_color: '#ffffff'
+  rowhighlight_colorpicker:
+    color: '#ffffff'
+    index: -1
+  search: ""
+  searchenabled: false
+  showDetails: false
+  showDetailsExpression: false
+  showTitles: true
+  subtitle: ""
+  title: Legend
+  version: 3.25.2
+  visualization: VizlibTable
+  vMeta:
+    attributesVersion: 2.0.0
+    creationVersion: 3.25.2
+    indicatorsVersion: 2.0.0
+QOpsVersion: 3.0.2
+...

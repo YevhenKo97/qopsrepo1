@@ -1,0 +1,29 @@
+Id: 0b9edf1a-3422-435b-a0a7-3601aa6fb48c
+Name: 
+Properties:
+  qInfo:
+    qId: 0b9edf1a-3422-435b-a0a7-3601aa6fb48c
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '{<$(vAccount_Type),$(vAccount_Status),$(vFunction), $(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis),$(vTimeline_Interactions_SetAnalysis)>} $(vKPI_Attainment_Account_Goal_Cycle)'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Interactions Goal - Account level MCCP
+    qLabelExpression: ='Goal'
+    qNumFormat:
+      qDec: ','
+      qFmt: '#.##0'
+      qnDec: 2
+      qThou: .
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - MCCP
+    title: Interactions Goal - Account level MCCP
+QOpsVersion: 3.0.2
+...

@@ -1,0 +1,16 @@
+Children: []
+Column: 0
+Height: 0
+Id: 36a6a3b2-1007-4fb9-8485-83cd569e0790
+Properties:
+  qExtendsId: 1a2ddcb5-d627-4692-953a-ecc1096a04bb
+  qInfo:
+    qId: 36a6a3b2-1007-4fb9-8485-83cd569e0790
+    qType: childObject
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 0
+Title: ""
+Type: childObject
+Width: 0
+...

@@ -1,0 +1,28 @@
+Id: 1b5c2649-ebcc-4526-8067-0267d398dd51
+Name: 
+Properties:
+  qInfo:
+    qId: 1b5c2649-ebcc-4526-8067-0267d398dd51
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '{<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis),$(vFunction),$(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis)>}(($(vKPI_Calls_CLM_Calls_sum)/$(vKPI_Calls_All_Calls_sum)))'
+    qExpressions: []
+    qGrouping: N
+    qLabel: CLM Calls Rate %
+    qLabelExpression: ='CLM Calls Rate %'
+    qNumFormat:
+      qDec: .
+      qFmt: 0.0%
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: Number of calls flagged as CLM vs all calls
+    tags: []
+    title: CLM Calls Rate %
+QOpsVersion: 3.0.2
+...

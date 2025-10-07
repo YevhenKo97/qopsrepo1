@@ -1,0 +1,176 @@
+Children: []
+Id: cb92c72c-6e91-44dd-82ea-5781a134235f
+Name: 
+Properties:
+  appid: _self
+  components:
+  - key: general
+  - key: textAlignment
+    textAlignment: center
+  - key: textBehavior
+    textBehavior: responsive
+  - key: useAdvancedMode
+    useAdvancedMode: true
+  - key: simpleSettings
+    showFirstTitle: false
+    showSecondTitle: false
+    simpleFontSize: 1
+  - key: firstMeasureTitle
+    label:
+      name:
+        color:
+          color: '#1b1b25'
+          index: 12
+        fontSize:
+          responsive: 1
+        fontStyle:
+        - bold
+    showTitle: false
+  - key: firstMeasureValue
+    label:
+      value:
+        fontSize:
+          responsive: 1
+        fontStyle:
+        - bold
+  - key: secondMeasureTitle
+    showTitle: false
+  - key: secondMeasureValue
+    label:
+      value:
+        fontSize:
+          responsive: 0.02
+  disableNavMenu: true
+  fontSize: M
+  footnote: ""
+  layoutBehavior: relative
+  masterVersion: 0.96
+  openUrlInNewTab: true
+  qHyperCubeDef:
+    qCalcCond: {}
+    qCalcCondition:
+      qCond: {}
+      qMsg: {}
+    qColumnOrder: []
+    qDimensions: []
+    qDynamicScript: []
+    qExpansionState: []
+    qInitialDataFetch:
+    - qHeight: 10
+      qLeft: 0
+      qTop: 0
+      qWidth: 500
+    qInterColumnSortOrder:
+    - 0
+    qLayoutExclude:
+      qHyperCubeDef:
+        qCalcCond: {}
+        qCalcCondition:
+          qCond: {}
+          qMsg: {}
+        qColumnOrder: []
+        qDimensions: []
+        qDynamicScript: []
+        qExpansionState: []
+        qInitialDataFetch: []
+        qInterColumnSortOrder: []
+        qMaxStackedCells: 5000
+        qMeasures: []
+        qMode: S
+        qNoOfLeftDims: -1
+        qPseudoDimPos: -1
+        qReductionMode: N
+        qTitle: {}
+    qMaxStackedCells: 5000
+    qMeasures:
+    - qAttributeDimensions: []
+      qAttributeExpressions: []
+      qCalcCond: {}
+      qCalcCondition:
+        qCond: {}
+        qMsg: {}
+      qDef:
+        autoSort: true
+        cId: EGumCU
+        conditionalColoring:
+          paletteSingleColor:
+            color: '#1b1b25'
+            index: 12
+          segments:
+            limits: []
+            paletteColors:
+            - index: 6
+          singleColor: 3
+          useBaseColors: false
+          useConditionalColoring: false
+        measureAxis:
+          max: 100
+          min: 0
+        numFormatFromTemplate: true
+        qAccumulate: 0
+        qActiveExpression: 0
+        qDef: "IF('$(vHCP_Engagement_Heatmap_Measure_Selector)' = 'Engagement growth', NUM([HCP Engagement - %], '0%'), NUM(hcp_eng_R6M, '0.0')) "
+        qExpressions: []
+        qGrouping: N
+        qLabelExpression: =IF('$(vHCP_Engagement_Heatmap_Measure_Selector)' = 'Engagement growth', 'HCP eng. score growth ', 'HCP eng. score ')
+        qNumFormat:
+          qnDec: 10
+          qType: U
+          qUseThou: 0
+        qTags: []
+      qMiniChartDef:
+        qAttributeExpressions: []
+        qMaxNumberPoints: -1
+        qOtherTotalSpec:
+          qApplyEvenWhenPossiblyWrongResult: true
+          qForceBadValueKeeping: true
+          qOtherCounted: {}
+          qOtherLimit: {}
+          qOtherLimitMode: OTHER_GT_LIMIT
+          qOtherMode: OTHER_OFF
+          qOtherSortMode: OTHER_SORT_DESCENDING
+          qReferencedExpression: {}
+          qTotalMode: TOTAL_OFF
+        qSortBy:
+          qExpression: {}
+      qSortBy:
+        qExpression: {}
+        qSortByLoadOrder: 1
+        qSortByNumeric: -1
+      qTrendLines: []
+    qMode: S
+    qNoOfLeftDims: -1
+    qPseudoDimPos: -1
+    qReductionMode: N
+    qSuppressMissing: true
+    qTitle: {}
+  qInfo:
+    qId: cb92c72c-6e91-44dd-82ea-5781a134235f
+    qType: masterobject
+  qMetaDef:
+    description: ""
+    tags:
+    - HCP Engagement
+    title: KPI_Engagement_Score
+  script: ""
+  sheetLink: ""
+  showDetails: true
+  showDetailsExpression: false
+  showMeasureTitle: true
+  showSecondMeasureTitle: true
+  showTitles: true
+  subtitle: ""
+  textAlign: center
+  title:
+    qStringExpression:
+      qExpr: =IF('$(vHCP_Engagement_Heatmap_Measure_Selector)' = 'Engagement growth', 'Eng. score growth', 'HCP eng. score')
+  tooltip:
+    chart:
+      style:
+        size: medium
+    hideBasic: false
+  useLink: false
+  version: 0.13.4
+  visualization: kpi
+QOpsVersion: 3.0.2
+...

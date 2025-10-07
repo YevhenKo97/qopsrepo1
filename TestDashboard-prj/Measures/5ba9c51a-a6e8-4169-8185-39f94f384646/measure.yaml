@@ -1,0 +1,31 @@
+Id: 5ba9c51a-a6e8-4169-8185-39f94f384646
+Name: 
+Properties:
+  qInfo:
+    qId: 5ba9c51a-a6e8-4169-8185-39f94f384646
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: |-
+      if(match('$(=Aggr(If(Rank([All Interactions RQ]) = 5,Channel),Channel))','MC Email','Corp. Email')>0, 'CTR *: '& Text(Num([Emails CTR% (MC) RQ],'0.0%')),
+      If('$(=Aggr(If(Rank([All Interactions RQ]) = 5,Channel),Channel))'='RTE','CTR *: '& Text(Num([Emails CTR% (RTE)  RQ],'0.0%')),''))
+    qExpressions: []
+    qGrouping: N
+    qLabel: MDE5
+    qLabelExpression: "'CTR %'"
+    qNumFormat:
+      qDec: .
+      qFmt: 0.0%
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - M&D
+    title: MDE5
+QOpsVersion: 3.0.2
+...

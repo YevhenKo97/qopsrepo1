@@ -1,0 +1,31 @@
+Id: f7b8ccee-da24-4799-8136-0e5f17e283a7
+Name: 
+Properties:
+  qInfo:
+    qId: f7b8ccee-da24-4799-8136-0e5f17e283a7
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: |-
+      Text(Num(
+      {<Channel={'$(=Aggr(If(Rank([All Interactions RQ]) = 2,Channel),Channel))'}>}(([All Interactions RQ]-[All Interactions LY RQ])/[All Interactions LY RQ]),'0.0%;-0.0%'))
+    qExpressions: []
+    qGrouping: N
+    qLabel: MDF2
+    qLabelExpression: "'CY vs LY %'"
+    qNumFormat:
+      qDec: .
+      qFmt: 0.0%
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - M&D
+    title: MDF2
+QOpsVersion: 3.0.2
+...

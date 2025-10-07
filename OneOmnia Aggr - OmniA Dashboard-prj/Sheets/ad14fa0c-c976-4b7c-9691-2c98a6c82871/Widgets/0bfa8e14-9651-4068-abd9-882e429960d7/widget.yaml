@@ -1,0 +1,16 @@
+Children: []
+Column: 25
+Height: 2
+Id: 0bfa8e14-9651-4068-abd9-882e429960d7
+Properties:
+  qExtendsId: e1438614-7c1a-4991-bc79-8d298c64e241
+  qInfo:
+    qId: 0bfa8e14-9651-4068-abd9-882e429960d7
+    qType: qlik-date-picker
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 3
+Title: ""
+Type: qlik-date-picker
+Width: 7
+...

@@ -1,0 +1,37 @@
+Children:
+- 691534eb-cd20-4b2e-9bca-86dce70e3b73
+- 0279ad3a-7773-4428-af8e-36c2eaad8a62
+- 5a7013e0-9341-4f25-b2ff-6c83fe9315c7
+- 575cb5c3-687f-46eb-b2e6-a45b8bfa05dc
+- 3dd2bb25-23b3-4c94-8d81-c9c5207e6b02
+Column: 0
+Height: 6
+Id: NKDZKQ
+Properties:
+  disableNavMenu: false
+  footnote: ""
+  masterVersion: 0.96
+  qChildListDef:
+    qData:
+      info: /qInfo
+  qInfo:
+    qId: NKDZKQ
+    qType: filterpane
+  qMetaDef:
+    description: ""
+    tags:
+    - Channel
+    - Filter
+    title: Filter - Channel
+  showDetails: false
+  showDetailsExpression: false
+  showTitles: true
+  subtitle: ""
+  title: Channel
+  visualization: filterpane
+QOpsVersion: 3.0.2
+Row: 4
+Title: Channel
+Type: filterpane
+Width: 4
+...

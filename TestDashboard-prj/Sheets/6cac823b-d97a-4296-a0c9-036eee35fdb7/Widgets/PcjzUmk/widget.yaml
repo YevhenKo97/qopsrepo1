@@ -1,0 +1,16 @@
+Children: []
+Column: 21
+Height: 4
+Id: PcjzUmk
+Properties:
+  qExtendsId: e40c8463-1393-4be5-a243-97ca92d79acc
+  qInfo:
+    qId: PcjzUmk
+    qType: filterpane
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 0
+Title: ""
+Type: filterpane
+Width: 6
+...

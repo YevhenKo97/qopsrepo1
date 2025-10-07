@@ -1,0 +1,23 @@
+Id: b98eb891-7118-447e-9829-bb3fd65a43ed
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.9213963559061167"
+      colorMapRef: BWwGwz
+      hasValueColors: false
+    qFieldDefs:
+    - Business Unit
+    qFieldLabels:
+    - Business Unit
+    qGrouping: N
+    title: Business Unit
+  qInfo:
+    qId: b98eb891-7118-447e-9829-bb3fd65a43ed
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Business Unit
+QOpsVersion: 3.0.2
+...

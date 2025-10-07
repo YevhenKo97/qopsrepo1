@@ -1,0 +1,30 @@
+Id: 468f23b2-17d3-43a5-ae4f-248f449d22b2
+Name: 
+Properties:
+  qInfo:
+    qId: 468f23b2-17d3-43a5-ae4f-248f449d22b2
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    numFormatFromTemplate: true
+    qActiveExpression: 0
+    qDef: '{<Country=P({1<Region=P({1<Country=$::Country>}Region)>}Country)>}[All_Targeted_HCPs - extented]'
+    qExpressions: []
+    qGrouping: N
+    qLabel: All_Targeted_HCPs - Geo Aggr Subregion - extended
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - Engagement
+    - SALSA
+    title: All_Targeted_HCPs - Geo Aggr Subregion - extended
+QOpsVersion: 3.0.2
+...

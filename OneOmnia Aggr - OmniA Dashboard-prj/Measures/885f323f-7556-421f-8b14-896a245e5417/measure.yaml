@@ -1,0 +1,31 @@
+Id: 885f323f-7556-421f-8b14-896a245e5417
+Name: 
+Properties:
+  qInfo:
+    qId: 885f323f-7556-421f-8b14-896a245e5417
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '{<$(vAccount_Type),$(vAccount_Status),$(vFunction), $(vAdditionalConditionsSetAnalysis),$(vTimeline_Interactions_SetAnalysis),$(vChannel_Type),$(vAccount_TargetType_FFE_SetAnalysis)>} $(vKPI_Account_Visited_Relevant)'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Accounts Target Visited Commercial - based on Timeline and target customer type
+    qLabelExpression: ='Target Accounts Contacted ($(vAccount_TargetType_FFE_Label))'
+    qNumFormat:
+      qDec: ','
+      qFmt: '#.##0'
+      qnDec: 2
+      qThou: .
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: Interactions from all sources (Calls, RTE, MC)
+    tags:
+    - Accounts
+    - Commercial
+    - Library
+    title: Accounts Target Visited Commercial - based on Timeline and target customer type
+QOpsVersion: 3.0.2
+...

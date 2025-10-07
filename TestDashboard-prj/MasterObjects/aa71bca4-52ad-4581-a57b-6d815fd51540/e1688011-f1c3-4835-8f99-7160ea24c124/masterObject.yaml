@@ -1,0 +1,12 @@
+Children: []
+Id: e1688011-f1c3-4835-8f99-7160ea24c124
+Name: 
+Properties:
+  childRefId: pjuqqwrs
+  qExtendsId: f3b86f64-bcb5-4d10-85ce-c1ab52b11aed
+  qInfo:
+    qId: e1688011-f1c3-4835-8f99-7160ea24c124
+    qType: childObject
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+...

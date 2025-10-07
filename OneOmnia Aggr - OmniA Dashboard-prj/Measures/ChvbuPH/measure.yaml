@@ -1,0 +1,33 @@
+Id: ChvbuPH
+Name: 
+Properties:
+  qInfo:
+    qId: ChvbuPH
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    numFormatFromTemplate: true
+    qActiveExpression: 0
+    qDef: |+
+      IF(MATCH('$(vFocus_Dimension_Timeframe)','Month Year','Quarter Year'), 
+      {<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis),$(vFunction), $(vAdditionalConditionsSetAnalysis)>}
+      $(vKPI_MC_Email_UniqueOpened) + Sum({1<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis),$(vFunction), $(vAdditionalConditionsSetAnalysis)>} 0.00000000000001),  $(vKPI_MC_Email_UniqueOpened))
+
+    qExpressions: []
+    qGrouping: N
+    qLabel: ='Emails Opened(MC) - Email Trend Barchart'
+    qLabelExpression: ='Unique Opened'
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: ='Emails Opened(MC) - Email Trend Barchart'
+QOpsVersion: 3.0.2
+...

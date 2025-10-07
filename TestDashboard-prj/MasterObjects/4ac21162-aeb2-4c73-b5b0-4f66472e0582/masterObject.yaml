@@ -1,0 +1,261 @@
+Children: []
+Id: 4ac21162-aeb2-4c73-b5b0-4f66472e0582
+Name: 
+Properties:
+  barGrouping:
+    grouping: grouped
+  color:
+    auto: true
+    autoMinMax: true
+    dimensionScheme: "12"
+    expressionIsColor: true
+    expressionLabel: ""
+    measureMax: 10
+    measureMin: 0
+    measureScheme: sg
+    mode: primary
+    paletteColor:
+      index: 6
+    persistent: true
+    reverseScheme: false
+    useBaseColors: off
+    useDimColVal: true
+    useMeasureGradient: true
+  components:
+  - key: bar
+    style:
+      strokeColor:
+        color: '#205891'
+        index: -1
+      strokeWidth: none
+      width: 0.74
+  dataPoint:
+    show: true
+    showBarLabels: true
+    showLabels: true
+    showLineLabels: true
+    showSegmentLabels: true
+    showTotalLabels: true
+  dimensionAxis:
+    axisDisplayMode: auto
+    continuousAuto: false
+    dock: near
+    label: auto
+    maxVisibleItems: 10
+    show: labels
+  footnote: ""
+  gridLine:
+    auto: false
+    spacing: 0
+  legend:
+    dock: bottom
+    show: true
+    showTitle: false
+  masterVersion: 0.96
+  measureAxis:
+    autoMinMax: true
+    dock: near
+    logarithmic: false
+    max: 10
+    min: 0
+    minMax: min
+    show: none
+    spacing: 1
+  orientation: horizontal
+  preferContinuousAxis: false
+  qHyperCubeDef:
+    customErrorMessage:
+      calcCond: ""
+    qAlwaysFullyExpanded: true
+    qCalcCond:
+      qv: $(vCalculation_Condition_Web)
+    qCalcCondition:
+      qCond:
+        qv: $(vCalculation_Condition_Web)
+      qMsg:
+        qv: ='$(vDisclaimer_Hide_RTE_Web)'
+    qColumnOrder:
+    - 0
+    - 1
+    - 2
+    qDimensions:
+    - qAttributeDimensions: []
+      qAttributeExpressions: []
+      qCalcCond: {}
+      qCalcCondition:
+        qCond: {}
+        qMsg: {}
+      qDef:
+        autoSort: true
+        cId: MmgTpvP
+        othersLabel: Others
+        qActiveField: 0
+        qFieldDefs: []
+        qFieldLabels: []
+        qGrouping: N
+        qNumberPresentations: []
+        qSortCriterias:
+        - qExpression: {}
+          qSortByAscii: 1
+          qSortByLoadOrder: 1
+          qSortByNumeric: 1
+      qLibraryId: upwMJkc
+      qOtherLabel:
+        qv: Others
+      qOtherTotalSpec:
+        qApplyEvenWhenPossiblyWrongResult: true
+        qForceBadValueKeeping: true
+        qOtherCounted:
+          qv: "10"
+        qOtherLimit:
+          qv: "0"
+        qOtherLimitMode: OTHER_GE_LIMIT
+        qOtherMode: OTHER_OFF
+        qOtherSortMode: OTHER_SORT_DESCENDING
+        qReferencedExpression: {}
+        qTotalMode: TOTAL_OFF
+      qTotalLabel: {}
+    qDynamicScript: []
+    qExpansionState: []
+    qInitialDataFetch:
+    - qHeight: 500
+      qLeft: 0
+      qTop: 0
+      qWidth: 17
+    qInterColumnSortOrder:
+    - 1
+    - 0
+    qLayoutExclude:
+      qHyperCubeDef:
+        qCalcCond: {}
+        qCalcCondition:
+          qCond: {}
+          qMsg: {}
+        qColumnOrder: []
+        qDimensions: []
+        qDynamicScript: []
+        qExpansionState: []
+        qInitialDataFetch: []
+        qInterColumnSortOrder: []
+        qMaxStackedCells: 5000
+        qMeasures: []
+        qMode: S
+        qNoOfLeftDims: -1
+        qPseudoDimPos: -1
+        qReductionMode: N
+        qTitle: {}
+    qMaxStackedCells: 5000
+    qMeasures:
+    - qAttributeDimensions: []
+      qAttributeExpressions: []
+      qCalcCond: {}
+      qCalcCondition:
+        qCond: {}
+        qMsg: {}
+      qDef:
+        autoSort: true
+        cId: wDGzTTr
+        numFormatFromTemplate: true
+        qAccumulate: 0
+        qActiveExpression: 0
+        qExpressions: []
+        qGrouping: N
+        qTags: []
+        quarantine:
+          isCustomFormatted: false
+          qNumFormat: {}
+      qLibraryId: hJmQyq
+      qMiniChartDef:
+        qAttributeExpressions: []
+        qMaxNumberPoints: -1
+        qOtherTotalSpec:
+          qApplyEvenWhenPossiblyWrongResult: true
+          qForceBadValueKeeping: true
+          qOtherCounted: {}
+          qOtherLimit: {}
+          qOtherLimitMode: OTHER_GT_LIMIT
+          qOtherMode: OTHER_OFF
+          qOtherSortMode: OTHER_SORT_DESCENDING
+          qReferencedExpression: {}
+          qTotalMode: TOTAL_OFF
+        qSortBy:
+          qExpression: {}
+      qSortBy:
+        qExpression: {}
+        qSortByLoadOrder: 1
+        qSortByNumeric: -1
+      qTrendLines: []
+    qMode: S
+    qNoOfLeftDims: -1
+    qPseudoDimPos: -1
+    qReductionMode: N
+    qSuppressMissing: true
+    qSuppressZero: true
+    qTitle: {}
+  qInfo:
+    qId: 4ac21162-aeb2-4c73-b5b0-4f66472e0582
+    qType: masterobject
+  qLayoutExclude:
+    disabled:
+      measureAxes:
+      - autoMinMax: true
+        dock: near
+        logarithmic: false
+        max: 10
+        min: 0
+        minMax: min
+        show: all
+        spacing: 1
+      - autoMinMax: true
+        dock: far
+        max: 10
+        min: 0
+        minMax: min
+        show: all
+        spacing: 1
+      nullMode: gap
+      qExtendsId: ""
+    quarantine: {}
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Barchart_Visits_Per_Domain
+  refLine:
+    refLines: []
+  scrollbar: miniChart
+  scrollStartPos: 0
+  showDetails: false
+  showMiniChartForContinuousAxis: true
+  showTitles: true
+  subtitle:
+    qStringExpression:
+      qExpr: "'$(vSource_web)'"
+  title:
+    qStringExpression:
+      qExpr: ='$(vLabel_chart_webinar_vs_domain)' & $(vTitle_header)
+  tooltip:
+    auto: true
+    data:
+      qHyperCubeDef:
+        qCalcCond: {}
+        qCalcCondition:
+          qCond: {}
+          qMsg: {}
+        qColumnOrder: []
+        qDimensions: []
+        qDynamicScript: []
+        qExpansionState: []
+        qInitialDataFetch: []
+        qInterColumnSortOrder: []
+        qMaxStackedCells: 5000
+        qMeasures: []
+        qMode: S
+        qNoOfLeftDims: -1
+        qPseudoDimPos: -1
+        qReductionMode: N
+        qTitle: {}
+    hideBasic: false
+  version: 1.1.0
+  visualization: barchart
+QOpsVersion: 3.0.2
+...

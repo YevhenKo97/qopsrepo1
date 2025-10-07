@@ -1,0 +1,23 @@
+Id: 588c8690-7969-475a-b8a4-a05ef71bed56
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.17007676656191095"
+      colorMapRef: JvSfJHn
+      hasValueColors: false
+    qFieldDefs:
+    - Webinar Type
+    qFieldLabels:
+    - Webinar Type
+    qGrouping: N
+    title: Webinar Type
+  qInfo:
+    qId: 588c8690-7969-475a-b8a4-a05ef71bed56
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Webinar Type
+QOpsVersion: 3.0.2
+...

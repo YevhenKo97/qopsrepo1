@@ -1,0 +1,29 @@
+Id: 3232cd06-de72-413e-bf2d-c6b5fb966e40
+Name: 
+Properties:
+  qInfo:
+    qId: 3232cd06-de72-413e-bf2d-c6b5fb966e40
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: $(vMC_Email_Delivered_vs_Previous(vTimeline_Interactions_SetAnalysis,vFunction))
+    qExpressions: []
+    qGrouping: N
+    qLabel: Emails Delivered Vs Previous (MC) (1)
+    qLabelExpression: ='Emails Delivered Vs Previous'
+    qNumFormat:
+      qDec: ','
+      qFmt: 0,0%
+      qnDec: 2
+      qThou: .
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - Marketing Cloud
+    title: Emails Delivered Vs Previous (MC) (1)
+QOpsVersion: 3.0.2
+...

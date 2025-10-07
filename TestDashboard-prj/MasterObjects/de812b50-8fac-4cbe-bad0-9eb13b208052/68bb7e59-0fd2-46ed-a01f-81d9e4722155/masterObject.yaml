@@ -1,0 +1,12 @@
+Children: []
+Id: 68bb7e59-0fd2-46ed-a01f-81d9e4722155
+Name: 
+Properties:
+  childRefId: pDhcfsJS
+  qExtendsId: 9fbbf089-103e-47e7-8053-507940d28e28
+  qInfo:
+    qId: 68bb7e59-0fd2-46ed-a01f-81d9e4722155
+    qType: childObject
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+...

@@ -1,0 +1,23 @@
+Id: 5a5f55e3-050d-4f83-8956-3d095d327d54
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.6381094761939363"
+      colorMapRef: qheSY
+    qFieldDefs:
+    - Date
+    qFieldLabels:
+    - Date
+    qGrouping: N
+    title: Date
+  qInfo:
+    qId: 5a5f55e3-050d-4f83-8956-3d095d327d54
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags:
+    - Calendar
+    title: Date
+QOpsVersion: 3.0.2
+...

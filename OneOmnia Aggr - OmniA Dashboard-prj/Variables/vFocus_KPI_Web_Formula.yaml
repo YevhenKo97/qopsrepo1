@@ -1,0 +1,20 @@
+Definition: |-
+  If('$(vFocus_KPI_Web)' = 'Pageviews', '[Page Views]',
+  	If('$(vFocus_KPI_Web)' = 'Visits', '[# Web Visits]',
+      	If('$(vFocus_KPI_Web)' = 'Visitors', '[Unique Visitors]',
+          	If('$(vFocus_KPI_Web)' = 'Downloads', '[Downloads]'))))
+Description: 
+IncludeInBookmark: false
+IsScript: false
+Name: vFocus_KPI_Web_Formula
+NumberPresentation:
+  qDec: 
+  qFmt: 
+  qnDec: 10
+  qThou: 
+  qType: U
+  qUseThou: 0
+QOpsVersion: 3.0.2
+Tags: []
+Type: variable
+...

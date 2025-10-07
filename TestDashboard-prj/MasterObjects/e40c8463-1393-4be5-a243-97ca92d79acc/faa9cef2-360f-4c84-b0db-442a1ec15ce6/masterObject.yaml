@@ -1,0 +1,37 @@
+Children: []
+Id: faa9cef2-360f-4c84-b0db-442a1ec15ce6
+Name: 
+Properties:
+  footnote: ""
+  qInfo:
+    qId: faa9cef2-360f-4c84-b0db-442a1ec15ce6
+    qType: listbox
+  qListObjectDef:
+    qDef:
+      autoSort: true
+      cId: jjkyww
+      qActiveField: 0
+      qFieldDefs: []
+      qFieldLabels: []
+      qGrouping: N
+      qNumberPresentations: []
+      qSortCriterias:
+      - qExpression: {}
+        qSortByAscii: 1
+        qSortByLoadOrder: 1
+        qSortByNumeric: 1
+        qSortByState: 1
+    qExpressions: []
+    qFrequencyMode: N
+    qInitialDataFetch: []
+    qLibraryId: hpNJnPF
+    qOtherTotalSpec: {}
+    qShowAlternatives: true
+  qMetaDef: {}
+  showDetails: false
+  showTitles: true
+  subtitle: ""
+  title: Web Page URL
+  visualization: listbox
+QOpsVersion: 3.0.2
+...

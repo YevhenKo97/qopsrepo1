@@ -1,0 +1,32 @@
+Id: ZGTzL
+Name: 
+Properties:
+  qInfo:
+    qId: ZGTzL
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    numFormatFromTemplate: true
+    qActiveExpression: 0
+    qDef: |-
+      ({<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis), $(vFunction), $(vAdditionalConditionsSetAnalysis),[_Target_Customer_MyTarget_Territory]={1}>}$(vKPI_All_Interactions)
+      /
+      {<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis_Previous), $(vFunction), $(vAdditionalConditionsSetAnalysis),[_Target_Customer_MyTarget_Territory]={1}>}$(vKPI_All_Interactions))-1
+    qExpressions: []
+    qGrouping: N
+    qLabel: All targeted Interactions - %
+    qLabelExpression: ='All Interactions Growth'
+    qNumFormat:
+      qDec: .
+      qFmt: 0%
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: All targeted Interactions - %
+QOpsVersion: 3.0.2
+...

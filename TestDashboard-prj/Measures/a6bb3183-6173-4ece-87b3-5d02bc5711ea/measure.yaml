@@ -1,0 +1,29 @@
+Id: a6bb3183-6173-4ece-87b3-5d02bc5711ea
+Name: 
+Properties:
+  qInfo:
+    qId: a6bb3183-6173-4ece-87b3-5d02bc5711ea
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    numFormatFromTemplate: true
+    qActiveExpression: 0
+    qDef: coalesce(NUM(([F2F Interactions RQ] / [F2F Interactions LY RQ])-1, '+0.0%;-0.0%;_'),' ')
+    qExpressions: []
+    qGrouping: N
+    qLabel: F2F Interactions Growth % (YTD)
+    qLabelExpression: "'F2F Interactions'"
+    qNumFormat:
+      qDec: .
+      qnDec: 2
+      qThou: ','
+      qType: U
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - M&D
+    title: F2F Interactions Growth % (YTD)
+QOpsVersion: 3.0.2
+...

@@ -1,0 +1,16 @@
+Children: []
+Column: 18
+Height: 9
+Id: YpZcs
+Properties:
+  qExtendsId: fdbdc5db-541d-4b75-a738-f560bdadb329
+  qInfo:
+    qId: YpZcs
+    qType: VizlibComboChart
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 8
+Title: "'$(vLabel_chart_rte_email_trend)' & $(vTitle_header)"
+Type: VizlibComboChart
+Width: 18
+...

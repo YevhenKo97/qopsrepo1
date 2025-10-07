@@ -1,0 +1,24 @@
+Id: b5398eb1-6f96-427a-ad1d-f5fd04ad87bd
+Name: 
+Properties:
+  qInfo:
+    qId: b5398eb1-6f96-427a-ad1d-f5fd04ad87bd
+    qType: measure
+  qMeasure:
+    coloring: {}
+    qActiveExpression: 0
+    qDef: "'$(=Aggr(If(Rank([All Interactions RQ]) = 2,Channel),Channel))'"
+    qExpressions: []
+    qGrouping: N
+    qLabel: MDA2
+    qNumFormat:
+      qnDec: 10
+      qType: U
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - M&D
+    title: MDA2
+QOpsVersion: 3.0.2
+...

@@ -1,0 +1,23 @@
+Id: upwMJkc
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.23038264709909195"
+    qFieldDefs:
+    - Web Domain
+    qFieldLabels:
+    - Web Domain
+    qGrouping: N
+    title: Web Domain
+  qInfo:
+    qId: upwMJkc
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags:
+    - Web
+    - Web Domain
+    title: Web Domain
+QOpsVersion: 3.0.2
+...

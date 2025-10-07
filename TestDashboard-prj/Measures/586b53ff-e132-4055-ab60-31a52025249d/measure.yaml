@@ -1,0 +1,28 @@
+Id: 586b53ff-e132-4055-ab60-31a52025249d
+Name: 
+Properties:
+  qInfo:
+    qId: 586b53ff-e132-4055-ab60-31a52025249d
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '{<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis_Previous),$(vFunction),$(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis)>}($(vKPI_Journey_Total_HCP_Count))'
+    qExpressions: []
+    qGrouping: N
+    qLabel: 'Journey #HCP Delivered - Previous'
+    qLabelExpression: ='$(vLabel_Journeys_HCP_Delivered_Previous)'
+    qNumFormat:
+      qDec: ','
+      qFmt: '#.##0'
+      qnDec: 2
+      qThou: .
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: 'Journey #HCP Delivered - Previous'
+QOpsVersion: 3.0.2
+...

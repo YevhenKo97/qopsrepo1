@@ -1,0 +1,27 @@
+Children:
+- bfab3b6e-ff7c-4d8c-bebe-7c61f199cf6f
+Column: 3
+Height: 1
+Id: MtDrAvG
+Properties:
+  disableNavMenu: false
+  footnote: ""
+  qChildListDef:
+    qData:
+      info: /qInfo
+  qInfo:
+    qId: MtDrAvG
+    qType: filterpane
+  qMetaDef: {}
+  showDetails: false
+  showDetailsExpression: false
+  showTitles: false
+  subtitle: ""
+  title: ""
+  visualization: filterpane
+QOpsVersion: 3.0.2
+Row: 0
+Title: ""
+Type: filterpane
+Width: 7
+...

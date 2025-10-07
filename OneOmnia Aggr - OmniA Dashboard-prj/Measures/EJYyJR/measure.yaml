@@ -1,0 +1,29 @@
+Id: EJYyJR
+Name: 
+Properties:
+  qInfo:
+    qId: EJYyJR
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '{<$(vAccount_Type),$(vAccount_Status),$(vFunction), $(vAdditionalConditionsSetAnalysis),$(vTimeline_Interactions_SetAnalysis)>} $(vKPI_Attainment_Account_Earned)'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Interactions Earned - Account level MCCP
+    qLabelExpression: ='Earned'
+    qNumFormat:
+      qDec: ','
+      qFmt: '#.##0'
+      qnDec: 2
+      qThou: .
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: Earned based on Max Value in MCCP. Source for earned is F_Target
+    tags:
+    - MCCP
+    title: Interactions Earned - Account level MCCP
+QOpsVersion: 3.0.2
+...

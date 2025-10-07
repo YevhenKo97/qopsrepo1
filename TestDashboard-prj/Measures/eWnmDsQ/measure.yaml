@@ -1,0 +1,33 @@
+Id: eWnmDsQ
+Name: 
+Properties:
+  qInfo:
+    qId: eWnmDsQ
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    numFormatFromTemplate: true
+    qActiveExpression: 0
+    qDef: |-
+      {<[_IndividualCustomer]={1},$(vSectionAccess_Level_SetAnalysis)>} 
+      count({<_Target_Customer_MyTarget_Territory = {1}, [_DataSource_F_Universe]={1},Channel=, [Global Brand]=,$(=$(vCalendarExclusionSetAnalysis)),$(vTerritoryFunction)>} distinct Account_Cnt)
+    qExpressions: []
+    qGrouping: N
+    qLabel: All_Targeted_HCPs
+    qLabelExpression: ='All Targeted HCPs'
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - Engagement
+    - SALSA
+    title: All_Targeted_HCPs
+QOpsVersion: 3.0.2
+...

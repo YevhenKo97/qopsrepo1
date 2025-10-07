@@ -1,0 +1,25 @@
+Id: fAcSf
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.6677811393403814"
+      hasValueColors: false
+    qFieldDefs:
+    - Region
+    - Subregion 1
+    - Country & Region
+    qFieldLabels: []
+    qGrouping: H
+    title: Region Drilldown 1
+  qInfo:
+    qId: fAcSf
+    qType: dimension
+  qMetaDef:
+    description: Region -> Subregion 1 -> Country&Region
+    tags:
+    - Country
+    - Region
+    title: Region Drilldown 1
+QOpsVersion: 3.0.2
+...

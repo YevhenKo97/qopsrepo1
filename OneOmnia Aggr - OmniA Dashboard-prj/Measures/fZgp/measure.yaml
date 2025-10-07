@@ -1,0 +1,28 @@
+Id: fZgp
+Name: 
+Properties:
+  qInfo:
+    qId: fZgp
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: $(vTotal_Journeys_HCP_Count(vTimeline_Interactions_SetAnalysis, vFunction))
+    qExpressions: []
+    qGrouping: N
+    qLabel: 'Journey # HCP Delivered'
+    qLabelExpression: "'Journey # HCP Delivered'"
+    qNumFormat:
+      qDec: ','
+      qFmt: '#.##0'
+      qnDec: 2
+      qThou: .
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: 'Journey # HCP Delivered'
+QOpsVersion: 3.0.2
+...

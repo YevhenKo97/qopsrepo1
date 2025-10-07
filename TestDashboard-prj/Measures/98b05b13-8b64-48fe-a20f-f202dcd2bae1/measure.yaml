@@ -1,0 +1,33 @@
+Id: 98b05b13-8b64-48fe-a20f-f202dcd2bae1
+Name: 
+Properties:
+  qInfo:
+    qId: 98b05b13-8b64-48fe-a20f-f202dcd2bae1
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: |-
+      Text(Num(
+      ({<Channel={'$(=Aggr(If(Rank([All Interactions RQ]) = 2,Channel),Channel))'}>}[All Interactions RQ])
+      /
+      ({<Channel-={'Web'}>} [All Interactions Total RQ])
+      ,'0.0%;0.0%'))
+    qExpressions: []
+    qGrouping: N
+    qLabel: MDC2
+    qNumFormat:
+      qDec: .
+      qFmt: 0.0%
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - M&D
+    title: MDC2
+QOpsVersion: 3.0.2
+...

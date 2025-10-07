@@ -1,0 +1,24 @@
+Id: dmmWHwb
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.24879082059214364"
+      colorMapRef: dmmWHwb
+      hasValueColors: false
+    qFieldDefs:
+    - Digital Segmentation
+    qFieldLabels:
+    - Digital Segmentation
+    qGrouping: N
+    title: Digital Segmentation
+  qInfo:
+    qId: dmmWHwb
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags:
+    - Account
+    title: Digital Segmentation
+QOpsVersion: 3.0.2
+...

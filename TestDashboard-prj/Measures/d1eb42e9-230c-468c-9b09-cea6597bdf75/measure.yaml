@@ -1,0 +1,29 @@
+Id: d1eb42e9-230c-468c-9b09-cea6597bdf75
+Name: 
+Properties:
+  qInfo:
+    qId: d1eb42e9-230c-468c-9b09-cea6597bdf75
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '{<$(vAccount_Type),$(vAccount_Status),[Date Num]={"<=$(=Num(floor(monthend(addmonths(max({<Timeframe={MTH}>}[Date Num]),-1)))))>=$(=Num(Floor(monthstart(addmonths(max({<Timeframe={MTH}>}[Date Num]),-6)))))"},Timeframe={MTH},$(vFunction), $(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis)>}$(vKPI_MC_Email_UniqueClicked)'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Emails Unique Clicked (MC) RQ6
+    qLabelExpression: ='$(vLabel_email_unique_clicked)'
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - Marketing Cloud
+    title: Emails Unique Clicked (MC) RQ6
+QOpsVersion: 3.0.2
+...

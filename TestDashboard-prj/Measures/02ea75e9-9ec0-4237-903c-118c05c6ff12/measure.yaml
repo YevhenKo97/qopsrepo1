@@ -1,0 +1,29 @@
+Id: 02ea75e9-9ec0-4237-903c-118c05c6ff12
+Name: 
+Properties:
+  qInfo:
+    qId: 02ea75e9-9ec0-4237-903c-118c05c6ff12
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    numFormatFromTemplate: true
+    qActiveExpression: 0
+    qDef: '{<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis_Previous),$(vFunction),$(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis)>}($(vKPI_Journey_Total_Count))'
+    qExpressions: []
+    qGrouping: N
+    qLabel: '# Journeys - Previous'
+    qLabelExpression: ='# Journeys - Previous'
+    qNumFormat:
+      qDec: ','
+      qFmt: '#,##0'
+      qnDec: 2
+      qThou: .
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: '# Journeys - Previous'
+QOpsVersion: 3.0.2
+...

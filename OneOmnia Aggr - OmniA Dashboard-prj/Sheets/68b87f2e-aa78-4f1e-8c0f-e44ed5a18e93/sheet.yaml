@@ -1,0 +1,33 @@
+QOpsVersion: 3.0.2
+Sheet:
+  Approved: true
+  Description: ""
+  Id: 68b87f2e-aa78-4f1e-8c0f-e44ed5a18e93
+  Owner:
+    userDirectory: DVSTS
+    userId: demo
+  Published: true
+  Title: hcp engagement
+SheetProperties:
+  Id: 68b87f2e-aa78-4f1e-8c0f-e44ed5a18e93
+  Properties:
+    columns: 24
+    customRowBase: 12
+    gridMode: edit
+    gridResolution: small
+    layoutOptions:
+      mobileLayout: LIST
+    qChildListDef:
+      qData:
+        title: /title
+    qInfo:
+      qId: 68b87f2e-aa78-4f1e-8c0f-e44ed5a18e93
+      qType: sheet
+    qMetaDef:
+      description: ""
+      title: hcp engagement
+    rank: 11
+    rows: 12
+    thumbnail:
+      qStaticContentUrlDef: {}
+...

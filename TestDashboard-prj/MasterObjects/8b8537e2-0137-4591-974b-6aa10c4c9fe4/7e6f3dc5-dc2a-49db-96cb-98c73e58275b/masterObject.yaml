@@ -1,0 +1,40 @@
+Children: []
+Id: 7e6f3dc5-dc2a-49db-96cb-98c73e58275b
+Name: 
+Properties:
+  disableNavMenu: false
+  footnote: ""
+  qInfo:
+    qId: 7e6f3dc5-dc2a-49db-96cb-98c73e58275b
+    qType: listbox
+  qListObjectDef:
+    qDef:
+      autoSort: true
+      cId: maFXpL
+      qActiveField: 0
+      qFieldDefs:
+      - Campaign Name
+      qFieldLabels:
+      - ""
+      qGrouping: N
+      qNumberPresentations: []
+      qSortCriterias:
+      - qExpression: {}
+        qSortByAscii: 1
+        qSortByLoadOrder: 1
+        qSortByNumeric: 1
+        qSortByState: 1
+    qExpressions: []
+    qFrequencyMode: N
+    qInitialDataFetch: []
+    qOtherTotalSpec: {}
+    qShowAlternatives: true
+  qMetaDef: {}
+  showDetails: false
+  showDetailsExpression: false
+  showTitles: true
+  subtitle: ""
+  title: Campaign Name
+  visualization: listbox
+QOpsVersion: 3.0.2
+...

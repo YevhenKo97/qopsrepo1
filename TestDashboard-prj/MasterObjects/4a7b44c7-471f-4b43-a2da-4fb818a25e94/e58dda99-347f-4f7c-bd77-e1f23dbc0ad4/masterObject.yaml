@@ -1,0 +1,12 @@
+Children: []
+Id: e58dda99-347f-4f7c-bd77-e1f23dbc0ad4
+Name: 
+Properties:
+  childRefId: pLDvnKSq
+  qExtendsId: b613d787-19db-4ad5-8a79-090dc5c54ad6
+  qInfo:
+    qId: e58dda99-347f-4f7c-bd77-e1f23dbc0ad4
+    qType: childObject
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+...

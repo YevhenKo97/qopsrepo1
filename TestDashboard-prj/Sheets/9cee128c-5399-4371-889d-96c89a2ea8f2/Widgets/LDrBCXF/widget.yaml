@@ -1,0 +1,16 @@
+Children: []
+Column: 0
+Height: 8
+Id: LDrBCXF
+Properties:
+  qExtendsId: b3c92692-ab47-4d26-8ae1-9494150e9437
+  qInfo:
+    qId: LDrBCXF
+    qType: VizlibLineChart
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 6
+Title: ='$(vLabel_chart_web_visits)' & $(vTitle_header)
+Type: VizlibLineChart
+Width: 12
+...

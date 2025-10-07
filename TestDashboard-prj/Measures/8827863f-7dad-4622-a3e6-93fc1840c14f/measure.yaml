@@ -1,0 +1,30 @@
+Id: 8827863f-7dad-4622-a3e6-93fc1840c14f
+Name: 
+Properties:
+  qInfo:
+    qId: 8827863f-7dad-4622-a3e6-93fc1840c14f
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    numFormatFromTemplate: true
+    qActiveExpression: 0
+    qDef: '{<Region=,[Subregion 1]=,Country=>}[All_Targeted_HCPs]'
+    qExpressions: []
+    qGrouping: N
+    qLabel: All_Targeted_HCPs - Geo Aggr Region
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - Engagement
+    - SALSA
+    title: All_Targeted_HCPs - Geo Aggr Region
+QOpsVersion: 3.0.2
+...

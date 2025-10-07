@@ -1,0 +1,28 @@
+Id: KMaecrx
+Name: 
+Properties:
+  qInfo:
+    qId: KMaecrx
+    qType: measure
+  qMeasure:
+    coloring: {}
+    qActiveExpression: 0
+    qDef: |-
+      [Rank Average Visit Duration]
+      +[Rank Bounce Rate]
+      +[Rank Publish Date]
+      +[Rank User Login]
+    qExpressions: []
+    qGrouping: N
+    qLabel: Performance Index
+    qLabelExpression: ='Performance Index'
+    qNumFormat:
+      qnDec: 10
+      qType: U
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Performance Index
+QOpsVersion: 3.0.2
+...

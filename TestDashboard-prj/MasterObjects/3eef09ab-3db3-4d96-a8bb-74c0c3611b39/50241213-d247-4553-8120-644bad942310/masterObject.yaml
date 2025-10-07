@@ -1,0 +1,12 @@
+Children: []
+Id: 50241213-d247-4553-8120-644bad942310
+Name: 
+Properties:
+  childRefId: xRsAnNR
+  qExtendsId: f86e2fce-6292-48b1-945a-4eab76eceddd
+  qInfo:
+    qId: 50241213-d247-4553-8120-644bad942310
+    qType: childObject
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+...

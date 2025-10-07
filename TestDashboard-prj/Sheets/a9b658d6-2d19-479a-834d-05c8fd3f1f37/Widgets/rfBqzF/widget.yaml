@@ -1,0 +1,16 @@
+Children: []
+Column: 18
+Height: 10
+Id: rfBqzF
+Properties:
+  qExtendsId: 81ffefa8-2d98-4b84-b22b-bb6141ee40ab
+  qInfo:
+    qId: rfBqzF
+    qType: sn-layout-container
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 19
+Title: PURGECHAR('$(vLabel_chart_interactions_growth)' & $(vTitle_header), '[]')
+Type: sn-layout-container
+Width: 18
+...

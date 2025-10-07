@@ -1,0 +1,29 @@
+Id: 378904be-ae9c-45ac-9a3b-5e68df06e641
+Name: 
+Properties:
+  qInfo:
+    qId: 378904be-ae9c-45ac-9a3b-5e68df06e641
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '{<$(vTimeline_Interactions_SetAnalysis_Previous),$(vFunction),$(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis),HIPE_verified_flg={"$(vHIPEselector)"}>}($(vKPI_Average_Pages_Per_Visit))'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Average Pages per Visit Previous
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0.0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - Current
+    - Web
+    title: Average Pages per Visit Previous
+QOpsVersion: 3.0.2
+...

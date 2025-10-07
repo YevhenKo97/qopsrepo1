@@ -1,0 +1,454 @@
+Children: []
+Column: 0
+Height: 1
+Id: 17ad55e2-7e77-4a56-a57c-63dcac6d5f83
+Properties:
+  animations:
+    allowOverflow: false
+    onClick: Push
+    onHover: None
+  appid: _self
+  as:
+    showASIcon: false
+  border:
+    color:
+      color: '#ECECF4'
+      index: -1
+    colorExpr: '#ECECF4'
+    enabled: true
+    radius: 5
+    style: solid
+    width: 2
+  buttons:
+  - actions:
+    - allowPartialReload: false
+      bookmark:
+        desc: ""
+        id: ""
+        title: ""
+      cId: NwjPRU
+      export:
+        aspectRatio: 2
+        dimensions: ""
+        documentSize: a3
+        exportItem: ""
+        exportVizlibItem: ""
+        fileName: ""
+        format: OOXML
+        formatImg: jpg
+        height: "500"
+        measures: ""
+        orientation: landscape
+        state: P
+        width: "700"
+      field:
+        name: ""
+        value: ""
+      forcePartialReload: false
+      name: API Integration
+      openQlikApp:
+        app: ""
+        selections: false
+        sheetId: ""
+      prompt:
+        description: No description
+        title: ""
+        type: Info
+      request:
+        customVariable:
+          qStringExpression:
+            qExpr: ='vmyGPTResponse_CorpEmails'
+        definition: "{\"method\":\"POST\",\"url\":\"https://api.nlp.dev.uptimize.merckgroup.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-02-01\",\"body\":\"=JsonSet('{\\\"model\\\": \\\"gpt-o1\\\",\\\"store\\\": true,\\\"messages\\\": [{\\\"role\\\": \\\"user\\\"}]}','/messages/0/content',\\r\\n'\\\"'&replace(replace(replace(replace(\\nvmyGPT_Prompt_general&'\\\\n'&vmyGPT_Prompt_EasterEgg&'{'\\n&' \\\"Topic\\\": \\\"'&coalesce(EmptyIsNull(trim(replace(replace(replace(replace(vmyGPT_Prompt_CorpEmails_Specifics,'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"'))),'Corp.Emails analytics')&'\\\"'\\n&',\\\"Context filtered by the User\\\": \\\"'&coalesce(trim(replace(replace(replace(replace(GetCurrentSelections(),'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n&',\\\"Current period selection\\\": \\\"'&coalesce(trim(replace(replace(replace(replace('$(vTimeline_Interactions_Label)'&If($(vPeriod_CalculatePreviousPeriod) <>1,Null(), ' | Comparison period: ')&If($(vPeriod_CalculatePreviousPeriod) <>1,Null(), '$(vTimeline_Interactions_Label_Previous)'),'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n\\n&',\\\"Data\\\":{'\\n&' \\\"Top 100 Emails\\\": {\\\"Data\\\":['&concat(aggr({$<[Email Name]={\\\"=Rank(total [Emails Sent (MC)])<=100\\\"}>}'{'\\n&' \\\"Email Name\\\": '&'\\\"'&coalesce(trim(replace(replace(replace(replace(only([Email Name]),'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n&',\\\"Emails Sent\\\": '&'\\\"'&coalesce(trim(replace(replace(replace(replace([Emails Sent (MC)],'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n&',\\\"Emails Bounced\\\": '&'\\\"'&coalesce(trim(replace(replace(replace(replace([Emails Bounced (MC)],'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n&',\\\"Emails Delivered\\\": '&'\\\"'&coalesce(trim(replace(replace(replace(replace([Emails Delivered (MC)],'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n&',\\\"Emails Unique Opened\\\": '&'\\\"'&coalesce(trim(replace(replace(replace(replace([Emails Unique Opened (MC)],'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n&',\\\"Emails Unique Clicked\\\": '&'\\\"'&coalesce(trim(replace(replace(replace(replace([Emails Unique Clicked (MC)],'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n&',\\\"Emails Opened\\\": '&'\\\"'&coalesce(trim(replace(replace(replace(replace([Emails Opened (MC)],'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n&',\\\"Emails Clicked\\\": '&'\\\"'&coalesce(trim(replace(replace(replace(replace([Emails Clicked (MC)],'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n&',\\\"Emails Unsubscribed\\\": '&'\\\"'&coalesce(trim(replace(replace(replace(replace([Emails Unsubscribed (MC)],'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n&',\\\"Corp. Email Template\\\": '&'\\\"'&coalesce(trim(replace(replace(replace(replace([MC Email Template],'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n&'}',[Email Name])\\n,',',[Email Name])&']\\n    ,\\\"calculated metrics\\\": [\\n        {\\n            metric: \\\"Emails Unsubscribed Rate%\\\"\\n            ,calculation: \\\"[Emails Unsubscribed]/[Emails Delivered]\\\"\\n        }\\n        ,{\\n            metric: \\\"Emails Bounce Rate%\\\"\\n            ,calculation: \\\"[Emails Bounced]/[Emails Delivered]\\\"\\n        }\\n        ,{\\n            metric: \\\"Emails Open Rate%\\\"\\n            ,calculation: \\\"[Emails Unique Opened]/[Emails Delivered]\\\"\\n        }\\n        ,{\\n            metric: \\\"Emails Click-through Rate% (CTR)\\\"\\n            ,calculation: \\\"[Emails Unique Clicked]/[Emails Delivered]\\\"\\n        }\\n    ]\\n    }'\\n\\n&',\\\"Regional split\\\": {\\\"Data\\\":['&concat(aggr('{'\\n&' \\\"Region\\\": '&'\\\"'&coalesce(trim(replace(replace(replace(replace(only(Region),'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n&',\\\"Emails Sent\\\": '&'\\\"'&coalesce(trim(replace(replace(replace(replace([Emails Sent (MC)],'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n&',\\\"Emails Bounced\\\": '&'\\\"'&coalesce(trim(replace(replace(replace(replace([Emails Bounced (MC)],'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n&',\\\"Emails Delivered\\\": '&'\\\"'&coalesce(trim(replace(replace(replace(replace([Emails Delivered (MC)],'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n&',\\\"Emails Unique Opened\\\": '&'\\\"'&coalesce(trim(replace(replace(replace(replace([Emails Unique Opened (MC)],'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n&',\\\"Emails Unique Clicked\\\": '&'\\\"'&coalesce(trim(replace(replace(replace(replace([Emails Unique Clicked (MC)],'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n&',\\\"Emails Opened\\\": '&'\\\"'&coalesce(trim(replace(replace(replace(replace([Emails Opened (MC)],'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n&',\\\"Emails Clicked\\\": '&'\\\"'&coalesce(trim(replace(replace(replace(replace([Emails Clicked (MC)],'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n&',\\\"Emails Unsubscribed\\\": '&'\\\"'&coalesce(trim(replace(replace(replace(replace([Emails Unsubscribed (MC)],'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n&',\\\"Corp. Email Template\\\": '&'\\\"'&coalesce(trim(replace(replace(replace(replace([MC Email Template],'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n&'}',Region)\\n,',',Region)&']\\n    ,\\\"calculated metrics\\\": [\\n        {\\n            metric: \\\"Emails Unsubscribed Rate%\\\"\\n            ,calculation: \\\"[Emails Unsubscribed]/[Emails Delivered]\\\"\\n        }\\n        ,{\\n            metric: \\\"Emails Bounce Rate%\\\"\\n            ,calculation: \\\"[Emails Bounced]/[Emails Delivered]\\\"\\n        }\\n        ,{\\n            metric: \\\"Emails Open Rate%\\\"\\n            ,calculation: \\\"[Emails Unique Opened]/[Emails Delivered]\\\"\\n        }\\n        ,{\\n            metric: \\\"Emails Click-through Rate% (CTR)\\\"\\n            ,calculation: \\\"[Emails Unique Clicked]/[Emails Delivered]\\\"\\n        }\\n    ]\\n    }'\\n\\n&',\\\"Countries split\\\": {\\\"Data\\\":['&concat(aggr('{'\\n&' \\\"Region\\\": '&'\\\"'&coalesce(trim(replace(replace(replace(replace(only(Region),'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n&',\\\"Country\\\": '&'\\\"'&coalesce(trim(replace(replace(replace(replace(only(Country),'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n&',\\\"Emails Sent\\\": '&'\\\"'&coalesce(trim(replace(replace(replace(replace([Emails Sent (MC)],'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n&',\\\"Emails Bounced\\\": '&'\\\"'&coalesce(trim(replace(replace(replace(replace([Emails Bounced (MC)],'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n&',\\\"Emails Delivered\\\": '&'\\\"'&coalesce(trim(replace(replace(replace(replace([Emails Delivered (MC)],'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n&',\\\"Emails Unique Opened\\\": '&'\\\"'&coalesce(trim(replace(replace(replace(replace([Emails Unique Opened (MC)],'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n&',\\\"Emails Unique Clicked\\\": '&'\\\"'&coalesce(trim(replace(replace(replace(replace([Emails Unique Clicked (MC)],'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n&',\\\"Emails Opened\\\": '&'\\\"'&coalesce(trim(replace(replace(replace(replace([Emails Opened (MC)],'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n&',\\\"Emails Clicked\\\": '&'\\\"'&coalesce(trim(replace(replace(replace(replace([Emails Clicked (MC)],'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n&',\\\"Emails Unsubscribed\\\": '&'\\\"'&coalesce(trim(replace(replace(replace(replace([Emails Unsubscribed (MC)],'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n&',\\\"Corp. Email Template\\\": '&'\\\"'&coalesce(trim(replace(replace(replace(replace([MC Email Template],'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n&'}',Region,Country)\\n,',',Country)&']\\n    ,\\\"calculated metrics\\\": [\\n        {\\n            metric: \\\"Emails Unsubscribed Rate%\\\"\\n            ,calculation: \\\"[Emails Unsubscribed]/[Emails Delivered]\\\"\\n        }\\n        ,{\\n            metric: \\\"Emails Bounce Rate%\\\"\\n            ,calculation: \\\"[Emails Bounced]/[Emails Delivered]\\\"\\n        }\\n        ,{\\n            metric: \\\"Emails Open Rate%\\\"\\n            ,calculation: \\\"[Emails Unique Opened]/[Emails Delivered]\\\"\\n        }\\n        ,{\\n            metric: \\\"Emails Click-through Rate% (CTR)\\\"\\n            ,calculation: \\\"[Emails Unique Clicked]/[Emails Delivered]\\\"\\n        }\\n    ]\\n    }'\\n\\n&'}'\\n&'}'\\n,'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')&'\\\"'\\n)\",\"responseType\":\"json\",\"suppressContentType\":false,\"withCredentials\":false,\"params\":[],\"headers\":[{\"key\":\"Authorization\",\"value\":\"Bearer 71651995-d795-4484-abb6-22a9c17190cd\"},{\"key\":\"Content-Type\",\"value\":\"application/json\"}]}"
+        showRequestWizard: false
+        useCustomVariable: true
+        variableMode: auto
+      sheet:
+        id: ""
+        type: true
+      sleep:
+        value: "500"
+      story:
+        id: ""
+      url:
+        samewindow: false
+        url: http://
+      variable:
+        name: ""
+        value: ""
+    background:
+      activeColor:
+        color:
+          qStringExpression:
+            qExpr: ='#503291'
+        index: -1
+      activeColorExpr:
+        qStringExpression:
+          qExpr: ='#503291'
+      inactiveColor:
+        color: '#9d9d9d'
+        index: -1
+      show: false
+    cId: mJHCZ
+    font:
+      activeColor:
+        color: '#F8F8FC'
+        index: -1
+      activeColorExpr: '#F8F8FC'
+      autoSettings: false
+      inactiveColor:
+        color: '#ffffff'
+        index: 14
+      inactiveColorExpr: '#ffffff'
+    icon:
+      buttonIcon: fa-search
+      colorExpr: '#F8F8FC'
+      colorPicker:
+        color: '#F8F8FC'
+        index: -1
+      iconExpr: fa-search
+      position: Left
+      showButtonIcon: true
+      size: 14
+      sizeExpr: "14"
+    label:
+      qStringExpression:
+        qExpr: ='Analyze '
+    name: myGPT-CorpEmails
+    tooltip:
+      qStringExpression:
+        qExpr: "'ask ChatGPT to analyze M3 suite data'"
+  - actions:
+    - allowPartialReload: false
+      bookmark:
+        desc: ""
+        id: ""
+        title: ""
+      cId: NwjPRU
+      export:
+        aspectRatio: 2
+        dimensions: ""
+        documentSize: a3
+        exportItem: ""
+        exportVizlibItem: ""
+        fileName: ""
+        format: OOXML
+        formatImg: jpg
+        height: "500"
+        measures: ""
+        orientation: landscape
+        state: P
+        width: "700"
+      field:
+        name: ""
+        value: ""
+      forcePartialReload: false
+      name: API Integration
+      openQlikApp:
+        app: ""
+        selections: false
+        sheetId: ""
+      prompt:
+        description: No description
+        title: ""
+        type: Info
+      request:
+        customVariable:
+          qStringExpression:
+            qExpr: ='vmyGPTResponse_CorpEmails'
+        definition: "{\"method\":\"POST\",\"url\":\"https://api.nlp.dev.uptimize.merckgroup.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-02-01\",\"body\":\"=JsonSet('{\\\"model\\\": \\\"gpt-o1\\\",\\\"store\\\": true,\\\"messages\\\": [{\\\"role\\\": \\\"user\\\"}]}','/messages/0/content',\\r\\n'\\\"'&replace(replace(replace(replace(\\nvmyGPT_Prompt_general&'\\\\n'&vmyGPT_Prompt_EasterEgg&'{'\\n&' \\\"Topic\\\": \\\"'&coalesce(EmptyIsNull(trim(replace(replace(replace(replace(vmyGPT_Prompt_CorpEmails_Specifics,'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"'))),'Corp.Emails analytics')&'\\\"'\\n&',\\\"Context filtered by the User\\\": \\\"'&coalesce(trim(replace(replace(replace(replace(GetCurrentSelections(),'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n&',\\\"Current period selection\\\": \\\"'&coalesce(trim(replace(replace(replace(replace('$(vTimeline_Interactions_Label)'&If($(vPeriod_CalculatePreviousPeriod) <>1,Null(), ' | Comparison period: ')&If($(vPeriod_CalculatePreviousPeriod) <>1,Null(), '$(vTimeline_Interactions_Label_Previous)'),'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n\\n&',\\\"Data\\\":{'\\n&' \\\"Top 100 Emails\\\": {\\\"Data\\\":['&concat(aggr({$<[Email Name]={\\\"=Rank(total [Emails Sent (MC)])<=100\\\"}>}'{'\\n&' \\\"Email Name\\\": '&'\\\"'&coalesce(trim(replace(replace(replace(replace(only([Email Name]),'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n&',\\\"Emails Sent\\\": '&'\\\"'&coalesce(trim(replace(replace(replace(replace([Emails Sent (MC)],'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n&',\\\"Emails Bounced\\\": '&'\\\"'&coalesce(trim(replace(replace(replace(replace([Emails Bounced (MC)],'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n&',\\\"Emails Delivered\\\": '&'\\\"'&coalesce(trim(replace(replace(replace(replace([Emails Delivered (MC)],'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n&',\\\"Emails Unique Opened\\\": '&'\\\"'&coalesce(trim(replace(replace(replace(replace([Emails Unique Opened (MC)],'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n&',\\\"Emails Unique Clicked\\\": '&'\\\"'&coalesce(trim(replace(replace(replace(replace([Emails Unique Clicked (MC)],'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n&',\\\"Emails Opened\\\": '&'\\\"'&coalesce(trim(replace(replace(replace(replace([Emails Opened (MC)],'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n&',\\\"Emails Clicked\\\": '&'\\\"'&coalesce(trim(replace(replace(replace(replace([Emails Clicked (MC)],'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n&',\\\"Emails Unsubscribed\\\": '&'\\\"'&coalesce(trim(replace(replace(replace(replace([Emails Unsubscribed (MC)],'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n&',\\\"Corp. Email Template\\\": '&'\\\"'&coalesce(trim(replace(replace(replace(replace([MC Email Template],'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n&'}',[Email Name])\\n,',',[Email Name])&']\\n    ,\\\"calculated metrics\\\": [\\n        {\\n            metric: \\\"Emails Unsubscribed Rate%\\\"\\n            ,calculation: \\\"[Emails Unsubscribed]/[Emails Delivered]\\\"\\n        }\\n        ,{\\n            metric: \\\"Emails Bounce Rate%\\\"\\n            ,calculation: \\\"[Emails Bounced]/[Emails Delivered]\\\"\\n        }\\n        ,{\\n            metric: \\\"Emails Open Rate%\\\"\\n            ,calculation: \\\"[Emails Unique Opened]/[Emails Delivered]\\\"\\n        }\\n        ,{\\n            metric: \\\"Emails Click-through Rate% (CTR)\\\"\\n            ,calculation: \\\"[Emails Unique Clicked]/[Emails Delivered]\\\"\\n        }\\n    ]\\n    }'\\n\\n&',\\\"Regional split\\\": {\\\"Data\\\":['&concat(aggr('{'\\n&' \\\"Region\\\": '&'\\\"'&coalesce(trim(replace(replace(replace(replace(only(Region),'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n&',\\\"Emails Sent\\\": '&'\\\"'&coalesce(trim(replace(replace(replace(replace([Emails Sent (MC)],'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n&',\\\"Emails Bounced\\\": '&'\\\"'&coalesce(trim(replace(replace(replace(replace([Emails Bounced (MC)],'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n&',\\\"Emails Delivered\\\": '&'\\\"'&coalesce(trim(replace(replace(replace(replace([Emails Delivered (MC)],'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n&',\\\"Emails Unique Opened\\\": '&'\\\"'&coalesce(trim(replace(replace(replace(replace([Emails Unique Opened (MC)],'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n&',\\\"Emails Unique Clicked\\\": '&'\\\"'&coalesce(trim(replace(replace(replace(replace([Emails Unique Clicked (MC)],'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n&',\\\"Emails Opened\\\": '&'\\\"'&coalesce(trim(replace(replace(replace(replace([Emails Opened (MC)],'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n&',\\\"Emails Clicked\\\": '&'\\\"'&coalesce(trim(replace(replace(replace(replace([Emails Clicked (MC)],'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n&',\\\"Emails Unsubscribed\\\": '&'\\\"'&coalesce(trim(replace(replace(replace(replace([Emails Unsubscribed (MC)],'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n&',\\\"Corp. Email Template\\\": '&'\\\"'&coalesce(trim(replace(replace(replace(replace([MC Email Template],'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n&'}',Region)\\n,',',Region)&']\\n    ,\\\"calculated metrics\\\": [\\n        {\\n            metric: \\\"Emails Unsubscribed Rate%\\\"\\n            ,calculation: \\\"[Emails Unsubscribed]/[Emails Delivered]\\\"\\n        }\\n        ,{\\n            metric: \\\"Emails Bounce Rate%\\\"\\n            ,calculation: \\\"[Emails Bounced]/[Emails Delivered]\\\"\\n        }\\n        ,{\\n            metric: \\\"Emails Open Rate%\\\"\\n            ,calculation: \\\"[Emails Unique Opened]/[Emails Delivered]\\\"\\n        }\\n        ,{\\n            metric: \\\"Emails Click-through Rate% (CTR)\\\"\\n            ,calculation: \\\"[Emails Unique Clicked]/[Emails Delivered]\\\"\\n        }\\n    ]\\n    }'\\n\\n&',\\\"Countries split\\\": {\\\"Data\\\":['&concat(aggr('{'\\n&' \\\"Region\\\": '&'\\\"'&coalesce(trim(replace(replace(replace(replace(only(Region),'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n&',\\\"Country\\\": '&'\\\"'&coalesce(trim(replace(replace(replace(replace(only(Country),'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n&',\\\"Emails Sent\\\": '&'\\\"'&coalesce(trim(replace(replace(replace(replace([Emails Sent (MC)],'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n&',\\\"Emails Bounced\\\": '&'\\\"'&coalesce(trim(replace(replace(replace(replace([Emails Bounced (MC)],'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n&',\\\"Emails Delivered\\\": '&'\\\"'&coalesce(trim(replace(replace(replace(replace([Emails Delivered (MC)],'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n&',\\\"Emails Unique Opened\\\": '&'\\\"'&coalesce(trim(replace(replace(replace(replace([Emails Unique Opened (MC)],'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n&',\\\"Emails Unique Clicked\\\": '&'\\\"'&coalesce(trim(replace(replace(replace(replace([Emails Unique Clicked (MC)],'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n&',\\\"Emails Opened\\\": '&'\\\"'&coalesce(trim(replace(replace(replace(replace([Emails Opened (MC)],'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n&',\\\"Emails Clicked\\\": '&'\\\"'&coalesce(trim(replace(replace(replace(replace([Emails Clicked (MC)],'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n&',\\\"Emails Unsubscribed\\\": '&'\\\"'&coalesce(trim(replace(replace(replace(replace([Emails Unsubscribed (MC)],'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n&',\\\"Corp. Email Template\\\": '&'\\\"'&coalesce(trim(replace(replace(replace(replace([MC Email Template],'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n&'}',Region,Country)\\n,',',Country)&']\\n    ,\\\"calculated metrics\\\": [\\n        {\\n            metric: \\\"Emails Unsubscribed Rate%\\\"\\n            ,calculation: \\\"[Emails Unsubscribed]/[Emails Delivered]\\\"\\n        }\\n        ,{\\n            metric: \\\"Emails Bounce Rate%\\\"\\n            ,calculation: \\\"[Emails Bounced]/[Emails Delivered]\\\"\\n        }\\n        ,{\\n            metric: \\\"Emails Open Rate%\\\"\\n            ,calculation: \\\"[Emails Unique Opened]/[Emails Delivered]\\\"\\n        }\\n        ,{\\n            metric: \\\"Emails Click-through Rate% (CTR)\\\"\\n            ,calculation: \\\"[Emails Unique Clicked]/[Emails Delivered]\\\"\\n        }\\n    ]\\n    }'\\n\\n&'}'\\n&'}'\\n,'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')&'\\\"'\\n)\",\"responseType\":\"json\",\"suppressContentType\":false,\"withCredentials\":false,\"params\":[],\"headers\":[{\"key\":\"Authorization\",\"value\":\"Bearer 71651995-d795-4484-abb6-22a9c17190cd\"},{\"key\":\"Content-Type\",\"value\":\"application/json\"}]}"
+        showRequestWizard: false
+        useCustomVariable: true
+        variableMode: auto
+      sheet:
+        id: ""
+        type: true
+      sleep:
+        value: "500"
+      story:
+        id: ""
+      url:
+        samewindow: false
+        url: http://
+      variable:
+        name: ""
+        value: ""
+    background:
+      activeColor:
+        color: '#503291'
+        index: -1
+      activeColorExpr: '#503291'
+      inactiveColor:
+        color: '#9d9d9d'
+        index: -1
+      show: false
+    cId: mJHCZ-copy1
+    font:
+      activeColor:
+        color: '#F8F8FC'
+        index: -1
+      activeColorExpr: '#F8F8FC'
+      autoSettings: false
+      inactiveColor:
+        color: '#ffffff'
+        index: 14
+      inactiveColorExpr: '#ffffff'
+    icon:
+      buttonIcon: fa-lightbulb-o
+      colorExpr: '#F8F8FC'
+      colorPicker:
+        color: '#F8F8FC'
+        index: -1
+      iconExpr: fa-lightbulb-o
+      position: Left
+      showButtonIcon: true
+      size: 14
+      sizeExpr: "14"
+    label:
+      qStringExpression:
+        qExpr: "'Recomend'"
+    name: myGPT-CorpEmails
+    tooltip:
+      qStringExpression:
+        qExpr: "'ask ChatGPT to analyze M3 suite data'"
+  - actions:
+    - allowPartialReload: false
+      bookmark:
+        desc: ""
+        id: ""
+        title: ""
+      cId: NwjPRU
+      export:
+        aspectRatio: 2
+        dimensions: ""
+        documentSize: a3
+        exportItem: ""
+        exportVizlibItem: ""
+        fileName: ""
+        format: OOXML
+        formatImg: jpg
+        height: "500"
+        measures: ""
+        orientation: landscape
+        state: P
+        width: "700"
+      field:
+        name: ""
+        value: ""
+      forcePartialReload: false
+      name: API Integration
+      openQlikApp:
+        app: ""
+        selections: false
+        sheetId: ""
+      prompt:
+        description: No description
+        title: ""
+        type: Info
+      request:
+        customVariable:
+          qStringExpression:
+            qExpr: ='vmyGPTResponse_CorpEmails'
+        definition: "{\"method\":\"POST\",\"url\":\"https://api.nlp.dev.uptimize.merckgroup.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-02-01\",\"body\":\"=JsonSet('{\\\"model\\\": \\\"gpt-o1\\\",\\\"store\\\": true,\\\"messages\\\": [{\\\"role\\\": \\\"user\\\"}]}','/messages/0/content',\\r\\n'\\\"'&replace(replace(replace(replace(\\nvmyGPT_Prompt_general&'\\\\n'&vmyGPT_Prompt_EasterEgg&'{'\\n&' \\\"Topic\\\": \\\"'&coalesce(EmptyIsNull(trim(replace(replace(replace(replace(vmyGPT_Prompt_CorpEmails_Specifics,'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"'))),'Corp.Emails analytics')&'\\\"'\\n&',\\\"Context filtered by the User\\\": \\\"'&coalesce(trim(replace(replace(replace(replace(GetCurrentSelections(),'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n&',\\\"Current period selection\\\": \\\"'&coalesce(trim(replace(replace(replace(replace('$(vTimeline_Interactions_Label)'&If($(vPeriod_CalculatePreviousPeriod) <>1,Null(), ' | Comparison period: ')&If($(vPeriod_CalculatePreviousPeriod) <>1,Null(), '$(vTimeline_Interactions_Label_Previous)'),'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n\\n&',\\\"Data\\\":{'\\n&' \\\"Top 100 Emails\\\": {\\\"Data\\\":['&concat(aggr({$<[Email Name]={\\\"=Rank(total [Emails Sent (MC)])<=100\\\"}>}'{'\\n&' \\\"Email Name\\\": '&'\\\"'&coalesce(trim(replace(replace(replace(replace(only([Email Name]),'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n&',\\\"Emails Sent\\\": '&'\\\"'&coalesce(trim(replace(replace(replace(replace([Emails Sent (MC)],'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n&',\\\"Emails Bounced\\\": '&'\\\"'&coalesce(trim(replace(replace(replace(replace([Emails Bounced (MC)],'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n&',\\\"Emails Delivered\\\": '&'\\\"'&coalesce(trim(replace(replace(replace(replace([Emails Delivered (MC)],'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n&',\\\"Emails Unique Opened\\\": '&'\\\"'&coalesce(trim(replace(replace(replace(replace([Emails Unique Opened (MC)],'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n&',\\\"Emails Unique Clicked\\\": '&'\\\"'&coalesce(trim(replace(replace(replace(replace([Emails Unique Clicked (MC)],'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n&',\\\"Emails Opened\\\": '&'\\\"'&coalesce(trim(replace(replace(replace(replace([Emails Opened (MC)],'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n&',\\\"Emails Clicked\\\": '&'\\\"'&coalesce(trim(replace(replace(replace(replace([Emails Clicked (MC)],'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n&',\\\"Emails Unsubscribed\\\": '&'\\\"'&coalesce(trim(replace(replace(replace(replace([Emails Unsubscribed (MC)],'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n&',\\\"Corp. Email Template\\\": '&'\\\"'&coalesce(trim(replace(replace(replace(replace([MC Email Template],'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n&'}',[Email Name])\\n,',',[Email Name])&']\\n    ,\\\"calculated metrics\\\": [\\n        {\\n            metric: \\\"Emails Unsubscribed Rate%\\\"\\n            ,calculation: \\\"[Emails Unsubscribed]/[Emails Delivered]\\\"\\n        }\\n        ,{\\n            metric: \\\"Emails Bounce Rate%\\\"\\n            ,calculation: \\\"[Emails Bounced]/[Emails Delivered]\\\"\\n        }\\n        ,{\\n            metric: \\\"Emails Open Rate%\\\"\\n            ,calculation: \\\"[Emails Unique Opened]/[Emails Delivered]\\\"\\n        }\\n        ,{\\n            metric: \\\"Emails Click-through Rate% (CTR)\\\"\\n            ,calculation: \\\"[Emails Unique Clicked]/[Emails Delivered]\\\"\\n        }\\n    ]\\n    }'\\n\\n&',\\\"Regional split\\\": {\\\"Data\\\":['&concat(aggr('{'\\n&' \\\"Region\\\": '&'\\\"'&coalesce(trim(replace(replace(replace(replace(only(Region),'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n&',\\\"Emails Sent\\\": '&'\\\"'&coalesce(trim(replace(replace(replace(replace([Emails Sent (MC)],'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n&',\\\"Emails Bounced\\\": '&'\\\"'&coalesce(trim(replace(replace(replace(replace([Emails Bounced (MC)],'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n&',\\\"Emails Delivered\\\": '&'\\\"'&coalesce(trim(replace(replace(replace(replace([Emails Delivered (MC)],'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n&',\\\"Emails Unique Opened\\\": '&'\\\"'&coalesce(trim(replace(replace(replace(replace([Emails Unique Opened (MC)],'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n&',\\\"Emails Unique Clicked\\\": '&'\\\"'&coalesce(trim(replace(replace(replace(replace([Emails Unique Clicked (MC)],'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n&',\\\"Emails Opened\\\": '&'\\\"'&coalesce(trim(replace(replace(replace(replace([Emails Opened (MC)],'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n&',\\\"Emails Clicked\\\": '&'\\\"'&coalesce(trim(replace(replace(replace(replace([Emails Clicked (MC)],'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n&',\\\"Emails Unsubscribed\\\": '&'\\\"'&coalesce(trim(replace(replace(replace(replace([Emails Unsubscribed (MC)],'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n&',\\\"Corp. Email Template\\\": '&'\\\"'&coalesce(trim(replace(replace(replace(replace([MC Email Template],'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n&'}',Region)\\n,',',Region)&']\\n    ,\\\"calculated metrics\\\": [\\n        {\\n            metric: \\\"Emails Unsubscribed Rate%\\\"\\n            ,calculation: \\\"[Emails Unsubscribed]/[Emails Delivered]\\\"\\n        }\\n        ,{\\n            metric: \\\"Emails Bounce Rate%\\\"\\n            ,calculation: \\\"[Emails Bounced]/[Emails Delivered]\\\"\\n        }\\n        ,{\\n            metric: \\\"Emails Open Rate%\\\"\\n            ,calculation: \\\"[Emails Unique Opened]/[Emails Delivered]\\\"\\n        }\\n        ,{\\n            metric: \\\"Emails Click-through Rate% (CTR)\\\"\\n            ,calculation: \\\"[Emails Unique Clicked]/[Emails Delivered]\\\"\\n        }\\n    ]\\n    }'\\n\\n&',\\\"Countries split\\\": {\\\"Data\\\":['&concat(aggr('{'\\n&' \\\"Region\\\": '&'\\\"'&coalesce(trim(replace(replace(replace(replace(only(Region),'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n&',\\\"Country\\\": '&'\\\"'&coalesce(trim(replace(replace(replace(replace(only(Country),'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n&',\\\"Emails Sent\\\": '&'\\\"'&coalesce(trim(replace(replace(replace(replace([Emails Sent (MC)],'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n&',\\\"Emails Bounced\\\": '&'\\\"'&coalesce(trim(replace(replace(replace(replace([Emails Bounced (MC)],'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n&',\\\"Emails Delivered\\\": '&'\\\"'&coalesce(trim(replace(replace(replace(replace([Emails Delivered (MC)],'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n&',\\\"Emails Unique Opened\\\": '&'\\\"'&coalesce(trim(replace(replace(replace(replace([Emails Unique Opened (MC)],'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n&',\\\"Emails Unique Clicked\\\": '&'\\\"'&coalesce(trim(replace(replace(replace(replace([Emails Unique Clicked (MC)],'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n&',\\\"Emails Opened\\\": '&'\\\"'&coalesce(trim(replace(replace(replace(replace([Emails Opened (MC)],'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n&',\\\"Emails Clicked\\\": '&'\\\"'&coalesce(trim(replace(replace(replace(replace([Emails Clicked (MC)],'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n&',\\\"Emails Unsubscribed\\\": '&'\\\"'&coalesce(trim(replace(replace(replace(replace([Emails Unsubscribed (MC)],'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n&',\\\"Corp. Email Template\\\": '&'\\\"'&coalesce(trim(replace(replace(replace(replace([MC Email Template],'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')),'')&'\\\"'\\n&'}',Region,Country)\\n,',',Country)&']\\n    ,\\\"calculated metrics\\\": [\\n        {\\n            metric: \\\"Emails Unsubscribed Rate%\\\"\\n            ,calculation: \\\"[Emails Unsubscribed]/[Emails Delivered]\\\"\\n        }\\n        ,{\\n            metric: \\\"Emails Bounce Rate%\\\"\\n            ,calculation: \\\"[Emails Bounced]/[Emails Delivered]\\\"\\n        }\\n        ,{\\n            metric: \\\"Emails Open Rate%\\\"\\n            ,calculation: \\\"[Emails Unique Opened]/[Emails Delivered]\\\"\\n        }\\n        ,{\\n            metric: \\\"Emails Click-through Rate% (CTR)\\\"\\n            ,calculation: \\\"[Emails Unique Clicked]/[Emails Delivered]\\\"\\n        }\\n    ]\\n    }'\\n\\n&'}'\\n&'}'\\n,'\\\\','\\\\\\\\'),chr(10),'\\\\n'),chr(13),'\\\\r'),'\\\"','\\\\\\\"')&'\\\"'\\n)\",\"responseType\":\"json\",\"suppressContentType\":false,\"withCredentials\":false,\"params\":[],\"headers\":[{\"key\":\"Authorization\",\"value\":\"Bearer 71651995-d795-4484-abb6-22a9c17190cd\"},{\"key\":\"Content-Type\",\"value\":\"application/json\"}]}"
+        showRequestWizard: false
+        useCustomVariable: true
+        variableMode: auto
+      sheet:
+        id: ""
+        type: true
+      sleep:
+        value: "500"
+      story:
+        id: ""
+      url:
+        samewindow: false
+        url: http://
+      variable:
+        name: ""
+        value: ""
+    background:
+      activeColor:
+        color: '#503291'
+        index: -1
+      activeColorExpr: '#503291'
+      inactiveColor:
+        color: '#9d9d9d'
+        index: -1
+      show: false
+    cId: mJHCZ-copy2
+    font:
+      activeColor:
+        color: '#F8F8FC'
+        index: -1
+      activeColorExpr: '#F8F8FC'
+      autoSettings: false
+      inactiveColor:
+        color: '#ffffff'
+        index: 14
+      inactiveColorExpr: '#ffffff'
+    icon:
+      buttonIcon: fa-comment-o
+      colorExpr: '#F8F8FC'
+      colorPicker:
+        color: '#F8F8FC'
+        index: -1
+      iconExpr: fa-comment-o
+      position: Left
+      showButtonIcon: true
+      size: 14
+      sizeExpr: "14"
+    label:
+      qStringExpression:
+        qExpr: "'Ask GPT'"
+    name: myGPT-CorpEmails
+    tooltip:
+      qStringExpression:
+        qExpr: "'ask ChatGPT to analyze M3 suite data'"
+  color:
+    customHoverColor:
+      color: '#aaabbb'
+      index: -1
+    customHoverColorExpr: '#aaabbb'
+    hoverColor: Darker
+    mode: Single
+    multicolor: vizlib
+    single:
+      color: '#5779EB'
+      index: -1
+    singleExpr: '#5779EB'
+    style: Solid
+    transparentBackground: true
+  containerChildId: CZCsjD
+  disableExport: true
+  disableNavMenu: true
+  extensionMeta:
+    author: Vizlib ltd.
+    bundle:
+      description: Vizlib is an advanced extension library for Qlik Sense offering a better way to communicate data by leveraging vizualisations, tables and control components. ........................................................... www.vizlib.com
+      id: vizlib-bundle
+      name: Vizlib Library
+    dependencies:
+      qlik-sense: '>=3.0.x'
+    description: Vizlib Button is designed to help you create a more intuitive user experience. Combined with Vizlib Actions, Vizlib Button is an essential component of a guided analytics experience, helping users to create nifty shortcuts, better navigate your app and discover insights
+    email: support@vizlib.com
+    homepage: Vizlib.com
+    icon: lui-icon lui-icon--align-object-center
+    iconChar: puzzle
+    IconDefinition: {}
+    iconPath: M14.5,9 L13,9 L13,3.3 C13,3.1 12.9,3 12.7,3 L8,3 L8,1.5 C8,0.7 7.3,0 6.5,0 C5.7,0 5,0.7 5,1.5 L5,3 L0.3,3 C0.1,3 0,3.1 0,3.3 L0,9 L1.5,9 C2.3,9 3,9.7 3,10.5 C3,11.3 2.3,12 1.5,12 L0,12 L0,15.7 C0,15.9 0.1,16 0.3,16 L5,16 L5,14.5 C5,13.7 5.7,13 6.5,13 C7.3,13 8,13.7 8,14.5 L8,16 L12.7,16 C12.9,16 13,15.9 13,15.7 L13,12 L14.5,12 C15.3,12 16,11.3 16,10.5 C16,9.7 15.3,9 14.5,9 Z
+    isLibraryItem: true
+    isThirdParty: true
+    keywords: qlik-sense, visualization
+    license: 2018 © Vizlib Ltd. - All rights reserved.
+    name: Vizlib Button v1.9.1
+    preview: VizlibButton.png
+    previewIconURL: https://dev-conf-qliksense.merckgroup.com/extensions/VizlibButton/VizlibButton.png
+    repository: ""
+    tc: http://www.vizlib.com/termsandconditions/
+    template: VizlibButton
+    translationKey: ""
+    type: visualization
+    version: 1.9.1
+    visible: true
+  font:
+    alignment: center
+    color:
+      colorPicker:
+        color: '#FFFFFF'
+        index: -1
+      value: '#FFFFFF'
+    customFontFamily: '"QlikView Sans", sans-serif'
+    fontFamily: '"QlikView Sans", sans-serif'
+    fontStyle: ""
+    size:
+      slider: 14
+      value: "14"
+  footnote: ""
+  isDefaultTemplateApplied: true
+  masterVersion: 0.96
+  padding:
+    mode: false
+    size:
+      slider: 0
+      value: "0"
+  position:
+    horizontalAlignment: Center
+    orientation: Horizontal
+  props:
+    about: ""
+    alternateState: ""
+  qHyperCubeDef:
+    actions: []
+    qCalcCond: {}
+    qCalcCondition:
+      qCond: {}
+      qMsg: {}
+    qColumnOrder: []
+    qDimensions: []
+    qDynamicScript: []
+    qExpansionState: []
+    qInitialDataFetch:
+    - qHeight: 0
+      qLeft: 0
+      qTop: 0
+      qWidth: 0
+    qInterColumnSortOrder: []
+    qLayoutExclude:
+      qHyperCubeDef:
+        qCalcCond: {}
+        qCalcCondition:
+          qCond: {}
+          qMsg: {}
+        qColumnOrder: []
+        qDimensions: []
+        qDynamicScript: []
+        qExpansionState: []
+        qInitialDataFetch: []
+        qInterColumnSortOrder: []
+        qMaxStackedCells: 5000
+        qMeasures: []
+        qMode: S
+        qNoOfLeftDims: -1
+        qPseudoDimPos: -1
+        qReductionMode: N
+        qTitle: {}
+    qMaxStackedCells: 5000
+    qMeasures: []
+    qMode: S
+    qNoOfLeftDims: -1
+    qPseudoDimPos: -1
+    qReductionMode: N
+    qTitle: {}
+  qInfo:
+    qId: 17ad55e2-7e77-4a56-a57c-63dcac6d5f83
+    qType: VizlibButton
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Button - AI Prompt
+  search: ""
+  shadow:
+    enabled: false
+    type: Border Shadow
+  showDetails: false
+  showDetailsExpression: false
+  showTitles: false
+  showTooltip: true
+  size:
+    height:
+      slider: 30
+      value: "30"
+    internalPadding: 0
+    mode: false
+    width:
+      slider: 109
+      value: "109"
+  subtitle: ""
+  title: ""
+  version: 1.9.1
+  visualization: VizlibButton
+QOpsVersion: 3.0.2
+Row: 9
+Title: ""
+Type: VizlibButton
+Width: 7
+...

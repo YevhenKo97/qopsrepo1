@@ -1,0 +1,16 @@
+Children: []
+Column: 28
+Height: 3
+Id: AuNa
+Properties:
+  qExtendsId: f3a9ad30-03d1-43e2-9eaf-fe3efb5bb505
+  qInfo:
+    qId: AuNa
+    qType: VizlibKPI
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 4
+Title: ""
+Type: VizlibKPI
+Width: 8
+...

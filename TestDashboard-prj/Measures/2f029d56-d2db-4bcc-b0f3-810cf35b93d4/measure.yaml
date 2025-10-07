@@ -1,0 +1,29 @@
+Id: 2f029d56-d2db-4bcc-b0f3-810cf35b93d4
+Name: 
+Properties:
+  qInfo:
+    qId: 2f029d56-d2db-4bcc-b0f3-810cf35b93d4
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '{<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis_Previous),$(vFunction),$(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis),$(=$(vCalendarExclusionSetAnalysis))>}($(vKPI_MC_Email_ClickThroughRate%))'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Emails CTR% Previous (MC)
+    qLabelExpression: ='Click-Through Rate% Previous'
+    qNumFormat:
+      qDec: ','
+      qFmt: 0,0%
+      qnDec: 2
+      qThou: .
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - Marketing Cloud
+    title: Emails CTR% Previous (MC)
+QOpsVersion: 3.0.2
+...

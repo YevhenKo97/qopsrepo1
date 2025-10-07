@@ -1,0 +1,16 @@
+Children: []
+Column: 8
+Height: 3
+Id: gYGLV
+Properties:
+  qExtendsId: e7f4e042-c24d-4f98-9bd6-e633ceeccb39
+  qInfo:
+    qId: gYGLV
+    qType: VizlibKPI
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 5
+Title: ""
+Type: VizlibKPI
+Width: 5
+...

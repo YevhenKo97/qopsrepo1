@@ -1,0 +1,16 @@
+Children: []
+Column: 12
+Height: 3
+Id: gSmnhw
+Properties:
+  qExtendsId: 29851bfa-ce6e-4824-b231-2d828a75a946
+  qInfo:
+    qId: gSmnhw
+    qType: VizlibKPI
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 4
+Title: ""
+Type: VizlibKPI
+Width: 6
+...

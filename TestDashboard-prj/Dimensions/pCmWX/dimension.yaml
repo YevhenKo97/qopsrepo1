@@ -1,0 +1,25 @@
+Id: pCmWX
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.4597836758589531"
+      colorMapRef: pCmWX
+      hasValueColors: false
+    qFieldDefs:
+    - Webinar_Platform_Meeting_Id
+    qFieldLabels:
+    - Webinar Meeting Id
+    qGrouping: N
+    qLabelExpression: ='Zoom ID'
+    title: Webinar Meeting Id
+  qInfo:
+    qId: pCmWX
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags:
+    - Webinar
+    title: Webinar Meeting Id
+QOpsVersion: 3.0.2
+...

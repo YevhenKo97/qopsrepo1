@@ -1,0 +1,12 @@
+Children: []
+Id: 2aab6590-f82b-402a-adb4-dde167415ad1
+Name: 
+Properties:
+  childRefId: FayCJAK
+  qExtendsId: 21b5f1e7-45bb-4b71-b058-0da73a4ce651
+  qInfo:
+    qId: 2aab6590-f82b-402a-adb4-dde167415ad1
+    qType: childObject
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+...

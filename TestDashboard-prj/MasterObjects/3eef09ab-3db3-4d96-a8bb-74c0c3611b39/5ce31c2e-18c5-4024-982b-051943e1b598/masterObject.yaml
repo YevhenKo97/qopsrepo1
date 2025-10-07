@@ -1,0 +1,12 @@
+Children: []
+Id: 5ce31c2e-18c5-4024-982b-051943e1b598
+Name: 
+Properties:
+  childRefId: phxEaZjk
+  qExtendsId: 93333f0f-586b-42be-8184-0d7648725a1a
+  qInfo:
+    qId: 5ce31c2e-18c5-4024-982b-051943e1b598
+    qType: childObject
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+...

@@ -1,0 +1,52 @@
+Children: []
+Column: 0
+Height: 0
+Id: 0cbdf176-ae40-4094-b524-f54262c1887b
+Properties:
+  disableNavMenu: false
+  footnote: ""
+  qInfo:
+    qId: 0cbdf176-ae40-4094-b524-f54262c1887b
+    qType: listbox
+  qListObjectDef:
+    disableNavMenu: false
+    footnote: ""
+    qDef:
+      autoSort: true
+      cId: XQpyesr
+      qActiveField: 0
+      qFieldDefs:
+      - Digital Segmentation
+      qFieldLabels:
+      - Digital Segmentation
+      qGrouping: N
+      qNumberPresentations: []
+      qSortCriterias:
+      - qExpression: {}
+        qSortByAscii: 1
+        qSortByLoadOrder: 1
+        qSortByNumeric: 1
+        qSortByState: 1
+    qExpressions: []
+    qFrequencyMode: N
+    qInitialDataFetch: []
+    qOtherTotalSpec: {}
+    qShowAlternatives: true
+    showDetails: false
+    showDetailsExpression: false
+    showTitles: true
+    subtitle: ""
+    title: ""
+  qMetaDef: {}
+  showDetails: false
+  showDetailsExpression: false
+  showTitles: true
+  subtitle: ""
+  title: Digital Segmentation
+  visualization: listbox
+QOpsVersion: 3.0.2
+Row: 0
+Title: Digital Segmentation
+Type: listbox
+Width: 0
+...

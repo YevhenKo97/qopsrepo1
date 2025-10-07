@@ -1,0 +1,29 @@
+Id: f9969838-1368-4741-89d3-6cc93ca18a02
+Name: 
+Properties:
+  qInfo:
+    qId: f9969838-1368-4741-89d3-6cc93ca18a02
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '{<$(vAccount_Type),$(vAccount_Status),$(vRolling 3 month), $(vFunction), $(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis), $(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis),Orchestrator={"Field","HO"}>}$(vKPI_All_Interactions)'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Orchestrator RQ
+    qLabelExpression: "'Orchestrator Field'"
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - M&D
+    title: Orchestrator RQ
+QOpsVersion: 3.0.2
+...

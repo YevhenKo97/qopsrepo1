@@ -1,0 +1,23 @@
+Id: TwysVJ
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.4476938947597029"
+      hasValueColors: false
+    qFieldDefs:
+    - Webinar Event Title
+    qFieldLabels:
+    - Webinar Event Name
+    qGrouping: N
+    qLabelExpression: ='Webinar Event Name'
+    title: Webinar Event Name
+  qInfo:
+    qId: TwysVJ
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Webinar Event Name
+QOpsVersion: 3.0.2
+...

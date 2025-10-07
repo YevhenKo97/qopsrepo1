@@ -1,0 +1,23 @@
+Id: UzGfpu
+Name: 
+Properties:
+  qInfo:
+    qId: UzGfpu
+    qType: measure
+  qMeasure:
+    coloring: {}
+    qActiveExpression: 0
+    qDef: "If($(vPeriod_CalculatePreviousPeriod) <>1,Null(), ' | Comparison period: ')"
+    qExpressions: []
+    qGrouping: N
+    qLabel: NewComparison
+    qNumFormat:
+      qnDec: 10
+      qType: U
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: NewComparison
+QOpsVersion: 3.0.2
+...

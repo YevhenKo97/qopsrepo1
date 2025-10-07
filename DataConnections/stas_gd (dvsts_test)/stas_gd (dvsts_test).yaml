@@ -1,0 +1,13 @@
+architecture: "0"
+connectionstring: https://drive.google.com/file/d/1yZkX7XFPCu51JWzjsd4yoFXHZOwgvp7E/view?usp=sharing
+logOn: 1
+name: stas_gd (dvsts_test)
+owner:
+  userDirectory: DVSTS
+  userId: test
+Properties: []
+QOpsVersion: 3.0.2
+schemaPath: DataConnection
+type: internet
+username: ""
+...

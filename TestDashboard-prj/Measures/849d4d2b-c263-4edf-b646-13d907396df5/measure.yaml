@@ -1,0 +1,24 @@
+Id: 849d4d2b-c263-4edf-b646-13d907396df5
+Name: 
+Properties:
+  qInfo:
+    qId: 849d4d2b-c263-4edf-b646-13d907396df5
+    qType: measure
+  qMeasure:
+    coloring: {}
+    qActiveExpression: 0
+    qDef: "'$(=Aggr(If(Rank([All Interactions RQ]) = 4,Channel),Channel))'"
+    qExpressions: []
+    qGrouping: N
+    qLabel: MDA4
+    qNumFormat:
+      qnDec: 10
+      qType: U
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - M&D
+    title: MDA4
+QOpsVersion: 3.0.2
+...

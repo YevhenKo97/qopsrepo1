@@ -1,0 +1,23 @@
+Id: JqXF
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.22207790433229535"
+      hasValueColors: false
+    qFieldDefs:
+    - Channel Type
+    qFieldLabels:
+    - Channel Type
+    qGrouping: N
+    qLabelExpression: "'Channel Type'"
+    title: Channel Type
+  qInfo:
+    qId: JqXF
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Channel Type
+QOpsVersion: 3.0.2
+...

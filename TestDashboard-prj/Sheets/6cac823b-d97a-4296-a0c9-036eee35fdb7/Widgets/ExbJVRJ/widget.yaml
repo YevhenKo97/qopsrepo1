@@ -1,0 +1,16 @@
+Children: []
+Column: 13
+Height: 3
+Id: ExbJVRJ
+Properties:
+  qExtendsId: 494e7c6a-81f8-491b-ae89-c97a7c45dfaa
+  qInfo:
+    qId: ExbJVRJ
+    qType: VizlibKPI
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 5
+Title: ""
+Type: VizlibKPI
+Width: 5
+...

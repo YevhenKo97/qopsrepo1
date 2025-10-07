@@ -1,0 +1,28 @@
+Id: 32e16700-3676-418d-978c-23e868271112
+Name: 
+Properties:
+  qInfo:
+    qId: 32e16700-3676-418d-978c-23e868271112
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '[Journey #HCP Opened - Previous]/[Journey #HCP Delivered - Previous]'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Journey Opened Rate - Previous
+    qLabelExpression: ='Journey Opened Rate - Previous'
+    qNumFormat:
+      qDec: ','
+      qFmt: 0,0%
+      qnDec: 2
+      qThou: .
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Journey Opened Rate - Previous
+QOpsVersion: 3.0.2
+...

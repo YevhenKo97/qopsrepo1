@@ -1,0 +1,52 @@
+Children: []
+Column: 0
+Height: 0
+Id: 22f5ea72-8b07-4aa9-b6c8-8194941dc29a
+Properties:
+  disableNavMenu: false
+  footnote: ""
+  qInfo:
+    qId: 22f5ea72-8b07-4aa9-b6c8-8194941dc29a
+    qType: listbox
+  qListObjectDef:
+    disableNavMenu: false
+    footnote: ""
+    qDef:
+      autoSort: true
+      cId: VBvb
+      qActiveField: 0
+      qFieldDefs:
+      - Year
+      qFieldLabels:
+      - Year
+      qGrouping: N
+      qNumberPresentations: []
+      qSortCriterias:
+      - qExpression: {}
+        qSortByAscii: 1
+        qSortByLoadOrder: 1
+        qSortByNumeric: 1
+        qSortByState: 1
+    qExpressions: []
+    qFrequencyMode: N
+    qInitialDataFetch: []
+    qOtherTotalSpec: {}
+    qShowAlternatives: true
+    showDetails: false
+    showDetailsExpression: false
+    showTitles: true
+    subtitle: ""
+    title: ""
+  qMetaDef: {}
+  showDetails: false
+  showDetailsExpression: false
+  showTitles: true
+  subtitle: ""
+  title: Year
+  visualization: listbox
+QOpsVersion: 3.0.2
+Row: 0
+Title: Year
+Type: listbox
+Width: 0
+...

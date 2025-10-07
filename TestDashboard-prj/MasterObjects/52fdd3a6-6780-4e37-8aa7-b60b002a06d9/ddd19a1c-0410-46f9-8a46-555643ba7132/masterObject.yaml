@@ -1,0 +1,12 @@
+Children: []
+Id: ddd19a1c-0410-46f9-8a46-555643ba7132
+Name: 
+Properties:
+  childRefId: NnyrtPK
+  qExtendsId: 7fec82a7-02ff-4155-8c60-7264c7ac55b8
+  qInfo:
+    qId: ddd19a1c-0410-46f9-8a46-555643ba7132
+    qType: childObject
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+...

@@ -1,0 +1,16 @@
+Definition: HCP Marketing Journey with both - HCP Journeys analysis and Journey timeline analysis.
+Description: 
+IncludeInBookmark: false
+IsScript: false
+Name: vmyGPT_Prompt_Journeys_Specifics
+NumberPresentation:
+  qDec: 
+  qFmt: 
+  qnDec: 10
+  qThou: 
+  qType: U
+  qUseThou: 0
+QOpsVersion: 3.0.2
+Tags: []
+Type: variable
+...

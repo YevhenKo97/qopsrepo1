@@ -1,0 +1,12 @@
+Children: []
+Id: 2ce6a5b2-cc6c-4008-819f-c7fd0b55e23c
+Name: 
+Properties:
+  childRefId: pUandreW
+  qExtendsId: 13fc7ff1-4450-46e3-96c6-56fc3bb5b709
+  qInfo:
+    qId: 2ce6a5b2-cc6c-4008-819f-c7fd0b55e23c
+    qType: childObject
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+...

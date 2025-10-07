@@ -1,0 +1,29 @@
+Id: aDdmWm
+Name: 
+Properties:
+  qInfo:
+    qId: aDdmWm
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    numFormatFromTemplate: true
+    qActiveExpression: 0
+    qDef: ([AVG Interactions per HCP - Heatmap]-[AVG Interactions per HCP - previous])
+    qExpressions: []
+    qGrouping: N
+    qLabel: AVG Interactions - diff.
+    qLabelExpression: ='AVG Interactions - diff.'
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0.00'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: AVG Interactions - diff.
+QOpsVersion: 3.0.2
+...

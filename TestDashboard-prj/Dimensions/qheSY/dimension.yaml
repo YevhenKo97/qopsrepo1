@@ -1,0 +1,22 @@
+Id: qheSY
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.59672822306639"
+    qFieldDefs:
+    - Year
+    qFieldLabels:
+    - Year
+    qGrouping: N
+    title: Year
+  qInfo:
+    qId: qheSY
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags:
+    - Calendar
+    title: Year
+QOpsVersion: 3.0.2
+...

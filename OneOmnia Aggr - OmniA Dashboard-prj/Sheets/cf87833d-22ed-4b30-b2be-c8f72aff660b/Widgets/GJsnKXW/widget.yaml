@@ -1,0 +1,28 @@
+Children:
+- 0f93b887-8289-4a52-8047-1efe29ca1956
+- d93a2626-dc58-4b4d-b518-10ca87e1a660
+Column: 27
+Height: 3
+Id: GJsnKXW
+Properties:
+  disableNavMenu: false
+  footnote: ""
+  qChildListDef:
+    qData:
+      info: /qInfo
+  qInfo:
+    qId: GJsnKXW
+    qType: filterpane
+  qMetaDef: {}
+  showDetails: false
+  showDetailsExpression: false
+  showTitles: false
+  subtitle: ""
+  title: ""
+  visualization: filterpane
+QOpsVersion: 3.0.2
+Row: 0
+Title: ""
+Type: filterpane
+Width: 6
+...

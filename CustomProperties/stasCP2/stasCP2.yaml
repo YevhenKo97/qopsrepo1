@@ -1,0 +1,13 @@
+choiceValues:
+- -123t
+- +fgdgt
+- saffsaft
+description: ""
+name: stasCP2
+objectTypes:
+- App
+- Extension
+privileges: 
+QOpsVersion: 3.0.2
+valueType: Text
+...

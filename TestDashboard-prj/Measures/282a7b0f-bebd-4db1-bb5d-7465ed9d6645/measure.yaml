@@ -1,0 +1,28 @@
+Id: 282a7b0f-bebd-4db1-bb5d-7465ed9d6645
+Name: 
+Properties:
+  qInfo:
+    qId: 282a7b0f-bebd-4db1-bb5d-7465ed9d6645
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '[Journey Emails Unique Clicked # - Previous]/[Journey Emails Delivered # - Previous]'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Journey Emails Click-Throught Rate - Previous
+    qLabelExpression: "'$(vLabel_Journeys_Emails_CTR_Previous)'"
+    qNumFormat:
+      qDec: ','
+      qFmt: 0,0%
+      qnDec: 2
+      qThou: .
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Journey Emails Click-Throught Rate - Previous
+QOpsVersion: 3.0.2
+...

@@ -1,0 +1,39 @@
+Id: 7dd7ca14-6fb3-484a-bc68-972c33a3c908
+Name: 
+Properties:
+  qInfo:
+    qId: 7dd7ca14-6fb3-484a-bc68-972c33a3c908
+    qType: measure
+  qMeasure:
+    coloring:
+      baseColor:
+        color: '#a5cd50'
+        index: 7
+    isCustomFormatted: false
+    numFormatFromTemplate: false
+    qActiveExpression: 0
+    qDef: |-
+      count({$*1<
+      	Account_Cnt=
+          	 E({1<_DataSource_F_Consent={1},$(vTimeline_Interactions_SetAnalysis_Latest_Previous),$(vFunction), $(vAdditionalConditionsSetAnalysis),[Consent Type]={'Opt*In'},$(vAccount_Type),$(vAccount_Status),$(vSetAnalysis_WithoutCallAndChannel),$(vSetAnalysis_WithoutBrand)>} Account_Cnt)
+              *P({1<_DataSource_F_Consent={1},$(vTimeline_Interactions_SetAnalysis_Latest),$(vFunction), $(vAdditionalConditionsSetAnalysis),[Consent Type]={'Opt*In'},$(vAccount_Type),$(vAccount_Status),$(vSetAnalysis_WithoutCallAndChannel),$(vSetAnalysis_WithoutBrand)>} Account_Cnt)
+          >} distinct Account_Cnt)
+    qExpressions: []
+    qGrouping: N
+    qLabel: Consent Opt-In NEW - All channels
+    qLabelExpression: ='New Opt-Ins'
+    qNumFormat:
+      qDec: ','
+      qFmt: +#.##0;-#.##0
+      qnDec: 2
+      qThou: .
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - Consent
+    - Opt-In
+    title: Consent Opt-In NEW - All channels
+QOpsVersion: 3.0.2
+...

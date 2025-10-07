@@ -1,0 +1,27 @@
+Children:
+- abd3888a-391f-428d-ad9a-ab8945c0707e
+Column: 0
+Height: 1
+Id: GjHpqH
+Properties:
+  disableNavMenu: false
+  footnote: ""
+  qChildListDef:
+    qData:
+      info: /qInfo
+  qInfo:
+    qId: GjHpqH
+    qType: filterpane
+  qMetaDef: {}
+  showDetails: false
+  showDetailsExpression: false
+  showTitles: false
+  subtitle: ""
+  title: ""
+  visualization: filterpane
+QOpsVersion: 3.0.2
+Row: 16
+Title: ""
+Type: filterpane
+Width: 4
+...

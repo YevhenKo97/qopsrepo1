@@ -1,0 +1,23 @@
+Id: c2da2328-5304-4cb6-a8e2-9fe43f1f384d
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.4153577048760244"
+      colorMapRef: dmmWHwb
+    qFieldDefs:
+    - =[Specialty Merck]
+    qFieldLabels:
+    - Merck Specialty
+    qGrouping: N
+    title: Merck Specialty
+  qInfo:
+    qId: c2da2328-5304-4cb6-a8e2-9fe43f1f384d
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags:
+    - Account
+    title: Merck Specialty
+QOpsVersion: 3.0.2
+...

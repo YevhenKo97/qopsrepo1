@@ -1,0 +1,34 @@
+Id: b7563833-f785-4439-b21d-e017d7419e00
+Name: 
+Properties:
+  qInfo:
+    qId: b7563833-f785-4439-b21d-e017d7419e00
+    qType: measure
+  qMeasure:
+    coloring:
+      baseColor:
+        color: '#bfbfbf'
+        index: 18
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '{<$(vAccount_Type),$(vAccount_Status),$(vFunction), $(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis),$(vTimeline_Interactions_SetAnalysis)>} $(vKPI_Attainment_Account_Goal_Cycle) - $(vKPI_Attainment_Account_Earned)'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Interactions Missed - Account level MCCP
+    qLabelExpression: ='Missed'
+    qNumFormat:
+      qDec: ','
+      qFmt: '#.##0'
+      qnDec: 2
+      qThou: .
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: |-
+      Target values reduced by Earned.
+      Based on Max Value in MCCP. Source for earned is F_Target
+    tags:
+    - MCCP
+    title: Interactions Missed - Account level MCCP
+QOpsVersion: 3.0.2
+...

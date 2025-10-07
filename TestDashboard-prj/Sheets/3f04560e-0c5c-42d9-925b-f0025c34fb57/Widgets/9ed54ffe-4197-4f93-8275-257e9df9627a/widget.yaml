@@ -1,0 +1,16 @@
+Children: []
+Column: 0
+Height: 1
+Id: 9ed54ffe-4197-4f93-8275-257e9df9627a
+Properties:
+  qExtendsId: 9624c426-e7cf-47fd-9583-d9125f0d7ab8
+  qInfo:
+    qId: 9ed54ffe-4197-4f93-8275-257e9df9627a
+    qType: text-image
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 3
+Title: ""
+Type: text-image
+Width: 36
+...

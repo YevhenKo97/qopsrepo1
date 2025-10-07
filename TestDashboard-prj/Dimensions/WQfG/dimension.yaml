@@ -1,0 +1,24 @@
+Id: WQfG
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.7077100973571533"
+      colorMapRef: WQfG
+      hasValueColors: false
+    qFieldDefs:
+    - =Function
+    qFieldLabels:
+    - ""
+    qGrouping: N
+    qLabelExpression: "'Function'"
+    title: Function
+  qInfo:
+    qId: WQfG
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Function
+QOpsVersion: 3.0.2
+...

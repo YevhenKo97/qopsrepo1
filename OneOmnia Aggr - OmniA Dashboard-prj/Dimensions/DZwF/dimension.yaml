@@ -1,0 +1,24 @@
+Id: DZwF
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.9123847541888477"
+      colorMapRef: DZwF
+      hasValueColors: true
+    qFieldDefs:
+    - =$(vFocus_Dimension)
+    qFieldLabels:
+    - Focus Dimension
+    qGrouping: N
+    qLabelExpression: REPLACE(REPLACE('$(vFocus_Dimension)', '[', ''), ']','')
+    title: Focus Dimension
+  qInfo:
+    qId: DZwF
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Focus Dimension
+QOpsVersion: 3.0.2
+...

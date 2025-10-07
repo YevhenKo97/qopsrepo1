@@ -1,0 +1,65 @@
+Id: PuuYE
+Name: 
+Properties:
+  qInfo:
+    qId: PuuYE
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: |-
+      ({<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis_CE_Latest_R6M),$(vFunction),[_Target_Customer_MyTarget_Territory]={1},$(vAdditionalConditionsSetAnalysis)>}sum(Interaction_CE_Qty))
+      / $(=hcps_target)
+
+
+      /*
+
+
+
+
+
+
+      {<$(vAccount_Type),$(vAccount_Status),[Month Year]=,Year=,Month=, [Month Year Num]={"$(#=Date(Max({$<Timeframe={MTH}>} [Month Year Num])))"},Year={$(=Max({$<Timeframe={MTH}>} Year))},$(vTimeframe_SetAnalysis_MT-6M),$(vFunction),[_Target_Customer_MyTarget_Territory]={1},$(vAdditionalConditionsSetAnalysis)>}sum(Interaction_CE_Qty)
+      / $(=hcps_target)
+
+
+
+
+
+      /*
+      {<$(vAccount_Type),$(vAccount_Status), [Month Year Num]={"$(#=Date(Max({$<Timeframe={MTH}>} [Month Year Num])))"},Year={$(=Max({$<Timeframe={MTH}>} Year))},$(vTimeframe_SetAnalysis_MT-6M),$(vFunction),[_Target_Customer_MyTarget_Territory]={1},$(vAdditionalConditionsSetAnalysis)>}sum(Interaction_CE_Qty)
+      / $(=hcps_target)
+
+
+
+      vTimeline_Interactions_SetAnalysis_CE_Latest_R6M
+
+
+      //[Date Num]={">=45050<=$(vTimeline_Interactions_MaxDate)"},Timeframe={"MTH"},
+
+
+      //,$(vTimeline_Interactions_SetAnalysis_MT6M),
+
+      [Month Year Num]={"$(#=Date(Max({$<Timeframe={MTH}>} [Month Year Num])))"},Year={$(=Max({$<Timeframe={MTH}>} Year))},$(vTimeframe_SetAnalysis_MT-6M)
+
+
+
+      Month=,[Month Year]=,[Month Year Num]={"$(#=Date(Addmonths(Max({$<Timeframe={MTH},[_DataSource_Interaction]={1},_Interactions_Relevant={1}>} [Month Year Num]),-12)))"},Year={$(=Max({$<Timeframe={MTH},[_DataSource_Interaction]={1},_Interactions_Relevant={1}>} Year)-1)},$(vTimeframe_SetAnalysis_MT-6M),
+    qExpressions: []
+    qGrouping: N
+    qLabel: hcp_eng_R6M
+    qLabelExpression: ='HCP Engagement R6M'
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0.0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: hcp_eng_R6M
+QOpsVersion: 3.0.2
+...

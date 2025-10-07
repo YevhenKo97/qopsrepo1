@@ -1,0 +1,52 @@
+Children: []
+Column: 0
+Height: 0
+Id: d4410070-1a9c-4ef9-84ff-7338d8859d01
+Properties:
+  disableNavMenu: false
+  footnote: ""
+  qInfo:
+    qId: d4410070-1a9c-4ef9-84ff-7338d8859d01
+    qType: listbox
+  qListObjectDef:
+    disableNavMenu: false
+    footnote: ""
+    qDef:
+      autoSort: true
+      cId: LPAbKmH
+      qActiveField: 0
+      qFieldDefs:
+      - CoreMessage
+      qFieldLabels:
+      - ""
+      qGrouping: N
+      qNumberPresentations: []
+      qSortCriterias:
+      - qExpression: {}
+        qSortByAscii: 1
+        qSortByLoadOrder: 1
+        qSortByNumeric: 1
+        qSortByState: 1
+    qExpressions: []
+    qFrequencyMode: N
+    qInitialDataFetch: []
+    qOtherTotalSpec: {}
+    qShowAlternatives: true
+    showDetails: false
+    showDetailsExpression: false
+    showTitles: true
+    subtitle: ""
+    title: ""
+  qMetaDef: {}
+  showDetails: false
+  showDetailsExpression: false
+  showTitles: true
+  subtitle: ""
+  title: 'Tag: Core Message'
+  visualization: listbox
+QOpsVersion: 3.0.2
+Row: 0
+Title: 'Tag: Core Message'
+Type: listbox
+Width: 0
+...

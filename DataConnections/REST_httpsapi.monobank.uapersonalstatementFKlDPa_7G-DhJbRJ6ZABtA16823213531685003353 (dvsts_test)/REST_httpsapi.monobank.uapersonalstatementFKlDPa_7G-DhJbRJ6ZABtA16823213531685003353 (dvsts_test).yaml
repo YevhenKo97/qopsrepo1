@@ -1,0 +1,13 @@
+architecture: "0"
+connectionstring: CUSTOM CONNECT TO "provider=QvRestConnector.exe;url=https://api.monobank.ua/personal/statement/FKlDPa_7G-DhJbRJ6ZABtA/1682321353/1685003353;timeout=30;readwritetimeout=300;method=GET;httpProtocol=1.1;isKeepAlive=true;bodyEncoding=UTF-8;sendExpect100Continue=true;autoDetectResponseType=true;checkResponseTypeOnTestConnection=true;keyGenerationStrategy=0;XMLDTD=0;authSchema=anonymous;serverCertificateValidation=UseTrust;checkCertificateRevocation=false;useCertificate=No;certificateStoreLocation=LocalMachine;certificateStoreName=My;addMissingQueryParametersToFinalRequest=false;queryHeaders=X-Token%2uj3I8HRSFbpAucPHRgX8ohbeQ5hKGkd16RI_7kCaJ6UI%1;PaginationType=None;allowResponseHeaders=false;allowHttpsOnly=false;isCookieContainerEnabled=false;useProxy=false;proxyBypassOnLocal=false;proxyUseDefaultCredentials=true;"
+logOn: 1
+name: REST_httpsapi.monobank.uapersonalstatementFKlDPa_7G-DhJbRJ6ZABtA16823213531685003353 (dvsts_test)
+owner:
+  userDirectory: DVSTS
+  userId: test
+Properties: []
+QOpsVersion: 3.0.2
+schemaPath: DataConnection
+type: QvRestConnector.exe
+username: ""
+...

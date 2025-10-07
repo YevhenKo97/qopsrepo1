@@ -1,0 +1,28 @@
+Id: 7684cbc6-b851-4d8b-a88c-91de94d4add4
+Name: 
+Properties:
+  qInfo:
+    qId: 7684cbc6-b851-4d8b-a88c-91de94d4add4
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '{<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis_Previous), $(vFunction), $(vAdditionalConditionsSetAnalysis),$(=$(vCalendarExclusionSetAnalysis))>} $(vKPI_Webinar_NoWebinars)'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Webinars  Vs Previous
+    qNumFormat:
+      qDec: ','
+      qFmt: '#,##0'
+      qnDec: 2
+      qThou: .
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - Webinar
+    title: Webinars  Vs Previous
+QOpsVersion: 3.0.2
+...

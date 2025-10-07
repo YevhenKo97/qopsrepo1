@@ -1,0 +1,16 @@
+Children: []
+Column: 11
+Height: 3
+Id: ZnXze
+Properties:
+  qExtendsId: 395f5c59-781a-4e58-9cdd-885842edbe0b
+  qInfo:
+    qId: ZnXze
+    qType: filterpane
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 0
+Title: ""
+Type: filterpane
+Width: 5
+...

@@ -1,0 +1,36 @@
+QOpsVersion: 3.0.2
+Sheet:
+  Approved: true
+  Description: ""
+  Id: 874796ef-831e-4975-b904-14010114b868
+  Owner:
+    userDirectory: DVSTS
+    userId: demo
+  Published: true
+  Title: Dashboard FFE
+SheetProperties:
+  Id: 874796ef-831e-4975-b904-14010114b868
+  Properties:
+    columns: 36
+    customRowBase: 12
+    gridMode: edit
+    gridResolution: large
+    height: 180
+    layoutOptions:
+      extendable: true
+      mobileLayout: LIST
+      sheetMode: RESPONSIVE
+    qChildListDef:
+      qData:
+        title: /title
+    qInfo:
+      qId: 874796ef-831e-4975-b904-14010114b868
+      qType: sheet
+    qMetaDef:
+      description: ""
+      title: Dashboard FFE
+    rank: 3
+    rows: 33
+    thumbnail:
+      qStaticContentUrlDef: {}
+...

@@ -1,0 +1,29 @@
+Id: YgVNXM
+Name: 
+Properties:
+  qInfo:
+    qId: YgVNXM
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    numFormatFromTemplate: true
+    qActiveExpression: 0
+    qDef: '{<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis), $(vFunction), $(vAdditionalConditionsSetAnalysis),[_Target_Customer_MyTarget_Territory]={1}>}sum(Interaction_CE_Qty)  / hcps_target'
+    qExpressions: []
+    qGrouping: N
+    qLabel: HCP Engagement
+    qLabelExpression: ='HCP Engagement Score'
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0.0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: HCP Engagement
+QOpsVersion: 3.0.2
+...

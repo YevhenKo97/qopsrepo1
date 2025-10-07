@@ -1,0 +1,29 @@
+Id: 8c1caaf4-3d5b-402d-bd80-76051442cd86
+Name: 
+Properties:
+  qInfo:
+    qId: 8c1caaf4-3d5b-402d-bd80-76051442cd86
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '{<$(vAccount_Type),$(vAccount_Status),$(vRolling Pre 3 month),$(vFunction),$(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis)>}($(vKPI_MC_Email_UniqueOpened))'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Emails Unique Opened (MC) Pre RQ
+    qLabelExpression: ='$(vLabel_email_unique_opened)'
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - Marketing Cloud
+    title: Emails Unique Opened (MC) Pre RQ
+QOpsVersion: 3.0.2
+...

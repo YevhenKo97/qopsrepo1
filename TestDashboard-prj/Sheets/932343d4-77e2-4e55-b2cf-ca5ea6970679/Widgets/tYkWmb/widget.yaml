@@ -1,0 +1,16 @@
+Children: []
+Column: 0
+Height: 4
+Id: tYkWmb
+Properties:
+  qExtendsId: 10908455-e752-40c0-a9a9-804abeb206c5
+  qInfo:
+    qId: tYkWmb
+    qType: sn-layout-container
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 0
+Title: ""
+Type: sn-layout-container
+Width: 18
+...

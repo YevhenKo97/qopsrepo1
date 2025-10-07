@@ -1,0 +1,29 @@
+Id: cc394526-ff66-4b68-bb18-077c708a8984
+Name: 
+Properties:
+  qInfo:
+    qId: cc394526-ff66-4b68-bb18-077c708a8984
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '{<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis),$(vFunction), $(vAdditionalConditionsSetAnalysis)>}$(vKPI_MC_Email_UniqueClicked)'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Emails Unique Clicked (MC)
+    qLabelExpression: ='$(vLabel_email_unique_clicked)'
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - Marketing Cloud
+    title: Emails Unique Clicked (MC)
+QOpsVersion: 3.0.2
+...

@@ -1,0 +1,42 @@
+Children: []
+Column: 0
+Height: 0
+Id: f271431d-4ee1-46e4-9f97-fd9c7f522a1a
+Properties:
+  footnote: ""
+  qInfo:
+    qId: f271431d-4ee1-46e4-9f97-fd9c7f522a1a
+    qType: listbox
+  qListObjectDef:
+    qDef:
+      autoSort: true
+      cId: QVTqCt
+      qActiveField: 0
+      qFieldDefs: []
+      qFieldLabels: []
+      qGrouping: N
+      qNumberPresentations: []
+      qSortCriterias:
+      - qExpression: {}
+        qSortByAscii: 1
+        qSortByLoadOrder: 1
+        qSortByNumeric: 1
+        qSortByState: 1
+    qExpressions: []
+    qFrequencyMode: N
+    qInitialDataFetch: []
+    qLibraryId: npmPA
+    qOtherTotalSpec: {}
+    qShowAlternatives: true
+  qMetaDef: {}
+  showDetails: false
+  showTitles: true
+  subtitle: ""
+  title: Web Page Name
+  visualization: listbox
+QOpsVersion: 3.0.2
+Row: 0
+Title: Web Page Name
+Type: listbox
+Width: 0
+...

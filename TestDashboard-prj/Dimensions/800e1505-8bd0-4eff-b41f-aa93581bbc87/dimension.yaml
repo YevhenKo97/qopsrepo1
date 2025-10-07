@@ -1,0 +1,23 @@
+Id: 800e1505-8bd0-4eff-b41f-aa93581bbc87
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.19765113391993627"
+      colorMapRef: qheSY
+    qFieldDefs:
+    - Month
+    qFieldLabels:
+    - Month
+    qGrouping: N
+    title: Month
+  qInfo:
+    qId: 800e1505-8bd0-4eff-b41f-aa93581bbc87
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags:
+    - Calendar
+    title: Month
+QOpsVersion: 3.0.2
+...

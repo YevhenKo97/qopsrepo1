@@ -1,0 +1,13 @@
+architecture: "0"
+connectionstring: D:\vRyzhkov\
+logOn: 0
+name: vryzhkov (dvsts_vryzhkov)
+owner:
+  userDirectory: DVSTS
+  userId: test
+Properties: []
+QOpsVersion: 3.0.2
+schemaPath: DataConnection
+type: folder
+username: ""
+...

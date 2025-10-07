@@ -1,0 +1,53 @@
+Children: []
+Id: f69ee33b-13ea-429a-ae13-4d030acab4b5
+Name: 
+Properties:
+  checkboxes: false
+  disableNavMenu: false
+  footnote: ""
+  frequencyMax: 
+  histogram: false
+  layoutOptions:
+    dense: false
+  qInfo:
+    qId: f69ee33b-13ea-429a-ae13-4d030acab4b5
+    qType: listbox
+  qListObjectDef:
+    disableNavMenu: false
+    footnote: ""
+    qDef:
+      autoSort: true
+      cId: gfAFMXx
+      qActiveField: 0
+      qFieldDefs: []
+      qFieldLabels: []
+      qGrouping: N
+      qNumberPresentations: []
+      qSortCriterias:
+      - qExpression: {}
+        qSortByAscii: 1
+        qSortByLoadOrder: 1
+        qSortByNumeric: 1
+        qSortByState: 1
+    qExpressions: []
+    qFrequencyMode: V
+    qInitialDataFetch: []
+    qLibraryId: mLwnJDC
+    qOtherTotalSpec: {}
+    qShowAlternatives: true
+    showDetails: true
+    showDetailsExpression: false
+    showTitles: true
+    subtitle: ""
+    title: ""
+  qMetaDef: {}
+  showDetails: true
+  showDetailsExpression: false
+  showTitles: true
+  subtitle: ""
+  title:
+    qStringExpression:
+      qExpr: ='$(vLabel_Commercial_Segmentation)'
+  visualization: listbox
+QOpsVersion: 3.0.2
+...

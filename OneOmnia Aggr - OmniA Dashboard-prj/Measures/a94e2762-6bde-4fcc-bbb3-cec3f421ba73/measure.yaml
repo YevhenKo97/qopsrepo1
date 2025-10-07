@@ -1,0 +1,25 @@
+Id: a94e2762-6bde-4fcc-bbb3-cec3f421ba73
+Name: 
+Properties:
+  qInfo:
+    qId: a94e2762-6bde-4fcc-bbb3-cec3f421ba73
+    qType: measure
+  qMeasure:
+    coloring: {}
+    numFormatFromTemplate: true
+    qActiveExpression: 0
+    qDef: '{<[Campaign ID]-={$null}>}aggr([Emails First Opened (MC)],[Date Num],[Campaign ID])'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Campaign Opened - chart
+    qLabelExpression: ='Opened'
+    qNumFormat:
+      qnDec: 10
+      qType: U
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Campaign Opened - chart
+QOpsVersion: 3.0.2
+...

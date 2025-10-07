@@ -1,0 +1,15 @@
+choiceValues:
+- ugEU_MSMART-TST-MSMART_Omnia-POW
+- CN=ugEU_MSMART-TST-OneOmniA-POW,OU=Global,OU=Groups,OU=QlikSense,OU=Common Services,DC=eu,DC=merckgroup,DC=com
+- CN=ugEU_MSMART-TST-OmniA-POW,OU=Global,OU=Groups,OU=QlikSense,OU=Common Services,DC=eu,DC=merckgroup,DC=com
+- CN=ugEU_MSMART-TST-MSMART_Omnia-POW,OU=Global,OU=Groups,OU=QlikSense,OU=Common Services,DC=eu,DC=merckgroup,DC=com
+- ugEU_MSMART-TST-OneOmniA-POW
+- ugEU_MSMART-TST-OmniA-POW
+description: ""
+name: StreamAccess_PowerUser
+objectTypes:
+- Extension
+privileges: 
+QOpsVersion: 3.0.2
+valueType: Text
+...

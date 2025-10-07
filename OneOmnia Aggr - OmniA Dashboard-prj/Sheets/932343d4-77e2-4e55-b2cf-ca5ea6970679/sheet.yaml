@@ -1,0 +1,38 @@
+QOpsVersion: 3.0.2
+Sheet:
+  Approved: true
+  Description: ""
+  Id: 932343d4-77e2-4e55-b2cf-ca5ea6970679
+  Owner:
+    userDirectory: DVSTS
+    userId: demo
+  Published: true
+  Title: Web Asset and Country
+SheetProperties:
+  Id: 932343d4-77e2-4e55-b2cf-ca5ea6970679
+  Properties:
+    columns: 36
+    descriptionExpression:
+      qStringExpression:
+        qExpr: "'This sheet provides insights on the Web Interactions per Asset Country or per Visitor Country. See how many Visitors your Pages have and from where those Visitors are coming.'"
+    gridMode: edit
+    gridResolution: large
+    height: 238
+    layoutOptions:
+      extendable: true
+      mobileLayout: LIST
+      sheetMode: RESPONSIVE
+    qChildListDef:
+      qData:
+        title: /title
+    qInfo:
+      qId: 932343d4-77e2-4e55-b2cf-ca5ea6970679
+      qType: sheet
+    qMetaDef:
+      description: ""
+      title: Web Asset and Country
+    rank: -1.78125
+    rows: 38
+    thumbnail:
+      qStaticContentUrlDef: {}
+...

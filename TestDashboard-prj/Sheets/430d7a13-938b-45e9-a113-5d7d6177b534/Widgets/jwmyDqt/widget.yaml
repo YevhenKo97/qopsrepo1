@@ -1,0 +1,16 @@
+Children: []
+Column: 16
+Height: 4
+Id: jwmyDqt
+Properties:
+  qExtendsId: 23382e70-34a2-443f-a70d-2979cf29b893
+  qInfo:
+    qId: jwmyDqt
+    qType: filterpane
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 14
+Title: Web
+Type: filterpane
+Width: 4
+...

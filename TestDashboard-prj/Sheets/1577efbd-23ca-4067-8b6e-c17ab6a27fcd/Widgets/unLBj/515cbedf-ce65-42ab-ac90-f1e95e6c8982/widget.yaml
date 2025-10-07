@@ -1,0 +1,16 @@
+Children: []
+Column: 0
+Height: 0
+Id: 515cbedf-ce65-42ab-ac90-f1e95e6c8982
+Properties:
+  qExtendsId: 1dd136b8-d5a3-44fd-8e5d-223ff4e04630
+  qInfo:
+    qId: 515cbedf-ce65-42ab-ac90-f1e95e6c8982
+    qType: childObject
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 0
+Title: Channel
+Type: childObject
+Width: 0
+...

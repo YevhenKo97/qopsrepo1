@@ -1,0 +1,25 @@
+Id: 1d1dfaf8-ece0-4000-8069-6fc691b6b758
+Name: 
+Properties:
+  qInfo:
+    qId: 1d1dfaf8-ece0-4000-8069-6fc691b6b758
+    qType: measure
+  qMeasure:
+    coloring: {}
+    numFormatFromTemplate: true
+    qActiveExpression: 0
+    qDef: '{<[Campaign ID]-={$null}>}aggr([Webinar Registered],[Date Num],[Campaign ID])'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Campaign Registered - chart
+    qLabelExpression: ='Registered'
+    qNumFormat:
+      qnDec: 10
+      qType: U
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Campaign Registered - chart
+QOpsVersion: 3.0.2
+...

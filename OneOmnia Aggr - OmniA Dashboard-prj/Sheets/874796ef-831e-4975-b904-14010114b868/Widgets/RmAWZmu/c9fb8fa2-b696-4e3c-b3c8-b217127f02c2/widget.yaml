@@ -1,0 +1,53 @@
+Children: []
+Column: 0
+Height: 0
+Id: c9fb8fa2-b696-4e3c-b3c8-b217127f02c2
+Properties:
+  disableNavMenu: false
+  footnote: ""
+  qInfo:
+    qId: c9fb8fa2-b696-4e3c-b3c8-b217127f02c2
+    qType: listbox
+  qListObjectDef:
+    disableNavMenu: false
+    footnote: ""
+    qDef:
+      autoSort: true
+      cId: FdVCPj
+      qActiveField: 0
+      qFieldDefs: []
+      qFieldLabels: []
+      qGrouping: N
+      qNumberPresentations: []
+      qSortCriterias:
+      - qExpression: {}
+        qSortByAscii: 1
+        qSortByLoadOrder: 1
+        qSortByNumeric: 1
+        qSortByState: 1
+    qExpressions: []
+    qFrequencyMode: N
+    qInitialDataFetch: []
+    qLibraryId: DMHJgF
+    qOtherTotalSpec: {}
+    qShowAlternatives: true
+    showDetails: false
+    showDetailsExpression: false
+    showTitles: true
+    subtitle: ""
+    title: ""
+  qMetaDef: {}
+  showDetails: false
+  showDetailsExpression: false
+  showTitles: true
+  subtitle: ""
+  title:
+    qStringExpression:
+      qExpr: ='$(vSegmentation_Select)'
+  visualization: listbox
+QOpsVersion: 3.0.2
+Row: 0
+Title: ='$(vSegmentation_Select)'
+Type: listbox
+Width: 0
+...

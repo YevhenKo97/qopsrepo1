@@ -1,0 +1,23 @@
+Id: NDZTzhZ
+Name: 
+Properties:
+  qInfo:
+    qId: NDZTzhZ
+    qType: measure
+  qMeasure:
+    coloring: {}
+    qActiveExpression: 0
+    qDef: '{<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis), $(vFunction), $(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis),[_DataSource_F_MC_Email]={1}>} $(vAllHCP)'
+    qExpressions: []
+    qGrouping: N
+    qLabel: webinar registered tst
+    qNumFormat:
+      qnDec: 10
+      qType: U
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: webinar registered tst
+QOpsVersion: 3.0.2
+...

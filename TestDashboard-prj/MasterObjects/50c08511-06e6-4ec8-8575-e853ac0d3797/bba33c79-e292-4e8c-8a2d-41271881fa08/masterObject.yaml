@@ -1,0 +1,13 @@
+Children: []
+Id: bba33c79-e292-4e8c-8a2d-41271881fa08
+Name: 
+Properties:
+  childRefId: LpygvXm
+  isDefaultPresetApplied: true
+  qExtendsId: a6a6e82c-a785-4b98-b5d1-4eead78b4975
+  qInfo:
+    qId: bba33c79-e292-4e8c-8a2d-41271881fa08
+    qType: childObject
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+...

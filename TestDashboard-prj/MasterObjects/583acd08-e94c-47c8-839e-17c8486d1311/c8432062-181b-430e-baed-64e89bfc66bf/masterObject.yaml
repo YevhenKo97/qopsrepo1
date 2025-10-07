@@ -1,0 +1,12 @@
+Children: []
+Id: c8432062-181b-430e-baed-64e89bfc66bf
+Name: 
+Properties:
+  childRefId: uuSPSfh
+  qExtendsId: d292135e-ea62-4d8e-a0e5-ac02fe6a493e
+  qInfo:
+    qId: c8432062-181b-430e-baed-64e89bfc66bf
+    qType: childObject
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+...

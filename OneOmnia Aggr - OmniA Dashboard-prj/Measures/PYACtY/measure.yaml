@@ -1,0 +1,30 @@
+Id: PYACtY
+Name: 
+Properties:
+  qInfo:
+    qId: PYACtY
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '{<$(vAccount_Type),$(vAccount_Status),$(vFunction), $(vAdditionalConditionsSetAnalysis),$(vTimeline_Interactions_SetAnalysis),$(vChannel_Type)>} $(vKPI_Interactions_Relevant_Sum)'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Interactions Commercial SUM - based on Timeline
+    qLabelExpression: ='Interactions'
+    qNumFormat:
+      qDec: ','
+      qFmt: '#.##0'
+      qnDec: 2
+      qThou: .
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: Interactions from all sources (Calls, RTE, MC)
+    tags:
+    - Commercial
+    - Library
+    title: Interactions Commercial SUM - based on Timeline
+QOpsVersion: 3.0.2
+...

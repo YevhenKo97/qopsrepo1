@@ -1,0 +1,12 @@
+Children: []
+Id: 3184e33c-60d6-4d2f-9de0-6f92dc3b5eb8
+Name: 
+Properties:
+  childRefId: RJpmmPv
+  qExtendsId: 2cb3be42-2a31-4212-9f2e-e92568dab67c
+  qInfo:
+    qId: 3184e33c-60d6-4d2f-9de0-6f92dc3b5eb8
+    qType: childObject
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+...

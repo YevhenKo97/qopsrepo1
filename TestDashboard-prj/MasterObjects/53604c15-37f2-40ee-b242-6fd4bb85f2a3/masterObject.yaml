@@ -1,0 +1,126 @@
+Children: []
+Id: 53604c15-37f2-40ee-b242-6fd4bb85f2a3
+Name: 
+Properties:
+  background:
+    isUsed: false
+    position: topLeft
+    size: auto
+    url: {}
+  components: 
+  disableNavMenu: false
+  footnote: ""
+  images: []
+  markdown: |2-
+
+    =[](nHpRMb)
+  masterVersion: 0.96
+  qHyperCubeDef:
+    qCalcCond: {}
+    qCalcCondition:
+      qCond: {}
+      qMsg: {}
+    qColumnOrder: []
+    qDimensions: []
+    qDynamicScript: []
+    qExpansionState: []
+    qInitialDataFetch:
+    - qHeight: 1
+      qLeft: 0
+      qTop: 0
+      qWidth: 1
+    qInterColumnSortOrder:
+    - 0
+    qLayoutExclude:
+      qHyperCubeDef:
+        qCalcCond: {}
+        qCalcCondition:
+          qCond: {}
+          qMsg: {}
+        qColumnOrder: []
+        qDimensions: []
+        qDynamicScript: []
+        qExpansionState: []
+        qInitialDataFetch: []
+        qInterColumnSortOrder: []
+        qMaxStackedCells: 5000
+        qMeasures: []
+        qMode: S
+        qNoOfLeftDims: -1
+        qPseudoDimPos: -1
+        qReductionMode: N
+        qTitle: {}
+    qMaxStackedCells: 5000
+    qMeasures:
+    - qAttributeDimensions: []
+      qAttributeExpressions: []
+      qCalcCond: {}
+      qCalcCondition:
+        qCond: {}
+        qMsg: {}
+      qDef:
+        autoSort: true
+        cId: nHpRMb
+        numFormatFromTemplate: true
+        qAccumulate: 0
+        qActiveExpression: 0
+        qDef: |
+          'Delivered: $(=$(vNumKM($(#=[Emails Delivered (MC)]),0.0))) ($(=coalesce(NUM(([Emails Delivered (MC)] / [Emails Delivered Previous (MC)])-1, '+0.0%;-0.0%;_'),' ')));'
+          &
+          ' Open Rate: $(=Num($(=[Emails Open Rate% (MC)]),'0%')) ($(=coalesce(NUM(([Emails Open Rate% (MC)] - [Emails Open Rate% Previous (MC)])*100, '+0.0pp;-0.0pp;_'),' ')));'
+          &
+          ' Click Trough Rate: $(=Num($(=[Emails CTR% (MC)]),'0.0%')) ($(=coalesce(NUM(([Emails CTR% (MC)] - [Emails CTR% Previous (MC)])*100, '+0.0pp;-0.0pp;_'),' ')));'
+          &
+          ' Bounce Rate: $(=Num($(=[Emails Bounce Rate% (MC)]),'0.0%')) ($(=coalesce(NUM(([Emails Bounce Rate% (MC)] - [Emails Bounce Rate% Previous (MC)])*100, '+0.0pp;-0.0pp;_'),' ')));'
+          &
+          ' Unsubscribe Rate: $(=Num($(=[Emails Unsubscribed Rate% (MC)]),'0.00%')) ($(=coalesce(NUM(([Emails Unsubscribed Rate% (MC)] - [Emails Unsubscribed Rate% Previous (MC)])*100, '+0.00pp;-0.00pp;_'),' ')));'
+        qExpressions: []
+        qGrouping: N
+        qNumFormat:
+          qnDec: 10
+          qType: U
+          qUseThou: 0
+        qTags: []
+      qMiniChartDef:
+        qAttributeExpressions: []
+        qMaxNumberPoints: -1
+        qOtherTotalSpec:
+          qApplyEvenWhenPossiblyWrongResult: true
+          qForceBadValueKeeping: true
+          qOtherCounted: {}
+          qOtherLimit: {}
+          qOtherLimitMode: OTHER_GT_LIMIT
+          qOtherMode: OTHER_OFF
+          qOtherSortMode: OTHER_SORT_DESCENDING
+          qReferencedExpression: {}
+          qTotalMode: TOTAL_OFF
+        qSortBy:
+          qExpression: {}
+      qSortBy:
+        qExpression: {}
+        qSortByLoadOrder: 1
+        qSortByNumeric: -1
+      qTrendLines: []
+    qMode: S
+    qNoOfLeftDims: -1
+    qPseudoDimPos: -1
+    qReductionMode: N
+    qSuppressMeasureTotals: true
+    qTitle: {}
+  qInfo:
+    qId: 53604c15-37f2-40ee-b242-6fd4bb85f2a3
+    qType: masterobject
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Text - Analytical connection string MC
+  responsive: all
+  script: ""
+  showDetails: true
+  showDetailsExpression: false
+  showTitles: false
+  subtitle: ""
+  title: ""
+  visualization: text-image
+QOpsVersion: 3.0.2
+...

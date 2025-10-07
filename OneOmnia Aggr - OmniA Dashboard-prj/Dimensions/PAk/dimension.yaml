@@ -1,0 +1,24 @@
+Id: PAk
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.9090840127122854"
+      colorMapRef: PAk
+      hasValueColors: false
+    qFieldDefs:
+    - ='$(=$(vFocus_Dimension_Web2))'
+    qFieldLabels:
+    - Focus_Dimension_Web2
+    qGrouping: N
+    title: Focus_Dimension_Web2
+  qInfo:
+    qId: PAk
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags:
+    - Web
+    title: Focus_Dimension_Web2
+QOpsVersion: 3.0.2
+...

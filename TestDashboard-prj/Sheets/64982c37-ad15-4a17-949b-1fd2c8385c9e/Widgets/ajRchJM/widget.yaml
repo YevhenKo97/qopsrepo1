@@ -1,0 +1,24 @@
+Children:
+- 2cfcae0f-2bd7-4378-bbe4-981b60323459
+- 0a3ad219-390a-491b-a80d-7415098cfa18
+- 8d0910a2-7d8a-418e-8315-e85f70b9ac20
+- e9cc8b98-c24a-4377-8751-3db56cd1474e
+- 92d9dd98-ba9b-459c-9120-ec31d44fe51c
+- 50c1b45b-c6d5-43d8-8b2b-c8c708169b24
+- a277de5f-4e56-4946-96f3-7c5788eb7952
+- eaf30a88-dee3-41ae-9007-ac4d90025618
+Column: 0
+Height: 2
+Id: ajRchJM
+Properties:
+  qExtendsId: 10908455-e752-40c0-a9a9-804abeb206c5
+  qInfo:
+    qId: ajRchJM
+    qType: sn-layout-container
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 0
+Title: ""
+Type: sn-layout-container
+Width: 24
+...

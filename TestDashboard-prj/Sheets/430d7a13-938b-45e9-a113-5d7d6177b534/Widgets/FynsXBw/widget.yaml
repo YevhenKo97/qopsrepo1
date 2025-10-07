@@ -1,0 +1,16 @@
+Children: []
+Column: 27
+Height: 6
+Id: FynsXBw
+Properties:
+  qExtendsId: 56bc8630-777a-4b7e-b7da-0be49cf73911
+  qInfo:
+    qId: FynsXBw
+    qType: filterpane
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 0
+Title: Geo Email
+Type: filterpane
+Width: 4
+...

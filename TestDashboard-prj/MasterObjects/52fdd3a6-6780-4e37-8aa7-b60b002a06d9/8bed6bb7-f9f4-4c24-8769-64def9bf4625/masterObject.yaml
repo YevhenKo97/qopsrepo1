@@ -1,0 +1,12 @@
+Children: []
+Id: 8bed6bb7-f9f4-4c24-8769-64def9bf4625
+Name: 
+Properties:
+  childRefId: tjrZkTp
+  qExtendsId: 6410ac69-6c00-463c-afa7-38763b1021d8
+  qInfo:
+    qId: 8bed6bb7-f9f4-4c24-8769-64def9bf4625
+    qType: childObject
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+...

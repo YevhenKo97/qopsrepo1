@@ -1,0 +1,29 @@
+Id: adba3bf1-0cc4-494a-878f-4ef2ffaf20dd
+Name: 
+Properties:
+  qInfo:
+    qId: adba3bf1-0cc4-494a-878f-4ef2ffaf20dd
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '{<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis),$(vFunction),$(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis)>}($(vKPI_Webinar_Attended))'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Webinar Attended
+    qLabelExpression: "'$(vLabel_webinar_attended)'"
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - Webinar
+    title: Webinar Attended
+QOpsVersion: 3.0.2
+...

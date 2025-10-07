@@ -1,0 +1,30 @@
+Id: 1f05b0a8-8a5a-4322-b650-1c121c663a47
+Name: 
+Properties:
+  qInfo:
+    qId: 1f05b0a8-8a5a-4322-b650-1c121c663a47
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    numFormatFromTemplate: true
+    qActiveExpression: 0
+    qDef: '{<Country=P({1<[Subregion 1]=P({1<Country=$::Country>}[Subregion 1])>}Country)>}[All_Targeted_HCPs - extented]'
+    qExpressions: []
+    qGrouping: N
+    qLabel: All_Targeted_HCPs - Geo Aggr Country - extended
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - Engagement
+    - SALSA
+    title: All_Targeted_HCPs - Geo Aggr Country - extended
+QOpsVersion: 3.0.2
+...

@@ -1,0 +1,12 @@
+Children: []
+Id: 7355b9f7-2e32-4d53-ae73-67b40c1787fb
+Name: 
+Properties:
+  childRefId: mtjHaJd
+  qExtendsId: 5b2dbbbc-8fb4-41ed-aca8-c325e571ad72
+  qInfo:
+    qId: 7355b9f7-2e32-4d53-ae73-67b40c1787fb
+    qType: childObject
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+...

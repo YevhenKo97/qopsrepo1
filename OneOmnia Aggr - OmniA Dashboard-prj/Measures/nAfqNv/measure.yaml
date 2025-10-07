@@ -1,0 +1,28 @@
+Id: nAfqNv
+Name: 
+Properties:
+  qInfo:
+    qId: nAfqNv
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '{<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis), $(vFunction), $(vAdditionalConditionsSetAnalysis)>} $(vKPI_Journey_Email_Templates_Count)            '
+    qExpressions: []
+    qGrouping: N
+    qLabel: 'Journey Emails Templates #'
+    qLabelExpression: "'Journey Emails Templates #'"
+    qNumFormat:
+      qDec: ','
+      qFmt: '#.##0'
+      qnDec: 2
+      qThou: .
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: 'Journey Emails Templates #'
+QOpsVersion: 3.0.2
+...

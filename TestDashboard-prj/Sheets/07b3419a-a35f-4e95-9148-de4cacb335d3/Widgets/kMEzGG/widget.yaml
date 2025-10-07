@@ -1,0 +1,16 @@
+Children: []
+Column: 0
+Height: 10
+Id: kMEzGG
+Properties:
+  qExtendsId: 30a521d8-c28b-4da8-b88e-3e3f97c96575
+  qInfo:
+    qId: kMEzGG
+    qType: sn-layout-container
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 22
+Title: "'$(vFocus_Dimension_MC_Select3)' & ' Wise Email Delivered' & $(vTitle_header)"
+Type: sn-layout-container
+Width: 18
+...

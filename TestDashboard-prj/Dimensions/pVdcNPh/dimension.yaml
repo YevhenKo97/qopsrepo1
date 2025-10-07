@@ -1,0 +1,23 @@
+Id: pVdcNPh
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.8048168723342322"
+      hasValueColors: false
+    qFieldDefs:
+    - Campaign ID
+    qFieldLabels:
+    - Campaign ID
+    qGrouping: N
+    qLabelExpression: "'Campaign ID'"
+    title: Campaign ID
+  qInfo:
+    qId: pVdcNPh
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Campaign ID
+QOpsVersion: 3.0.2
+...

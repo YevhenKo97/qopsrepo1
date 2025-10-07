@@ -1,0 +1,12 @@
+Children: []
+Id: 1147307f-a12f-46ea-aee6-7c50b3ee3448
+Name: 
+Properties:
+  childRefId: vXdkhpE
+  qExtendsId: 4626034c-d2a2-4a6f-904c-39af6b5ac8d0
+  qInfo:
+    qId: 1147307f-a12f-46ea-aee6-7c50b3ee3448
+    qType: childObject
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+...

@@ -1,0 +1,29 @@
+Id: edPaX
+Name: 
+Properties:
+  qInfo:
+    qId: edPaX
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    numFormatFromTemplate: true
+    qActiveExpression: 0
+    qDef: "{<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis),$(vFunction),$(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis),[Campaign ID]-={$null, 'None'}>}($(vAllHCP))"
+    qExpressions: []
+    qGrouping: N
+    qLabel: 'Campaign audience # HCPs'
+    qLabelExpression: "='Campaign audience # HCPs'"
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: 'Campaign audience # HCPs'
+QOpsVersion: 3.0.2
+...

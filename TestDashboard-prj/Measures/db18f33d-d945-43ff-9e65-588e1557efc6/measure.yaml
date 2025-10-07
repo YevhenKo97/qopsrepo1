@@ -1,0 +1,29 @@
+Id: db18f33d-d945-43ff-9e65-588e1557efc6
+Name: 
+Properties:
+  qInfo:
+    qId: db18f33d-d945-43ff-9e65-588e1557efc6
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    numFormatFromTemplate: true
+    qActiveExpression: 0
+    qDef: "{<[Exchange Type]={'Indirect'}>}[All Interactions LY RQ]"
+    qExpressions: []
+    qGrouping: N
+    qLabel: Indirect Interactions LY RQ
+    qLabelExpression: "'Indirect Interactions'"
+    qNumFormat:
+      qDec: .
+      qnDec: 2
+      qThou: ','
+      qType: U
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - M&D
+    title: Indirect Interactions LY RQ
+QOpsVersion: 3.0.2
+...

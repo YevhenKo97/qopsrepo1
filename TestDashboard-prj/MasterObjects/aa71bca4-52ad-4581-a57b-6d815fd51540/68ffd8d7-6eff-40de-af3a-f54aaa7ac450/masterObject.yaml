@@ -1,0 +1,12 @@
+Children: []
+Id: 68ffd8d7-6eff-40de-af3a-f54aaa7ac450
+Name: 
+Properties:
+  childRefId: thQPndE
+  qExtendsId: 7a25f5b4-ed19-4d08-8e01-3c24a7f43f1f
+  qInfo:
+    qId: 68ffd8d7-6eff-40de-af3a-f54aaa7ac450
+    qType: childObject
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+...

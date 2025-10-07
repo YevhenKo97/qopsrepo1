@@ -1,0 +1,35 @@
+Id: 2ebe497d-5a68-4e62-a2e7-dfae79366542
+Name: 
+Properties:
+  qInfo:
+    qId: 2ebe497d-5a68-4e62-a2e7-dfae79366542
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: |-
+      //FIXME: MC all Opened + RTE Unique opened? shouldn't be both same Unique both?
+      {<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis),$(vFunction),$(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis)>}
+      rangesum(
+         $(vKPI_MC_Email_Opened)
+        ,$(vKPI_RTE_Email_Opened)
+        )
+    qExpressions: []
+    qGrouping: N
+    qLabel: Emails First Opened (MC)
+    qLabelExpression: ='Opened'
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - Marketing Cloud
+    title: Emails First Opened (MC)
+QOpsVersion: 3.0.2
+...

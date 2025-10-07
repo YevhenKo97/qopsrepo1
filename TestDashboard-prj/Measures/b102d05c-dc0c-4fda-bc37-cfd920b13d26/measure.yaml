@@ -1,0 +1,29 @@
+Id: b102d05c-dc0c-4fda-bc37-cfd920b13d26
+Name: 
+Properties:
+  qInfo:
+    qId: b102d05c-dc0c-4fda-bc37-cfd920b13d26
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '{<$(vAccount_Type),$(vAccount_Status),$(vRolling 3 month),$(vFunction),$(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis)>}($(vKPI_MC_Email_Delivered))'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Emails Delivered (MC) RQ
+    qLabelExpression: ='$(vLabel_email_delivered)'
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: MC Emails Delivered KPI counts all distinct emails that have been successfully delivered to the HCPs. It is equal to the amount of sent emails minus the number of bounced emails(not delivered).
+    tags:
+    - Marketing Cloud
+    title: Emails Delivered (MC) RQ
+QOpsVersion: 3.0.2
+...

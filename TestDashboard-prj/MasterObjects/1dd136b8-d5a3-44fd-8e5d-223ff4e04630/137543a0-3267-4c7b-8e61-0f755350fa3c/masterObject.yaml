@@ -1,0 +1,47 @@
+Children: []
+Id: 137543a0-3267-4c7b-8e61-0f755350fa3c
+Name: 
+Properties:
+  disableNavMenu: false
+  footnote: ""
+  qInfo:
+    qId: 137543a0-3267-4c7b-8e61-0f755350fa3c
+    qType: listbox
+  qListObjectDef:
+    disableNavMenu: false
+    footnote: ""
+    qDef:
+      autoSort: true
+      cId: kxfxasY
+      qActiveField: 0
+      qFieldDefs:
+      - =Channel
+      qFieldLabels:
+      - =Channel
+      qGrouping: N
+      qNumberPresentations: []
+      qSortCriterias:
+      - qExpression: {}
+        qSortByAscii: 1
+        qSortByLoadOrder: 1
+        qSortByNumeric: 1
+        qSortByState: 1
+    qExpressions: []
+    qFrequencyMode: N
+    qInitialDataFetch: []
+    qOtherTotalSpec: {}
+    qShowAlternatives: true
+    showDetails: false
+    showDetailsExpression: false
+    showTitles: true
+    subtitle: ""
+    title: ""
+  qMetaDef: {}
+  showDetails: false
+  showDetailsExpression: false
+  showTitles: true
+  subtitle: ""
+  title: Channel
+  visualization: listbox
+QOpsVersion: 3.0.2
+...

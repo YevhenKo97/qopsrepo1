@@ -1,0 +1,28 @@
+Id: a3cfe80d-47c3-4dd9-a461-4f0b7cb4401e
+Name: 
+Properties:
+  qInfo:
+    qId: a3cfe80d-47c3-4dd9-a461-4f0b7cb4401e
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: " {<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis_Previous), $(vFunction), $(vAdditionalConditionsSetAnalysis)>} $(vKPI_Journey_Clicked_HCP_Count)"
+    qExpressions: []
+    qGrouping: N
+    qLabel: 'Journey #HCP Clicked - Previous'
+    qLabelExpression: "'Journey #HCP Clicked - Previous'"
+    qNumFormat:
+      qDec: ','
+      qFmt: '#.##0'
+      qnDec: 2
+      qThou: .
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: 'Journey #HCP Clicked - Previous'
+QOpsVersion: 3.0.2
+...

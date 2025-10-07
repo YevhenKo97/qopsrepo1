@@ -1,0 +1,29 @@
+Id: d30ddedb-753a-4490-96c3-03bb15858eef
+Name: 
+Properties:
+  qInfo:
+    qId: d30ddedb-753a-4490-96c3-03bb15858eef
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '{<$(vAccount_Type),$(vAccount_Status),$(vFunction), $(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis),$(vTimeline_Interactions_SetAnalysis)>} $(vKPI_Attainment_CycleProgress)'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Cycle Progress - based on Timeline
+    qLabelExpression: ='Cycle Progress'
+    qNumFormat:
+      qDec: ','
+      qFmt: 0,0%
+      qnDec: 2
+      qThou: .
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - Attainment
+    title: Cycle Progress - based on Timeline
+QOpsVersion: 3.0.2
+...

@@ -1,0 +1,36 @@
+QOpsVersion: 3.0.2
+Sheet:
+  Approved: true
+  Description: ""
+  Id: 35005661-c064-4eb5-ae89-ac8e75070589
+  Owner:
+    userDirectory: DVSTS
+    userId: demo
+  Published: true
+  Title: OneOmniA
+SheetProperties:
+  Id: 35005661-c064-4eb5-ae89-ac8e75070589
+  Properties:
+    columns: 36
+    customRowBase: 12
+    gridMode: edit
+    gridResolution: large
+    height: 134
+    layoutOptions:
+      extendable: true
+      mobileLayout: LIST
+      sheetMode: RESPONSIVE
+    qChildListDef:
+      qData:
+        title: /title
+    qInfo:
+      qId: 35005661-c064-4eb5-ae89-ac8e75070589
+      qType: sheet
+    qMetaDef:
+      description: ""
+      title: OneOmniA
+    rank: 2
+    rows: 23
+    thumbnail:
+      qStaticContentUrlDef: {}
+...

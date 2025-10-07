@@ -1,0 +1,33 @@
+Id: 783025d6-98d2-46c9-88fa-0f5befbb2667
+Name: 
+Properties:
+  qInfo:
+    qId: 783025d6-98d2-46c9-88fa-0f5befbb2667
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: |-
+      //{<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis),$(vFunction), $(vAdditionalConditionsSetAnalysis)>}$(vKPI_RTE_Email_ClickThroughRate%)
+
+
+      [Emails Unique Clicked (RTE)] / [Emails Sent (RTE)]
+    qExpressions: []
+    qGrouping: N
+    qLabel: Emails CTR% (RTE)
+    qLabelExpression: ='$(vLabel_email_ctr)'
+    qNumFormat:
+      qDec: .
+      qFmt: 0.0%
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - RTE
+    title: Emails CTR% (RTE)
+QOpsVersion: 3.0.2
+...

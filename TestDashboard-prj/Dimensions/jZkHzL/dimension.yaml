@@ -1,0 +1,24 @@
+Id: jZkHzL
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.7185980451807139"
+      colorMapRef: jZkHzL
+      hasValueColors: false
+    qFieldDefs:
+    - Territory
+    qFieldLabels:
+    - ""
+    qGrouping: N
+    qLabelExpression: ='Territory'
+    title: Territory
+  qInfo:
+    qId: jZkHzL
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Territory
+QOpsVersion: 3.0.2
+...

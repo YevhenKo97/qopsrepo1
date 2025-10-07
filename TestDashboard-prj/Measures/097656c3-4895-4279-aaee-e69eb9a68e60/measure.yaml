@@ -1,0 +1,31 @@
+Id: 097656c3-4895-4279-aaee-e69eb9a68e60
+Name: 
+Properties:
+  qInfo:
+    qId: 097656c3-4895-4279-aaee-e69eb9a68e60
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: |-
+      if(match('$(=Aggr(If(Rank([All Interactions RQ]) = 2,Channel),Channel))','MC Email','Corp. Email')>0, 'OR *: '& Text(Num([Emails Open Rate% (MC) RQ],'0.0%')),
+      If('$(=Aggr(If(Rank([All Interactions RQ]) = 2,Channel),Channel))'='RTE','OR *: '& Text(Num([Emails Open Rate% (RTE) RQ],'0.0%')),''))
+    qExpressions: []
+    qGrouping: N
+    qLabel: MDD2
+    qLabelExpression: "'Open Rate %'"
+    qNumFormat:
+      qDec: .
+      qFmt: 0.0%
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - M&D
+    title: MDD2
+QOpsVersion: 3.0.2
+...

@@ -1,0 +1,38 @@
+QOpsVersion: 3.0.2
+Sheet:
+  Approved: true
+  Description: ""
+  Id: 6cac823b-d97a-4296-a0c9-036eee35fdb7
+  Owner:
+    userDirectory: DVSTS
+    userId: demo
+  Published: true
+  Title: Web Trend Analysis
+SheetProperties:
+  Id: 6cac823b-d97a-4296-a0c9-036eee35fdb7
+  Properties:
+    columns: 36
+    descriptionExpression:
+      qStringExpression:
+        qExpr: "'See overall Web Interactions. Drill Down to a particular Country or Domain and find out the most relevant Pages. Explore where most of the visitors are coming from and how long they stay.'"
+    gridMode: edit
+    gridResolution: large
+    height: 198
+    layoutOptions:
+      extendable: true
+      mobileLayout: LIST
+      sheetMode: RESPONSIVE
+    qChildListDef:
+      qData:
+        title: /title
+    qInfo:
+      qId: 6cac823b-d97a-4296-a0c9-036eee35fdb7
+      qType: sheet
+    qMetaDef:
+      description: ""
+      title: Web Trend Analysis
+    rank: -1.8125
+    rows: 30
+    thumbnail:
+      qStaticContentUrlDef: {}
+...

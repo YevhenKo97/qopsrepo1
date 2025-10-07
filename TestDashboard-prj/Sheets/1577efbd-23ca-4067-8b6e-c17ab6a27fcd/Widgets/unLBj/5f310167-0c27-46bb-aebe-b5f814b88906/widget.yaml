@@ -1,0 +1,16 @@
+Children: []
+Column: 0
+Height: 0
+Id: 5f310167-0c27-46bb-aebe-b5f814b88906
+Properties:
+  qExtendsId: 868354c7-1112-42f3-b07c-88de102f4c9d
+  qInfo:
+    qId: 5f310167-0c27-46bb-aebe-b5f814b88906
+    qType: childObject
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 0
+Title: Period
+Type: childObject
+Width: 0
+...

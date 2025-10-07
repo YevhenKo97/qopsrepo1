@@ -1,0 +1,409 @@
+Children: []
+Column: 3
+Height: 6
+Id: cJZUhV
+Properties:
+  color:
+    auto: true
+    autoMinMax: true
+    dimensionScheme: "12"
+    expressionIsColor: true
+    expressionLabel: ""
+    formatting:
+      numFormatFromTemplate: true
+    measureMax: 10
+    measureMin: 0
+    measureScheme: sg
+    mode: primary
+    paletteColor:
+      index: 6
+    persistent: true
+    reverseScheme: false
+    useBaseColors: off
+    useDimColVal: true
+    useMeasureGradient: true
+  components: []
+  dataPoint:
+    show: true
+    showLabels: auto
+    showSegmentLabels: false
+    showTotalLabels: true
+  dimensionAxis:
+    axisDisplayMode: auto
+    continuousAuto: false
+    dock: near
+    label: auto
+    maxVisibleItems: 10
+    show: labels
+  disableNavMenu: false
+  footnote: ""
+  gridLine:
+    auto: true
+    spacing: 2
+  legend:
+    dock: auto
+    show: true
+    showTitle: false
+  lineType: line
+  measureAxis:
+    autoMinMax: true
+    dock: near
+    logarithmic: false
+    max: 10
+    min: 0
+    minMax: min
+    show: none
+    spacing: 1
+  nullMode: gap
+  orientation: horizontal
+  preferContinuousAxis: false
+  qHyperCubeDef:
+    columnOrder:
+    - 0
+    - 1
+    columnWidths:
+    - -1
+    - -1
+    qAlwaysFullyExpanded: true
+    qCalcCond: {}
+    qCalcCondition:
+      qCond: {}
+      qMsg: {}
+    qColumnOrder:
+    - 0
+    - 1
+    - 2
+    qDimensions:
+    - othersLabel: Others
+      qAttributeDimensions: []
+      qAttributeExpressions: []
+      qCalcCond: {}
+      qCalcCondition:
+        qCond: {}
+        qMsg: {}
+      qDef:
+        autoSort: true
+        cId: kUThkAZ
+        othersLabel: Others
+        qActiveField: 0
+        qFieldDefs:
+        - Month Year
+        qFieldLabels:
+        - ""
+        qGrouping: N
+        qNumberPresentations: []
+        qSortCriterias:
+        - qExpression: {}
+          qSortByAscii: 1
+          qSortByLoadOrder: 1
+          qSortByNumeric: 1
+      qOtherLabel:
+        qv: Others
+      qOtherTotalSpec:
+        qApplyEvenWhenPossiblyWrongResult: true
+        qForceBadValueKeeping: true
+        qOtherCounted:
+          qv: "10"
+        qOtherLimit:
+          qv: "0"
+        qOtherLimitMode: OTHER_GE_LIMIT
+        qOtherMode: OTHER_OFF
+        qOtherSortMode: OTHER_SORT_DESCENDING
+        qReferencedExpression: {}
+        qTotalMode: TOTAL_OFF
+      qTotalLabel: {}
+    - othersLabel: Others
+      qAttributeDimensions: []
+      qAttributeExpressions: []
+      qCalcCond: {}
+      qCalcCondition:
+        qCond: {}
+        qMsg: {}
+      qDef:
+        autoSort: true
+        cId: TwhxXV
+        othersLabel: Others
+        qActiveField: 0
+        qFieldDefs:
+        - Channel
+        qFieldLabels:
+        - ""
+        qGrouping: N
+        qNumberPresentations: []
+        qSortCriterias:
+        - qExpression: {}
+          qSortByAscii: 1
+          qSortByLoadOrder: 1
+          qSortByNumeric: 1
+        textAlign:
+          align: left
+          auto: true
+      qOtherLabel:
+        qv: Others
+      qOtherTotalSpec:
+        qApplyEvenWhenPossiblyWrongResult: true
+        qForceBadValueKeeping: true
+        qOtherCounted:
+          qv: "10"
+        qOtherLimit:
+          qv: "0"
+        qOtherLimitMode: OTHER_GE_LIMIT
+        qOtherMode: OTHER_OFF
+        qOtherSortMode: OTHER_SORT_DESCENDING
+        qReferencedExpression: {}
+        qTotalMode: TOTAL_OFF
+      qTotalLabel: {}
+    qDynamicScript: []
+    qExpansionState: []
+    qInitialDataFetch:
+    - qHeight: 500
+      qLeft: 0
+      qTop: 0
+      qWidth: 17
+    qInterColumnSortOrder:
+    - 0
+    - 2
+    - 1
+    qLayoutExclude:
+      qHyperCubeDef:
+        qCalcCond: {}
+        qCalcCondition:
+          qCond: {}
+          qMsg: {}
+        qColumnOrder: []
+        qDimensions: []
+        qDynamicScript: []
+        qExpansionState: []
+        qInitialDataFetch: []
+        qInterColumnSortOrder: []
+        qMaxStackedCells: 5000
+        qMeasures: []
+        qMode: S
+        qNoOfLeftDims: -1
+        qPseudoDimPos: -1
+        qReductionMode: N
+        qTitle: {}
+    qMaxStackedCells: 5000
+    qMeasures:
+    - qAttributeDimensions: []
+      qAttributeExpressions: []
+      qCalcCond: {}
+      qCalcCondition:
+        qCond: {}
+        qMsg: {}
+      qDef:
+        autoSort: true
+        cId: fBLkPkt
+        isCustomFormatted: false
+        numFormatFromTemplate: true
+        qAccumulate: 0
+        qActiveExpression: 0
+        qAggrFunc: Expr
+        qDef: '{<$(vTimeline_Interactions_SetAnalysis)>} Sum({<[_DataSource_Interaction]={1}>} Interaction_Qty)'
+        qExpressions: []
+        qGrouping: N
+        qLabel: Interactions Commercial - based on Timeline
+        qLabelExpression: ='Interactions'
+        qNumFormat:
+          qDec: ','
+          qFmt: '#.##0'
+          qnDec: 2
+          qThou: .
+          qType: F
+          qUseThou: 0
+        qTags: []
+        textAlign:
+          align: left
+          auto: true
+      qMiniChartDef:
+        qAttributeExpressions: []
+        qMaxNumberPoints: -1
+        qOtherTotalSpec:
+          qApplyEvenWhenPossiblyWrongResult: true
+          qForceBadValueKeeping: true
+          qOtherCounted: {}
+          qOtherLimit: {}
+          qOtherLimitMode: OTHER_GT_LIMIT
+          qOtherMode: OTHER_OFF
+          qOtherSortMode: OTHER_SORT_DESCENDING
+          qReferencedExpression: {}
+          qTotalMode: TOTAL_OFF
+        qSortBy:
+          qExpression: {}
+      qSortBy:
+        qExpression: {}
+        qSortByLoadOrder: 1
+        qSortByNumeric: -1
+      qTrendLines: []
+    qMode: K
+    qNoOfLeftDims: -1
+    qPseudoDimPos: -1
+    qReductionMode: N
+    qSuppressMissing: true
+    qTitle: {}
+  qInfo:
+    qId: cJZUhV
+    qType: linechart
+  qLayoutExclude:
+    disabled:
+      barGrouping:
+        grouping: stacked
+      multiline:
+        wrapTextInCells: true
+        wrapTextInHeaders: true
+      qExtendsId: ""
+      scrolling:
+        horizontal: true
+        keepFirstColumnInView: false
+        keepFirstColumnInViewTouch: false
+      search:
+        sorting: auto
+      totals:
+        label: Totals
+        position: noTotals
+        show: true
+    quarantine:
+      conditionalColoring:
+        measures:
+          fBLkPkt:
+            segments:
+              limits: []
+              paletteColors:
+              - icon: dot
+                index: 6
+      conditionalShowHide:
+        dimensions:
+          TwhxXV:
+            qCond:
+              qv: ""
+            qMsg:
+              qv: ""
+        measures:
+          fBLkPkt:
+            qCond:
+              qv: ""
+            qMsg:
+              qv: ""
+      miniChartDef:
+        measures:
+          fBLkPkt:
+            qAttributeExpressions: []
+            qDef: ""
+            qLibraryId: ""
+            qMaxNumberPoints: -1
+            qNullSuppression: true
+            qOtherTotalSpec:
+              qApplyEvenWhenPossiblyWrongResult: true
+              qForceBadValueKeeping: true
+              qGlobalOtherGrouping: false
+              qOtherCollapseInnerDimensions: false
+              qOtherCounted:
+                qv: ""
+              qOtherLimit:
+                qv: ""
+              qOtherLimitMode: OTHER_GT_LIMIT
+              qOtherMode: OTHER_OFF
+              qOtherSortMode: OTHER_SORT_DESCENDING
+              qReferencedExpression:
+                qv: ""
+              qSuppressOther: true
+              qTotalMode: TOTAL_OFF
+            qSortBy:
+              qExpression:
+                qv: ""
+              qSortByAscii: 0
+              qSortByExpression: 0
+              qSortByFrequency: 0
+              qSortByGreyness: 0
+              qSortByLoadOrder: 0
+              qSortByNumeric: 0
+              qSortByState: 0
+      straightTableColumnWidths:
+        qHyperCubeDef.columnWidths:
+        - -1
+        - -1
+      tableRepresentation:
+        dimensions:
+          TwhxXV:
+            imageLabel: ""
+            imagePosition: topCenter
+            imageSetting: label
+            imageSize: fitHeight
+            imageUrl: ""
+            linkUrl: ""
+            type: text
+            urlLabel: ""
+            urlPosition: dimension
+        measures:
+          fBLkPkt:
+            imageLabel: ""
+            imagePosition: topCenter
+            imageSetting: label
+            imageSize: fitHeight
+            imageUrl: ""
+            indicator:
+              applySegmentColors: false
+              position: right
+              showTextValues: true
+            miniChart:
+              colors:
+                first:
+                  color: none
+                  index: 0
+                last:
+                  color: none
+                  index: 0
+                main:
+                  index: 6
+                max:
+                  color: none
+                  index: 0
+                min:
+                  color: none
+                  index: 0
+                negative:
+                  color: '#f93f17'
+                  index: 10
+                positive:
+                  index: 6
+              showDots: true
+              type: sparkline
+              yAxis:
+                position: auto
+                scale: local
+            type: text
+  qMetaDef: {}
+  refLine:
+    dimRefLines: []
+    refLines: []
+  script: ""
+  scrollbar: miniChart
+  scrollStartPos: 0
+  separateStacking: true
+  showDetails: false
+  showDetailsExpression: false
+  showDisclaimer: true
+  showMiniChartForContinuousAxis: true
+  showTitles: true
+  stackedArea: false
+  subtitle: ""
+  title:
+    qStringExpression:
+      qExpr: ='Interactions - $(vPeriod_Select)'
+  tooltip:
+    auto: true
+    chart:
+      style:
+        size: medium
+    data: {}
+    description: ""
+    hideBasic: false
+    title: ""
+  version: 1.28.0
+  visualization: linechart
+QOpsVersion: 3.0.2
+Row: 1
+Title: ='Interactions - $(vPeriod_Select)'
+Type: linechart
+Width: 12
+...

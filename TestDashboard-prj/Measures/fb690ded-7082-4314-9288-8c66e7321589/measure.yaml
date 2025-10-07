@@ -1,0 +1,32 @@
+Id: fb690ded-7082-4314-9288-8c66e7321589
+Name: 
+Properties:
+  qInfo:
+    qId: fb690ded-7082-4314-9288-8c66e7321589
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '{<$(vAccount_Type),$(vAccount_Status)>} $(vKPI_Account_Target_MCCP)'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Accounts Target - MCCP
+    qLabelExpression: ='Target Accounts (MCCP)'
+    qNumFormat:
+      qDec: ','
+      qFmt: '#.##0'
+      qnDec: 2
+      qThou: .
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: Number of target customers from MCCP
+    tags:
+    - Account
+    - Customer
+    - MCCP
+    - Target Customer
+    title: Accounts Target - MCCP
+QOpsVersion: 3.0.2
+...

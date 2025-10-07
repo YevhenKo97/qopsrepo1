@@ -1,0 +1,160 @@
+Children: []
+Column: 18
+Height: 2
+Id: tFrpLH
+Properties:
+  components: []
+  disableNavMenu: true
+  fontSize: M
+  footnote: ""
+  layoutBehavior: relative
+  openUrlInNewTab: true
+  qHyperCubeDef:
+    qCalcCond: {}
+    qCalcCondition:
+      qCond: {}
+      qMsg: {}
+    qColumnOrder: []
+    qDimensions: []
+    qDynamicScript: []
+    qExpansionState: []
+    qInitialDataFetch:
+    - qHeight: 10
+      qLeft: 0
+      qTop: 0
+      qWidth: 500
+    qInterColumnSortOrder:
+    - 0
+    qLayoutExclude:
+      qHyperCubeDef:
+        qCalcCond: {}
+        qCalcCondition:
+          qCond: {}
+          qMsg: {}
+        qColumnOrder: []
+        qDimensions: []
+        qDynamicScript: []
+        qExpansionState: []
+        qInitialDataFetch: []
+        qInterColumnSortOrder: []
+        qMaxStackedCells: 5000
+        qMeasures: []
+        qMode: S
+        qNoOfLeftDims: -1
+        qPseudoDimPos: -1
+        qReductionMode: N
+        qTitle: {}
+    qMaxStackedCells: 5000
+    qMeasures:
+    - qAttributeDimensions: []
+      qAttributeExpressions:
+      - autoSort: true
+        cId: YyUZpVu
+        id: customTooltipTitle
+        qAttribute: true
+        qExpression: ='Interactions In-Target% ($(vAccount_TargetType_FFE_Label))'
+        qNumFormat:
+          qnDec: 10
+          qType: U
+          qUseThou: 0
+      - autoSort: true
+        cId: VVNL
+        id: customTooltipDescription
+        qAttribute: true
+        qExpression: "=If('$(vAccount_TargetType_FFE_Select)'='MCCP' and '$(vChannel_Type_Select)'='Total Interactions', 'IMPORTANT: Marketing Cloud Emails are currently not linked to any cycle plan. This means selecting the target customer type option \"MCCP\" leads to all marketing cloud emails send to non-target customers. It is recommended to select either My Target or focus just on FFE Interactions.',' ')"
+        qNumFormat:
+          qnDec: 10
+          qType: U
+          qUseThou: 0
+      qCalcCond: {}
+      qCalcCondition:
+        qCond: {}
+        qMsg: {}
+      qDef:
+        autoSort: true
+        cId: BEVHK
+        conditionalColoring:
+          paletteSingleColor:
+            color: '#595959'
+            index: 20
+          segments:
+            limits: []
+            paletteColors:
+            - index: 6
+          singleColor: 3
+          useBaseColors: false
+          useConditionalColoring: false
+        measureAxis:
+          max: 100
+          min: 0
+        numFormatFromTemplate: true
+        qAccumulate: 0
+        qActiveExpression: 0
+        qExpressions: []
+        qGrouping: N
+        qTags: []
+        quarantine:
+          isCustomFormatted: false
+          qNumFormat: {}
+      qLibraryId: cd896a68-1054-435b-91fa-fd5025fe4dd1
+      qMiniChartDef:
+        qAttributeExpressions: []
+        qMaxNumberPoints: -1
+        qOtherTotalSpec:
+          qApplyEvenWhenPossiblyWrongResult: true
+          qForceBadValueKeeping: true
+          qOtherCounted: {}
+          qOtherLimit: {}
+          qOtherLimitMode: OTHER_GT_LIMIT
+          qOtherMode: OTHER_OFF
+          qOtherSortMode: OTHER_SORT_DESCENDING
+          qReferencedExpression: {}
+          qTotalMode: TOTAL_OFF
+        qSortBy:
+          qExpression: {}
+      qSortBy:
+        qExpression: {}
+        qSortByLoadOrder: 1
+        qSortByNumeric: -1
+      qTrendLines: []
+    qMode: S
+    qNoOfLeftDims: -1
+    qPseudoDimPos: -1
+    qReductionMode: N
+    qSuppressMissing: true
+    qTitle: {}
+  qInfo:
+    qId: tFrpLH
+    qType: kpi
+  qMetaDef: {}
+  script: ""
+  sheetLink: ""
+  showDetails: true
+  showDetailsExpression: false
+  showMeasureTitle: true
+  showSecondMeasureTitle: true
+  showTitles: false
+  subtitle: ""
+  textAlign: center
+  title: ""
+  tooltip:
+    auto: false
+    chart:
+      style:
+        size: medium
+    description:
+      qStringExpression:
+        qExpr: "=If('$(vAccount_TargetType_FFE_Select)'='MCCP' and '$(vChannel_Type_Select)'='Total Interactions', 'IMPORTANT: Marketing Cloud Emails are currently not linked to any cycle plan. This means selecting the target customer type option \"MCCP\" leads to all marketing cloud emails send to non-target customers. It is recommended to select either My Target or focus just on FFE Interactions.',' ')"
+    hideBasic: false
+    title:
+      qStringExpression:
+        qExpr: ='Interactions In-Target% ($(vAccount_TargetType_FFE_Label))'
+  useLink: false
+  version: 0.12.2
+  visualization: kpi
+QOpsVersion: 3.0.2
+Row: 7
+Title: ""
+Type: kpi
+Width: 4
+...

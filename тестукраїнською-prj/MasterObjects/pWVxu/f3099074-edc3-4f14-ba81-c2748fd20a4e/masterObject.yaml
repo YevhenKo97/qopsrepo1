@@ -1,0 +1,39 @@
+Children: []
+Id: f3099074-edc3-4f14-ba81-c2748fd20a4e
+Name: 
+Properties:
+  footnote: ""
+  qInfo:
+    qId: f3099074-edc3-4f14-ba81-c2748fd20a4e
+    qType: listbox
+  qListObjectDef:
+    qDef:
+      autoSort: false
+      cId: TQBKqcm
+      qActiveField: 0
+      qFieldDefs: []
+      qFieldLabels: []
+      qGrouping: N
+      qNumberPresentations: []
+      qSortCriterias:
+      - qExpression:
+          qv: =sum([Sales Amount])
+        qSortByAscii: 1
+        qSortByExpression: 1
+        qSortByLoadOrder: 1
+        qSortByNumeric: 1
+        qSortByState: 1
+      title: Sales Rep
+    qExpressions: []
+    qFrequencyMode: N
+    qInitialDataFetch: []
+    qLibraryId: UukqE
+    qOtherTotalSpec: {}
+    qShowAlternatives: true
+  qMetaDef: {}
+  showTitles: true
+  subtitle: ""
+  title: Sales Rep
+  visualization: listbox
+QOpsVersion: 3.0.2
+...

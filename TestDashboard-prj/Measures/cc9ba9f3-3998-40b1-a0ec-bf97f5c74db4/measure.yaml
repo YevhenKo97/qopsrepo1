@@ -1,0 +1,29 @@
+Id: cc9ba9f3-3998-40b1-a0ec-bf97f5c74db4
+Name: 
+Properties:
+  qInfo:
+    qId: cc9ba9f3-3998-40b1-a0ec-bf97f5c74db4
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    numFormatFromTemplate: true
+    qActiveExpression: 0
+    qDef: '{<$(vChannel_Remote)>}[All Interactions RQ]'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Remote Interactions RQ
+    qLabelExpression: "'Remote Interactions'"
+    qNumFormat:
+      qDec: .
+      qnDec: 2
+      qThou: ','
+      qType: U
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - M&D
+    title: Remote Interactions RQ
+QOpsVersion: 3.0.2
+...

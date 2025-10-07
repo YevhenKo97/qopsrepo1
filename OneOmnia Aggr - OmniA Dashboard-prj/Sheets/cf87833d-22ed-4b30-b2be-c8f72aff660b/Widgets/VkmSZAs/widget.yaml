@@ -1,0 +1,117 @@
+Children: []
+Column: 0
+Height: 3
+Id: VkmSZAs
+Properties:
+  background:
+    isUsed: false
+    position: topLeft
+    size: auto
+    url: {}
+  disableNavMenu: false
+  footnote: ""
+  images: []
+  markdown: |-
+    ^[%[Rep Triggered Email Opt\-Ins](2)
+    ](center)^[%[=[](LJyPX)](3)](center)
+  qHyperCubeDef:
+    qCalcCond: {}
+    qCalcCondition:
+      qCond: {}
+      qMsg: {}
+    qColumnOrder: []
+    qDimensions: []
+    qDynamicScript: []
+    qExpansionState: []
+    qInitialDataFetch: []
+    qInterColumnSortOrder:
+    - 0
+    qLayoutExclude:
+      qHyperCubeDef:
+        qCalcCond: {}
+        qCalcCondition:
+          qCond: {}
+          qMsg: {}
+        qColumnOrder: []
+        qDimensions: []
+        qDynamicScript: []
+        qExpansionState: []
+        qInitialDataFetch: []
+        qInterColumnSortOrder: []
+        qMaxStackedCells: 5000
+        qMeasures: []
+        qMode: S
+        qNoOfLeftDims: -1
+        qPseudoDimPos: -1
+        qReductionMode: N
+        qTitle: {}
+    qMaxStackedCells: 5000
+    qMeasures:
+    - qAttributeDimensions: []
+      qAttributeExpressions: []
+      qCalcCond: {}
+      qCalcCondition:
+        qCond: {}
+        qMsg: {}
+      qDef:
+        autoSort: true
+        cId: LJyPX
+        isCustomFormatted: false
+        numFormatFromTemplate: true
+        qAccumulate: 0
+        qActiveExpression: 0
+        qDef: "Count({$<[_DataSource_F_Consent]={1},_CurrentConsent={1},_ActiveOptIn={1},[Consent Type]={\"Opt-In\"},[Consent Channel Type]={\"1:1 Email\",\"1:1 Emails\"},$(=vTimeline_Interactions_SetAnalysis),$(=vFunction),$(=$3),$(=$4)>} Distinct Account_Cnt)\r\n\n\n\n/*If($(vOptIn_Total_Current(vConsent_RTE,vFocus_Function_SetAnalysis)) > 1000000, Num($(vOptIn_Total_Current(vConsent_RTE,vFocus_Function_SetAnalysis)) / 1000000, '#,##0.00M'), \n    If($(vOptIn_Total_Current(vConsent_RTE,vFocus_Function_SetAnalysis)) > 1000, Num($(vOptIn_Total_Current(vConsent_RTE,vFocus_Function_SetAnalysis)) / 1000, '#,##0.00k'),    \n       Num($(vOptIn_Total_Current(vConsent_RTE,vFocus_Function_SetAnalysis)), '#,##0')))\n       \n       vTimeline_Interactions_SetAnalysis,vFunction"
+        qExpressions: []
+        qGrouping: N
+        qLabelExpression: ='Rep Triggered Email Opt-Ins'
+        qNumFormat:
+          qDec: ','
+          qFmt: '#.##0'
+          qnDec: 2
+          qThou: .
+          qType: F
+          qUseThou: 0
+        qTags: []
+      qMiniChartDef:
+        qAttributeExpressions: []
+        qMaxNumberPoints: -1
+        qOtherTotalSpec:
+          qApplyEvenWhenPossiblyWrongResult: true
+          qForceBadValueKeeping: true
+          qOtherCounted: {}
+          qOtherLimit: {}
+          qOtherLimitMode: OTHER_GT_LIMIT
+          qOtherMode: OTHER_OFF
+          qOtherSortMode: OTHER_SORT_DESCENDING
+          qReferencedExpression: {}
+          qTotalMode: TOTAL_OFF
+        qSortBy:
+          qExpression: {}
+      qSortBy:
+        qExpression: {}
+        qSortByLoadOrder: 1
+        qSortByNumeric: -1
+      qTrendLines: []
+    qMode: S
+    qNoOfLeftDims: -1
+    qPseudoDimPos: -1
+    qReductionMode: N
+    qTitle: {}
+  qInfo:
+    qId: VkmSZAs
+    qType: text-image
+  qMetaDef: {}
+  responsive: all
+  script: ""
+  showDetails: false
+  showDetailsExpression: false
+  showTitles: false
+  subtitle: ""
+  title: ""
+  visualization: text-image
+QOpsVersion: 3.0.2
+Row: 6
+Title: ""
+Type: text-image
+Width: 5
+...

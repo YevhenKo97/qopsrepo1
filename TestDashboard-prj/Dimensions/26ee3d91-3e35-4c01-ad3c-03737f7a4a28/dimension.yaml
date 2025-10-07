@@ -1,0 +1,23 @@
+Id: 26ee3d91-3e35-4c01-ad3c-03737f7a4a28
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.5745604546479441"
+      colorMapRef: kXCamC
+      hasValueColors: false
+    qFieldDefs:
+    - GlobalTopic
+    qFieldLabels:
+    - GlobalTopic
+    qGrouping: N
+    title: GlobalTopic
+  qInfo:
+    qId: 26ee3d91-3e35-4c01-ad3c-03737f7a4a28
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags: []
+    title: GlobalTopic
+QOpsVersion: 3.0.2
+...

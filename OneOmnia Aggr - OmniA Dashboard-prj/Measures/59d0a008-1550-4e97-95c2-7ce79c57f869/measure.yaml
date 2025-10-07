@@ -1,0 +1,29 @@
+Id: 59d0a008-1550-4e97-95c2-7ce79c57f869
+Name: 
+Properties:
+  qInfo:
+    qId: 59d0a008-1550-4e97-95c2-7ce79c57f869
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '{<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis),$(vFunction), $(vAdditionalConditionsSetAnalysis)>}$(vKPI_RTE_Email_UniqueClicked)'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Emails Unique Clicked (RTE)
+    qLabelExpression: ='$(vLabel_email_unique_clicked)'
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - RTE
+    title: Emails Unique Clicked (RTE)
+QOpsVersion: 3.0.2
+...

@@ -1,0 +1,24 @@
+Id: 94a4d2dd-216e-408a-b6d9-2c90cfd151a1
+Name: 
+Properties:
+  qInfo:
+    qId: 94a4d2dd-216e-408a-b6d9-2c90cfd151a1
+    qType: measure
+  qMeasure:
+    coloring: {}
+    qActiveExpression: 0
+    qDef: '[Unique Visitors Repeat Previous] / [Unique Visitors Previous]'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Repeat/Unique Visitor Rate Previous
+    qLabelExpression: "'Repeat/Unique Visitor  Previous %'"
+    qNumFormat:
+      qnDec: 10
+      qType: U
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Repeat/Unique Visitor Rate Previous
+QOpsVersion: 3.0.2
+...

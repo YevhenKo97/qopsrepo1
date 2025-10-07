@@ -1,0 +1,12 @@
+choiceValues:
+- "1"
+- "2"
+- "3"
+description: ""
+name: bogdan
+objectTypes:
+- Extension
+privileges: 
+QOpsVersion: 3.0.2
+valueType: Text
+...

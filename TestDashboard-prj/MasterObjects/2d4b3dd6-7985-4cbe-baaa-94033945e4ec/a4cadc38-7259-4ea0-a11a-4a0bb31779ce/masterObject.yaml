@@ -1,0 +1,12 @@
+Children: []
+Id: a4cadc38-7259-4ea0-a11a-4a0bb31779ce
+Name: 
+Properties:
+  childRefId: peppGmkw
+  qExtendsId: 83c6bda9-aba8-48ad-aa33-317bf9256b73
+  qInfo:
+    qId: a4cadc38-7259-4ea0-a11a-4a0bb31779ce
+    qType: childObject
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+...

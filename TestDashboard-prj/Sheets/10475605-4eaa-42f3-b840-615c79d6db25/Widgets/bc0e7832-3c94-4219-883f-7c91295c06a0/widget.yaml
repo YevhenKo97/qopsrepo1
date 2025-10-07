@@ -1,0 +1,16 @@
+Children: []
+Column: 28
+Height: 3
+Id: bc0e7832-3c94-4219-883f-7c91295c06a0
+Properties:
+  qExtendsId: daa88180-194b-4479-a4c0-53e4ad682dc5
+  qInfo:
+    qId: bc0e7832-3c94-4219-883f-7c91295c06a0
+    qType: VizlibKPI
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 5
+Title: CSM Service excellence K001
+Type: VizlibKPI
+Width: 4
+...

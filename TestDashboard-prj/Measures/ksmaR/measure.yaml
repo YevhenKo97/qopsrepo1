@@ -1,0 +1,29 @@
+Id: ksmaR
+Name: 
+Properties:
+  qInfo:
+    qId: ksmaR
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    numFormatFromTemplate: true
+    qActiveExpression: 0
+    qDef: '{<$(vAccount_Type),$(vAccount_Status),$(vFunction), [_Target_Customer_MyTarget_Territory]={1},Channel=,[Global Brand]=, $(vTimeline_Interactions_SetAnalysis), [_Interactions_Relevant] = {1}, $(=$(vCalendarExclusionSetAnalysis))>} count(distinct Account_Cnt) '
+    qExpressions: []
+    qGrouping: N
+    qLabel: All Targeted HCPs - nototal
+    qLabelExpression: "'All Targeted HCPs'"
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: All Targeted HCPs - nototal
+QOpsVersion: 3.0.2
+...

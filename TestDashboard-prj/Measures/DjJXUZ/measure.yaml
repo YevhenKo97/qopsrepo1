@@ -1,0 +1,28 @@
+Id: DjJXUZ
+Name: 
+Properties:
+  qInfo:
+    qId: DjJXUZ
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '{<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis),$(vFunction),$(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis),[_EmailDelivered]={1}>}($(vKPI_Journey_Total_HCP_Count))'
+    qExpressions: []
+    qGrouping: N
+    qLabel: 'Journey #HCP Delivered'
+    qLabelExpression: ='$(vLabel_Journeys_HCP_Delivered)'
+    qNumFormat:
+      qDec: ','
+      qFmt: '#.##0'
+      qnDec: 2
+      qThou: .
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: 'Journey #HCP Delivered'
+QOpsVersion: 3.0.2
+...

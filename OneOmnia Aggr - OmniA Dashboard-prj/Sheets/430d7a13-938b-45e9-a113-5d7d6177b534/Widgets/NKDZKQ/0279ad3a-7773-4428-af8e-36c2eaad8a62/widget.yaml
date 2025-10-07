@@ -1,0 +1,52 @@
+Children: []
+Column: 0
+Height: 0
+Id: 0279ad3a-7773-4428-af8e-36c2eaad8a62
+Properties:
+  disableNavMenu: false
+  footnote: ""
+  qInfo:
+    qId: 0279ad3a-7773-4428-af8e-36c2eaad8a62
+    qType: listbox
+  qListObjectDef:
+    disableNavMenu: false
+    footnote: ""
+    qDef:
+      autoSort: true
+      cId: TtagamP
+      qActiveField: 0
+      qFieldDefs:
+      - Contact Type
+      qFieldLabels:
+      - Contact Type
+      qGrouping: N
+      qNumberPresentations: []
+      qSortCriterias:
+      - qExpression: {}
+        qSortByAscii: 1
+        qSortByLoadOrder: 1
+        qSortByNumeric: 1
+        qSortByState: 1
+    qExpressions: []
+    qFrequencyMode: N
+    qInitialDataFetch: []
+    qOtherTotalSpec: {}
+    qShowAlternatives: true
+    showDetails: false
+    showDetailsExpression: false
+    showTitles: true
+    subtitle: ""
+    title: ""
+  qMetaDef: {}
+  showDetails: false
+  showDetailsExpression: false
+  showTitles: true
+  subtitle: ""
+  title: F2F/Remote
+  visualization: listbox
+QOpsVersion: 3.0.2
+Row: 0
+Title: F2F/Remote
+Type: listbox
+Width: 0
+...

@@ -1,0 +1,16 @@
+Children: []
+Column: 31
+Height: 2
+Id: KZyBCa
+Properties:
+  qExtendsId: b289a606-3b37-4153-8870-4c53ec37c76d
+  qInfo:
+    qId: KZyBCa
+    qType: qlik-variable-input
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 14
+Title: Focus Dimension
+Type: qlik-variable-input
+Width: 5
+...

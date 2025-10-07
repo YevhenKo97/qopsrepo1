@@ -1,0 +1,16 @@
+Children: []
+Column: 0
+Height: 10
+Id: muVjxJ
+Properties:
+  qExtendsId: 06ede4bc-2947-4b12-9b84-a3af588b4cce
+  qInfo:
+    qId: muVjxJ
+    qType: pivot-table
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 17
+Title: ='$(vLabel_chart_rte_email_details)' & $(vTitle_header)
+Type: pivot-table
+Width: 36
+...

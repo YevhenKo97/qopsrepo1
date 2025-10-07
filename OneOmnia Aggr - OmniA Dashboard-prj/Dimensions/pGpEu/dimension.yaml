@@ -1,0 +1,24 @@
+Id: pGpEu
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.43651843417381087"
+      colorMapRef: pGpEu
+      hasValueColors: false
+    qFieldDefs:
+    - Specialty 1
+    qFieldLabels:
+    - Specialty
+    qGrouping: N
+    qLabelExpression: "'Speciality'"
+    title: Specialty
+  qInfo:
+    qId: pGpEu
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Specialty
+QOpsVersion: 3.0.2
+...

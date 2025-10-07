@@ -1,0 +1,29 @@
+Id: 11817a2e-fc2b-4bb0-bec2-3b28486e8f4e
+Name: 
+Properties:
+  qInfo:
+    qId: 11817a2e-fc2b-4bb0-bec2-3b28486e8f4e
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '{<$(vAccount_Type),$(vAccount_Status),$(vCurrentYTD),$(vFunction),$(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis),Orchestrator={"Field"}>}($(vKPI_All_Interactions))'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Orchestrator Field YTD
+    qLabelExpression: "'Orchestrator Field'"
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - M&D
+    title: Orchestrator Field YTD
+QOpsVersion: 3.0.2
+...

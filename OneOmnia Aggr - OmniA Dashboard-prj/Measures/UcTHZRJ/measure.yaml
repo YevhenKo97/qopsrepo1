@@ -1,0 +1,30 @@
+Id: UcTHZRJ
+Name: 
+Properties:
+  qInfo:
+    qId: UcTHZRJ
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    numFormatFromTemplate: true
+    qActiveExpression: 0
+    qDef: |
+      IF([# Contacted HCPs - Heatmap - Previous] = 0, 0, [All Interactions - Previous] / [# Contacted HCPs - Heatmap - Previous])
+    qExpressions: []
+    qGrouping: N
+    qLabel: AVG Interactions per HCP - previous
+    qLabelExpression: ='AVG Interactions per HCP - previous'
+    qNumFormat:
+      qDec: ','
+      qFmt: '#.##0,0'
+      qnDec: 2
+      qThou: .
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: AVG Interactions per HCP - previous
+QOpsVersion: 3.0.2
+...

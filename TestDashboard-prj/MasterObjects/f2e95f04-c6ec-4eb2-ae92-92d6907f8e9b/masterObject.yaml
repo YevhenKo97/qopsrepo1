@@ -1,0 +1,752 @@
+Children: []
+Id: f2e95f04-c6ec-4eb2-ae92-92d6907f8e9b
+Name: 
+Properties:
+  allowselections: true
+  annotationManualPlacement: true
+  annotations: []
+  areaForecastBackgroundColor: '#3C43B7'
+  areaForecastOpacity: 0.6
+  as:
+    showASIcon: true
+  autoXAxisTicks: false
+  autoY2AxisTicks: false
+  autoYAxisTicks: false
+  axisSettings:
+    preserveLastTickXLabel: false
+    xAxisLabelRotation: -45
+  clearOverlapping: false
+  color:
+    auto: true
+    autoMinMax: true
+    colorPalette: category10
+    colorPaletteCustom: '#4477aa,#7db8da,#b6d7ea,#46c646,#f93f17,#ffcf02,#b0afae,#7b7a78,#545352'
+    consistent: false
+    dimensionScheme: "12"
+    expressionIsColor: true
+    expressionLabel: ""
+    formatting:
+      numFormatFromTemplate: true
+    measureMax: 10
+    measureMin: 0
+    measureScheme: sg
+    mode: primary
+    paletteColor:
+      index: 6
+    persistent: true
+    reverseScheme: false
+    scheme: colorScheme
+    useBaseColors: off
+    useDimColVal: true
+    useMeasureGradient: true
+    usePalette: true
+  colorByMeasure: ='#3C43B7'
+  colors:
+    reverse: false
+  colorSecondDimBy: dimension
+  confidenceArea: true
+  dataDrivenAnnotations: []
+  dataGaps: asConnections
+  dimCharLimit: 50
+  dimIsCharLimit: false
+  disableNavMenu: false
+  downloadingData: onlyInitial
+  extensionMeta:
+    author: Vizlib ltd.
+    bundle:
+      description: Vizlib is an advanced extension library for Qlik Sense offering a better way to communicate data by leveraging vizualisations, tables and control components. ........................................................... www.vizlib.com
+      id: vizlib-bundle
+      name: Vizlib Library
+    dependencies:
+      qlik-sense: '>=3.0.x'
+    description: Classic Line Chart which includes majority of QlikView functionality with extended formatting options and HTML support.
+    email: support@vizlib.com
+    homepage: Vizlib.com
+    icon: line-chart
+    iconChar: puzzle
+    iconPath: M14.5,9 L13,9 L13,3.3 C13,3.1 12.9,3 12.7,3 L8,3 L8,1.5 C8,0.7 7.3,0 6.5,0 C5.7,0 5,0.7 5,1.5 L5,3 L0.3,3 C0.1,3 0,3.1 0,3.3 L0,9 L1.5,9 C2.3,9 3,9.7 3,10.5 C3,11.3 2.3,12 1.5,12 L0,12 L0,15.7 C0,15.9 0.1,16 0.3,16 L5,16 L5,14.5 C5,13.7 5.7,13 6.5,13 C7.3,13 8,13.7 8,14.5 L8,16 L12.7,16 C12.9,16 13,15.9 13,15.7 L13,12 L14.5,12 C15.3,12 16,11.3 16,10.5 C16,9.7 15.3,9 14.5,9 Z
+    isLibraryItem: true
+    isThirdParty: true
+    keywords: qlik-sense, visualization
+    license: 2017 © Vizlib Ltd. - All rights reserved.
+    name: " Vizlib Line Chart v5.3.1"
+    preview: VizlibLineChart.png
+    previewIconURL: https://test-qliksense.merckgroup.com/extensions/VizlibLineChart/VizlibLineChart.png
+    repository: ""
+    tc: http://www.vizlib.com/termsandconditions/
+    template: VizlibLineChart
+    translationKey: ""
+    type: visualization
+    version: 5.3.1
+    visible: true
+  footnote: ""
+  forecastBackgroundGroup: auto
+  forecastingForecasts: 6
+  forecastingForecastsLinear: 6
+  forecastingForecastsLinearSlider: 6
+  forecastingForecastsScenario: 6
+  forecastingForecastsScenarioSlider: 6
+  forecastingIndicator: true
+  forecastingPeriod: 6
+  forecastingScenarioArray:
+  - cId: firstDefaultElement
+    exponentialGrowthPerPeriod: 15
+    exponentialGrowthPerPeriodSlider: 15
+    linearGrowthPerPeriod: 0
+    scenarioDisplayName: Scenario 1 (linear)
+    scenarioForecastColorType: auto
+    scenarioForecastValueColor: '#3C43B7'
+    scenarioForecastValueColorPicker:
+      color: '#3C43B7'
+      index: -1
+    scenarioName: Scenario 1
+    scenarioType: linear
+  forecastingSeasons: 3
+  forecastingType: predictive
+  forecastLine: solid
+  forecastLineColor: '#3C43B7'
+  forecastLineColoring: auto
+  gridAxis: left
+  gridcolor: '#d4d4d4'
+  gridcolorPicker:
+    color: '#ffffff'
+    index: -1
+  gridHorizontalThickness: 1
+  gridopacity: 0.9
+  gridstyle: dash
+  gridVerticalThickness: 1
+  isVizlibContextMenuEnabled: false
+  lengthOfPeriod: 12
+  lengthOfPeriodSlider: 12
+  linearRegressionArray:
+  - cId: firstRegression
+    forecastingSeasons: 6
+    forecastingSeasonsSlider: 6
+    linearForecastColorType: auto
+    linearForecastValueColor: '#3C43B7'
+    linearForecastValueColorPicker:
+      color: '#3C43B7'
+      index: -1
+    linearRegressionName: Linear regression 1
+    vzbPosComp2:
+    - 6
+  masterVersion: 0.96
+  maxRecords: "1000"
+  multiselect: true
+  outerColor: '#ffffff'
+  outerColorSwitch: true
+  predictive:
+    d: 1
+    D: 1
+    method: 0
+    optimizer: 6
+    p: 1
+    P: 2
+    q: 1
+    Q: 2
+    type: 1
+  presentation:
+    charLimit: 20
+    enableCharLimit: true
+    legendFontColorPicker:
+      color: '#555'
+      index: -1
+    legendFontColour: '#555'
+    legendFontSize: 12
+    legendHorizontalAlign: center
+    legendPosition: top
+    legendTitle: ""
+    legendTitleColor: '#555'
+    legendTitleColorPicker:
+      color: '#555'
+      index: -1
+    legendTitleFontSizeSlider: 12
+    legendTitleFontStyle: ""
+    legendTitleType: auto
+    legendVerticalAlign: center
+    pieInnerRadius: 15
+    pieOuterRadius: 30
+    secondDimensionMode: line
+    showLegend: true
+    showLegendTitle: false
+    showToolTips: true
+    stickyTooltip: sticky
+    zoomEnabled: true
+  props:
+    about: ""
+    alternateState: ""
+    icons:
+      showmaximize: false
+      showsnapshot: false
+  qHyperCubeDef:
+    qAlwaysFullyExpanded: true
+    qCalcCond: {}
+    qCalcCondition:
+      qCond: {}
+      qMsg: {}
+    qColumnOrder:
+    - 0
+    - 1
+    - 2
+    qDimensions:
+    - othersLabel: Others
+      presentation:
+        secondDimensionMode: line
+      qAttributeDimensions: []
+      qAttributeExpressions: []
+      qCalcCond: {}
+      qCalcCondition:
+        qCond: {}
+        qMsg: {}
+      qDef:
+        autoSort: true
+        cId: JLvtdm
+        othersLabel: Others
+        qActiveField: 0
+        qFieldDefs: []
+        qFieldLabels: []
+        qGrouping: N
+        qNumberPresentations: []
+        qSortCriterias:
+        - qExpression: {}
+          qSortByAscii: 1
+          qSortByLoadOrder: 1
+          qSortByNumeric: 1
+      qLibraryId: kpPddpY
+      qOtherLabel:
+        qv: Others
+      qOtherTotalSpec:
+        qApplyEvenWhenPossiblyWrongResult: true
+        qForceBadValueKeeping: true
+        qOtherCounted:
+          qv: "10"
+        qOtherLimit:
+          qv: "0"
+        qOtherLimitMode: OTHER_GE_LIMIT
+        qOtherMode: OTHER_OFF
+        qOtherSortMode: OTHER_SORT_DESCENDING
+        qReferencedExpression: {}
+        qTotalMode: TOTAL_OFF
+      qTotalLabel: {}
+      title: Focus Timeframe
+    qDynamicScript: []
+    qExpansionState: []
+    qInitialDataFetch:
+    - qHeight: 475
+      qLeft: 0
+      qTop: 0
+      qWidth: 21
+    qInterColumnSortOrder:
+    - 0
+    - 1
+    - 2
+    qLayoutExclude:
+      qHyperCubeDef:
+        qCalcCond: {}
+        qCalcCondition:
+          qCond: {}
+          qMsg: {}
+        qColumnOrder: []
+        qDimensions: []
+        qDynamicScript: []
+        qExpansionState: []
+        qInitialDataFetch: []
+        qInterColumnSortOrder: []
+        qMaxStackedCells: 5000
+        qMeasures: []
+        qMode: S
+        qNoOfLeftDims: -1
+        qPseudoDimPos: -1
+        qReductionMode: N
+        qTitle: {}
+    qMaxStackedCells: 5000
+    qMeasures:
+    - qAttributeDimensions: []
+      qAttributeExpressions:
+      - qAttribute: true
+        qExpression: ='#ffc832'
+      - qAttribute: true
+        qExpression: ='#3C43B7'
+      - qAttribute: true
+        qExpression: ='1'
+      - qAttribute: true
+        qExpression: ='#3C43B7'
+      - qAttribute: true
+        qExpression: ='fa-circle'
+      - qAttribute: true
+        qExpression: ='7'
+      - qAttribute: true
+        qExpression: =0
+      - qAttribute: true
+      - qAttribute: true
+        qExpression: ='1'
+      qCalcCond: {}
+      qCalcCondition:
+        qCond: {}
+        qMsg: {}
+      qDef:
+        autoSort: true
+        cId: fhrnQqA
+        custom:
+          areaForecastBackgroundColor: '#3C43B7'
+          areaForecastOpacity: 0.6
+          areaOpacity: 0.3
+          autoAdvancedPositionMode: false
+          axisPosition: left
+          confidenceArea: true
+          curveStyle: curveLinear
+          dataPointsMode: auto
+          dataPointsOpacity: 1
+          dataPointsPosition: center
+          excludedFromForecasting: true
+          forecastLine: solid
+          forecastLineColor: '#3C43B7'
+          forecastLineColoring: auto
+          icon: ""
+          iconpicker: ""
+          imageType: url
+          lineOpacity: 1
+          lineOpacityExp: "1"
+          lineStyle: solid
+          lineThickness: 3
+          markerType: symbol
+          regressionColor: '#c3c3c3'
+          regressionColorMode: false
+          regressionColorPicker:
+            color: '#c3c3c3'
+            index: -1
+          regressionEquationFontSize: 12
+          regressionEquationOpacityOffset: 0
+          regressionEquationPosition: middle
+          regressionEquationVerticalPosition: text-after-edge
+          regressionLineOpacity: 0.8
+          regressionLineStyle: dashed
+          regressionLineThickness: 2
+          regressionStep: 2
+          regressionType: linear
+          replaceTooltip: true
+          representationType: line
+          showDataPoints: true
+          showRegressionEquation: false
+          showRegressionLine: false
+          showSymbols: true
+          showValues: true
+          stackEnabled: false
+          symbol: circle
+          symbolSize: 4
+          symbolSizeSlider: 10
+          symbolUrl: ""
+          useDataPointsConditional: false
+          valueColour: '#3C43B7'
+          valueFontSize: 12
+        dataPointsColorPicker:
+          color: '#3C43B7'
+          index: -1
+        dynamicLabelValue: ""
+        isCustomFormatted: false
+        line:
+          color: '#ffc832'
+          colorOrientation: vertical
+          useConditionalColor: false
+          useCustomColor: true
+          useDataPointColor: false
+        lineColorPicker:
+          color: '#ffc832'
+          index: -1
+        measureConditionalStyles: []
+        measures:
+          qShowHide: 1
+          showMeasure: false
+        numFormatFromTemplate: true
+        qAccumulate: 0
+        qActiveExpression: 0
+        qExpressions: []
+        qGrouping: N
+        qNumFormat:
+          qnDec: 10
+          qType: U
+          qUseThou: 0
+        qTags: []
+        showDynamicLabel: false
+        valueColorPicker:
+          color: '#3C43B7'
+          index: -1
+      qLibraryId: wcQfB
+      qMiniChartDef:
+        qAttributeExpressions: []
+        qMaxNumberPoints: -1
+        qOtherTotalSpec:
+          qApplyEvenWhenPossiblyWrongResult: true
+          qForceBadValueKeeping: true
+          qOtherCounted: {}
+          qOtherLimit: {}
+          qOtherLimitMode: OTHER_GT_LIMIT
+          qOtherMode: OTHER_OFF
+          qOtherSortMode: OTHER_SORT_DESCENDING
+          qReferencedExpression: {}
+          qTotalMode: TOTAL_OFF
+        qSortBy:
+          qExpression: {}
+      qSortBy:
+        qExpression: {}
+        qSortByLoadOrder: 1
+        qSortByNumeric: -1
+      qTrendLines: []
+    - qAttributeDimensions: []
+      qAttributeExpressions:
+      - qAttribute: true
+        qExpression: ='#503291'
+      - qAttribute: true
+        qExpression: ='#3C43B7'
+      - qAttribute: true
+        qExpression: ='1'
+      - qAttribute: true
+        qExpression: ='#2ca02c'
+      - qAttribute: true
+        qExpression: ='fa-circle'
+      - qAttribute: true
+        qExpression: ='7'
+      - qAttribute: true
+        qExpression: =0
+      - qAttribute: true
+      - qAttribute: true
+        qExpression: ='1'
+      qCalcCond: {}
+      qCalcCondition:
+        qCond: {}
+        qMsg: {}
+      qDef:
+        autoSort: true
+        cId: mZRJbG
+        custom:
+          areaForecastBackgroundColor: '#3C43B7'
+          areaForecastOpacity: 0.6
+          areaOpacity: 0.3
+          autoAdvancedPositionMode: false
+          axisPosition: left
+          confidenceArea: true
+          curveStyle: curveLinear
+          dataPointsMode: auto
+          dataPointsOpacity: 1
+          dataPointsPosition: center
+          excludedFromForecasting: true
+          forecastLine: solid
+          forecastLineColor: '#3C43B7'
+          forecastLineColoring: auto
+          icon: ""
+          iconpicker: ""
+          imageType: url
+          lineOpacity: 1
+          lineOpacityExp: "1"
+          lineStyle: solid
+          lineThickness: 3
+          markerType: symbol
+          regressionColor: '#c3c3c3'
+          regressionColorMode: false
+          regressionColorPicker:
+            color: '#c3c3c3'
+            index: -1
+          regressionEquationFontSize: 12
+          regressionEquationOpacityOffset: 0
+          regressionEquationPosition: middle
+          regressionEquationVerticalPosition: text-after-edge
+          regressionLineOpacity: 0.8
+          regressionLineStyle: dashed
+          regressionLineThickness: 2
+          regressionStep: 2
+          regressionType: linear
+          replaceTooltip: true
+          representationType: line
+          showDataPoints: true
+          showRegressionEquation: false
+          showRegressionLine: false
+          showSymbols: true
+          showValues: true
+          stackEnabled: false
+          symbol: circle
+          symbolSize: 4
+          symbolSizeSlider: 10
+          symbolUrl: ""
+          useDataPointsConditional: false
+          valueColour: '#3C43B7'
+          valueFontSize: 12
+        dataPointsColorPicker:
+          color: '#2ca02c'
+          index: -1
+        dynamicLabelValue: ""
+        isCustomFormatted: false
+        line:
+          color: '#503291'
+          colorOrientation: vertical
+          useConditionalColor: false
+          useCustomColor: true
+          useDataPointColor: false
+        lineColorPicker:
+          color: '#503291'
+          index: -1
+        measureConditionalStyles: []
+        measures:
+          qShowHide: 1
+          showMeasure: false
+        numFormatFromTemplate: true
+        qAccumulate: 0
+        qActiveExpression: 0
+        qExpressions: []
+        qGrouping: N
+        qNumFormat:
+          qnDec: 10
+          qType: U
+          qUseThou: 0
+        qTags: []
+        showDynamicLabel: false
+        valueColorPicker:
+          color: '#3C43B7'
+          index: -1
+      qLibraryId: 1ced98fe-fe71-46df-9401-d4e4f2b06c48
+      qMiniChartDef:
+        qAttributeExpressions: []
+        qMaxNumberPoints: -1
+        qOtherTotalSpec:
+          qApplyEvenWhenPossiblyWrongResult: true
+          qForceBadValueKeeping: true
+          qOtherCounted: {}
+          qOtherLimit: {}
+          qOtherLimitMode: OTHER_GT_LIMIT
+          qOtherMode: OTHER_OFF
+          qOtherSortMode: OTHER_SORT_DESCENDING
+          qReferencedExpression: {}
+          qTotalMode: TOTAL_OFF
+        qSortBy:
+          qExpression: {}
+      qSortBy:
+        qExpression: {}
+        qSortByLoadOrder: 1
+        qSortByNumeric: -1
+      qTrendLines: []
+    qMode: S
+    qNoOfLeftDims: -1
+    qPseudoDimPos: -1
+    qReductionMode: N
+    qSuppressMissing: true
+    qTitle: {}
+  qInfo:
+    qId: f2e95f04-c6ec-4eb2-ae92-92d6907f8e9b
+    qType: masterobject
+  qLayoutExclude:
+    disabled:
+      barGrouping:
+        grouping: grouped
+      components: []
+      dataPoint:
+        show: true
+        showBarLabels: false
+        showLabels: true
+        showLineLabels: true
+        showSegmentLabels: true
+        showTotalLabels: true
+      dimensionAxis:
+        axisDisplayMode: auto
+        continuousAuto: false
+        dock: near
+        label: auto
+        maxVisibleItems: 10
+        show: labels
+      gridLine:
+        auto: true
+        spacing: 0
+      legend:
+        dock: bottom
+        show: true
+        showTitle: false
+      lineType: line
+      measureAxes:
+      - autoMinMax: true
+        dock: near
+        logarithmic: false
+        max: 10
+        min: 0
+        minMax: min
+        show: all
+        spacing: 1
+      - autoMinMax: true
+        dock: far
+        max: 10
+        min: 0
+        minMax: min
+        show: all
+        spacing: 1
+      measureAxis:
+        max: 10
+        min: 0
+      nullMode: gap
+      orientation: vertical
+      preferContinuousAxis: false
+      qExtendsId: ""
+      refLine:
+        dimRefLines: []
+        refLines: []
+        refLines2: []
+      scrollbar: none
+      scrollStartPos: 1
+      separateStacking: true
+      showMiniChartForContinuousAxis: true
+      stackedArea: false
+      tooltip:
+        auto: true
+        chart:
+          style:
+            size: medium
+        data:
+          qHyperCubeDef:
+            qCalcCond: {}
+            qCalcCondition:
+              qCond: {}
+              qMsg: {}
+            qColumnOrder: []
+            qDimensions: []
+            qDynamicScript: []
+            qExpansionState: []
+            qInitialDataFetch: []
+            qInterColumnSortOrder: []
+            qMaxStackedCells: 5000
+            qMeasures: []
+            qMode: S
+            qNoOfLeftDims: -1
+            qPseudoDimPos: -1
+            qReductionMode: N
+            qTitle: {}
+        description: ""
+        hideBasic: false
+        title: ""
+    quarantine:
+      supportedAutoMinMax:
+        measureAxis.max: 10
+        measureAxis.min: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: web_web_traffic
+  readonly: false
+  refLines: []
+  refXLines: []
+  script: ""
+  scrollInitialDimensionsCount: 20
+  scrollPreviewAlignment: start
+  scrollPreviewEnabled: false
+  scrollPreviewPosition: bottom
+  scrollPreviewSize: 40
+  search: ""
+  showDetails: false
+  showDetailsExpression: false
+  showForecastInLegend: true
+  showgrid: false
+  showHorizontalLine: true
+  showTitles: false
+  showVerticalLine: true
+  showxaxis: true
+  showxgrid: false
+  showxlabel: false
+  showy2axis: true
+  showy2label: true
+  showyaxis: false
+  showylabel: true
+  stripe:
+    Colour1: '#ffffff'
+    Colour2: '#b6d7ea'
+    Opacity: 0.2
+    stripeOrientation: horizontal
+    usestripes: false
+  subtitle: ""
+  svgBackgroundcolor: '#ffffff'
+  svgBackgroundColorPicker:
+    color: '#ffffff'
+    index: -1
+  title: ""
+  tooltipfontsize: 12
+  tooltiptype: multi
+  useAnimations: true
+  useForecasting: false
+  useHighlighting: true
+  useMasterItemColors: false
+  version: 0.23.1
+  visualization: VizlibLineChart
+  vMeta:
+    creationVersion: 5.3.1
+  xaxiscolor: '#595959'
+  xaxisColorPicker:
+    color: '#595959'
+    index: -1
+  xaxislinecolor: '#c3c3c3'
+  xaxislineColorPicker:
+    color: '#c3c3c3'
+    index: -1
+  xaxistimeaware: false
+  xlabel: ""
+  xlabelcolor: '#595959'
+  xlabelColorPicker:
+    color: '#595959'
+    index: -1
+  xlabelfontsize: 12
+  xlabelfontsizeslider: 12
+  xlabelfontstyle: ""
+  xPadding: 0
+  xthickness: 2
+  xtickfontsize: 12
+  xtickfontsizeslider: 12
+  xticks: 87
+  xticksInput: "87"
+  xTimeAwarePadding: 0
+  y2axiscolor: '#595959'
+  y2axislinecolor: '#c3c3c3'
+  y2label: ""
+  y2labelcolor: '#595959'
+  y2labelfontsize: 12
+  y2labelfontsizeslider: 12
+  y2labelfontstyle: ""
+  y2LabelInverse: false
+  y2max: 40
+  y2min: 0
+  y2nice: true
+  y2range: auto
+  y2thickness: 2
+  y2TickCurrency: $
+  y2TickCurrencyEnabled: false
+  y2TickCurrencyPosition: prefix
+  y2tickfontsize: 12
+  y2tickfontsizeslider: 12
+  y2tickformat: auto
+  y2tickNegativeFormat: symbol
+  y2ticks: 6
+  yaxiscolor: '#595959'
+  yaxisColorPicker:
+    color: '#595959'
+    index: -1
+  yaxislinecolor: '#c3c3c3'
+  yaxislineColorPicker:
+    color: '#c3c3c3'
+    index: -1
+  yinverse: false
+  ylabel: ""
+  ylabelcolor: '#595959'
+  ylabelColorPicker:
+    color: '#595959'
+    index: -1
+  ylabelfontsize: 12
+  ylabelfontsizeslider: 12
+  ylabelfontstyle: ""
+  yLabelInverse: false
+  ymax: 40
+  ymin: 0
+  ynice: true
+  yrange: auto
+  ythickness: 2
+  yTickCurrency: $
+  yTickCurrencyEnabled: false
+  yTickCurrencyPosition: prefix
+  ytickfontsize: 12
+  ytickfontsizeslider: 12
+  ytickformat: auto
+  ytickNegativeFormat: symbol
+  yticks: 6
+QOpsVersion: 3.0.2
+...

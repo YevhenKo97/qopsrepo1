@@ -1,0 +1,29 @@
+Id: 8cd31815-6f85-44de-9df5-0f324f714de9
+Name: 
+Properties:
+  qInfo:
+    qId: 8cd31815-6f85-44de-9df5-0f324f714de9
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '{<$(vAccount_Type),$(vAccount_Status),$(vRolling 3 month),$(vFunction),$(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis)>}$(vKPI_RTE_Email_ClickThroughRate%)'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Emails CTR% (RTE)  RQ
+    qLabelExpression: ='$(vLabel_email_ctr)'
+    qNumFormat:
+      qDec: .
+      qFmt: 0.0%
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - M&D
+    title: Emails CTR% (RTE)  RQ
+QOpsVersion: 3.0.2
+...

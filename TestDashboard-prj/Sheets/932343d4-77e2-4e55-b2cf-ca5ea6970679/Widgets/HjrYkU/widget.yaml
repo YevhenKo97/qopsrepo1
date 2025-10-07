@@ -1,0 +1,16 @@
+Children: []
+Column: 0
+Height: 8
+Id: HjrYkU
+Properties:
+  qExtendsId: cf292ff0-b9b8-4f5f-a423-4daff1618bbc
+  qInfo:
+    qId: HjrYkU
+    qType: table
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 26
+Title: ='Details Table ' & $(vTitle_header)
+Type: table
+Width: 36
+...

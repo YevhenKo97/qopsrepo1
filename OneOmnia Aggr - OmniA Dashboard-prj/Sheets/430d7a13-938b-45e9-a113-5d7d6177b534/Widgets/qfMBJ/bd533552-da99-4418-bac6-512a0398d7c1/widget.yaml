@@ -1,0 +1,52 @@
+Children: []
+Column: 0
+Height: 0
+Id: bd533552-da99-4418-bac6-512a0398d7c1
+Properties:
+  disableNavMenu: false
+  footnote: ""
+  qInfo:
+    qId: bd533552-da99-4418-bac6-512a0398d7c1
+    qType: listbox
+  qListObjectDef:
+    disableNavMenu: false
+    footnote: ""
+    qDef:
+      autoSort: true
+      cId: MvDWBG
+      qActiveField: 0
+      qFieldDefs:
+      - Month Year
+      qFieldLabels:
+      - ""
+      qGrouping: N
+      qNumberPresentations: []
+      qSortCriterias:
+      - qExpression: {}
+        qSortByAscii: 1
+        qSortByLoadOrder: 1
+        qSortByNumeric: 1
+        qSortByState: 1
+    qExpressions: []
+    qFrequencyMode: N
+    qInitialDataFetch: []
+    qOtherTotalSpec: {}
+    qShowAlternatives: true
+    showDetails: false
+    showDetailsExpression: false
+    showTitles: true
+    subtitle: ""
+    title: ""
+  qMetaDef: {}
+  showDetails: false
+  showDetailsExpression: false
+  showTitles: true
+  subtitle: ""
+  title: Month Year
+  visualization: listbox
+QOpsVersion: 3.0.2
+Row: 0
+Title: Month Year
+Type: listbox
+Width: 0
+...

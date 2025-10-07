@@ -1,0 +1,26 @@
+Id: DMHJgF
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.8248844772296726"
+      colorMapRef: DMHJgF
+      hasValueColors: false
+    qFieldDefs:
+    - ='$(vSegmentation_HCP_Field)'
+    qFieldLabels:
+    - Segmentation based on Select
+    qGrouping: N
+    qLabelExpression: ='$(vSegmentation_Select)'
+    title: Segmentation based on Select
+  qInfo:
+    qId: DMHJgF
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags:
+    - OneOmniA
+    - Segmentation
+    title: Segmentation based on Select
+QOpsVersion: 3.0.2
+...

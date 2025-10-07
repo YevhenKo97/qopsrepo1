@@ -1,0 +1,25 @@
+Id: a81dd712-8c6a-46f4-92d3-f47c45e14429
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.8842571639012813"
+      colorMapRef: a81dd712-8c6a-46f4-92d3-f47c45e14429
+      hasValueColors: false
+    qFieldDefs:
+    - ='$(vFocus_Dimension_Web3)'
+    qFieldLabels:
+    - Focus_Dimension_Web3
+    qGrouping: N
+    qLabelExpression: PURGECHAR('$(vFocus_Dimension_Web3)','[]')
+    title: Focus_Dimension_Web3
+  qInfo:
+    qId: a81dd712-8c6a-46f4-92d3-f47c45e14429
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags:
+    - Web
+    title: Focus_Dimension_Web3
+QOpsVersion: 3.0.2
+...

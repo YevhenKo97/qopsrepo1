@@ -1,0 +1,30 @@
+Id: edc04123-72dc-4570-808e-43260eb0fe68
+Name: 
+Properties:
+  qInfo:
+    qId: edc04123-72dc-4570-808e-43260eb0fe68
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    numFormatFromTemplate: false
+    qActiveExpression: 0
+    qDef: |
+      {<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis_Previous),$(vFunction), $(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis)>}$(vKPI_RTE_Email_Delivered)
+    qExpressions: []
+    qGrouping: N
+    qLabel: Emails Delivered (RTE) - Previous
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - RTE
+    title: Emails Delivered (RTE) - Previous
+QOpsVersion: 3.0.2
+...

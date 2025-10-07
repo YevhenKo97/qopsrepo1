@@ -1,0 +1,24 @@
+Id: kpPddpY
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.12098048057431687"
+      colorMapRef: kpPddpY
+    qFieldDefs:
+    - ='$(vFocus_Dimension_Timeframe)'
+    qFieldLabels:
+    - Focus Timeframe
+    qGrouping: N
+    title: Focus Timeframe
+  qInfo:
+    qId: kpPddpY
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags:
+    - Calendar
+    - Focus Timeframe
+    title: Focus Timeframe
+QOpsVersion: 3.0.2
+...

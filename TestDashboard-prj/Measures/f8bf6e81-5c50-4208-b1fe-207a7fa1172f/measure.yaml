@@ -1,0 +1,31 @@
+Id: f8bf6e81-5c50-4208-b1fe-207a7fa1172f
+Name: 
+Properties:
+  qInfo:
+    qId: f8bf6e81-5c50-4208-b1fe-207a7fa1172f
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: |-
+      {<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis_CE_Latest_R6M),$(vFunction),[_Target_Customer_MyTarget_Territory]={1},$(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis)>}
+      sum({<[_DataSource_Interaction]={1}, [_Interactions_Relevant]={1}>}Interaction_CE_Qty)
+      / ($(=[All_Targeted_HCPs - Geo Aggr Subregion]))
+    qExpressions: []
+    qGrouping: N
+    qLabel: hcp_eng_R6M - Geo Aggr Subregion
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0.0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - Engagement
+    title: hcp_eng_R6M - Geo Aggr Subregion
+QOpsVersion: 3.0.2
+...

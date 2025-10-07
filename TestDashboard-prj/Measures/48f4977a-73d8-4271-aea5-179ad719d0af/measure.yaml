@@ -1,0 +1,29 @@
+Id: 48f4977a-73d8-4271-aea5-179ad719d0af
+Name: 
+Properties:
+  qInfo:
+    qId: 48f4977a-73d8-4271-aea5-179ad719d0af
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '{<$(vTimeline_Interactions_SetAnalysis_Previous),$(vFunction),$(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis),HIPE_verified_flg={"$(vHIPEselector)"}>}($(vKPI_Unique_Visitors))'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Unique Visitors Previous
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - Current
+    - Web
+    title: Unique Visitors Previous
+QOpsVersion: 3.0.2
+...

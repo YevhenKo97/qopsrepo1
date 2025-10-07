@@ -1,0 +1,29 @@
+Id: 1ced98fe-fe71-46df-9401-d4e4f2b06c48
+Name: 
+Properties:
+  qInfo:
+    qId: 1ced98fe-fe71-46df-9401-d4e4f2b06c48
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: Sum({<[_DataSource_F_Web]={1}>} PageView_Qty)
+    qExpressions: []
+    qGrouping: N
+    qLabel: Page Views
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - Current
+    - Web
+    title: Page Views
+QOpsVersion: 3.0.2
+...

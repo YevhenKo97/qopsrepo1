@@ -1,0 +1,25 @@
+Id: 67ac481b-04d9-444f-98d1-fe50f797675a
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.7569398341596929"
+      colorMapRef: 67ac481b-04d9-444f-98d1-fe50f797675a
+    qFieldDefs:
+    - =aggr(only({1<[_DataSource_F_Web]={1}>} [Subregion 4]), [Subregion 4])
+    qFieldLabels:
+    - Subregion 4 - Web
+    qGrouping: N
+    qLabelExpression: ='Subregion 4'
+    title: Subregion 4 - Web
+  qInfo:
+    qId: 67ac481b-04d9-444f-98d1-fe50f797675a
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags:
+    - Asset Country
+    - Web
+    title: Subregion 4 - Web
+QOpsVersion: 3.0.2
+...

@@ -1,0 +1,31 @@
+Children:
+- 0e7b11bf-3058-4fa4-9cdc-aa52a4454c8b
+- 950f2abc-8c13-4ba3-8157-02dc54c4e10b
+- cc150939-e4a2-4248-9053-302248e1d7dd
+- b02ea315-e212-4a31-8e0d-54833aa3a724
+- f145b8e4-c579-405a-99dc-4b4d4aacdf45
+- 67ce4aeb-e8bd-40d0-b39c-ad785e1d935d
+Id: f79f56d2-918c-4cb3-90ed-657e4a1f75dc
+Name: 
+Properties:
+  disableNavMenu: false
+  footnote: ""
+  masterVersion: 0.96
+  qChildListDef:
+    qData:
+      info: /qInfo
+  qInfo:
+    qId: f79f56d2-918c-4cb3-90ed-657e4a1f75dc
+    qType: masterobject
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Filter_Geo
+  showDetails: false
+  showDetailsExpression: false
+  showTitles: true
+  subtitle: ""
+  title: Geo Interaction
+  visualization: filterpane
+QOpsVersion: 3.0.2
+...

@@ -1,0 +1,12 @@
+Children: []
+Id: 06f7f523-67e4-4c6f-a474-accc3c4f7fa0
+Name: 
+Properties:
+  childRefId: mvgQPjm
+  qExtendsId: f55af278-cad5-4ccb-81a3-cc95f8ba7ef5
+  qInfo:
+    qId: 06f7f523-67e4-4c6f-a474-accc3c4f7fa0
+    qType: childObject
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+...

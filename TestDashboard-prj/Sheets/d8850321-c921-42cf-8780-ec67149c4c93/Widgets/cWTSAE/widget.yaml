@@ -1,0 +1,16 @@
+Children: []
+Column: 33
+Height: 3
+Id: cWTSAE
+Properties:
+  qExtendsId: b1be516f-f3ee-49db-a1e0-f4189470104e
+  qInfo:
+    qId: cWTSAE
+    qType: qlik-variable-input
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 0
+Title: Journey Type
+Type: qlik-variable-input
+Width: 3
+...

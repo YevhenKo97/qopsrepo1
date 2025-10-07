@@ -1,0 +1,23 @@
+Id: RBAbgNT
+Name: 
+Properties:
+  qInfo:
+    qId: RBAbgNT
+    qType: measure
+  qMeasure:
+    coloring: {}
+    qActiveExpression: 0
+    qDef: $(vPeriod_TimeShow2)
+    qExpressions: []
+    qGrouping: N
+    qLabel: TimeShow2
+    qNumFormat:
+      qnDec: 10
+      qType: U
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: TimeShow2
+QOpsVersion: 3.0.2
+...

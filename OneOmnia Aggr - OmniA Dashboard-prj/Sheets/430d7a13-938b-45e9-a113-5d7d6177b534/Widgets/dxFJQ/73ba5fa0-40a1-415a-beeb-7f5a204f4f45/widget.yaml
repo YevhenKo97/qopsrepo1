@@ -1,0 +1,52 @@
+Children: []
+Column: 0
+Height: 0
+Id: 73ba5fa0-40a1-415a-beeb-7f5a204f4f45
+Properties:
+  disableNavMenu: false
+  footnote: ""
+  qInfo:
+    qId: 73ba5fa0-40a1-415a-beeb-7f5a204f4f45
+    qType: listbox
+  qListObjectDef:
+    disableNavMenu: false
+    footnote: ""
+    qDef:
+      autoSort: true
+      cId: gmkAhDP
+      qActiveField: 0
+      qFieldDefs:
+      - Email Name
+      qFieldLabels:
+      - ""
+      qGrouping: N
+      qNumberPresentations: []
+      qSortCriterias:
+      - qExpression: {}
+        qSortByAscii: 1
+        qSortByLoadOrder: 1
+        qSortByNumeric: 1
+        qSortByState: 1
+    qExpressions: []
+    qFrequencyMode: N
+    qInitialDataFetch: []
+    qOtherTotalSpec: {}
+    qShowAlternatives: true
+    showDetails: false
+    showDetailsExpression: false
+    showTitles: true
+    subtitle: ""
+    title: ""
+  qMetaDef: {}
+  showDetails: false
+  showDetailsExpression: false
+  showTitles: true
+  subtitle: ""
+  title: Email Name
+  visualization: listbox
+QOpsVersion: 3.0.2
+Row: 0
+Title: Email Name
+Type: listbox
+Width: 0
+...

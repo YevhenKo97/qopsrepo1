@@ -1,0 +1,29 @@
+Id: 4cb807aa-b615-4812-b478-cf62231a5a19
+Name: 
+Properties:
+  qInfo:
+    qId: 4cb807aa-b615-4812-b478-cf62231a5a19
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '{<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis),$(vFunction),$(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis)>}($(vKPI_RTE_Email_Bounced))'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Emails Bounced (RTE)
+    qLabelExpression: ='$(vLabel_email_bounced)'
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - RTE
+    title: Emails Bounced (RTE)
+QOpsVersion: 3.0.2
+...

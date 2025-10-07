@@ -1,0 +1,16 @@
+Children: []
+Column: 18
+Height: 9
+Id: Ppjqggc
+Properties:
+  qExtendsId: 9e14c746-a610-4e2b-9822-116f5885ff41
+  qInfo:
+    qId: Ppjqggc
+    qType: VizlibComboChart
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 22
+Title: PURGECHAR('$(vLabel_chart_webinar_attendence_trend)', '[]') & $(vTitle_header)
+Type: VizlibComboChart
+Width: 18
+...

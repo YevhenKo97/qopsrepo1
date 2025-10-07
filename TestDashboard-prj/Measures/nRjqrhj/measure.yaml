@@ -1,0 +1,32 @@
+Id: nRjqrhj
+Name: 
+Properties:
+  qInfo:
+    qId: nRjqrhj
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    numFormatFromTemplate: true
+    qActiveExpression: 0
+    qDef: |-
+      {<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis_Previous),$(vFunction),$(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis),[_Target_Customer_MyTarget_Territory]={1},$(=$(vCalendarExclusionSetAnalysis))>}sum(Interaction_CE_Qty)
+      /
+      $(=All_Targeted_HCPs)
+    qExpressions: []
+    qGrouping: N
+    qLabel: HCP Engagement - previous
+    qLabelExpression: ='HCP Engagement Score - Previous'
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0.0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: HCP Engagement - previous
+QOpsVersion: 3.0.2
+...

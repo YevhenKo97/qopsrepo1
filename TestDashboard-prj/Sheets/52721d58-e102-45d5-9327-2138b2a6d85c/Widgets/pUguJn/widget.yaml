@@ -1,0 +1,16 @@
+Children: []
+Column: 0
+Height: 10
+Id: pUguJn
+Properties:
+  qExtendsId: 9fbbf089-103e-47e7-8053-507940d28e28
+  qInfo:
+    qId: pUguJn
+    qType: pivot-table
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 18
+Title: ='$(vLabel_chart_webinar_webinar_details)'& $(vTitle_header)
+Type: pivot-table
+Width: 36
+...

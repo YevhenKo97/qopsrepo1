@@ -1,0 +1,2200 @@
+Children: []
+Id: 8f486694-5257-4766-a867-4f219cdcb133
+Name: 
+Properties:
+  allowselections: true
+  as:
+    showASIcon: true
+  colresizing: true
+  columnReorderingEnabled: true
+  disableNavMenu: false
+  dragselect: false
+  exportAsText: false
+  exportFilename: VizlibTable
+  exportSelectionsTitles: true
+  extensionMeta:
+    author: Vizlib ltd.
+    bundle:
+      description: Vizlib is an advanced extension library for Qlik Sense offering a better way to communicate data by leveraging vizualisations, tables and control components. ........................................................... www.vizlib.com
+      id: vizlib-bundle
+      name: Vizlib Library
+    dependencies:
+      qlik-sense: '>=3.0.x'
+    description: Classic Table which includes majority of QlikView functionality with extended formatting options.
+    email: support@vizlib.com
+    homepage: Vizlib.com
+    icon: table
+    iconChar: puzzle
+    IconDefinition: {}
+    iconPath: M14.5,9 L13,9 L13,3.3 C13,3.1 12.9,3 12.7,3 L8,3 L8,1.5 C8,0.7 7.3,0 6.5,0 C5.7,0 5,0.7 5,1.5 L5,3 L0.3,3 C0.1,3 0,3.1 0,3.3 L0,9 L1.5,9 C2.3,9 3,9.7 3,10.5 C3,11.3 2.3,12 1.5,12 L0,12 L0,15.7 C0,15.9 0.1,16 0.3,16 L5,16 L5,14.5 C5,13.7 5.7,13 6.5,13 C7.3,13 8,13.7 8,14.5 L8,16 L12.7,16 C12.9,16 13,15.9 13,15.7 L13,12 L14.5,12 C15.3,12 16,11.3 16,10.5 C16,9.7 15.3,9 14.5,9 Z
+    isLibraryItem: true
+    isThirdParty: true
+    keywords: qlik-sense, visualization
+    license: 2017 © Vizlib Ltd. - All rights reserved.
+    name: " Vizlib Table v3.25.2"
+    preview: VizlibTable.png
+    previewIconURL: https://dev-conf-qliksense.merckgroup.com/extensions/VizlibTable/VizlibTable.png
+    repository: ""
+    tc: http://www.vizlib.com/termsandconditions/
+    template: VizlibTable
+    translationKey: ""
+    type: visualization
+    version: 3.25.2
+    visible: true
+  footnote: ""
+  highlightcolumns: true
+  highlightrows: true
+  interactivesorting: true
+  isDefaultTemplateApplied: true
+  isMeasureSelectionAllowed: true
+  isVizlibContextMenuEnabled: false
+  masterColorFont: ""
+  masterColorMinichart: ""
+  masterColorProgressBar: ""
+  multiselect: true
+  pinningEnabled: true
+  presentation:
+    showTooltipDesigner: false
+    showToolTips: true
+    tooltipDelay: 300
+    tooltipDesignerHeight: "190"
+    tooltipDesignerHeightSlider: 190
+    tooltipDesignerMasterItem: ""
+    tooltipDesignerWidth: "290"
+    tooltipDesignerWidthSlider: 290
+    tooltipType: standard
+  props:
+    about: ""
+    alternateState: ""
+    autoChartSize: baseline
+    borderSettings:
+      borderbottom: false
+      borderColor: '#f2f2f2'
+      borderColorPicker:
+        color: '#f2f2f2'
+        index: -1
+      borderleft: false
+      borderright: false
+      borderSize: 1
+      borderSizeSlider: 1
+      borderStyle: solid
+      bordertop: false
+      showBorder: false
+    exportOmitPrivileges: false
+    exportToExcelType: formattedTable
+    header:
+      borderColor: '#f2f2f2'
+      borderImportant: false
+      borderSize: 1
+      borderSizeSlider: 1
+      borderStyle: solid
+      customFontColor: false
+      customfontfamily: <Type in your Font Name>
+      dropshadow: false
+      fontColor: '#808080'
+      fontfamily: '"QlikView Sans", sans-serif'
+      fontsize: 13
+      fontsizeslider: 13
+      fontStyle: ""
+      headerBackgroundColor: ""
+      showBorder: true
+      textalignment: left
+    icons:
+      showExport: true
+      showmaximize: true
+      showsnapshot: true
+    mergeCells: false
+    minColumnWidth: 125
+    minRowHeight: 30
+    nullCellBackgroundColor: '#e9e9e9'
+    nullCellBackgroundColorPicker:
+      color: '#e9e9e9'
+      index: -1
+    nullCellFontColor: '#595959'
+    nullCellFontColorPicker:
+      color: '#595959'
+      index: -1
+    nullsymbol: '-'
+    pagination:
+      moreDataButtonPosition: center
+      moreDataButtonText: Show more data...
+      pagesize: 100
+    rows:
+      borderColor: '#f2f2f2'
+      borderSize: 1
+      borderSizeSlider: 1
+      borderStyle: solid
+      customfontfamily: <Type in your Font Name>
+      dropshadow: false
+      fontfamily: '"QlikView Sans", sans-serif'
+      fontsize: 13
+      fontstyle: ""
+      height: 30
+      rowsBackgroundColor: ""
+      rowsStripBackground1Color: ""
+      rowsStripBackground2Color: '#D3D6D6'
+      showBorder: true
+      useAutoHeight: true
+      useStripes: false
+      wrapText: true
+    showHeader: true
+    sizetodata: false
+    splitAvailableSize: true
+    totals:
+      borderColor: '#a6a6a6'
+      borderImportant: false
+      borderSelector: true
+      borderSize: 1
+      borderSizeSlider: 1
+      borderStyle: solid
+      dynamicPosition: false
+      fontsize: 13
+      fontsizeslider: 13
+      height: 30
+      position: top
+      showBorder: true
+      showIndicatorInTotals: false
+      showTotals: true
+      totalsBackgroundColor: ""
+      totalsFontColor: '#808080'
+      totalsLabel: Totals
+      useAutoHeight: false
+  qHyperCubeDef:
+    columnWidths:
+    - -1
+    - -1
+    - -1
+    - -1
+    - -1
+    - -1
+    - -1
+    - -1
+    - -1
+    qCalcCond: {}
+    qCalcCondition:
+      qCond: {}
+      qMsg: {}
+    qColumnOrder:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    qDimensions:
+    - othersLabel: Others
+      qAttributeDimensions: []
+      qAttributeExpressions:
+      - id: cellForegroundColor
+        qAttribute: true
+      - id: cellBackgroundColor
+        qAttribute: true
+      - id: vCustomStyle
+        qAttribute: true
+      - id: vNullBackgroundColor
+        qAttribute: true
+      - id: vNullForegroundColor
+        qAttribute: true
+      - id: vTooltipContent
+        qAttribute: true
+      - id: vTooltipColor
+        qAttribute: true
+      - id: $cellBackgroundColor
+        qAttribute: true
+      qCalcCond: {}
+      qCalcCondition:
+        qCond: {}
+        qMsg: {}
+      qDef:
+        actions: []
+        adjustColumnWidth: false
+        autoExportFormatting: true
+        autoLabel: true
+        autoSort: true
+        backgroundColor: ""
+        backgroundColorPicker:
+          color: none
+          index: -1
+        borderColor: '#f2f2f2'
+        borderColorPicker:
+          color: '#f2f2f2'
+          index: -1
+        borderThickness: 1
+        cellTooltipColorPicker:
+          color: '#595959'
+          index: -1
+        cellTooltipMode: true
+        cId: KGqkyy
+        columnPinning: noPin
+        columnPinningPosition: pinLeft
+        columnWidth: 200
+        columnWidthSlider: 200
+        customExportFormatting: true
+        dimensionColumnWidth: 100
+        dimensionConditionalStyles: []
+        dimensionFontColor:
+          color: '#595959'
+          index: -1
+        dimensionHeaderExpandButtonPosition: Top
+        dimensionHeaderLabelPosition: Horizontal
+        dimensionHeaderRowHeight: 30
+        dimensionLabelHtml: ""
+        dimensionTotalBgColor: '#ffffff'
+        dimensionTotalBgColorPicker:
+          color: '#ffffff'
+          index: -1
+        dimensionTotalFontColor: '#333'
+        dimensionTotalFontColorPicker:
+          color: '#333'
+          index: -1
+        dimensionTotalFontSize: 13
+        dimensionTotalFontSizeSlider: 13
+        dimensionTotalFontStyle: bold
+        dimNullValueBgColorPicker:
+          color: none
+          index: -1
+        dimNullValueColorPicker:
+          color: none
+          index: -1
+        dimNullValueColorsAuto: true
+        dimsearchenabled: true
+        disableMerge: false
+        dropshadow: false
+        enableSelection: true
+        fontColor: ""
+        fontStyle: ""
+        icon: fa-table
+        iconColor: '#000000'
+        iconColorPicker:
+          color: '#000000'
+          index: -1
+        iconPosition: 0
+        labelDrillDownArray: []
+        labelExpression: ""
+        othersLabel: Others
+        pincolumn: false
+        qActiveField: 0
+        qFieldDefs:
+        - =replace(replace([Email Subject], '{{customText(250|', ''), '{{customText(500|Merck)}}', [Email Name])
+        qFieldLabels:
+        - ""
+        qGrouping: N
+        qLabelExpression: ='Email Subject'
+        qNumberPresentations: []
+        qShowHide: ""
+        qSortCriterias:
+        - qExpression: {}
+          qSortByAscii: 1
+          qSortByLoadOrder: 1
+          qSortByNumeric: 1
+        showBorder: true
+        showDimension: false
+        showHide: true
+        showIcons: false
+        showSearchIcon: true
+        showTotal: false
+        textAlignment: left
+        textColorPicker:
+          color: '#595959'
+          index: -1
+        textVerticalAlignment: center
+        titleBGColor: ""
+        titleColor: ""
+        titleColorType: standard
+        titleTextAlignment: left
+        titleTextAlignmentMode: false
+        titleTooltipMode: true
+        tooltipColor: ""
+        tooltipColorPicker:
+          color: '#595959'
+          index: -1
+        tooltipCustomValue: ""
+        topDim: false
+        totalLabel: Total
+        useCellCustomCSS: false
+        useCellTooltip: false
+        useDimensionBgColor: true
+        useDimensionColumnWidth: true
+        useDimensionFontColor: true
+        useDimensionRowHeight: true
+        useDimensionTotalStyle: true
+        useTitleTooltip: false
+        vzlCalcCond: ""
+      qOtherLabel:
+        qv: Others
+      qOtherTotalSpec:
+        qApplyEvenWhenPossiblyWrongResult: true
+        qForceBadValueKeeping: true
+        qOtherCounted:
+          qv: "10"
+        qOtherLimit:
+          qv: "0"
+        qOtherLimitMode: OTHER_GE_LIMIT
+        qOtherMode: OTHER_OFF
+        qOtherSortMode: OTHER_SORT_DESCENDING
+        qReferencedExpression: {}
+        qTotalMode: TOTAL_OFF
+      qTotalLabel:
+        qv: Total
+    - qAttributeDimensions: []
+      qAttributeExpressions:
+      - id: cellForegroundColor
+        qAttribute: true
+      - id: cellBackgroundColor
+        qAttribute: true
+      - id: vCustomStyle
+        qAttribute: true
+      - id: vNullBackgroundColor
+        qAttribute: true
+      - id: vNullForegroundColor
+        qAttribute: true
+      - id: vTooltipContent
+        qAttribute: true
+      - id: vTooltipColor
+        qAttribute: true
+      - id: $cellBackgroundColor
+        qAttribute: true
+        qExpression: rgb(255, 255, 255)
+      qCalcCond: {}
+      qCalcCondition:
+        qCond: {}
+        qMsg: {}
+      qDef:
+        actions: []
+        adjustColumnWidth: false
+        autoLabel: true
+        autoSort: true
+        backgroundColorPicker:
+          color: none
+          index: -1
+        borderColor: '#f2f2f2'
+        borderColorPicker:
+          color: '#f2f2f2'
+          index: -1
+        borderThickness: 1
+        cellTooltipColorPicker:
+          color: '#595959'
+          index: -1
+        cellTooltipMode: true
+        cId: ErFTtJg
+        columnPinning: noPin
+        columnPinningPosition: pinLeft
+        columnWidth: 200
+        columnWidthSlider: 200
+        dimNullValueBgColorPicker:
+          color: none
+          index: -1
+        dimNullValueColorPicker:
+          color: none
+          index: -1
+        dimNullValueColorsAuto: true
+        dimsearchenabled: true
+        disableMerge: false
+        dropshadow: false
+        enableSelection: true
+        fontStyle: ""
+        icon: fa-table
+        iconColor: '#000000'
+        iconColorPicker:
+          color: '#000000'
+          index: -1
+        iconPosition: 0
+        labelDrillDownArray: []
+        labelExpression: ""
+        othersLabel: Others
+        pincolumn: false
+        qActiveField: 0
+        qFieldDefs: []
+        qFieldLabels: []
+        qGrouping: N
+        qNumberPresentations: []
+        qShowHide: ""
+        qSortCriterias:
+        - qExpression: {}
+          qSortByAscii: 1
+          qSortByLoadOrder: 1
+          qSortByNumeric: 1
+        showBorder: true
+        showDimension: false
+        showIcons: false
+        textAlignment: left
+        textColorPicker:
+          color: '#595959'
+          index: -1
+        textVerticalAlignment: center
+        titleBGColor: ""
+        titleColor: ""
+        titleColorType: standard
+        titleTextAlignment: left
+        titleTextAlignmentMode: false
+        titleTooltipMode: true
+        tooltipColor: '#595959'
+        tooltipColorPicker:
+          color: '#595959'
+          index: -1
+        tooltipCustomValue: ""
+        useCellCustomCSS: false
+        useCellTooltip: false
+        useTitleTooltip: false
+      qLibraryId: 5f7623da-75f5-401d-908b-2fc510deb5fc
+      qOtherLabel:
+        qv: Others
+      qOtherTotalSpec:
+        qApplyEvenWhenPossiblyWrongResult: true
+        qForceBadValueKeeping: true
+        qOtherCounted:
+          qv: "10"
+        qOtherLimit:
+          qv: "0"
+        qOtherLimitMode: OTHER_GE_LIMIT
+        qOtherMode: OTHER_OFF
+        qOtherSortMode: OTHER_SORT_DESCENDING
+        qReferencedExpression: {}
+        qTotalMode: TOTAL_OFF
+      qTotalLabel: {}
+    - qAttributeDimensions: []
+      qAttributeExpressions:
+      - id: cellForegroundColor
+        qAttribute: true
+      - id: cellBackgroundColor
+        qAttribute: true
+      - id: vCustomStyle
+        qAttribute: true
+      - id: vNullBackgroundColor
+        qAttribute: true
+      - id: vNullForegroundColor
+        qAttribute: true
+      - id: vTooltipContent
+        qAttribute: true
+      - id: vTooltipColor
+        qAttribute: true
+      - id: $cellBackgroundColor
+        qAttribute: true
+        qExpression: rgb(255, 255, 255)
+      qCalcCond: {}
+      qCalcCondition:
+        qCond: {}
+        qMsg: {}
+      qDef:
+        actions: []
+        adjustColumnWidth: false
+        autoLabel: true
+        autoSort: true
+        backgroundColorPicker:
+          color: none
+          index: -1
+        borderColor: '#f2f2f2'
+        borderColorPicker:
+          color: '#f2f2f2'
+          index: -1
+        borderThickness: 1
+        cellTooltipColorPicker:
+          color: '#595959'
+          index: -1
+        cellTooltipMode: true
+        cId: ZmHZ
+        columnPinning: noPin
+        columnPinningPosition: pinLeft
+        columnWidth: 200
+        columnWidthSlider: 200
+        dimNullValueBgColorPicker:
+          color: none
+          index: -1
+        dimNullValueColorPicker:
+          color: none
+          index: -1
+        dimNullValueColorsAuto: true
+        dimsearchenabled: true
+        disableMerge: false
+        dropshadow: false
+        enableSelection: true
+        fontStyle: ""
+        icon: fa-table
+        iconColor: '#000000'
+        iconColorPicker:
+          color: '#000000'
+          index: -1
+        iconPosition: 0
+        labelDrillDownArray: []
+        labelExpression: ""
+        othersLabel: Others
+        pincolumn: false
+        qActiveField: 0
+        qFieldDefs: []
+        qFieldLabels:
+        - ""
+        qGrouping: N
+        qLabelExpression: ='Email Type'
+        qNumberPresentations: []
+        qShowHide: ""
+        qSortCriterias:
+        - qExpression: {}
+          qSortByAscii: 1
+          qSortByLoadOrder: 1
+          qSortByNumeric: 1
+        showBorder: true
+        showDimension: false
+        showIcons: false
+        textAlignment: left
+        textColorPicker:
+          color: '#595959'
+          index: -1
+        textVerticalAlignment: center
+        titleBGColor: ""
+        titleColor: ""
+        titleColorType: standard
+        titleTextAlignment: left
+        titleTextAlignmentMode: false
+        titleTooltipMode: true
+        tooltipColor: '#595959'
+        tooltipColorPicker:
+          color: '#595959'
+          index: -1
+        tooltipCustomValue: ""
+        useCellCustomCSS: false
+        useCellTooltip: false
+        useTitleTooltip: false
+      qLibraryId: DWtfpG
+      qOtherLabel:
+        qv: Others
+      qOtherTotalSpec:
+        qApplyEvenWhenPossiblyWrongResult: true
+        qForceBadValueKeeping: true
+        qOtherCounted:
+          qv: "10"
+        qOtherLimit:
+          qv: "0"
+        qOtherLimitMode: OTHER_GE_LIMIT
+        qOtherMode: OTHER_OFF
+        qOtherSortMode: OTHER_SORT_DESCENDING
+        qReferencedExpression: {}
+        qTotalMode: TOTAL_OFF
+      qTotalLabel: {}
+    - qAttributeDimensions: []
+      qAttributeExpressions:
+      - id: cellForegroundColor
+        qAttribute: true
+      - id: cellBackgroundColor
+        qAttribute: true
+      - id: vCustomStyle
+        qAttribute: true
+      - id: vNullBackgroundColor
+        qAttribute: true
+      - id: vNullForegroundColor
+        qAttribute: true
+      - id: vTooltipContent
+        qAttribute: true
+      - id: vTooltipColor
+        qAttribute: true
+      - id: $cellBackgroundColor
+        qAttribute: true
+        qExpression: rgb(255, 255, 255)
+      qCalcCond: {}
+      qCalcCondition:
+        qCond: {}
+        qMsg: {}
+      qDef:
+        actions: []
+        adjustColumnWidth: false
+        autoLabel: true
+        autoSort: true
+        backgroundColorPicker:
+          color: none
+          index: -1
+        borderColor: '#f2f2f2'
+        borderColorPicker:
+          color: '#f2f2f2'
+          index: -1
+        borderThickness: 1
+        cellTooltipColorPicker:
+          color: '#595959'
+          index: -1
+        cellTooltipMode: true
+        cId: nLqyewj
+        columnPinning: noPin
+        columnPinningPosition: pinLeft
+        columnWidth: 200
+        columnWidthSlider: 200
+        dimNullValueBgColorPicker:
+          color: none
+          index: -1
+        dimNullValueColorPicker:
+          color: none
+          index: -1
+        dimNullValueColorsAuto: true
+        dimsearchenabled: true
+        disableMerge: false
+        dropshadow: false
+        enableSelection: true
+        fontStyle: ""
+        icon: fa-table
+        iconColor: '#000000'
+        iconColorPicker:
+          color: '#000000'
+          index: -1
+        iconPosition: 0
+        labelDrillDownArray: []
+        labelExpression: ""
+        othersLabel: Others
+        pincolumn: false
+        qActiveField: 0
+        qFieldDefs: []
+        qFieldLabels: []
+        qGrouping: N
+        qNumberPresentations: []
+        qShowHide: ""
+        qSortCriterias:
+        - qExpression: {}
+          qSortByAscii: 1
+          qSortByLoadOrder: 1
+          qSortByNumeric: 1
+        showBorder: true
+        showDimension: false
+        showIcons: false
+        textAlignment: left
+        textColorPicker:
+          color: '#595959'
+          index: -1
+        textVerticalAlignment: center
+        titleBGColor: ""
+        titleColor: ""
+        titleColorType: standard
+        titleTextAlignment: left
+        titleTextAlignmentMode: false
+        titleTooltipMode: true
+        tooltipColor: '#595959'
+        tooltipColorPicker:
+          color: '#595959'
+          index: -1
+        tooltipCustomValue: ""
+        useCellCustomCSS: false
+        useCellTooltip: false
+        useTitleTooltip: false
+      qLibraryId: 5a5f55e3-050d-4f83-8956-3d095d327d54
+      qOtherLabel:
+        qv: Others
+      qOtherTotalSpec:
+        qApplyEvenWhenPossiblyWrongResult: true
+        qForceBadValueKeeping: true
+        qOtherCounted:
+          qv: "10"
+        qOtherLimit:
+          qv: "0"
+        qOtherLimitMode: OTHER_GE_LIMIT
+        qOtherMode: OTHER_OFF
+        qOtherSortMode: OTHER_SORT_DESCENDING
+        qReferencedExpression: {}
+        qTotalMode: TOTAL_OFF
+      qTotalLabel: {}
+    - qAttributeDimensions: []
+      qAttributeExpressions:
+      - id: cellForegroundColor
+        qAttribute: true
+      - id: cellBackgroundColor
+        qAttribute: true
+      - id: vCustomStyle
+        qAttribute: true
+      - id: vNullBackgroundColor
+        qAttribute: true
+      - id: vNullForegroundColor
+        qAttribute: true
+      - id: vTooltipContent
+        qAttribute: true
+      - id: vTooltipColor
+        qAttribute: true
+      - id: $cellBackgroundColor
+        qAttribute: true
+        qExpression: rgb(255, 255, 255)
+      qCalcCond: {}
+      qCalcCondition:
+        qCond: {}
+        qMsg: {}
+      qDef:
+        actions: []
+        adjustColumnWidth: false
+        autoLabel: true
+        autoSort: true
+        borderColor: '#f2f2f2'
+        borderThickness: 1
+        cellTooltipMode: true
+        cId: AgJEBM
+        columnPinning: noPin
+        columnPinningPosition: pinLeft
+        columnWidth: 200
+        columnWidthSlider: 200
+        dimNullValueColorsAuto: true
+        dimsearchenabled: true
+        disableMerge: false
+        dropshadow: false
+        enableSelection: true
+        fontStyle: ""
+        icon: fa-table
+        iconColor: '#000000'
+        iconPosition: 0
+        labelDrillDownArray: []
+        labelExpression: ""
+        othersLabel: Others
+        pincolumn: false
+        qActiveField: 0
+        qFieldDefs: []
+        qFieldLabels: []
+        qGrouping: N
+        qNumberPresentations: []
+        qShowHide: ""
+        qSortCriterias:
+        - qExpression: {}
+          qSortByAscii: 1
+          qSortByLoadOrder: 1
+          qSortByNumeric: 1
+        showBorder: true
+        showDimension: false
+        showIcons: false
+        textAlignment: left
+        textVerticalAlignment: center
+        titleBGColor: ""
+        titleColor: ""
+        titleColorType: standard
+        titleTextAlignment: left
+        titleTextAlignmentMode: false
+        titleTooltipMode: true
+        tooltipColor: '#595959'
+        tooltipCustomValue: ""
+        useCellCustomCSS: false
+        useCellTooltip: false
+        useTitleTooltip: false
+      qLibraryId: TyLbese
+      qOtherLabel:
+        qv: Others
+      qOtherTotalSpec:
+        qApplyEvenWhenPossiblyWrongResult: true
+        qForceBadValueKeeping: true
+        qOtherCounted:
+          qv: "10"
+        qOtherLimit:
+          qv: "0"
+        qOtherLimitMode: OTHER_GE_LIMIT
+        qOtherMode: OTHER_OFF
+        qOtherSortMode: OTHER_SORT_DESCENDING
+        qReferencedExpression: {}
+        qTotalMode: TOTAL_OFF
+      qTotalLabel: {}
+    qDynamicScript: []
+    qExpansionState: []
+    qInitialDataFetch:
+    - qHeight: 0
+      qLeft: 0
+      qTop: 0
+      qWidth: 0
+    qInterColumnSortOrder:
+    - 0
+    - 5
+    - 6
+    - 7
+    - 8
+    - 3
+    - 1
+    - 4
+    - 2
+    qLayoutExclude:
+      qHyperCubeDef:
+        qCalcCond: {}
+        qCalcCondition:
+          qCond: {}
+          qMsg: {}
+        qColumnOrder: []
+        qDimensions: []
+        qDynamicScript: []
+        qExpansionState: []
+        qInitialDataFetch: []
+        qInterColumnSortOrder: []
+        qMaxStackedCells: 5000
+        qMeasures: []
+        qMode: S
+        qNoOfLeftDims: -1
+        qPseudoDimPos: -1
+        qReductionMode: N
+        qTitle: {}
+    qMaxStackedCells: 5000
+    qMeasures:
+    - measureDropShadow: false
+      qAttributeDimensions: []
+      qAttributeExpressions:
+      - id: cellForegroundColor
+        qAttribute: true
+      - id: cellBackgroundColor
+        qAttribute: true
+      - id: urlLabel
+        qAttribute: true
+      - id: vProgressColor
+        qAttribute: true
+      - id: vProgressNegativeColor
+        qAttribute: true
+      - id: vBulletTarget
+        qAttribute: true
+        qExpression: ='0'
+      - id: vBulletFirstRangeValue
+        qAttribute: true
+        qExpression: ='0'
+      - id: vBulletSecondRangeValue
+        qAttribute: true
+        qExpression: ='0'
+      - id: vBulletThirdRangeValue
+        qAttribute: true
+        qExpression: ='0'
+      - id: vCustomStyle
+        qAttribute: true
+      - id: vBulletColor
+        qAttribute: true
+      - id: vIndicatorThreshold
+        qAttribute: true
+      - id: vIndicatorZeroIconColor
+        qAttribute: true
+      - id: vIndicatorNegativeIconColor
+        qAttribute: true
+      - id: vIndicatorPositiveIconColor
+        qAttribute: true
+      - id: vNullBackgroundColor
+        qAttribute: true
+      - id: vNullForegroundColor
+        qAttribute: true
+      - id: vTooltipContent
+        qAttribute: true
+      - id: vTooltipColor
+        qAttribute: true
+      - id: vBulletFirstRangeColor
+        qAttribute: true
+      - id: vBulletSecondRangeColor
+        qAttribute: true
+      - id: vBulletThirdRangeColor
+        qAttribute: true
+      - id: vBulletTargetColor
+        qAttribute: true
+      - id: $cellBackgroundColor
+        qAttribute: true
+      qCalcCond: {}
+      qCalcCondition:
+        qCond: {}
+        qMsg: {}
+      qDef:
+        actions: []
+        additionallPadding: 0
+        adjustColumnWidth: false
+        autoSort: true
+        axisShow: true
+        backgroundColor: ""
+        borderColor: ""
+        borderSize: ""
+        borderThickness: 1
+        bulletchartCustomAppearance: false
+        bulletchartHeight: 20
+        bulletchartIsHeightCustom: false
+        bulletChartLabelPosition: center
+        bulletTargetColorPicker:
+          color: '#706f6f'
+          index: -1
+        bulletTargetWidth: 3
+        byExprArrowIconPicker: fa-arrow-up
+        cellRepresentation: text
+        cellTooltipMode: true
+        cId: wmxmJzF
+        columnPinning: noPin
+        columnPinningPosition: pinRight
+        columnWidth: 200
+        columnWidthSlider: 200
+        customAbbreviation: false
+        displayAs: text
+        downArrowIconPicker: fa-arrow-down
+        dropshadow: false
+        equalArrowIconPicker: fa-arrow-right
+        exportWithIndicators: true
+        fontBoldStyle: ""
+        fontColor: ""
+        fontDropShadow: ""
+        fontItalicStyle: ""
+        fontSize: ""
+        fontStyle: ""
+        fontUnderlineStyle: ""
+        headerHtml: ""
+        icon: fa-table
+        iconColor: '#000000'
+        iconNegative: fa-arrow-down
+        iconNegativeColor: '#f93f17'
+        iconPosition: 0
+        iconPositive: fa-arrow-up
+        iconPositiveColor: '#3c43b7'
+        iconZero: fa-arrow-left
+        iconZeroColor: '#898989'
+        indicatorEqualColor: ""
+        indicatorEqualIcon: ""
+        indicatorGreaterColor: ""
+        indicatorGreaterIcon: ""
+        indicatorLessColor: ""
+        indicatorLessIcon: ""
+        indicatorMode: threshold
+        indicatorPosition: right-indicator-position
+        indicatorRules: []
+        indicatorShowValue: true
+        indicatorSymbolColor: ""
+        indicatorSymbolIcon: ""
+        indicatorThreshold: ""
+        indicatorType: rules
+        indicatorvalue:
+          qValueExpression:
+            qExpr: "0"
+        labelExpression: ""
+        lineRangeColor:
+          color: '#c0c0c0'
+          index: -1
+        lineRangeMax: 10
+        lineRangeMin: 0
+        lineRangeToggle: false
+        measureBgColorInherit: false
+        measureBgColorPicker:
+          color: ""
+          index: -1
+        measureBorderColorInherit: false
+        measureBorderColorPicker:
+          color: ""
+          index: 0
+        measureBorderWidth: 1
+        measureFontAlignment: right
+        measureFontColorInherit: false
+        measureFontColorPicker:
+          color: '#595959'
+          index: -1
+        measureFontColorTotalsInherit: false
+        measureFontSizeInherit: false
+        measureFontSizeSlider: 13
+        measureFontStyle: ""
+        measureFontStyleInherit: false
+        measureHeaderLabelPosition: Horizontal
+        measureNullValueColorsAuto: true
+        minichartBarColor: '#3c43b7'
+        minichartBarSpacing: 1
+        minichartBarWidth: 4
+        minichartBoxFillColor: '#ffffff'
+        minichartBoxHeight: 20
+        minichartBoxIsHeightCustom: false
+        minichartBoxLineColor: '#3c43b7'
+        minichartBoxMedianColor: '#3c43b7'
+        minichartBoxWhiskerColor: '#3c43b7'
+        minichartFirstBars: true
+        minichartMaxBars: 50
+        minichartNegativeBarColor: '#f93f17'
+        minichartPieCustomPalette: '#4477aa,#7db8da,#b6d7ea,#46c646,#f93f17,#ffcf02,#b0afae,#7b7a78,#545352'
+        minichartPiePalette: vizlib-2020
+        minichartPieUsePalette: true
+        minichartZeroAxis: true
+        negativeFormat: symbol
+        numFormatFromTemplate: true
+        overflowBorderColor:
+          color: '#FF0000'
+          index: -1
+        overflowBorderWidth: 3
+        pincolumn: false
+        progressBarCustomColors: false
+        progressBarNegativeColor: ""
+        progressBarPositiveColor: ""
+        progressBarRemainingColor: '#000000'
+        progressBarRoundedCornersRadius: 3
+        progressBarShowValue: true
+        progressBarUseRemainingColor: false
+        progressHeight: 20
+        progressIsHeightCustom: false
+        progressMaxFixedValue: "100"
+        progressMaxIsDynamic: false
+        progressMinFixedValue: "-100"
+        qAccumulate: 0
+        qActiveExpression: 0
+        qExpressions: []
+        qGrouping: N
+        qShowHide: ""
+        qTags: []
+        quarantine:
+          isCustomFormatted: false
+          qNumFormat: {}
+        showBorder: true
+        showDataLabel: false
+        showHide: true
+        showIcons: false
+        showMeasure: false
+        Showtotal: true
+        sparklineColor: '#3c43b7'
+        sparklineCompositeLinechartMeasure: ""
+        sparklineDataPointColoring:
+          qStringExpression:
+            qExpr: "='[{\"from\": -1000, \"to\": 0, \"color\": \"#ff0000\"}, {\"from\": 0, \"to\": 1000000, \"color\": \"#00ff00\"}]'"
+        sparklineDataPointColoringType: single
+        sparklineDataPointRadius: 1.5
+        sparklineDataPointsColor: '#f93f17'
+        sparklineDimension: Date
+        sparklineDimension2: ""
+        sparklineFillAreaColor: '#3c43b7'
+        sparklineHighglightLastColor: '#f93f17'
+        sparklineHighglightMaxColor: '#3c43b7'
+        sparklineHighglightMinColor: '#f93f17'
+        sparklineHighlightSpotRadius: 1.5
+        sparklineHighlightUseLast: false
+        sparklineHighlightUseMax: true
+        sparklineHighlightUseMin: true
+        sparklineLineWidth: 1
+        sparklineRepresentation: circle
+        sparklinesHeight: 20
+        sparklinesIsHeightCustom: false
+        sparklinesMultiline: []
+        sparklinesPieSupressAutoSorting: false
+        sparklineTimeaware: false
+        sparklineTimestretch: false
+        sparklineType: line
+        sparklineUseCustomStyling: false
+        sparklineUseDataPoints: false
+        sparklineUseHighlights: true
+        supportNegativeBars: false
+        textAlignment: right
+        textIsHtml: false
+        textIsUrl: false
+        textVerticalAlignment: center
+        titleBGColor: ""
+        titleColor: ""
+        titleColorType: standard
+        titleTextAlignment: right
+        titleTextAlignmentMode: true
+        titleTooltipMode: true
+        tooltipColor: ""
+        tooltipCustomValue: ""
+        upArrowIconPicker: fa-arrow-up
+        useBoxplot: false
+        useBulletchart: false
+        useCellCustomCSS: false
+        useCellTooltip: false
+        useCustomMeasuresBorder: false
+        useHTML: false
+        useIndicators: false
+        useMeasuresBgColor: true
+        useMeasuresFontAlignment: true
+        useMeasuresFontColor: true
+        useMeasuresFontSize: true
+        useMeasuresFontStyle: true
+        useSparkline: false
+        useTitleTooltip: false
+        useURL: false
+        vzlCalcCond: ""
+      qLibraryId: nJPDZJX
+      qMiniChartDef:
+        qAttributeExpressions: []
+        qMaxNumberPoints: -1
+        qOtherTotalSpec:
+          qApplyEvenWhenPossiblyWrongResult: true
+          qForceBadValueKeeping: true
+          qOtherCounted: {}
+          qOtherLimit: {}
+          qOtherLimitMode: OTHER_GT_LIMIT
+          qOtherMode: OTHER_OFF
+          qOtherSortMode: OTHER_SORT_DESCENDING
+          qReferencedExpression: {}
+          qTotalMode: TOTAL_OFF
+        qSortBy:
+          qExpression: {}
+      qSortBy:
+        qExpression: {}
+        qSortByLoadOrder: 1
+        qSortByNumeric: -1
+      qTrendLines: []
+      title: '# HCP Campaign Emails Sent'
+    - measureDropShadow: false
+      qAttributeDimensions: []
+      qAttributeExpressions:
+      - id: cellForegroundColor
+        qAttribute: true
+      - id: cellBackgroundColor
+        qAttribute: true
+      - id: urlLabel
+        qAttribute: true
+      - id: vProgressColor
+        qAttribute: true
+      - id: vProgressNegativeColor
+        qAttribute: true
+      - id: vBulletTarget
+        qAttribute: true
+        qExpression: ='0'
+      - id: vBulletFirstRangeValue
+        qAttribute: true
+        qExpression: ='0'
+      - id: vBulletSecondRangeValue
+        qAttribute: true
+        qExpression: ='0'
+      - id: vBulletThirdRangeValue
+        qAttribute: true
+        qExpression: ='0'
+      - id: vCustomStyle
+        qAttribute: true
+      - id: vBulletColor
+        qAttribute: true
+      - id: vIndicatorThreshold
+        qAttribute: true
+      - id: vIndicatorZeroIconColor
+        qAttribute: true
+      - id: vIndicatorNegativeIconColor
+        qAttribute: true
+      - id: vIndicatorPositiveIconColor
+        qAttribute: true
+      - id: vNullBackgroundColor
+        qAttribute: true
+      - id: vNullForegroundColor
+        qAttribute: true
+      - id: vTooltipContent
+        qAttribute: true
+      - id: vTooltipColor
+        qAttribute: true
+      - id: vBulletFirstRangeColor
+        qAttribute: true
+      - id: vBulletSecondRangeColor
+        qAttribute: true
+      - id: vBulletThirdRangeColor
+        qAttribute: true
+      - id: vBulletTargetColor
+        qAttribute: true
+      - id: $cellBackgroundColor
+        qAttribute: true
+      qCalcCond: {}
+      qCalcCondition:
+        qCond: {}
+        qMsg: {}
+      qDef:
+        actions: []
+        additionallPadding: 0
+        adjustColumnWidth: false
+        autoSort: true
+        axisShow: true
+        backgroundColor: ""
+        borderColor: ""
+        borderSize: ""
+        borderThickness: 1
+        bulletchartCustomAppearance: false
+        bulletchartHeight: 20
+        bulletchartIsHeightCustom: false
+        bulletChartLabelPosition: center
+        bulletTargetColorPicker:
+          color: '#706f6f'
+          index: -1
+        bulletTargetWidth: 3
+        byExprArrowIconPicker: fa-arrow-up
+        cellRepresentation: text
+        cellTooltipMode: true
+        cId: UbEuF
+        columnPinning: noPin
+        columnPinningPosition: pinRight
+        columnWidth: 200
+        columnWidthSlider: 200
+        customAbbreviation: false
+        displayAs: text
+        downArrowIconPicker: fa-arrow-down
+        dropshadow: false
+        equalArrowIconPicker: fa-arrow-right
+        exportWithIndicators: true
+        fontBoldStyle: ""
+        fontColor: ""
+        fontDropShadow: ""
+        fontItalicStyle: ""
+        fontSize: ""
+        fontStyle: ""
+        fontUnderlineStyle: ""
+        headerHtml: ""
+        icon: fa-table
+        iconColor: '#000000'
+        iconNegative: fa-arrow-down
+        iconNegativeColor: '#f93f17'
+        iconPosition: 0
+        iconPositive: fa-arrow-up
+        iconPositiveColor: '#3c43b7'
+        iconZero: fa-arrow-left
+        iconZeroColor: '#898989'
+        indicatorEqualColor: ""
+        indicatorEqualIcon: ""
+        indicatorGreaterColor: ""
+        indicatorGreaterIcon: ""
+        indicatorLessColor: ""
+        indicatorLessIcon: ""
+        indicatorMode: threshold
+        indicatorPosition: right-indicator-position
+        indicatorRules: []
+        indicatorShowValue: true
+        indicatorSymbolColor: ""
+        indicatorSymbolIcon: ""
+        indicatorThreshold: ""
+        indicatorType: rules
+        indicatorvalue:
+          qValueExpression:
+            qExpr: "0"
+        labelExpression: ""
+        lineRangeColor:
+          color: '#c0c0c0'
+          index: -1
+        lineRangeMax: 10
+        lineRangeMin: 0
+        lineRangeToggle: false
+        measureBgColorInherit: false
+        measureBgColorPicker:
+          color: ""
+          index: -1
+        measureBorderColorInherit: false
+        measureBorderColorPicker:
+          color: ""
+          index: 0
+        measureBorderWidth: 1
+        measureFontAlignment: right
+        measureFontColorInherit: false
+        measureFontColorPicker:
+          color: '#595959'
+          index: -1
+        measureFontColorTotalsInherit: false
+        measureFontSizeInherit: false
+        measureFontSizeSlider: 13
+        measureFontStyle: ""
+        measureFontStyleInherit: false
+        measureHeaderLabelPosition: Horizontal
+        measureNullValueColorsAuto: true
+        minichartBarColor: '#3c43b7'
+        minichartBarSpacing: 1
+        minichartBarWidth: 4
+        minichartBoxFillColor: '#ffffff'
+        minichartBoxHeight: 20
+        minichartBoxIsHeightCustom: false
+        minichartBoxLineColor: '#3c43b7'
+        minichartBoxMedianColor: '#3c43b7'
+        minichartBoxWhiskerColor: '#3c43b7'
+        minichartFirstBars: true
+        minichartMaxBars: 50
+        minichartNegativeBarColor: '#f93f17'
+        minichartPieCustomPalette: '#4477aa,#7db8da,#b6d7ea,#46c646,#f93f17,#ffcf02,#b0afae,#7b7a78,#545352'
+        minichartPiePalette: vizlib-2020
+        minichartPieUsePalette: true
+        minichartZeroAxis: true
+        negativeFormat: symbol
+        numFormatFromTemplate: true
+        overflowBorderColor:
+          color: '#FF0000'
+          index: -1
+        overflowBorderWidth: 3
+        pincolumn: false
+        progressBarCustomColors: false
+        progressBarNegativeColor: ""
+        progressBarPositiveColor: ""
+        progressBarRemainingColor: '#000000'
+        progressBarRoundedCornersRadius: 3
+        progressBarShowValue: true
+        progressBarUseRemainingColor: false
+        progressHeight: 20
+        progressIsHeightCustom: false
+        progressMaxFixedValue: "100"
+        progressMaxIsDynamic: false
+        progressMinFixedValue: "-100"
+        qAccumulate: 0
+        qActiveExpression: 0
+        qExpressions: []
+        qGrouping: N
+        qShowHide: ""
+        qTags: []
+        quarantine:
+          isCustomFormatted: false
+          qNumFormat: {}
+        showBorder: true
+        showDataLabel: false
+        showHide: true
+        showIcons: false
+        showMeasure: false
+        Showtotal: true
+        sparklineColor: '#3c43b7'
+        sparklineCompositeLinechartMeasure: ""
+        sparklineDataPointColoring:
+          qStringExpression:
+            qExpr: "='[{\"from\": -1000, \"to\": 0, \"color\": \"#ff0000\"}, {\"from\": 0, \"to\": 1000000, \"color\": \"#00ff00\"}]'"
+        sparklineDataPointColoringType: single
+        sparklineDataPointRadius: 1.5
+        sparklineDataPointsColor: '#f93f17'
+        sparklineDimension: Date
+        sparklineDimension2: ""
+        sparklineFillAreaColor: '#3c43b7'
+        sparklineHighglightLastColor: '#f93f17'
+        sparklineHighglightMaxColor: '#3c43b7'
+        sparklineHighglightMinColor: '#f93f17'
+        sparklineHighlightSpotRadius: 1.5
+        sparklineHighlightUseLast: false
+        sparklineHighlightUseMax: true
+        sparklineHighlightUseMin: true
+        sparklineLineWidth: 1
+        sparklineRepresentation: circle
+        sparklinesHeight: 20
+        sparklinesIsHeightCustom: false
+        sparklinesMultiline: []
+        sparklinesPieSupressAutoSorting: false
+        sparklineTimeaware: false
+        sparklineTimestretch: false
+        sparklineType: line
+        sparklineUseCustomStyling: false
+        sparklineUseDataPoints: false
+        sparklineUseHighlights: true
+        supportNegativeBars: false
+        textAlignment: right
+        textIsHtml: false
+        textIsUrl: false
+        textVerticalAlignment: center
+        titleBGColor: ""
+        titleColor: ""
+        titleColorType: standard
+        titleTextAlignment: right
+        titleTextAlignmentMode: true
+        titleTooltipMode: true
+        tooltipColor: ""
+        tooltipCustomValue: ""
+        upArrowIconPicker: fa-arrow-up
+        useBoxplot: false
+        useBulletchart: false
+        useCellCustomCSS: false
+        useCellTooltip: false
+        useCustomMeasuresBorder: false
+        useHTML: false
+        useIndicators: false
+        useMeasuresBgColor: true
+        useMeasuresFontAlignment: true
+        useMeasuresFontColor: true
+        useMeasuresFontSize: true
+        useMeasuresFontStyle: true
+        useSparkline: false
+        useTitleTooltip: false
+        useURL: false
+        vzlCalcCond: ""
+      qLibraryId: VHrZy
+      qMiniChartDef:
+        qAttributeExpressions: []
+        qMaxNumberPoints: -1
+        qOtherTotalSpec:
+          qApplyEvenWhenPossiblyWrongResult: true
+          qForceBadValueKeeping: true
+          qOtherCounted: {}
+          qOtherLimit: {}
+          qOtherLimitMode: OTHER_GT_LIMIT
+          qOtherMode: OTHER_OFF
+          qOtherSortMode: OTHER_SORT_DESCENDING
+          qReferencedExpression: {}
+          qTotalMode: TOTAL_OFF
+        qSortBy:
+          qExpression: {}
+      qSortBy:
+        qExpression: {}
+        qSortByLoadOrder: 1
+        qSortByNumeric: -1
+      qTrendLines: []
+      title: Campaign received
+    - measureDropShadow: false
+      qAttributeDimensions: []
+      qAttributeExpressions:
+      - id: cellForegroundColor
+        qAttribute: true
+      - id: cellBackgroundColor
+        qAttribute: true
+      - id: urlLabel
+        qAttribute: true
+      - id: vProgressColor
+        qAttribute: true
+      - id: vProgressNegativeColor
+        qAttribute: true
+      - id: vBulletTarget
+        qAttribute: true
+        qExpression: ='0'
+      - id: vBulletFirstRangeValue
+        qAttribute: true
+        qExpression: ='0'
+      - id: vBulletSecondRangeValue
+        qAttribute: true
+        qExpression: ='0'
+      - id: vBulletThirdRangeValue
+        qAttribute: true
+        qExpression: ='0'
+      - id: vCustomStyle
+        qAttribute: true
+      - id: vBulletColor
+        qAttribute: true
+      - id: vIndicatorThreshold
+        qAttribute: true
+      - id: vIndicatorZeroIconColor
+        qAttribute: true
+      - id: vIndicatorNegativeIconColor
+        qAttribute: true
+      - id: vIndicatorPositiveIconColor
+        qAttribute: true
+      - id: vNullBackgroundColor
+        qAttribute: true
+      - id: vNullForegroundColor
+        qAttribute: true
+      - id: vTooltipContent
+        qAttribute: true
+      - id: vTooltipColor
+        qAttribute: true
+      - id: vBulletFirstRangeColor
+        qAttribute: true
+      - id: vBulletSecondRangeColor
+        qAttribute: true
+      - id: vBulletThirdRangeColor
+        qAttribute: true
+      - id: vBulletTargetColor
+        qAttribute: true
+      - id: $cellBackgroundColor
+        qAttribute: true
+      qCalcCond: {}
+      qCalcCondition:
+        qCond: {}
+        qMsg: {}
+      qDef:
+        actions: []
+        additionallPadding: 0
+        adjustColumnWidth: false
+        autoSort: true
+        axisShow: true
+        backgroundColor: ""
+        borderColor: ""
+        borderSize: ""
+        borderThickness: 1
+        bulletchartCustomAppearance: false
+        bulletchartHeight: 20
+        bulletchartIsHeightCustom: false
+        bulletChartLabelPosition: center
+        bulletTargetColorPicker:
+          color: '#706f6f'
+          index: -1
+        bulletTargetWidth: 3
+        byExprArrowIconPicker: fa-arrow-up
+        cellRepresentation: text
+        cellTooltipMode: true
+        cId: MmJjbm
+        columnPinning: noPin
+        columnPinningPosition: pinRight
+        columnWidth: 200
+        columnWidthSlider: 200
+        customAbbreviation: false
+        displayAs: text
+        downArrowIconPicker: fa-arrow-down
+        dropshadow: false
+        equalArrowIconPicker: fa-arrow-right
+        exportWithIndicators: true
+        fontBoldStyle: ""
+        fontColor: ""
+        fontDropShadow: ""
+        fontItalicStyle: ""
+        fontSize: ""
+        fontStyle: ""
+        fontUnderlineStyle: ""
+        headerHtml: ""
+        icon: fa-table
+        iconColor: '#000000'
+        iconNegative: fa-arrow-down
+        iconNegativeColor: '#f93f17'
+        iconPosition: 0
+        iconPositive: fa-arrow-up
+        iconPositiveColor: '#3c43b7'
+        iconZero: fa-arrow-left
+        iconZeroColor: '#898989'
+        indicatorEqualColor: ""
+        indicatorEqualIcon: ""
+        indicatorGreaterColor: ""
+        indicatorGreaterIcon: ""
+        indicatorLessColor: ""
+        indicatorLessIcon: ""
+        indicatorMode: threshold
+        indicatorPosition: right-indicator-position
+        indicatorRules: []
+        indicatorShowValue: true
+        indicatorSymbolColor: ""
+        indicatorSymbolIcon: ""
+        indicatorThreshold: ""
+        indicatorType: rules
+        indicatorvalue:
+          qValueExpression:
+            qExpr: "0"
+        labelExpression: ""
+        lineRangeColor:
+          color: '#c0c0c0'
+          index: -1
+        lineRangeMax: 10
+        lineRangeMin: 0
+        lineRangeToggle: false
+        measureBgColorInherit: false
+        measureBgColorPicker:
+          color: ""
+          index: -1
+        measureBorderColorInherit: false
+        measureBorderColorPicker:
+          color: ""
+          index: 0
+        measureBorderWidth: 1
+        measureFontAlignment: right
+        measureFontColorInherit: false
+        measureFontColorPicker:
+          color: '#595959'
+          index: -1
+        measureFontColorTotalsInherit: false
+        measureFontSizeInherit: false
+        measureFontSizeSlider: 13
+        measureFontStyle: ""
+        measureFontStyleInherit: false
+        measureHeaderLabelPosition: Horizontal
+        measureNullValueColorsAuto: true
+        minichartBarColor: '#3c43b7'
+        minichartBarSpacing: 1
+        minichartBarWidth: 4
+        minichartBoxFillColor: '#ffffff'
+        minichartBoxHeight: 20
+        minichartBoxIsHeightCustom: false
+        minichartBoxLineColor: '#3c43b7'
+        minichartBoxMedianColor: '#3c43b7'
+        minichartBoxWhiskerColor: '#3c43b7'
+        minichartFirstBars: true
+        minichartMaxBars: 50
+        minichartNegativeBarColor: '#f93f17'
+        minichartPieCustomPalette: '#4477aa,#7db8da,#b6d7ea,#46c646,#f93f17,#ffcf02,#b0afae,#7b7a78,#545352'
+        minichartPiePalette: vizlib-2020
+        minichartPieUsePalette: true
+        minichartZeroAxis: true
+        negativeFormat: symbol
+        numFormatFromTemplate: true
+        overflowBorderColor:
+          color: '#FF0000'
+          index: -1
+        overflowBorderWidth: 3
+        pincolumn: false
+        progressBarCustomColors: false
+        progressBarNegativeColor: ""
+        progressBarPositiveColor: ""
+        progressBarRemainingColor: '#000000'
+        progressBarRoundedCornersRadius: 3
+        progressBarShowValue: true
+        progressBarUseRemainingColor: false
+        progressHeight: 20
+        progressIsHeightCustom: false
+        progressMaxFixedValue: "100"
+        progressMaxIsDynamic: false
+        progressMinFixedValue: "-100"
+        qAccumulate: 0
+        qActiveExpression: 0
+        qExpressions: []
+        qGrouping: N
+        qShowHide: ""
+        qTags: []
+        quarantine:
+          isCustomFormatted: false
+          qNumFormat: {}
+        showBorder: true
+        showDataLabel: false
+        showHide: true
+        showIcons: false
+        showMeasure: false
+        Showtotal: true
+        sparklineColor: '#3c43b7'
+        sparklineCompositeLinechartMeasure: ""
+        sparklineDataPointColoring:
+          qStringExpression:
+            qExpr: "='[{\"from\": -1000, \"to\": 0, \"color\": \"#ff0000\"}, {\"from\": 0, \"to\": 1000000, \"color\": \"#00ff00\"}]'"
+        sparklineDataPointColoringType: single
+        sparklineDataPointRadius: 1.5
+        sparklineDataPointsColor: '#f93f17'
+        sparklineDimension: Date
+        sparklineDimension2: ""
+        sparklineFillAreaColor: '#3c43b7'
+        sparklineHighglightLastColor: '#f93f17'
+        sparklineHighglightMaxColor: '#3c43b7'
+        sparklineHighglightMinColor: '#f93f17'
+        sparklineHighlightSpotRadius: 1.5
+        sparklineHighlightUseLast: false
+        sparklineHighlightUseMax: true
+        sparklineHighlightUseMin: true
+        sparklineLineWidth: 1
+        sparklineRepresentation: circle
+        sparklinesHeight: 20
+        sparklinesIsHeightCustom: false
+        sparklinesMultiline: []
+        sparklinesPieSupressAutoSorting: false
+        sparklineTimeaware: false
+        sparklineTimestretch: false
+        sparklineType: line
+        sparklineUseCustomStyling: false
+        sparklineUseDataPoints: false
+        sparklineUseHighlights: true
+        supportNegativeBars: false
+        textAlignment: right
+        textIsHtml: false
+        textIsUrl: false
+        textVerticalAlignment: center
+        titleBGColor: ""
+        titleColor: ""
+        titleColorType: standard
+        titleTextAlignment: right
+        titleTextAlignmentMode: true
+        titleTooltipMode: true
+        tooltipColor: ""
+        tooltipCustomValue: ""
+        upArrowIconPicker: fa-arrow-up
+        useBoxplot: false
+        useBulletchart: false
+        useCellCustomCSS: false
+        useCellTooltip: false
+        useCustomMeasuresBorder: false
+        useHTML: false
+        useIndicators: false
+        useMeasuresBgColor: true
+        useMeasuresFontAlignment: true
+        useMeasuresFontColor: true
+        useMeasuresFontSize: true
+        useMeasuresFontStyle: true
+        useSparkline: false
+        useTitleTooltip: false
+        useURL: false
+        vzlCalcCond: ""
+      qLibraryId: HzJzJ
+      qMiniChartDef:
+        qAttributeExpressions: []
+        qMaxNumberPoints: -1
+        qOtherTotalSpec:
+          qApplyEvenWhenPossiblyWrongResult: true
+          qForceBadValueKeeping: true
+          qOtherCounted: {}
+          qOtherLimit: {}
+          qOtherLimitMode: OTHER_GT_LIMIT
+          qOtherMode: OTHER_OFF
+          qOtherSortMode: OTHER_SORT_DESCENDING
+          qReferencedExpression: {}
+          qTotalMode: TOTAL_OFF
+        qSortBy:
+          qExpression: {}
+      qSortBy:
+        qExpression: {}
+        qSortByLoadOrder: 1
+        qSortByNumeric: -1
+      qTrendLines: []
+      title: Campaign Opened
+    - measureDropShadow: false
+      qAttributeDimensions: []
+      qAttributeExpressions:
+      - id: cellForegroundColor
+        qAttribute: true
+      - id: cellBackgroundColor
+        qAttribute: true
+      - id: urlLabel
+        qAttribute: true
+      - id: vProgressColor
+        qAttribute: true
+      - id: vProgressNegativeColor
+        qAttribute: true
+      - id: vBulletTarget
+        qAttribute: true
+        qExpression: ='0'
+      - id: vBulletFirstRangeValue
+        qAttribute: true
+        qExpression: ='0'
+      - id: vBulletSecondRangeValue
+        qAttribute: true
+        qExpression: ='0'
+      - id: vBulletThirdRangeValue
+        qAttribute: true
+        qExpression: ='0'
+      - id: vCustomStyle
+        qAttribute: true
+      - id: vBulletColor
+        qAttribute: true
+      - id: vIndicatorThreshold
+        qAttribute: true
+      - id: vIndicatorZeroIconColor
+        qAttribute: true
+      - id: vIndicatorNegativeIconColor
+        qAttribute: true
+      - id: vIndicatorPositiveIconColor
+        qAttribute: true
+      - id: vNullBackgroundColor
+        qAttribute: true
+      - id: vNullForegroundColor
+        qAttribute: true
+      - id: vTooltipContent
+        qAttribute: true
+      - id: vTooltipColor
+        qAttribute: true
+      - id: vBulletFirstRangeColor
+        qAttribute: true
+      - id: vBulletSecondRangeColor
+        qAttribute: true
+      - id: vBulletThirdRangeColor
+        qAttribute: true
+      - id: vBulletTargetColor
+        qAttribute: true
+      - id: $cellBackgroundColor
+        qAttribute: true
+      qCalcCond: {}
+      qCalcCondition:
+        qCond: {}
+        qMsg: {}
+      qDef:
+        actions: []
+        additionallPadding: 0
+        adjustColumnWidth: false
+        autoSort: true
+        axisShow: true
+        backgroundColor: ""
+        borderColor: ""
+        borderSize: ""
+        borderThickness: 1
+        bulletchartCustomAppearance: false
+        bulletchartHeight: 20
+        bulletchartIsHeightCustom: false
+        bulletChartLabelPosition: center
+        bulletTargetColorPicker:
+          color: '#706f6f'
+          index: -1
+        bulletTargetWidth: 3
+        byExprArrowIconPicker: fa-arrow-up
+        cellRepresentation: text
+        cellTooltipMode: true
+        cId: uFVb
+        columnPinning: noPin
+        columnPinningPosition: pinRight
+        columnWidth: 200
+        columnWidthSlider: 200
+        customAbbreviation: false
+        displayAs: text
+        downArrowIconPicker: fa-arrow-down
+        dropshadow: false
+        equalArrowIconPicker: fa-arrow-right
+        exportWithIndicators: true
+        fontBoldStyle: ""
+        fontColor: ""
+        fontDropShadow: ""
+        fontItalicStyle: ""
+        fontSize: ""
+        fontStyle: ""
+        fontUnderlineStyle: ""
+        headerHtml: ""
+        icon: fa-table
+        iconColor: '#000000'
+        iconNegative: fa-arrow-down
+        iconNegativeColor: '#f93f17'
+        iconPosition: 0
+        iconPositive: fa-arrow-up
+        iconPositiveColor: '#3c43b7'
+        iconZero: fa-arrow-left
+        iconZeroColor: '#898989'
+        indicatorEqualColor: ""
+        indicatorEqualIcon: ""
+        indicatorGreaterColor: ""
+        indicatorGreaterIcon: ""
+        indicatorLessColor: ""
+        indicatorLessIcon: ""
+        indicatorMode: threshold
+        indicatorPosition: right-indicator-position
+        indicatorRules: []
+        indicatorShowValue: true
+        indicatorSymbolColor: ""
+        indicatorSymbolIcon: ""
+        indicatorThreshold: ""
+        indicatorType: rules
+        indicatorvalue:
+          qValueExpression:
+            qExpr: "0"
+        labelExpression: ""
+        lineRangeColor:
+          color: '#c0c0c0'
+          index: -1
+        lineRangeMax: 10
+        lineRangeMin: 0
+        lineRangeToggle: false
+        measureBgColorInherit: false
+        measureBgColorPicker:
+          color: ""
+          index: -1
+        measureBorderColorInherit: false
+        measureBorderColorPicker:
+          color: ""
+          index: 0
+        measureBorderWidth: 1
+        measureFontAlignment: right
+        measureFontColorInherit: false
+        measureFontColorPicker:
+          color: '#595959'
+          index: -1
+        measureFontColorTotalsInherit: false
+        measureFontSizeInherit: false
+        measureFontSizeSlider: 13
+        measureFontStyle: ""
+        measureFontStyleInherit: false
+        measureHeaderLabelPosition: Horizontal
+        measureNullValueColorsAuto: true
+        minichartBarColor: '#3c43b7'
+        minichartBarSpacing: 1
+        minichartBarWidth: 4
+        minichartBoxFillColor: '#ffffff'
+        minichartBoxHeight: 20
+        minichartBoxIsHeightCustom: false
+        minichartBoxLineColor: '#3c43b7'
+        minichartBoxMedianColor: '#3c43b7'
+        minichartBoxWhiskerColor: '#3c43b7'
+        minichartFirstBars: true
+        minichartMaxBars: 50
+        minichartNegativeBarColor: '#f93f17'
+        minichartPieCustomPalette: '#4477aa,#7db8da,#b6d7ea,#46c646,#f93f17,#ffcf02,#b0afae,#7b7a78,#545352'
+        minichartPiePalette: vizlib-2020
+        minichartPieUsePalette: true
+        minichartZeroAxis: true
+        negativeFormat: symbol
+        numFormatFromTemplate: true
+        overflowBorderColor:
+          color: '#FF0000'
+          index: -1
+        overflowBorderWidth: 3
+        pincolumn: false
+        progressBarCustomColors: false
+        progressBarNegativeColor: ""
+        progressBarPositiveColor: ""
+        progressBarRemainingColor: '#000000'
+        progressBarRoundedCornersRadius: 3
+        progressBarShowValue: true
+        progressBarUseRemainingColor: false
+        progressHeight: 20
+        progressIsHeightCustom: false
+        progressMaxFixedValue: "100"
+        progressMaxIsDynamic: false
+        progressMinFixedValue: "-100"
+        qAccumulate: 0
+        qActiveExpression: 0
+        qExpressions: []
+        qGrouping: N
+        qShowHide: ""
+        qTags: []
+        quarantine:
+          isCustomFormatted: false
+          qNumFormat: {}
+        showBorder: true
+        showDataLabel: false
+        showHide: true
+        showIcons: false
+        showMeasure: false
+        Showtotal: true
+        sparklineColor: '#3c43b7'
+        sparklineCompositeLinechartMeasure: ""
+        sparklineDataPointColoring:
+          qStringExpression:
+            qExpr: "='[{\"from\": -1000, \"to\": 0, \"color\": \"#ff0000\"}, {\"from\": 0, \"to\": 1000000, \"color\": \"#00ff00\"}]'"
+        sparklineDataPointColoringType: single
+        sparklineDataPointRadius: 1.5
+        sparklineDataPointsColor: '#f93f17'
+        sparklineDimension: Date
+        sparklineDimension2: ""
+        sparklineFillAreaColor: '#3c43b7'
+        sparklineHighglightLastColor: '#f93f17'
+        sparklineHighglightMaxColor: '#3c43b7'
+        sparklineHighglightMinColor: '#f93f17'
+        sparklineHighlightSpotRadius: 1.5
+        sparklineHighlightUseLast: false
+        sparklineHighlightUseMax: true
+        sparklineHighlightUseMin: true
+        sparklineLineWidth: 1
+        sparklineRepresentation: circle
+        sparklinesHeight: 20
+        sparklinesIsHeightCustom: false
+        sparklinesMultiline: []
+        sparklinesPieSupressAutoSorting: false
+        sparklineTimeaware: false
+        sparklineTimestretch: false
+        sparklineType: line
+        sparklineUseCustomStyling: false
+        sparklineUseDataPoints: false
+        sparklineUseHighlights: true
+        supportNegativeBars: false
+        textAlignment: right
+        textIsHtml: false
+        textIsUrl: false
+        textVerticalAlignment: center
+        titleBGColor: ""
+        titleColor: ""
+        titleColorType: standard
+        titleTextAlignment: right
+        titleTextAlignmentMode: true
+        titleTooltipMode: true
+        tooltipColor: ""
+        tooltipCustomValue: ""
+        upArrowIconPicker: fa-arrow-up
+        useBoxplot: false
+        useBulletchart: false
+        useCellCustomCSS: false
+        useCellTooltip: false
+        useCustomMeasuresBorder: false
+        useHTML: false
+        useIndicators: false
+        useMeasuresBgColor: true
+        useMeasuresFontAlignment: true
+        useMeasuresFontColor: true
+        useMeasuresFontSize: true
+        useMeasuresFontStyle: true
+        useSparkline: false
+        useTitleTooltip: false
+        useURL: false
+        vzlCalcCond: ""
+      qLibraryId: fhPbj
+      qMiniChartDef:
+        qAttributeExpressions: []
+        qMaxNumberPoints: -1
+        qOtherTotalSpec:
+          qApplyEvenWhenPossiblyWrongResult: true
+          qForceBadValueKeeping: true
+          qOtherCounted: {}
+          qOtherLimit: {}
+          qOtherLimitMode: OTHER_GT_LIMIT
+          qOtherMode: OTHER_OFF
+          qOtherSortMode: OTHER_SORT_DESCENDING
+          qReferencedExpression: {}
+          qTotalMode: TOTAL_OFF
+        qSortBy:
+          qExpression: {}
+      qSortBy:
+        qExpression: {}
+        qSortByLoadOrder: 1
+        qSortByNumeric: -1
+      qTrendLines: []
+      title: Campaign Clicked
+    qMode: S
+    qNoOfLeftDims: -1
+    qPseudoDimPos: -1
+    qReductionMode: N
+    qSuppressMissing: true
+    qTitle: {}
+  qInfo:
+    qId: 8f486694-5257-4766-a867-4f219cdcb133
+    qType: masterobject
+  qLayoutExclude:
+    disabled:
+      actions: []
+      alwaysFullyExpanded: false
+      calcCondition:
+        qCond: ""
+        qMsg: ""
+      cellsBackgroundColor: '#ffffff'
+      cellsBackgroundColorPicker:
+        color: '#ffffff'
+        index: -1
+      cellsBorderColor: '#e6e6e6'
+      cellsBorderColorPicker:
+        color: '#e6e6e6'
+        index: -1
+      cellsBorderWidth: 1
+      cellsCustomfontfamily: <Type in your Font Name>
+      cellsDropShadow: false
+      cellselect: true
+      cellsFontColor: '#595959'
+      cellsFontColorPicker:
+        color: '#595959'
+        index: -1
+      cellsFontfamily: '"QlikView Sans", sans-serif'
+      cellsFontSize: 13
+      cellsfontSizeSlider: 13
+      cellsFontStyle: ""
+      cellsHoverBackgroundColor: '#ccc'
+      cellsHoverBackgroundColorPicker:
+        color: '#ccc'
+        index: -1
+      cellsNullValueBgColor: '#F2F2F2'
+      cellsNullValueBgColorPicker:
+        color: '#F2F2F2'
+        index: -1
+      cellsNullValueColor: '#4D4D4D'
+      cellsNullValueColorPicker:
+        color: '#4D4D4D'
+        index: -1
+      cellsNullValueSymbol: '-'
+      cellsShowZeroValue: true
+      cellsStripBackground2Color: '#D3D6D6'
+      cellsTextAlignment: right
+      cellsTurnOffOn: true
+      cellsWrap: ellipsis
+      cellsZeroValueBgColor: '#F2F2F2'
+      cellsZeroValueBgColorPicker:
+        color: '#F2F2F2'
+        index: -1
+      cellsZeroValueColor: '#4D4D4D'
+      cellsZeroValueColorPicker:
+        color: '#4D4D4D'
+        index: -1
+      columnBuffer: 10
+      columnCustomSize: 150
+      columnDimensionDefinitionTurnOffOn: false
+      columnsAutoSize: true
+      columnsSizePercentage: false
+      columnsStretch: true
+      containerBackgroundColor: '#ffffff'
+      containerBackgroundColorPicker:
+        color: '#ffffff'
+        index: -1
+      dimensionDefinitionBgColor: '#ffffff'
+      dimensionDefinitionBgColorPicker:
+        color: '#ffffff'
+        index: -1
+      dimensionDefinitionBorderColor: '#B3B3B3'
+      dimensionDefinitionBorderColorPicker:
+        color: '#B3B3B3'
+        index: -1
+      dimensionDefinitionBorderRadius: 5
+      dimensionDefinitionBorderWidth: 1
+      dimensionDefinitionFontColor: '#595959'
+      dimensionDefinitionFontColorPicker:
+        color: '#595959'
+        index: -1
+      displayalternativeicon: true
+      displayexporticon: true
+      dragandrDrop: true
+      exportColumnWidth: true
+      exportToExcelType: formattedPivotTable
+      globalOverrideFontColor: true
+      headerCellsBacgroundColor: '#ffffff'
+      headerCellsBacgroundColorPicker:
+        color: '#ffffff'
+        index: -1
+      headerCellsBorderColor: '#e6e6e6'
+      headerCellsBorderColorPicker:
+        color: '#e6e6e6'
+        index: -1
+      headerCellsBorderWidth: 1
+      headerCellsExpandButtonPosition: left
+      headerCellsFontColor: '#595959'
+      headerCellsFontColorPicker:
+        color: '#595959'
+        index: -1
+      headerCellsTurnOffOn: true
+      headerCustomFontFamily: <Type in your Font Name>
+      headerDropShadow: false
+      headerFontFamily: '"QlikView Sans", sans-serif'
+      headerFontSize: 13
+      headerFontSizeSlider: 13
+      headerFontStyle: ""
+      headerHorizontalTextAlignment: center
+      headerLabelPosition: Horizontal
+      headerRowHeight: 30
+      headerVerticalTextAlignment: left
+      hideElementsWithFalseCalcCond: false
+      highlightColumnsOnHover: false
+      highlightDimValues: lastLevel
+      highlightRowsOnHover: false
+      indentRow: 25
+      isIndentRow: true
+      leftCellsTextAlignment: left
+      leftCellsWrap: ellipsis
+      leftColumnCellsBacgroundColor: '#ffffff'
+      leftColumnCellsBacgroundColorPicker:
+        color: '#ffffff'
+        index: -1
+      leftColumnCellsBorderColor: '#e6e6e6'
+      leftColumnCellsBorderColorPicker:
+        color: '#e6e6e6'
+        index: -1
+      leftColumnCellsBorderWidth: 1
+      leftColumnCellsFontColor: '#595959'
+      leftColumnCellsFontColorPicker:
+        color: '#595959'
+        index: -1
+      leftColumnCellsTurnOffOn: true
+      leftColumnCustomFontFamily: <Type in your Font Name>
+      leftColumnDropShadow: false
+      leftColumnExpandButtonPosition: left
+      leftColumnFontFamily: '"QlikView Sans", sans-serif'
+      leftColumnFontSize: 13
+      leftColumnFontSizeSlider: 13
+      leftColumnFontStyle: ""
+      leftDimensionNullValueBgColor: '#F2F2F2'
+      leftDimensionNullValueBgColorPicker:
+        color: '#F2F2F2'
+        index: -1
+      leftDimensionNullValueColor: '#4D4D4D'
+      leftDimensionNullValueColorPicker:
+        color: '#4D4D4D'
+        index: -1
+      loading: true
+      masterVersion: 0.96
+      noCustomHC: true
+      notIndentHeader: true
+      nPrintingTableMode: false
+      preserveWhiteSpace: true
+      pseudoDimensionPosition: false
+      pseudoDimensionPositionIndex: 0
+      qExtendsId: ""
+      rememberTotalsState: true
+      rowBuffer: 50
+      rowDefContainerSize: 200
+      rowDefContainerSizePercentage: 30
+      rowDimensionDefinitionTurnOffOn: false
+      rowHeight: 26
+      script: ""
+      scrollbarAlignment: false
+      showCellsRowBorder: true
+      showDimensionDefinitionBorder: true
+      showHeaderCellsBorder: true
+      showHeaderLabelPosition: false
+      showLeftColumnCellsBorder: true
+      showmaximize: true
+      showsnapshot: true
+      showTitleIfOneMeasure: false
+      showZeroValues: true
+      topCellsWrap: ellipsis
+      topDimensionNullValueBgColor: '#F2F2F2'
+      topDimensionNullValueBgColorPicker:
+        color: '#F2F2F2'
+        index: -1
+      topDimensionNullValueColor: '#4D4D4D'
+      topDimensionNullValueColorPicker:
+        color: '#4D4D4D'
+        index: -1
+      totalBgColor: '#ffffff'
+      totalBgColorPicker:
+        color: '#ffffff'
+        index: -1
+      totalFontColor: '#595959'
+      totalFontColorPicker:
+        color: '#595959'
+        index: -1
+      totalFontSize: 13
+      totalFontSizeSlider: 13
+      totalFontStyle: bold
+      totalShow: false
+      totalShowInBold: true
+      totalsPosition: top
+      useCellsAutoHeight: true
+      useStripesCellsBgColor: false
+      wheelDelta: 5
+    quarantine: {}
+  qMetaDef:
+    description: ""
+    tags:
+    - Campaigns
+    title: Pivot_Vizlib_Campaign_Emails_Details
+  rowhighlight_bgcolor: '#696969'
+  rowhighlight_bgcolorpicker:
+    color: '#696969'
+    index: -1
+  rowhighlight_color: '#ffffff'
+  rowhighlight_colorpicker:
+    color: '#ffffff'
+    index: -1
+  search: ""
+  searchenabled: true
+  showDetails: true
+  showDetailsExpression: false
+  showTitles: true
+  subtitle:
+    qStringExpression:
+      qExpr: "'$(vSource_Campaigns)'"
+  title:
+    qStringExpression:
+      qExpr: ='$(vLabel_Chart_Campaigns_Pivot_Emails)' & $(vTitle_header)
+  version: 3.9.0
+  visualization: VizlibTable
+  vMeta:
+    attributesVersion: 3.9.0
+    creationVersion: 3.9.0
+    indicatorsVersion: 2.0.0
+QOpsVersion: 3.0.2
+...

@@ -1,0 +1,16 @@
+Children: []
+Column: 25
+Height: 3
+Id: 61e97390-f631-4f1b-8c13-e37ed9fab8ac
+Properties:
+  qExtendsId: 205a426f-51ea-4c4a-b3f1-5e8bc24a241c
+  qInfo:
+    qId: 61e97390-f631-4f1b-8c13-e37ed9fab8ac
+    qType: filterpane
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 0
+Title: ""
+Type: filterpane
+Width: 7
+...

@@ -1,0 +1,24 @@
+Id: sNkUMUV
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.8391911548554587"
+      colorMapRef: sNkUMUV
+      hasValueColors: true
+    qFieldDefs:
+    - Contact Type
+    qFieldLabels:
+    - Contact Type
+    qGrouping: N
+    qLabelExpression: ='Contact Type'
+    title: Contact Type
+  qInfo:
+    qId: sNkUMUV
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Contact Type
+QOpsVersion: 3.0.2
+...

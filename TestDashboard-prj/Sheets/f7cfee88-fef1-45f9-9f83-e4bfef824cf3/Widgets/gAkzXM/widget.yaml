@@ -1,0 +1,16 @@
+Children: []
+Column: 21
+Height: 8
+Id: gAkzXM
+Properties:
+  qExtendsId: 11105659-4331-4de0-942d-50c19fdff305
+  qInfo:
+    qId: gAkzXM
+    qType: VizlibContainer
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 10
+Title: =$(vLabel_web_container2)
+Type: VizlibContainer
+Width: 15
+...

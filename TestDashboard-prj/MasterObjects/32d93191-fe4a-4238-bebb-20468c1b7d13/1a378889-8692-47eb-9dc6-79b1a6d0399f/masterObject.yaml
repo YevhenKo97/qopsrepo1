@@ -1,0 +1,12 @@
+Children: []
+Id: 1a378889-8692-47eb-9dc6-79b1a6d0399f
+Name: 
+Properties:
+  childRefId: pDYxJrtu
+  qExtendsId: dfd7c28e-1e86-48c9-91fc-8d7fd6fce154
+  qInfo:
+    qId: 1a378889-8692-47eb-9dc6-79b1a6d0399f
+    qType: childObject
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+...

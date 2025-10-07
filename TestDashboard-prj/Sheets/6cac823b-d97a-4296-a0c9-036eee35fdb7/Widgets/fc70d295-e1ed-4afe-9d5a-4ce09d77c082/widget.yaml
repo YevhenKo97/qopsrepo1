@@ -1,0 +1,16 @@
+Children: []
+Column: 26
+Height: 2
+Id: fc70d295-e1ed-4afe-9d5a-4ce09d77c082
+Properties:
+  qExtendsId: a90cf0df-f260-4ec7-8b75-6b1f9c008ad0
+  qInfo:
+    qId: fc70d295-e1ed-4afe-9d5a-4ce09d77c082
+    qType: qlik-variable-input
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 18
+Title: Top 10 vs. All
+Type: qlik-variable-input
+Width: 10
+...

@@ -1,0 +1,30 @@
+Id: d895ef9b-f442-4789-83fd-547ae13d1980
+Name: 
+Properties:
+  qInfo:
+    qId: d895ef9b-f442-4789-83fd-547ae13d1980
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '{<$(vAccount_Type),$(vAccount_Status),$(vFunction), $(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis),$(vTimeline_Interactions_SetAnalysis),$(vChannel_Type),$(vAccount_TargetType_NonTarget_FFE_SetAnalysis)>} $(vKPI_Interactions_Relevant_Sum)'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Interactions Non-Target Commercial SUM - based on Timeline and Target Type Select (1)
+    qLabelExpression: ='Interactions Non-Target'
+    qNumFormat:
+      qDec: ','
+      qFmt: '#.##0'
+      qnDec: 2
+      qThou: .
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: Interactions from all sources (Calls, RTE, MC) to non target accounts
+    tags:
+    - Commercial
+    - Library
+    title: Interactions Non-Target Commercial SUM - based on Timeline and Target Type Select (1)
+QOpsVersion: 3.0.2
+...

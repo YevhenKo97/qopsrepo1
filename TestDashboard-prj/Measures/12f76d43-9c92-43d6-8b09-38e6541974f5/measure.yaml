@@ -1,0 +1,33 @@
+Id: 12f76d43-9c92-43d6-8b09-38e6541974f5
+Name: 
+Properties:
+  qInfo:
+    qId: 12f76d43-9c92-43d6-8b09-38e6541974f5
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    numFormatFromTemplate: true
+    qActiveExpression: 0
+    qDef: |-
+      {<[_IndividualCustomer]={1}>} 
+      count({<_Target_Customer_MyTarget_Territory = {1}, [_DataSource_F_Universe]={1},$(vTerritoryFunction),Channel=, [Global Brand]=,$(=$(vCalendarExclusionSetAnalysis))>} distinct Account_Cnt)
+    qExpressions: []
+    qGrouping: N
+    qLabel: All_Targeted_HCPs - extented
+    qLabelExpression: ='All Targeted HCPs'
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - Engagement
+    - SALSA
+    title: All_Targeted_HCPs - extented
+QOpsVersion: 3.0.2
+...

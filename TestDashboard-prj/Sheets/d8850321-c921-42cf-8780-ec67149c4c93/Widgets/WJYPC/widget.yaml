@@ -1,0 +1,16 @@
+Children: []
+Column: 0
+Height: 10
+Id: WJYPC
+Properties:
+  qExtendsId: 2cf1db9b-1c2a-46c3-b066-0f9f10e52833
+  qInfo:
+    qId: WJYPC
+    qType: VizlibContainer
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 8
+Title: ""
+Type: VizlibContainer
+Width: 20
+...

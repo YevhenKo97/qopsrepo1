@@ -1,0 +1,22 @@
+Id: eXTpJrp
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.7565536868456886"
+      hasValueColors: false
+    qFieldDefs:
+    - Channel_Weight_Inline
+    qFieldLabels:
+    - Channel Weight
+    qGrouping: N
+    title: Channel Weight
+  qInfo:
+    qId: eXTpJrp
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Channel Weight
+QOpsVersion: 3.0.2
+...

@@ -1,0 +1,32 @@
+Id: 80c8db08-949c-4940-899e-e4a99cd4f64e
+Name: 
+Properties:
+  qInfo:
+    qId: 80c8db08-949c-4940-899e-e4a99cd4f64e
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: |-
+      {<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis_CE_Latest_R6M),$(vFunction),[_Target_Customer_MyTarget_Territory]={1},$(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis)>}
+      sum({<[_DataSource_Interaction]={1}, [_Interactions_Relevant]={1}>}Interaction_CE_Qty)
+      / ($(=[All_Targeted_HCPs - Geo Aggr Region]))
+    qExpressions: []
+    qGrouping: N
+    qLabel: hcp_eng_R6M - Geo Aggr Region
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0.0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - Engagement
+    - SALSA
+    title: hcp_eng_R6M - Geo Aggr Region
+QOpsVersion: 3.0.2
+...

@@ -1,0 +1,40 @@
+Id: d66edb7a-7f37-406e-9f64-ca80598bf7db
+Name: 
+Properties:
+  qInfo:
+    qId: d66edb7a-7f37-406e-9f64-ca80598bf7db
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    numFormatFromTemplate: true
+    qActiveExpression: 0
+    qDef: |-
+      {<Account_Cnt=P({<
+      	[Campaign ID]-={$null, 'None'}
+          ,$(vAccount_Type)
+          ,$(vAccount_Status)
+          ,$(vTimeline_Interactions_SetAnalysis)
+          ,$(vFunction)
+          ,$(vAdditionalConditionsSetAnalysis)
+          ,$(vSectionAccess_Level_SetAnalysis)
+          ,Email_Total_Opened_Qty={">0"}
+          ,[_DataSource_F_RTE_Email]={1}
+      >}Account_Cnt)
+      >} ($(vAllHCP))
+    qExpressions: []
+    qGrouping: N
+    qLabel: Campaign Opened (RTE)
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Campaign Opened (RTE)
+QOpsVersion: 3.0.2
+...

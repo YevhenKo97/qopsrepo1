@@ -1,0 +1,28 @@
+Id: JDXGe
+Name: 
+Properties:
+  qInfo:
+    qId: JDXGe
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '[Journey #HCP Clicked] / [Journey #HCP Delivered]'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Journey Clicked Rate
+    qLabelExpression: "'Journey Clicked Rate'"
+    qNumFormat:
+      qDec: ','
+      qFmt: 0,0%
+      qnDec: 2
+      qThou: .
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Journey Clicked Rate
+QOpsVersion: 3.0.2
+...

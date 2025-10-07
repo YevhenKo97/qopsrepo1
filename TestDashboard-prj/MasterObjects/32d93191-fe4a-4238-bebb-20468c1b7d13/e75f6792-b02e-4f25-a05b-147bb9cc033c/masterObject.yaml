@@ -1,0 +1,12 @@
+Children: []
+Id: e75f6792-b02e-4f25-a05b-147bb9cc033c
+Name: 
+Properties:
+  childRefId: pHnJkPkV
+  qExtendsId: ec3b7400-1057-49b3-b53a-c32e396af68f
+  qInfo:
+    qId: e75f6792-b02e-4f25-a05b-147bb9cc033c
+    qType: childObject
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+...

@@ -1,0 +1,28 @@
+Id: cea63c1d-4708-4e51-ab80-bdc35366b9a6
+Name: 
+Properties:
+  qInfo:
+    qId: cea63c1d-4708-4e51-ab80-bdc35366b9a6
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '{<$(vAccount_Type),$(vAccount_Status),$(vTimeline_Interactions_SetAnalysis_Previous),$(vFunction),$(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis)>}($(vKPI_Journey_Emails_Delivered_Sum))'
+    qExpressions: []
+    qGrouping: N
+    qLabel: 'Journey Emails Delivered # - Previous'
+    qLabelExpression: "'$(vLabel_Journeys_Emails_Delivered_Previous)'"
+    qNumFormat:
+      qDec: ','
+      qFmt: '#.##0'
+      qnDec: 2
+      qThou: .
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: 'Journey Emails Delivered # - Previous'
+QOpsVersion: 3.0.2
+...

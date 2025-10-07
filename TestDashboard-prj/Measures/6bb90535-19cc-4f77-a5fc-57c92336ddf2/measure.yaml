@@ -1,0 +1,24 @@
+Id: 6bb90535-19cc-4f77-a5fc-57c92336ddf2
+Name: 
+Properties:
+  qInfo:
+    qId: 6bb90535-19cc-4f77-a5fc-57c92336ddf2
+    qType: measure
+  qMeasure:
+    coloring: {}
+    qActiveExpression: 0
+    qDef: "'Others'"
+    qExpressions: []
+    qGrouping: N
+    qLabel: MDA6
+    qNumFormat:
+      qnDec: 10
+      qType: U
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - M&D
+    title: MDA6
+QOpsVersion: 3.0.2
+...

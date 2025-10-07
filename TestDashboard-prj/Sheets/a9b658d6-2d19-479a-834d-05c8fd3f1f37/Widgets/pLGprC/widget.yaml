@@ -1,0 +1,16 @@
+Children: []
+Column: 0
+Height: 9
+Id: pLGprC
+Properties:
+  qExtendsId: 2076ad0a-8d47-4775-97e8-4d0f6481c278
+  qInfo:
+    qId: pLGprC
+    qType: table
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 29
+Title: ='Interactions Details' & $(vTitle_header)
+Type: table
+Width: 36
+...

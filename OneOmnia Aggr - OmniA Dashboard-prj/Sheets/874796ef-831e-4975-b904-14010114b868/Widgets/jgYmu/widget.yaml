@@ -1,0 +1,198 @@
+Children: []
+Column: 0
+Height: 3
+Id: jgYmu
+Properties:
+  background:
+    isUsed: false
+    position: topLeft
+    size: auto
+    url: {}
+  disableNavMenu: false
+  footnote: ""
+  images: []
+  markdown: 'Previous Start: =[](RXrpwjv)^[Previous End: =[](QPqmVC)](inherit)^[vTimeline\_Date\_Option: =[](TWcc)](inherit)'
+  qHyperCubeDef:
+    qCalcCond: {}
+    qCalcCondition:
+      qCond: {}
+      qMsg: {}
+    qColumnOrder: []
+    qDimensions: []
+    qDynamicScript: []
+    qExpansionState: []
+    qInitialDataFetch: []
+    qInterColumnSortOrder:
+    - 0
+    - 1
+    - 2
+    qLayoutExclude:
+      qHyperCubeDef:
+        qCalcCond: {}
+        qCalcCondition:
+          qCond: {}
+          qMsg: {}
+        qColumnOrder: []
+        qDimensions: []
+        qDynamicScript: []
+        qExpansionState: []
+        qInitialDataFetch: []
+        qInterColumnSortOrder: []
+        qMaxStackedCells: 5000
+        qMeasures: []
+        qMode: S
+        qNoOfLeftDims: -1
+        qPseudoDimPos: -1
+        qReductionMode: N
+        qTitle: {}
+    qMaxStackedCells: 5000
+    qMeasures:
+    - qAttributeDimensions: []
+      qAttributeExpressions: []
+      qCalcCond: {}
+      qCalcCondition:
+        qCond: {}
+        qMsg: {}
+      qDef:
+        autoSort: true
+        cId: RXrpwjv
+        numFormatFromTemplate: true
+        qAccumulate: 0
+        qActiveExpression: 0
+        qDef: "=Date(If(Match('$(vTimeline_Interactions_Date_Option)','FilterOnMonthYearInclLatestMonth','FilterOnMonthYearExclLatestMonth'), Num(AddMonths(MonthStart(Min({1<Year=$::Year,[Month Year]=$::[Month Year],Month=$::Month,[Week Year]=$::[Week Year],Date=$::Date,Timeframe={MTH},[_DataSource_Interaction]={1},_Interactions_Relevant={1}>} [Date Num])),RangeMax(GetSelectedCount([Month Year]),GetSelectedCount([Month])) * -1)),\r\n	If('$(vTimeline_Interactions_Date_Option)'='FilterOnDatesOrWeeks', Num(Min({1<Year=$::Year,[Month Year]=$::[Month Year],Month=$::Month,[Week Year]=$::[Week Year],Date=$::Date,Timeframe={MTH},[_DataSource_Interaction]={1},_Interactions_Relevant={1}>} [Date Num]) - ($(vTimeline_Interactions_MaxDate) - $(vTimeline_Interactions_MinDate))),\n		If('$(vPeriod_Select)'='All Years', Num(MonthStart($(vTimeline_Interactions_MinDate_Script))),\n			If('$(vPeriod_Select)'='Current Year', Num(YearStart($(vTimeline_Interactions_MaxDate))),\n				If('$(vPeriod_Select)'='Last Year', Num(YearStart($(vTimeline_Interactions_MaxDate))),\n    				If('$(vPeriod_Select)'='Last 12 Months', Num(MonthStart(AddMonths($(vTimeline_Interactions_MaxDate), -12))),\n        				If('$(vPeriod_Select)'='Last 4 Months', Num(MonthStart(AddMonths($(vTimeline_Interactions_MaxDate), -4))), Null()))))))))\n                        \n/*\n=Date(If(Match('$(vTimeline_Interactions_Date_Option)','FilterOnMonthYearInclLatestMonth','FilterOnMonthYearExclLatestMonth'), Num(AddMonths(MonthStart(Min({1<Year=$::Year,[Month Year]=$::[Month Year],Month=$::Month,[Week Year]=$::[Week Year],Date=$::Date,Timeframe={MTH},[_DataSource_Interaction]={1},_Interactions_Relevant={1}>} [Date Num])),RangeMax(GetSelectedCount([Month Year]),GetSelectedCount([Month])) * -1)),\n	If('$(vTimeline_Interactions_Date_Option)'='FilterOnDatesOrWeeks', Num(Min({1<Year=$::Year,[Month Year]=$::[Month Year],Month=$::Month,[Week Year]=$::[Week Year],Date=$::Date,Timeframe={MTH},[_DataSource_Interaction]={1},_Interactions_Relevant={1}>} [Date Num])),\n		If('$(vPeriod_Select)'='All Years', Num(MonthStart($(vTimeline_Interactions_MinDate_Script))),\n			If('$(vPeriod_Select)'='Current Year', Num(YearStart($(vTimeline_Interactions_MaxDate))),\n				If('$(vPeriod_Select)'='Last Year', Num(YearStart($(vTimeline_Interactions_MaxDate))),\n    				If('$(vPeriod_Select)'='Last 12 Months', Num(MonthStart(AddMonths($(vTimeline_Interactions_MaxDate), -12))),\n        				If('$(vPeriod_Select)'='Last 4 Months', Num(MonthStart(AddMonths($(vTimeline_Interactions_MaxDate), -4))), Null()))))))))\n                        "
+        qExpressions: []
+        qGrouping: N
+        qNumFormat:
+          qnDec: 10
+          qType: U
+          qUseThou: 0
+        qTags: []
+      qMiniChartDef:
+        qAttributeExpressions: []
+        qMaxNumberPoints: -1
+        qOtherTotalSpec:
+          qApplyEvenWhenPossiblyWrongResult: true
+          qForceBadValueKeeping: true
+          qOtherCounted: {}
+          qOtherLimit: {}
+          qOtherLimitMode: OTHER_GT_LIMIT
+          qOtherMode: OTHER_OFF
+          qOtherSortMode: OTHER_SORT_DESCENDING
+          qReferencedExpression: {}
+          qTotalMode: TOTAL_OFF
+        qSortBy:
+          qExpression: {}
+      qSortBy:
+        qExpression: {}
+        qSortByLoadOrder: 1
+        qSortByNumeric: -1
+      qTrendLines: []
+    - qAttributeDimensions: []
+      qAttributeExpressions: []
+      qCalcCond: {}
+      qCalcCondition:
+        qCond: {}
+        qMsg: {}
+      qDef:
+        autoSort: true
+        cId: QPqmVC
+        numFormatFromTemplate: true
+        qAccumulate: 0
+        qActiveExpression: 0
+        qDef: |-
+          =Date(If('$(vTimeline_Interactions_Date_Option)'='FilterOnMonthYearInclLatestMonth', Num(AddMonths($(vTimeline_Interactions_MaxDate_Script),RangeMax(GetSelectedCount([Month Year]),GetSelectedCount([Month])) * -1)),
+          	If('$(vTimeline_Interactions_Date_Option)'='FilterOnMonthYearExclLatestMonth', Num(DayStart(MonthEnd(AddMonths(Max({1<Year=$::Year,[Month Year]=$::[Month Year],Month=$::Month,[Week Year]=$::[Week Year],Date=$::Date,Timeframe={MTH},[_DataSource_Interaction]={1},_Interactions_Relevant={1}>} [Date Num]),RangeMax(GetSelectedCount([Month Year]),GetSelectedCount([Month])) * -1)))),
+          		If('$(vTimeline_Interactions_Date_Option)'='FilterOnDatesOrWeeks', Num(Max({1<Year=$::Year,[Month Year]=$::[Month Year],Month=$::Month,[Week Year]=$::[Week Year],Date=$::Date,Timeframe={MTH},[_DataSource_Interaction]={1},_Interactions_Relevant={1}>} [Date Num]) - ($(vTimeline_Interactions_MaxDate) - $(vTimeline_Interactions_MinDate))),
+          			If('$(vPeriod_Select)'='All Years', Num($(vTimeline_Interactions_MaxDate_Script)),
+          				If(Match('$(vPeriod_Select)','Current Year','Last 12 Months','Last 4 Months'), Num($(vTimeline_Interactions_MaxDate_Script)),
+          					If('$(vPeriod_Select)'='Last Year', Num(DayStart(YearEnd(AddMonths($(vTimeline_Interactions_MaxDate_Script), -12)))), Null())))))))
+        qExpressions: []
+        qGrouping: N
+        qNumFormat:
+          qnDec: 10
+          qType: U
+          qUseThou: 0
+        qTags: []
+      qMiniChartDef:
+        qAttributeExpressions: []
+        qMaxNumberPoints: -1
+        qOtherTotalSpec:
+          qApplyEvenWhenPossiblyWrongResult: true
+          qForceBadValueKeeping: true
+          qOtherCounted: {}
+          qOtherLimit: {}
+          qOtherLimitMode: OTHER_GT_LIMIT
+          qOtherMode: OTHER_OFF
+          qOtherSortMode: OTHER_SORT_DESCENDING
+          qReferencedExpression: {}
+          qTotalMode: TOTAL_OFF
+        qSortBy:
+          qExpression: {}
+      qSortBy:
+        qExpression: {}
+        qSortByLoadOrder: 1
+        qSortByNumeric: -1
+      qTrendLines: []
+    - qAttributeDimensions: []
+      qAttributeExpressions: []
+      qCalcCond: {}
+      qCalcCondition:
+        qCond: {}
+        qMsg: {}
+      qDef:
+        autoSort: true
+        cId: TWcc
+        numFormatFromTemplate: true
+        qAccumulate: 0
+        qActiveExpression: 0
+        qDef: =vTimeline_Interactions_Date_Option
+        qExpressions: []
+        qGrouping: N
+        qNumFormat:
+          qnDec: 10
+          qType: U
+          qUseThou: 0
+        qTags: []
+      qMiniChartDef:
+        qAttributeExpressions: []
+        qMaxNumberPoints: -1
+        qOtherTotalSpec:
+          qApplyEvenWhenPossiblyWrongResult: true
+          qForceBadValueKeeping: true
+          qOtherCounted: {}
+          qOtherLimit: {}
+          qOtherLimitMode: OTHER_GT_LIMIT
+          qOtherMode: OTHER_OFF
+          qOtherSortMode: OTHER_SORT_DESCENDING
+          qReferencedExpression: {}
+          qTotalMode: TOTAL_OFF
+        qSortBy:
+          qExpression: {}
+      qSortBy:
+        qExpression: {}
+        qSortByLoadOrder: 1
+        qSortByNumeric: -1
+      qTrendLines: []
+    qMode: S
+    qNoOfLeftDims: -1
+    qPseudoDimPos: -1
+    qReductionMode: N
+    qTitle: {}
+  qInfo:
+    qId: jgYmu
+    qType: text-image
+  qMetaDef: {}
+  responsive: all
+  script: ""
+  showDetails: false
+  showDetailsExpression: false
+  showTitles: false
+  subtitle: ""
+  title: ""
+  visualization: text-image
+QOpsVersion: 3.0.2
+Row: 24
+Title: ""
+Type: text-image
+Width: 4
+...

@@ -1,0 +1,144 @@
+Children: []
+Column: 3
+Height: 3
+Id: mqpr
+Properties:
+  components: []
+  disableNavMenu: true
+  fontSize: L
+  footnote: ""
+  layoutBehavior: relative
+  openUrlInNewTab: true
+  qHyperCubeDef:
+    qCalcCond: {}
+    qCalcCondition:
+      qCond: {}
+      qMsg: {}
+    qColumnOrder: []
+    qDimensions: []
+    qDynamicScript: []
+    qExpansionState: []
+    qInitialDataFetch:
+    - qHeight: 10
+      qLeft: 0
+      qTop: 0
+      qWidth: 500
+    qInterColumnSortOrder:
+    - 0
+    qLayoutExclude:
+      qHyperCubeDef:
+        qCalcCond: {}
+        qCalcCondition:
+          qCond: {}
+          qMsg: {}
+        qColumnOrder: []
+        qDimensions: []
+        qDynamicScript: []
+        qExpansionState: []
+        qInitialDataFetch: []
+        qInterColumnSortOrder: []
+        qMaxStackedCells: 5000
+        qMeasures: []
+        qMode: S
+        qNoOfLeftDims: -1
+        qPseudoDimPos: -1
+        qReductionMode: N
+        qTitle: {}
+    qMaxStackedCells: 5000
+    qMeasures:
+    - qAttributeDimensions: []
+      qAttributeExpressions: []
+      qCalcCond: {}
+      qCalcCondition:
+        qCond: {}
+        qMsg: {}
+      qDef:
+        autoSort: true
+        cId: JxTAnyr
+        conditionalColoring:
+          paletteSingleColor:
+            index: 6
+          segments:
+            limits: []
+            paletteColors:
+            - index: 6
+          singleColor: 3
+          useConditionalColoring: false
+        isCustomFormatted: false
+        measureAxis:
+          max: 100
+          min: 0
+        numFormatFromTemplate: true
+        qAccumulate: 0
+        qActiveExpression: 0
+        qDef: '{<$(vTimeline_Interactions_SetAnalysis)>} Count({<_DataSource_F_Target={1},_IndividualCustomer={1},_TargetCustomer={1}>} Distinct Account_Cnt)'
+        qExpressions: []
+        qGrouping: N
+        qLabel: Target Customers
+        qNumFormat:
+          qDec: ','
+          qFmt: '#.##0'
+          qnDec: 2
+          qThou: .
+          qType: F
+          qUseThou: 0
+        qTags: []
+      qMiniChartDef:
+        qAttributeExpressions: []
+        qMaxNumberPoints: -1
+        qOtherTotalSpec:
+          qApplyEvenWhenPossiblyWrongResult: true
+          qForceBadValueKeeping: true
+          qOtherCounted: {}
+          qOtherLimit: {}
+          qOtherLimitMode: OTHER_GT_LIMIT
+          qOtherMode: OTHER_OFF
+          qOtherSortMode: OTHER_SORT_DESCENDING
+          qReferencedExpression: {}
+          qTotalMode: TOTAL_OFF
+        qSortBy:
+          qExpression: {}
+      qSortBy:
+        qExpression: {}
+        qSortByLoadOrder: 1
+        qSortByNumeric: -1
+      qTrendLines: []
+    qMode: S
+    qNoOfLeftDims: -1
+    qPseudoDimPos: -1
+    qReductionMode: N
+    qSuppressMissing: true
+    qTitle: {}
+  qInfo:
+    qId: mqpr
+    qType: kpi
+  qMetaDef: {}
+  script: ""
+  sheetLink: ""
+  showDetails: true
+  showDetailsExpression: false
+  showMeasureTitle: true
+  showSecondMeasureTitle: true
+  showTitles: false
+  subtitle: ""
+  textAlign: center
+  title: Target Customers
+  tooltip:
+    auto: false
+    chart:
+      object:
+        refId: 1f7a8698-2415-474f-859a-f8d3fdb8be73
+      style:
+        size: medium
+    description: ""
+    hideBasic: false
+    title: ""
+  useLink: false
+  version: 0.12.2
+  visualization: kpi
+QOpsVersion: 3.0.2
+Row: 7
+Title: Target Customers
+Type: kpi
+Width: 6
+...

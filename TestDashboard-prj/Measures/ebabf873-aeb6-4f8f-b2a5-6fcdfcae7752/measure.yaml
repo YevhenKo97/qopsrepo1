@@ -1,0 +1,29 @@
+Id: ebabf873-aeb6-4f8f-b2a5-6fcdfcae7752
+Name: 
+Properties:
+  qInfo:
+    qId: ebabf873-aeb6-4f8f-b2a5-6fcdfcae7752
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '{<$(vAccount_Type),$(vAccount_Status),$(vRolling 3 month),$(vFunction),$(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis)>}($(vKPI_MC_Email_ClickThroughRate%))'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Emails CTR% (MC) RQ
+    qLabelExpression: ='$(vLabel_email_ctr)'
+    qNumFormat:
+      qDec: .
+      qFmt: 0.0%
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - Marketing Cloud
+    title: Emails CTR% (MC) RQ
+QOpsVersion: 3.0.2
+...

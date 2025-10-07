@@ -1,0 +1,13 @@
+architecture: "0"
+connectionstring: D:\dBosyi\BI sample\
+logOn: 0
+name: BI_Sample (dvsts_d.bosyi)
+owner:
+  userDirectory: DVSTS
+  userId: test
+Properties: []
+QOpsVersion: 3.0.2
+schemaPath: DataConnection
+type: folder
+username: ""
+...

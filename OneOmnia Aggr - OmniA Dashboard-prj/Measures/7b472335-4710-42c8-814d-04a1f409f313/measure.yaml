@@ -1,0 +1,59 @@
+Id: 7b472335-4710-42c8-814d-04a1f409f313
+Name: 
+Properties:
+  qInfo:
+    qId: 7b472335-4710-42c8-814d-04a1f409f313
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: |+
+      {<$(vAccount_Type),$(vAccount_Status),Year=,[Month Year]=,Month=,$(vTimeline_Interactions_SetAnalysis_CE_Latest_Previous_R6M), $(vFunction),[_Target_Customer_MyTarget_Territory]={1},$(vAdditionalConditionsSetAnalysis)>}sum(Interaction_CE_Qty)
+
+
+      / $(=hcps_target)
+
+
+
+
+      /*
+      {<$(vAccount_Type),$(vAccount_Status),Month=,[Month Year]=,[Month Year Num]={"$(#=Date(Addmonths(Max({$<Timeframe={MTH},[_DataSource_Interaction]={1},_Interactions_Relevant={1}>} [Month Year Num]),-12)))"},Year={$(=Max({$<Timeframe={MTH},[_DataSource_Interaction]={1},_Interactions_Relevant={1}>} Year)-1)},$(vTimeframe_SetAnalysis_MT-6M), $(vFunction),[_Target_Customer_MyTarget_Territory]={1},$(vAdditionalConditionsSetAnalysis)>}sum(Interaction_CE_Qty)
+
+
+      / $(=hcps_target)
+
+
+
+      /*
+      {<$(vAccount_Type),$(vAccount_Status),[Month Year Num]={"$(#=Date(Addmonths(Max({$<Timeframe={MTH},[_DataSource_Interaction]={1},_Interactions_Relevant={1}>} [Month Year Num]),-12)))"},Year={$(=Max({$<Timeframe={MTH},[_DataSource_Interaction]={1},_Interactions_Relevant={1}>} Year)-1)}, $(vFunction),[_Target_Customer_MyTarget_Territory]={1},$(vAdditionalConditionsSetAnalysis)>}sum(Interaction_CE_Qty)
+
+
+      / $(=hcps_target)
+
+
+
+
+      '[Date Num]={">=$(vTimeline_Interactions_MinDate_Previous)<=$(vTimeline_Interactions_MaxDate_Previous)"},Year,[Month Year],Month,$(vTimeframe_SetAnalysis_MT-6M)
+
+
+
+
+
+    qExpressions: []
+    qGrouping: N
+    qLabel: hcp_eng_R6M - prev
+    qLabelExpression: ='HCP Engagement R6M - prev.'
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0.0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: hcp_eng_R6M - prev
+QOpsVersion: 3.0.2
+...

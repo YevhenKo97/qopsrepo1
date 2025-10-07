@@ -1,0 +1,23 @@
+Id: f0269c8f-5d6e-46dd-bd9a-d343a6d9d95c
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.7169940270856887"
+      colorMapRef: NXap
+    qFieldDefs:
+    - Week Year
+    qFieldLabels:
+    - Week Year
+    qGrouping: N
+    title: Week Year
+  qInfo:
+    qId: f0269c8f-5d6e-46dd-bd9a-d343a6d9d95c
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags:
+    - Calendar
+    title: Week Year
+QOpsVersion: 3.0.2
+...

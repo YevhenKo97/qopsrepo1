@@ -1,0 +1,23 @@
+Id: tYVuKr
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.24965756750351353"
+      hasValueColors: false
+    qFieldDefs:
+    - Webinar Platform
+    qFieldLabels:
+    - Webinar Platform
+    qGrouping: N
+    qLabelExpression: "'Webinar Platform'"
+    title: Webinar Platform
+  qInfo:
+    qId: tYVuKr
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Webinar Platform
+QOpsVersion: 3.0.2
+...

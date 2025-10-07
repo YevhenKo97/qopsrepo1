@@ -1,0 +1,24 @@
+Id: jVnhe
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.780335543323313"
+      colorMapRef: jVnhe
+      hasValueColors: false
+    qFieldDefs:
+    - Subregion 1
+    qFieldLabels:
+    - Subregion 1
+    qGrouping: N
+    qLabelExpression: "'Subregion'"
+    title: Subregion 1
+  qInfo:
+    qId: jVnhe
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Subregion 1
+QOpsVersion: 3.0.2
+...

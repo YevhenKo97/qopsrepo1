@@ -1,0 +1,31 @@
+Id: 9b289e63-9742-4b85-9341-45b5a0f9b1f7
+Name: 
+Properties:
+  qInfo:
+    qId: 9b289e63-9742-4b85-9341-45b5a0f9b1f7
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    numFormatFromTemplate: true
+    qActiveExpression: 0
+    qDef: '{<$(vTopXCountries_All_Interactions_SetAnalysis)>}[All_Targeted_HCPs]'
+    qExpressions: []
+    qGrouping: N
+    qLabel: All_Targeted_HCPs - Country Limit
+    qLabelExpression: ='All Targeted HCPs'
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - Engagement
+    - SALSA
+    title: All_Targeted_HCPs - Country Limit
+QOpsVersion: 3.0.2
+...

@@ -1,0 +1,24 @@
+Id: 306a1f10-d6d5-4521-82de-234c1fa2e83b
+Name: 
+Properties:
+  qInfo:
+    qId: 306a1f10-d6d5-4521-82de-234c1fa2e83b
+    qType: measure
+  qMeasure:
+    coloring: {}
+    qActiveExpression: 0
+    qDef: "'$(=Aggr(If(Rank([All Interactions RQ]) = 5,Channel),Channel))'"
+    qExpressions: []
+    qGrouping: N
+    qLabel: MDA5
+    qNumFormat:
+      qnDec: 10
+      qType: U
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - M&D
+    title: MDA5
+QOpsVersion: 3.0.2
+...

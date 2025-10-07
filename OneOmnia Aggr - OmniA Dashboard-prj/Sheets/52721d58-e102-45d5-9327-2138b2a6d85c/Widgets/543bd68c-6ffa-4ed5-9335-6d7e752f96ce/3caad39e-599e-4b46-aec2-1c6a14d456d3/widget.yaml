@@ -1,0 +1,52 @@
+Children: []
+Column: 0
+Height: 0
+Id: 3caad39e-599e-4b46-aec2-1c6a14d456d3
+Properties:
+  disableNavMenu: false
+  footnote: ""
+  qInfo:
+    qId: 3caad39e-599e-4b46-aec2-1c6a14d456d3
+    qType: listbox
+  qListObjectDef:
+    disableNavMenu: false
+    footnote: ""
+    qDef:
+      autoSort: true
+      cId: qpPwJGE
+      qActiveField: 0
+      qFieldDefs:
+      - Channel
+      qFieldLabels:
+      - Channel
+      qGrouping: N
+      qNumberPresentations: []
+      qSortCriterias:
+      - qExpression: {}
+        qSortByAscii: 1
+        qSortByLoadOrder: 1
+        qSortByNumeric: 1
+        qSortByState: 1
+    qExpressions: []
+    qFrequencyMode: N
+    qInitialDataFetch: []
+    qOtherTotalSpec: {}
+    qShowAlternatives: true
+    showDetails: false
+    showDetailsExpression: false
+    showTitles: true
+    subtitle: ""
+    title: ""
+  qMetaDef: {}
+  showDetails: false
+  showDetailsExpression: false
+  showTitles: true
+  subtitle: ""
+  title: Channel
+  visualization: listbox
+QOpsVersion: 3.0.2
+Row: 0
+Title: Channel
+Type: listbox
+Width: 0
+...

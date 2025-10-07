@@ -1,0 +1,39 @@
+QOpsVersion: 3.0.2
+Sheet:
+  Approved: true
+  Description: ""
+  Id: cf87833d-22ed-4b30-b2be-c8f72aff660b
+  Owner:
+    userDirectory: DVSTS
+    userId: demo
+  Published: true
+  Title: RTE Sheet
+SheetProperties:
+  Id: cf87833d-22ed-4b30-b2be-c8f72aff660b
+  Properties:
+    columns: 36
+    customRowBase: 12
+    descriptionExpression:
+      qStringExpression:
+        qExpr: "'This sheet provides the details of all Emails sent via Veeva “Approved Email” Modul. You can drill down to the single HCP.'"
+    gridMode: edit
+    gridResolution: large
+    height: 296
+    layoutOptions:
+      extendable: true
+      mobileLayout: LIST
+      sheetMode: RESPONSIVE
+    qChildListDef:
+      qData:
+        title: /title
+    qInfo:
+      qId: cf87833d-22ed-4b30-b2be-c8f72aff660b
+      qType: sheet
+    qMetaDef:
+      description: ""
+      title: RTE Sheet
+    rank: 5
+    rows: 54
+    thumbnail:
+      qStaticContentUrlDef: {}
+...

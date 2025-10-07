@@ -1,0 +1,52 @@
+Children: []
+Column: 0
+Height: 0
+Id: 3dd2bb25-23b3-4c94-8d81-c9c5207e6b02
+Properties:
+  disableNavMenu: false
+  footnote: ""
+  qInfo:
+    qId: 3dd2bb25-23b3-4c94-8d81-c9c5207e6b02
+    qType: listbox
+  qListObjectDef:
+    disableNavMenu: false
+    footnote: ""
+    qDef:
+      autoSort: true
+      cId: rAecHj
+      qActiveField: 0
+      qFieldDefs:
+      - Exchange Type
+      qFieldLabels:
+      - Exchange Type
+      qGrouping: N
+      qNumberPresentations: []
+      qSortCriterias:
+      - qExpression: {}
+        qSortByAscii: 1
+        qSortByLoadOrder: 1
+        qSortByNumeric: 1
+        qSortByState: 1
+    qExpressions: []
+    qFrequencyMode: N
+    qInitialDataFetch: []
+    qOtherTotalSpec: {}
+    qShowAlternatives: true
+    showDetails: false
+    showDetailsExpression: false
+    showTitles: true
+    subtitle: ""
+    title: ""
+  qMetaDef: {}
+  showDetails: false
+  showDetailsExpression: false
+  showTitles: true
+  subtitle: ""
+  title: Direct/indirect
+  visualization: listbox
+QOpsVersion: 3.0.2
+Row: 0
+Title: Direct/indirect
+Type: listbox
+Width: 0
+...

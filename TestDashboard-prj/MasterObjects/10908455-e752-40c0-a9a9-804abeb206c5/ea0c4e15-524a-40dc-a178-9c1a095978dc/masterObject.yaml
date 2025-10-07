@@ -1,0 +1,12 @@
+Children: []
+Id: ea0c4e15-524a-40dc-a178-9c1a095978dc
+Name: 
+Properties:
+  childRefId: pPtptXcW
+  qExtendsId: f79f56d2-918c-4cb3-90ed-657e4a1f75dc
+  qInfo:
+    qId: ea0c4e15-524a-40dc-a178-9c1a095978dc
+    qType: childObject
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+...

@@ -1,0 +1,28 @@
+Children:
+- 0a3b1f6b-ccc1-497d-a810-87dda5e028ad
+- 862a41bc-c7fe-4826-bdb8-9b4e59683549
+- 9260ce06-6f3b-4c68-a2b9-bcbebe83e437
+- a9945109-cc28-4aa7-a892-3485570d64c6
+- b39f93e0-b5f6-40db-99e8-7bfe5ceb6a49
+Id: 2f841655-825a-4330-b4a8-077162e41e85
+Name: 
+Properties:
+  footnote: ""
+  masterVersion: 0.96
+  qChildListDef:
+    qData:
+      info: /qInfo
+  qInfo:
+    qId: 2f841655-825a-4330-b4a8-077162e41e85
+    qType: masterobject
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Filter - Calendar Object
+  showDetails: false
+  showTitles: true
+  subtitle: ""
+  title: Calendar
+  visualization: filterpane
+QOpsVersion: 3.0.2
+...

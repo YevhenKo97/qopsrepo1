@@ -1,0 +1,20 @@
+architecture: "0"
+connectionstring: C://Orchestrator/
+logOn: 0
+name: OrchestratorFolderConnection
+owner:
+  userDirectory: DVSTS
+  userId: test
+Properties:
+- customProperties:
+  - name: testEr
+    values:
+    - sfsfg
+  server: rds2.dvsts.com
+  tags:
+  - newtesttag12
+QOpsVersion: 3.0.2
+schemaPath: DataConnection
+type: folder
+username: ""
+...

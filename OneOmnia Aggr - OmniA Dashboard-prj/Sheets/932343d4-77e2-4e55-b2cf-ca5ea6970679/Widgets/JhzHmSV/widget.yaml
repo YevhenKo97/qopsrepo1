@@ -1,0 +1,16 @@
+Children: []
+Column: 5
+Height: 4
+Id: JhzHmSV
+Properties:
+  qExtendsId: 395f5c59-781a-4e58-9cdd-885842edbe0b
+  qInfo:
+    qId: JhzHmSV
+    qType: filterpane
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 0
+Title: ""
+Type: filterpane
+Width: 5
+...

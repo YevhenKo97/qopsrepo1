@@ -1,0 +1,16 @@
+Children: []
+Column: 23
+Height: 3
+Id: FrrH
+Properties:
+  qExtendsId: 68229502-b4e7-49a3-9b8d-d342e4a5cb40
+  qInfo:
+    qId: FrrH
+    qType: VizlibKPI
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 5
+Title: ""
+Type: VizlibKPI
+Width: 5
+...

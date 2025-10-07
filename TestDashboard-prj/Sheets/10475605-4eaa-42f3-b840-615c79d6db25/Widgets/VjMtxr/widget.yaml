@@ -1,0 +1,16 @@
+Children: []
+Column: 0
+Height: 3
+Id: VjMtxr
+Properties:
+  qExtendsId: 8d7dbc43-e65e-43ae-b92d-0e1a9d57b08f
+  qInfo:
+    qId: VjMtxr
+    qType: VizlibKPI
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 5
+Title: CSM Service excellence K001
+Type: VizlibKPI
+Width: 4
+...

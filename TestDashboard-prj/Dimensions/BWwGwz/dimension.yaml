@@ -1,0 +1,24 @@
+Id: BWwGwz
+Name: 
+Properties:
+  qDim:
+    coloring:
+      changeHash: "0.8602394541673621"
+      colorMapRef: BWwGwz
+      hasValueColors: false
+    qFieldDefs:
+    - Country
+    qFieldLabels:
+    - ='Country'
+    qGrouping: N
+    qLabelExpression: ='Country'
+    title: Country
+  qInfo:
+    qId: BWwGwz
+    qType: dimension
+  qMetaDef:
+    description: To be used as a dimension in tables/charts
+    tags: []
+    title: Country
+QOpsVersion: 3.0.2
+...

@@ -1,0 +1,34 @@
+Id: FDjNe
+Name: 
+Properties:
+  qInfo:
+    qId: FDjNe
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    numFormatFromTemplate: true
+    qActiveExpression: 0
+    qDef: |-
+      $(=IF(
+           vHCP_Engagement_Heatmap_Measure_Selector = 'Engagement growth'
+          ,'NUM(Round(([hcp_eng_R6M - Country Limit] - [hcp_eng_R6M - Country Limit - prev])/[hcp_eng_R6M - Country Limit - prev], 0.01), ''0%'')'
+          ,'NUM((ROUND([hcp_eng_nototal - Country Limit], 0.1)), ''0.0'')'
+          )
+      )
+    qExpressions: []
+    qGrouping: N
+    qLabel: HCP Engagement Heatmap Measure
+    qLabelExpression: ='$(vHCP_Engagement_Heatmap_Measure_Selector)'
+    qNumFormat:
+      qDec: .
+      qnDec: 2
+      qThou: ','
+      qType: U
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: HCP Engagement Heatmap Measure
+QOpsVersion: 3.0.2
+...

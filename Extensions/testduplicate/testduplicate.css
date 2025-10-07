@@ -1,0 +1,87 @@
+/**
+ * testduplicate styles
+ * 
+ * Author: L. Woodside
+ * Modification History:
+ *
+ *	Version		Person			Date			Description
+ *	V1.0.0		L. Woodside		19-Dec-2016		Initial Release
+ *  V1.1.0		L. Woodside		29-Dec-2016		Added text on bars
+ *
+*/
+.qv-object-testduplicate
+	.ldwaxis path, 
+	.ldwaxis line {
+		fill: none;
+		stroke: black;
+		shape-rendering: crispEdges;
+	}
+.qv-object-testduplicate
+	.ldwaxis {
+		font-family: sans-serif;
+		font-size: 12px;
+	}
+.qv-object-testduplicate
+	.ldwaxis .axisTitle {
+		font-family: sans-serif;
+		font-size: 12px;
+	}
+.qv-object-testduplicate
+	.ldwaxis .tick line {
+		opacity: 0.2;
+	}
+.qv-object-testduplicate
+	.ldwbar.selected {
+		stroke: black;
+		stroke-width: 2px;
+	}
+.qv-object-testduplicate
+	.ldwtxt, .ldwtxtref, .ldwtot {
+		font-family: sans-serif;
+		pointer-events: none;
+	}
+.qv-object-testduplicate
+	.ldwlegend text {
+		font-family: sans-serif;
+		font-size: 12px;
+		fill: #777;
+	}
+.qv-object-testduplicate
+	.ldwtooltip {
+		position: fixed;
+		padding: 5px;
+		width: auto;
+		background-color: #404040;
+		border-radius: 5px;
+		z-index: 10;
+		pointer-events: none;
+	}
+.qv-object-testduplicate
+	.ldwtooltip::after {
+		content: "";
+		position: absolute;
+		bottom: -10px;
+		left: 50%;
+		border-width: 10px 10px 0;
+		border-style: solid;
+		border-color: #404040 transparent;
+		margin-left: -10px;
+		pointer-events: none;
+	}
+.qv-object-testduplicate
+	.ldwtooltip .ldwttheading {
+		margin: 5px;
+		font-family: sans-serif;
+		font-size: 13px;
+		font-weight: bold;
+		line-height: 18px;
+		color: white;
+	}
+.qv-object-testduplicate
+	.ldwtooltip .ldwttvalue {
+		margin: 5px;
+		font-family: sans-serif;
+		font-size: 13px;
+		line-height: 18px;
+		color: white;
+	}

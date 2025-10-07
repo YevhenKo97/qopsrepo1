@@ -1,0 +1,30 @@
+Id: ca895de2-44b9-4c94-a62a-0ad7835ed64f
+Name: 
+Properties:
+  qInfo:
+    qId: ca895de2-44b9-4c94-a62a-0ad7835ed64f
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: '{<$(vTimeline_Interactions_SetAnalysis),$(vFunction),$(vAdditionalConditionsSetAnalysis),$(vSectionAccess_Level_SetAnalysis),HIPE_verified_flg={"$(vHIPEselector)"}>}($(vKPI_Unique_Visitors_Repeat))'
+    qExpressions: []
+    qGrouping: N
+    qLabel: Unique Visitors Repeat
+    qLabelExpression: ='$(vLabel_Unique_Visitors_Repeat)'
+    qNumFormat:
+      qDec: .
+      qFmt: '#,##0'
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags:
+    - Current
+    - Web
+    title: Unique Visitors Repeat
+QOpsVersion: 3.0.2
+...

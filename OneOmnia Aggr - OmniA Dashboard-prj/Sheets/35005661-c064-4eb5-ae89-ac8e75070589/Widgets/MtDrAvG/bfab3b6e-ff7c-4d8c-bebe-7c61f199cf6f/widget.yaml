@@ -1,0 +1,52 @@
+Children: []
+Column: 0
+Height: 0
+Id: bfab3b6e-ff7c-4d8c-bebe-7c61f199cf6f
+Properties:
+  disableNavMenu: false
+  footnote: ""
+  qInfo:
+    qId: bfab3b6e-ff7c-4d8c-bebe-7c61f199cf6f
+    qType: listbox
+  qListObjectDef:
+    disableNavMenu: false
+    footnote: ""
+    qDef:
+      autoSort: true
+      cId: PPcmHL
+      qActiveField: 0
+      qFieldDefs:
+      - '%Function_Key'
+      qFieldLabels:
+      - '%Function_Key'
+      qGrouping: N
+      qNumberPresentations: []
+      qSortCriterias:
+      - qExpression: {}
+        qSortByAscii: 1
+        qSortByLoadOrder: 1
+        qSortByNumeric: 1
+        qSortByState: 1
+    qExpressions: []
+    qFrequencyMode: N
+    qInitialDataFetch: []
+    qOtherTotalSpec: {}
+    qShowAlternatives: true
+    showDetails: false
+    showDetailsExpression: false
+    showTitles: true
+    subtitle: ""
+    title: ""
+  qMetaDef: {}
+  showDetails: false
+  showDetailsExpression: false
+  showTitles: true
+  subtitle: ""
+  title: '%Function_Key'
+  visualization: listbox
+QOpsVersion: 3.0.2
+Row: 0
+Title: '%Function_Key'
+Type: listbox
+Width: 0
+...

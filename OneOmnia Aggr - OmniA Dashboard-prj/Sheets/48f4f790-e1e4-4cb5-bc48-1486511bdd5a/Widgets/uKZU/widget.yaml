@@ -1,0 +1,247 @@
+Children: []
+Column: 21
+Height: 5
+Id: uKZU
+Properties:
+  color:
+    auto: false
+    autoMinMax: true
+    colorExpression: |-
+      Pick(
+        Match(
+          Valuelist('Opened','Clicked','Registered','Attended'),
+          'Opened','Clicked','Registered','Attended'
+        ),
+        '#503291', '#EB3C96', '#0F69AF', '#2DBECD', '#A5CD50', '#E61E50', '#FFC832'
+      )
+    dimensionScheme: "12"
+    expressionIsColor: true
+    expressionLabel: ""
+    formatting:
+      numFormatFromTemplate: true
+    measureMax: 10
+    measureMin: 0
+    measureScheme: sg
+    mode: byExpression
+    paletteColor:
+      index: 6
+    persistent: false
+    reverseScheme: false
+    useBaseColors: off
+    useDimColVal: true
+    useMeasureGradient: true
+  dataPoint:
+    auto: false
+    labelMode: value
+  disableNavMenu: false
+  extensionMeta:
+    author: QlikTech International AB
+    bundle:
+      description: This is a set of supported objects that expands the visualization capabilities of Qlik Sense. These can be used in addition to the objects found under 'Charts'. For support conditions and limitations, see the documentation.
+      id: qlik-visualization-bundle
+      name: Qlik Visualization bundle
+    description: A sequential chart visualizing a linear process with connected stages, for example a sales process with potential revenue at each stage.
+    icon: filter
+    iconChar: puzzle
+    iconPath: M14.5,9 L13,9 L13,3.3 C13,3.1 12.9,3 12.7,3 L8,3 L8,1.5 C8,0.7 7.3,0 6.5,0 C5.7,0 5,0.7 5,1.5 L5,3 L0.3,3 C0.1,3 0,3.1 0,3.3 L0,9 L1.5,9 C2.3,9 3,9.7 3,10.5 C3,11.3 2.3,12 1.5,12 L0,12 L0,15.7 C0,15.9 0.1,16 0.3,16 L5,16 L5,14.5 C5,13.7 5.7,13 6.5,13 C7.3,13 8,13.7 8,14.5 L8,16 L12.7,16 C12.9,16 13,15.9 13,15.7 L13,12 L14.5,12 C15.3,12 16,11.3 16,10.5 C16,9.7 15.3,9 14.5,9 Z
+    installer: QlikExtensionBundler
+    isLibraryItem: true
+    isThirdParty: true
+    name: Funnel chart
+    preview: assets/funnel-preview.png
+    previewIconURL: https://test-qliksense.merckgroup.com/extensions/qlik-funnel-chart-ext/assets/funnel-preview.png
+    supernova: true
+    template: qlik-funnel-chart-ext
+    translationKey: ""
+    type: visualization
+    version: 1.4.12
+    visible: true
+  footnote: ""
+  funnel:
+    mode: ORDER
+  legend:
+    dock: auto
+    show: true
+    showTitle: true
+  qHyperCubeDef:
+    qCalcCond: {}
+    qCalcCondition:
+      qCond: {}
+      qMsg: {}
+    qColumnOrder: []
+    qDimensions:
+    - qAttributeDimensions: []
+      qAttributeExpressions: []
+      qCalcCond: {}
+      qCalcCondition:
+        qCond: {}
+        qMsg: {}
+      qDef:
+        autoSort: true
+        cId: JnU
+        othersLabel: Others
+        qActiveField: 0
+        qFieldDefs:
+        - =Valuelist('Opened','Clicked','Registered','Attended')
+        qFieldLabels:
+        - ""
+        qGrouping: N
+        qNumberPresentations: []
+        qSortCriterias:
+        - qExpression: {}
+          qSortByLoadOrder: 1
+      qOtherLabel:
+        qv: Others
+      qOtherTotalSpec:
+        qApplyEvenWhenPossiblyWrongResult: true
+        qForceBadValueKeeping: true
+        qOtherCounted:
+          qv: "10"
+        qOtherLimit:
+          qv: "0"
+        qOtherLimitMode: OTHER_GE_LIMIT
+        qOtherMode: OTHER_OFF
+        qOtherSortMode: OTHER_SORT_DESCENDING
+        qReferencedExpression: {}
+        qSuppressOther: true
+        qTotalMode: TOTAL_OFF
+      qTotalLabel: {}
+    qDynamicScript: []
+    qExpansionState: []
+    qInitialDataFetch:
+    - qHeight: 5000
+      qLeft: 0
+      qTop: 0
+      qWidth: 2
+    qInterColumnSortOrder:
+    - 0
+    - 1
+    qLayoutExclude:
+      qHyperCubeDef:
+        qCalcCond: {}
+        qCalcCondition:
+          qCond: {}
+          qMsg: {}
+        qColumnOrder: []
+        qDimensions: []
+        qDynamicScript: []
+        qExpansionState: []
+        qInitialDataFetch: []
+        qInterColumnSortOrder: []
+        qMaxStackedCells: 5000
+        qMeasures: []
+        qMode: S
+        qNoOfLeftDims: -1
+        qPseudoDimPos: -1
+        qReductionMode: N
+        qTitle: {}
+    qMaxStackedCells: 5000
+    qMeasures:
+    - qAttributeDimensions: []
+      qAttributeExpressions:
+      - id: colorByExpression
+        qAttribute: true
+        qExpression: |-
+          Pick(
+            Match(
+              Valuelist('Opened','Clicked','Registered','Attended'),
+              'Opened','Clicked','Registered','Attended'
+            ),
+            '#503291', '#EB3C96', '#0F69AF', '#2DBECD', '#A5CD50', '#E61E50', '#FFC832'
+          )
+      qCalcCond: {}
+      qCalcCondition:
+        qCond: {}
+        qMsg: {}
+      qDef:
+        autoSort: true
+        cId: aDGPF
+        isCustomFormatted: false
+        numFormatFromTemplate: true
+        qAccumulate: 0
+        qActiveExpression: 0
+        qDef: |
+          Pick(
+            Match(
+              Valuelist('Opened','Clicked','Registered','Attended'),
+              'Opened','Clicked','Registered','Attended'
+            ),
+            [Campaign Opened],
+            [Campaign Clicked],
+            [Campaign Registered],
+            [Campaign Attended], 
+          )
+
+
+          //Pick(
+          //  Match(
+          //    Valuelist('Invitations Sent','Invitations Opened','Registration started','Registration finalized','Webinar Attendee','Full time Attendees','On Demand Attendees'),
+          //    'Invitations Sent','Invitations Opened','Registration started','Registration finalized','Webinar Attendee','Full time Attendees','On Demand Attendees'
+          //  ),
+          //  $(vRTE_Email_Invitations_Sent(vTimeline_AllSources, vFocus_Function_SetAnalysis)),
+          //  $(vRTE_Email_Invitations_Opened(vTimeline_AllSources, vFocus_Function_SetAnalysis)),
+          //  $(vWeb_Visits(vTimeline_AllSources, vFocus_Function_SetAnalysis, '[_has_Webinar_campaign] = {1}', '[_Has_Campaign_ID] = {1}')),
+          //  $(vWebinar_Registered(vTimeline_AllSources, vFocus_Function_SetAnalysis, '_Webinar_has_Web_campaign={1}','[_Has_Campaign_ID] = {1}')), 
+          //  $(vWebinar_Attended(vTimeline_AllSources, vFocus_Function_SetAnalysis, '_Webinar_has_Web_campaign={1}','[_Has_Campaign_ID] = {1}')),
+          //  $(vWebinar_Fulltime_Attended(vTimeline_AllSources, vFocus_Function_SetAnalysis, '_Webinar_has_Web_campaign={1}','[_Has_Campaign_ID] = {1}')),
+          //  $(vWebinar_Fulltime_Attended_OnDemand(vTimeline_AllSources, vFocus_Function_SetAnalysis, '_Webinar_has_Web_campaign={1}','[_Has_Campaign_ID] = {1}')),
+          //)
+        qExpressions: []
+        qGrouping: N
+        qNumFormat:
+          qDec: .
+          qFmt: '#,##0'
+          qnDec: 2
+          qThou: ','
+          qType: F
+          qUseThou: 0
+        qTags: []
+      qMiniChartDef:
+        qAttributeExpressions: []
+        qMaxNumberPoints: -1
+        qOtherTotalSpec:
+          qApplyEvenWhenPossiblyWrongResult: true
+          qForceBadValueKeeping: true
+          qOtherCounted: {}
+          qOtherLimit: {}
+          qOtherLimitMode: OTHER_GT_LIMIT
+          qOtherMode: OTHER_OFF
+          qOtherSortMode: OTHER_SORT_DESCENDING
+          qReferencedExpression: {}
+          qTotalMode: TOTAL_OFF
+        qSortBy:
+          qExpression: {}
+      qSortBy:
+        qExpression: {}
+        qSortByLoadOrder: 1
+        qSortByNumeric: -1
+      qTrendLines: []
+    qMode: S
+    qNoOfLeftDims: -1
+    qPseudoDimPos: -1
+    qReductionMode: N
+    qSuppressMissing: true
+    qTitle: {}
+  qInfo:
+    qId: uKZU
+    qType: qlik-funnel-chart-ext
+  qMetaDef: {}
+  script: ""
+  showDetails: false
+  showDetailsExpression: false
+  showDimensionTitle: false
+  showTitles: true
+  subtitle:
+    qStringExpression:
+      qExpr: "'Source: Webinar Excel | Period: ' & $(vTimeline_Label_AllSources)"
+  title:
+    qStringExpression:
+      qExpr: "=Chr(160)&' '&'Campaign Conversion Funnel'&' | '&$(vSelected_BUs) &' | ' & $(vSelected_Regions) & ' "
+  version: 1.0.0
+  visualization: qlik-funnel-chart-ext
+QOpsVersion: 3.0.2
+Row: 3
+Title: "=Chr(160)&' '&'Campaign Conversion Funnel'&' | '&$(vSelected_BUs) &' | ' & $(vSelected_Regions) & ' "
+Type: qlik-funnel-chart-ext
+Width: 3
+...

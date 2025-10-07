@@ -1,0 +1,26 @@
+Children:
+- 6eff263e-259b-4589-8508-a548195373b1
+Id: 35b7df86-0319-4f5c-974d-262bf6af8156
+Name: 
+Properties:
+  disableNavMenu: false
+  footnote: ""
+  masterVersion: 0.96
+  qChildListDef:
+    qData:
+      info: /qInfo
+  qInfo:
+    qId: 35b7df86-0319-4f5c-974d-262bf6af8156
+    qType: masterobject
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Filter_Targeted
+  showDetails: false
+  showDetailsExpression: false
+  showTitles: true
+  subtitle: ""
+  title: Targeted / non-targeted
+  visualization: filterpane
+QOpsVersion: 3.0.2
+...

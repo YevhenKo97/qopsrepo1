@@ -1,0 +1,31 @@
+Id: vxVJy
+Name: 
+Properties:
+  qInfo:
+    qId: vxVJy
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    numFormatFromTemplate: true
+    qActiveExpression: 0
+    qDef: |-
+      //Use variable-expression vNumKM to set value of the KPI or measure to be 10/10.0k/10.0M by setting first parameter to your measure and second to amount of decimals to trail k/M values.
+      //If you have a KPI - use $(#=YOUR_KPI) as first parameter, if you build a measure - use pure measure name. Don't put any additional commas.
+      $(vNumKM($(#=[F2F Interactions]),0.00))
+    qExpressions: []
+    qGrouping: N
+    qLabel: F2F Interactions KPI
+    qLabelExpression: "'F2F Interactions'"
+    qNumFormat:
+      qDec: .
+      qnDec: 2
+      qThou: ','
+      qType: U
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: F2F Interactions KPI
+QOpsVersion: 3.0.2
+...

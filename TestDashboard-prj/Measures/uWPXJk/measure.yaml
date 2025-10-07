@@ -1,0 +1,24 @@
+Id: uWPXJk
+Name: 
+Properties:
+  qInfo:
+    qId: uWPXJk
+    qType: measure
+  qMeasure:
+    coloring: {}
+    numFormatFromTemplate: true
+    qActiveExpression: 0
+    qDef: "{<Channel -= {'Web'}>}$(=If('$(vFocus_Dimension_InteractionsKPI%)' = 'Absolute', '[All Interactions]','NUM([All Interactions %],''##0%'')'))"
+    qExpressions: []
+    qGrouping: N
+    qLabel: Interaction Dynamics - Bar chart
+    qNumFormat:
+      qnDec: 10
+      qType: U
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Interaction Dynamics - Bar chart
+QOpsVersion: 3.0.2
+...

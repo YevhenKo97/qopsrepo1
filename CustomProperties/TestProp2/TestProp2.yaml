@@ -1,0 +1,11 @@
+choiceValues:
+- "0987654321"
+- TestProp2
+description: Descr2
+name: TestProp2
+objectTypes:
+- ReloadTask
+privileges: 
+QOpsVersion: 3.0.2
+valueType: Text
+...

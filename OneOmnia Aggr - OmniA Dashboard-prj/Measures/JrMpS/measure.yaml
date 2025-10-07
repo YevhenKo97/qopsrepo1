@@ -1,0 +1,29 @@
+Id: JrMpS
+Name: 
+Properties:
+  qInfo:
+    qId: JrMpS
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    numFormatFromTemplate: true
+    qActiveExpression: 0
+    qDef: ([All Interactions]/[All Interactions - Previous])-1
+    qExpressions: []
+    qGrouping: N
+    qLabel: All Interactions - %
+    qLabelExpression: ='All Interactions - %'
+    qNumFormat:
+      qDec: .
+      qFmt: 0.0%
+      qnDec: 2
+      qThou: ','
+      qType: F
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: All Interactions - %
+QOpsVersion: 3.0.2
+...

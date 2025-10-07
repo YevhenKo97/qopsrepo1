@@ -1,0 +1,16 @@
+Children: []
+Column: 0
+Height: 9
+Id: XwzCWbX
+Properties:
+  qExtendsId: ac9bca47-ad8d-45e6-99fc-d50aacd72953
+  qInfo:
+    qId: XwzCWbX
+    qType: pivot-table
+  qMetaDef: {}
+QOpsVersion: 3.0.2
+Row: 18
+Title: ='$(vLabel_chart_journeys_details)'& $(vTitle_header)
+Type: pivot-table
+Width: 36
+...

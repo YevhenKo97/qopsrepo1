@@ -1,0 +1,40 @@
+Children: []
+Id: 9c3c935d-adc0-4bf5-84ad-c56093394188
+Name: 
+Properties:
+  disableNavMenu: false
+  footnote: ""
+  qInfo:
+    qId: 9c3c935d-adc0-4bf5-84ad-c56093394188
+    qType: listbox
+  qListObjectDef:
+    qDef:
+      autoSort: true
+      cId: ZZgMC
+      qActiveField: 0
+      qFieldDefs:
+      - Campaign ID
+      qFieldLabels:
+      - ""
+      qGrouping: N
+      qNumberPresentations: []
+      qSortCriterias:
+      - qExpression: {}
+        qSortByAscii: 1
+        qSortByLoadOrder: 1
+        qSortByNumeric: 1
+        qSortByState: 1
+    qExpressions: []
+    qFrequencyMode: N
+    qInitialDataFetch: []
+    qOtherTotalSpec: {}
+    qShowAlternatives: true
+  qMetaDef: {}
+  showDetails: false
+  showDetailsExpression: false
+  showTitles: true
+  subtitle: ""
+  title: Campaign ID
+  visualization: listbox
+QOpsVersion: 3.0.2
+...
